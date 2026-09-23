@@ -147,6 +147,12 @@ typedef struct {
     /* ── Auto-completion (lives on Editor tab) ──────────────── */
     gboolean autocomplete_enabled;    /* default TRUE */
     int      autocomplete_min_chars;  /* trigger after N chars, default 1 */
+    /* GH #13 — "Insert Selection: TAB / ENTER" (Windows
+     * _autocInsertSelectedUseTAB/ENTER, macOS kPrefAutoCompleteInsert*):
+     * when off, that key cancels the completion list and performs its
+     * normal edit instead of accepting the highlighted item. */
+    gboolean ac_insert_tab;           /* default TRUE */
+    gboolean ac_insert_enter;         /* default TRUE */
     gboolean func_params_hint;        /* default TRUE */
     gboolean spell_check;             /* default FALSE */
 

@@ -168,6 +168,8 @@ NppPrefs g_prefs = {
     /* Auto-completion */
     .autocomplete_enabled    = TRUE,
     .autocomplete_min_chars  = 1,
+    .ac_insert_tab           = TRUE,  /* GH #13 — Windows/macOS default */
+    .ac_insert_enter         = TRUE,
     .ac_mode                 = 2,     /* Function and word (Windows dflt) */
     .ac_brief                = FALSE,
     .ac_ignore_numbers       = FALSE,
@@ -353,6 +355,10 @@ static void apply_attr(const char *group, const char *attr, const char *val)
         else if (!strcmp(attr, "funcParams"))         g_prefs.func_params_hint       = is_yes(val);
         else if (!strcmp(attr, "briefList"))          g_prefs.ac_brief               = is_yes(val);
         else if (!strcmp(attr, "ignoreNumbers"))      g_prefs.ac_ignore_numbers      = is_yes(val);
+        else if (!strcmp(attr, "insertSelectedItemUseTAB"))
+            g_prefs.ac_insert_tab   = is_yes(val);
+        else if (!strcmp(attr, "insertSelectedItemUseENTER"))
+            g_prefs.ac_insert_enter = is_yes(val);
     }
     else if (!strcmp(group, "auto-insert")) {
         if      (!strcmp(attr, "parentheses"))   g_prefs.ai_parens   = is_yes(val);
@@ -869,13 +875,14 @@ g_prefs.tab_max_label_width,
 
     /* auto-completion */
     g_string_append_printf(b,
-        "        <GUIConfig name=\"auto-completion\" autoCAction=\"%s\" triggerFromNbChar=\"%d\" funcParams=\"%s\" briefList=\"%s\" ignoreNumbers=\"%s\" />\n",
+        "        <GUIConfig name=\"auto-completion\" autoCAction=\"%s\" triggerFromNbChar=\"%d\" funcParams=\"%s\" briefList=\"%s\" ignoreNumbers=\"%s\" insertSelectedItemUseTAB=\"%s\" insertSelectedItemUseENTER=\"%s\" />\n",
         !g_prefs.autocomplete_enabled ? "0"
             : g_prefs.ac_mode == 0 ? "1"
             : g_prefs.ac_mode == 1 ? "2" : "3",
         g_prefs.autocomplete_min_chars,
         b2yn(g_prefs.func_params_hint),
-        b2yn(g_prefs.ac_brief), b2yn(g_prefs.ac_ignore_numbers));
+        b2yn(g_prefs.ac_brief), b2yn(g_prefs.ac_ignore_numbers),
+        b2yn(g_prefs.ac_insert_tab), b2yn(g_prefs.ac_insert_enter));
 
     /* auto-insert (Windows matchedPairConf schema) */
     g_string_append_printf(b,
@@ -1264,6 +1271,8 @@ CHK(show_indent_guides,show_indent_guides,         editor_apply_prefs())
 CHK(cjk_wrap,          cjk_wrap,                   editor_apply_prefs())
 CHK(ac_brief,          ac_brief,                   (void)0)
 CHK(ac_ignore_numbers, ac_ignore_numbers,          (void)0)
+CHK(ac_insert_tab,     ac_insert_tab,              (void)0)
+CHK(ac_insert_enter,   ac_insert_enter,            (void)0)
 CHK(ai_parens,         ai_parens,                  (void)0)
 CHK(ai_brackets,       ai_brackets,                (void)0)
 CHK(ai_braces,         ai_braces,                  (void)0)
@@ -1818,6 +1827,17 @@ static GtkWidget *page_auto_completion(void)
         g_prefs.ac_brief, G_CALLBACK(on_ac_brief));
     make_check(g, r++, "Ignore numbers",
         g_prefs.ac_ignore_numbers, G_CALLBACK(on_ac_ignore_numbers));
+
+    /* GH #13 — Windows "Insert Selection" group / macOS Auto-Completion
+     * pane: which keys accept the highlighted completion. */
+    GtkWidget *ins_hdr = gtk_label_new(i18n_translate("Insert Selection:"));
+    gtk_widget_set_halign(ins_hdr, GTK_ALIGN_START);
+    gtk_widget_set_margin_top(ins_hdr, 10);
+    gtk_grid_attach(GTK_GRID(g), ins_hdr, 0, r++, 2, 1);
+    make_check(g, r++, "TAB",
+        g_prefs.ac_insert_tab,   G_CALLBACK(on_ac_insert_tab));
+    make_check(g, r++, "ENTER",
+        g_prefs.ac_insert_enter, G_CALLBACK(on_ac_insert_enter));
 
     /* Auto-Insert box (macOS Phase 3 / Windows matched-pair conf). */
     GtkWidget *hdr = gtk_label_new(i18n_translate("Auto-Insert:"));

@@ -3020,6 +3020,25 @@ brace_done:;
          * the panel is hidden, so this is essentially free in steady state. */
         extern void main_mdpreview_notify_changed(void);
         main_mdpreview_notify_changed();
+    } else if (code == SCN_AUTOCSELECTION) {
+        /* GH #13 — "Insert Selection: TAB / ENTER" (Windows
+         * NppNotification.cpp SCN_AUTOCSELECTION / macOS EditorView.mm
+         * 5666): if the accept key the user pressed is disabled, cancel
+         * the completion and perform the key's normal edit instead —
+         * SCN_AUTOCSELECTION fires BEFORE the insertion, so the cancel
+         * vetoes it. Skip path completion (separator '\n'): those lists
+         * must still accept on TAB/ENTER. */
+        if (sci_msg(sci, SCI_AUTOCGETSEPARATOR, 0, 0) != '\n') {
+            if (n->listCompletionMethod == SC_AC_TAB &&
+                !g_prefs.ac_insert_tab) {
+                sci_msg(sci, SCI_AUTOCCANCEL, 0, 0);
+                sci_msg(sci, SCI_TAB, 0, 0);
+            } else if (n->listCompletionMethod == SC_AC_NEWLINE &&
+                       !g_prefs.ac_insert_enter) {
+                sci_msg(sci, SCI_AUTOCCANCEL, 0, 0);
+                sci_msg(sci, SCI_NEWLINE, 0, 0);
+            }
+        }
     } else if (code == SCN_MACRORECORD) {
         macro_on_record((unsigned int)n->message, n->wParam, n->lParam);
     }
