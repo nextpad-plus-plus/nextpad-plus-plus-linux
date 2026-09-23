@@ -1574,6 +1574,28 @@ static void on_ac_mode_radio(GtkCheckButton *c, gpointer d)
     prefs_save();
 }
 
+/* Compact matched-pair entries: stock GTK entries are ~34 px tall, a
+ * head above a checkbox row — shrink them so the shared Auto-Insert
+ * grid keeps checkbox-height rows. */
+static void ensure_pair_entry_css(void)
+{
+    static gboolean done = FALSE;
+    if (done) return;
+    done = TRUE;
+    static const char *css =
+        "entry.npp-pair-entry { min-height: 20px;"
+        "  padding-top: 2px; padding-bottom: 2px; }";
+    GtkCssProvider *p = gtk_css_provider_new();
+#if GTK_CHECK_VERSION(4, 12, 0)
+    gtk_css_provider_load_from_string(p, css);
+#else
+    gtk_css_provider_load_from_data(p, css, -1);   /* pre-4.12 API */
+#endif
+    gtk_style_context_add_provider_for_display(gdk_display_get_default(),
+        GTK_STYLE_PROVIDER(p), GTK_STYLE_PROVIDER_PRIORITY_APPLICATION);
+    g_object_unref(p);
+}
+
 /* Matched-pair Open/Close entries — user_data 0..2 = open, 3..5 = close.
  * A pair only takes effect when both slots are set (macOS
  * _collectAutoInsertUserPairs stores only complete pairs; here the
@@ -1970,51 +1992,50 @@ static GtkWidget *page_auto_completion(void)
     gtk_widget_set_margin_top(hdr, 14);
     gtk_box_append(GTK_BOX(outer), hdr);
 
-    GtkWidget *bottom = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 32);
-    gtk_widget_set_margin_top(bottom, 8);
-    gtk_box_append(GTK_BOX(outer), bottom);
-
-    /* pair checkboxes, two columns (macOS aiChecks grid) */
-    GtkWidget *gp = gtk_grid_new();
-    gtk_grid_set_row_spacing(GTK_GRID(gp), 8);
-    gtk_grid_set_column_spacing(GTK_GRID(gp), 24);
-    gtk_box_append(GTK_BOX(bottom), gp);
+    /* ONE shared grid — side-by-side grids can never share row heights,
+     * which left the checkbox rows floating between the taller entry
+     * rows. Columns: check | check | pair label | Open | Close; row 0
+     * holds the Open/Close headers, rows 1-3 pair a checkbox row with
+     * its matched-pair row (the macOS layout). Entries get a compact
+     * CSS class so a row stays checkbox-tall. */
+    ensure_pair_entry_css();
+    GtkWidget *ga = gtk_grid_new();
+    gtk_grid_set_row_spacing(GTK_GRID(ga), 6);
+    gtk_grid_set_column_spacing(GTK_GRID(ga), 24);
+    gtk_widget_set_margin_top(ga, 8);
+    gtk_box_append(GTK_BOX(outer), ga);
     {
+        GtkWidget *oh = gtk_label_new(i18n_translate("Open"));
+        GtkWidget *ohc = gtk_label_new(i18n_translate("Close"));
+        gtk_grid_attach(GTK_GRID(ga), oh,  3, 0, 1, 1);
+        gtk_grid_attach(GTK_GRID(ga), ohc, 4, 0, 1, 1);
+
         struct { const char *lbl; gboolean on; GCallback cb; int col, row; }
         k[6] = {
-            { "(",  g_prefs.ai_parens,   G_CALLBACK(on_ai_parens),   0, 0 },
-            { "[",  g_prefs.ai_brackets, G_CALLBACK(on_ai_brackets), 0, 1 },
-            { "{",  g_prefs.ai_braces,   G_CALLBACK(on_ai_braces),   0, 2 },
-            { "\"", g_prefs.ai_dquotes,  G_CALLBACK(on_ai_dquotes),  1, 0 },
-            { "'",  g_prefs.ai_quotes,   G_CALLBACK(on_ai_quotes),   1, 1 },
+            { "(",  g_prefs.ai_parens,   G_CALLBACK(on_ai_parens),   0, 1 },
+            { "[",  g_prefs.ai_brackets, G_CALLBACK(on_ai_brackets), 0, 2 },
+            { "{",  g_prefs.ai_braces,   G_CALLBACK(on_ai_braces),   0, 3 },
+            { "\"", g_prefs.ai_dquotes,  G_CALLBACK(on_ai_dquotes),  1, 1 },
+            { "'",  g_prefs.ai_quotes,   G_CALLBACK(on_ai_quotes),   1, 2 },
             { "html/xml close tag",
-                    g_prefs.ai_html,     G_CALLBACK(on_ai_html),     1, 2 },
+                    g_prefs.ai_html,     G_CALLBACK(on_ai_html),     1, 3 },
         };
         for (int i = 0; i < 6; i++) {
             GtkWidget *c =
                 gtk_check_button_new_with_label(i18n_translate(k[i].lbl));
             gtk_check_button_set_active(GTK_CHECK_BUTTON(c), k[i].on);
+            gtk_widget_set_valign(c, GTK_ALIGN_CENTER);
             g_signal_connect(c, "toggled", k[i].cb, NULL);
-            gtk_grid_attach(GTK_GRID(gp), c, k[i].col, k[i].row, 1, 1);
+            gtk_grid_attach(GTK_GRID(ga), c, k[i].col, k[i].row, 1, 1);
         }
-    }
 
-    /* user-defined matched pairs: Open/Close header + 3 rows */
-    GtkWidget *gu = gtk_grid_new();
-    gtk_grid_set_row_spacing(GTK_GRID(gu), 6);
-    gtk_grid_set_column_spacing(GTK_GRID(gu), 8);
-    gtk_box_append(GTK_BOX(bottom), gu);
-    {
-        GtkWidget *oh = gtk_label_new(i18n_translate("Open"));
-        GtkWidget *ch = gtk_label_new(i18n_translate("Close"));
-        gtk_grid_attach(GTK_GRID(gu), oh, 1, 0, 1, 1);
-        gtk_grid_attach(GTK_GRID(gu), ch, 2, 0, 1, 1);
         static const char *kPair[3] =
             { "Matched pair 1:", "Matched pair 2:", "Matched pair 3:" };
         for (int i = 0; i < 3; i++) {
             GtkWidget *lbl = gtk_label_new(i18n_translate(kPair[i]));
             gtk_widget_set_halign(lbl, GTK_ALIGN_END);
-            gtk_grid_attach(GTK_GRID(gu), lbl, 0, i + 1, 1, 1);
+            gtk_widget_set_margin_start(lbl, 32);
+            gtk_grid_attach(GTK_GRID(ga), lbl, 2, i + 1, 1, 1);
             for (int oc = 0; oc < 2; oc++) {
                 char cur = oc ? g_prefs.ai_user_close[i]
                               : g_prefs.ai_user_open[i];
@@ -2022,6 +2043,8 @@ static GtkWidget *page_auto_completion(void)
                 gtk_entry_set_max_length(GTK_ENTRY(e), 1);
                 gtk_editable_set_width_chars(GTK_EDITABLE(e), 2);
                 gtk_entry_set_alignment(GTK_ENTRY(e), 0.5f);
+                gtk_widget_add_css_class(e, "npp-pair-entry");
+                gtk_widget_set_valign(e, GTK_ALIGN_CENTER);
                 if (cur) {
                     char s[2] = { cur, 0 };
                     gtk_editable_set_text(GTK_EDITABLE(e), s);
@@ -2029,7 +2052,7 @@ static GtkWidget *page_auto_completion(void)
                 g_signal_connect(e, "changed",
                     G_CALLBACK(on_ai_pair_changed),
                     GINT_TO_POINTER(oc ? i + 3 : i));
-                gtk_grid_attach(GTK_GRID(gu), e, oc + 1, i + 1, 1, 1);
+                gtk_grid_attach(GTK_GRID(ga), e, oc + 3, i + 1, 1, 1);
             }
         }
     }
