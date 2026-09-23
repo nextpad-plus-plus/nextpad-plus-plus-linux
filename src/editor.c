@@ -2530,6 +2530,24 @@ void editor_auto_insert_on_char(GtkWidget *sci, int ch)
         return;
     }
 
+    /* 2b. User-defined matched pairs (macOS kPrefAutoInsertUserPairs
+     * loop / Windows UserDefinePair): typed char equals a pair's open
+     * char and the next char is blank → insert the close char, caret
+     * stays put. No type-through tracking, matching both references. */
+    for (int i = 0; i < 3; i++) {
+        if (!g_prefs.ai_user_open[i] || !g_prefs.ai_user_close[i]) continue;
+        if ((char)ch != g_prefs.ai_user_open[i]) continue;
+        char nx = (char)sci_msg(sci, SCI_GETCHARAT, (uptr_t)cur, 0);
+        sptr_t dlen = sci_msg(sci, SCI_GETLENGTH, 0, 0);
+        if (nx == ' ' || nx == '\t' || nx == '\n' || nx == '\r' ||
+            nx == '\0' || cur == dlen) {
+            char ubuf[2] = { g_prefs.ai_user_close[i], 0 };
+            sci_msg(sci, SCI_INSERTTEXT, (uptr_t)cur, (sptr_t)ubuf);
+            sci_msg(sci, SCI_GOTOPOS, (uptr_t)cur, 0);
+            return;
+        }
+    }
+
     /* 3. Matched-pair insertion. */
     char closer = 0;
     gboolean is_quote = FALSE;

@@ -153,6 +153,12 @@ typedef struct {
      * normal edit instead of accepting the highlighted item. */
     gboolean ac_insert_tab;           /* default TRUE */
     gboolean ac_insert_enter;         /* default TRUE */
+    /* Auto-Insert user-defined matched pairs (Windows UserDefinePair
+     * children of the auto-insert GUIConfig / macOS
+     * kPrefAutoInsertUserPairs): up to 3 single-ASCII open/close pairs;
+     * 0 = slot unused. */
+    char     ai_user_open[3];
+    char     ai_user_close[3];
     gboolean func_params_hint;        /* default TRUE */
     gboolean spell_check;             /* default FALSE */
 

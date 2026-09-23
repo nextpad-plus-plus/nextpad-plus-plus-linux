@@ -1066,6 +1066,10 @@ static const struct { const char *key; const char *xml; } kAliases[] = {
     { "line",                           "dlg:GoToLine:2007" },
     { "offset",                         "dlg:GoToLine:2008" },
     { "go",                             "dlg:GoToLine:1" },
+    /* Preferences ▸ Auto-Completion — our label carries a colon, the
+     * catalog item (6869) doesn't; every other string on that page
+     * auto-pairs through the Pass-1 harvest. */
+    { "insert selection:",              "dlg:AutoCompletion:6869" },
     /* Preferences panes */
     { "preferences",                    "title:Preference" },
     { "general",                        "title:Global" },
