@@ -35,6 +35,7 @@ enum { NPP_TB_PLACE_PRIMARY = 0, NPP_TB_PLACE_OVERFLOW = 1,
 /* Snapshot the editable rows (built-ins + plugin commands); returns the
  * count, rows readable until the next count call. */
 int  toolbar_tahoe_item_count(void);
+gboolean toolbar_tahoe_item_stale(int i);   /* GAP-200 — "(not loaded)" */
 void toolbar_tahoe_item_get(int i, const char **group, const char **name,
                             int *placement);
 /* Persist one placement change (built-ins apply at restart; the Plugins

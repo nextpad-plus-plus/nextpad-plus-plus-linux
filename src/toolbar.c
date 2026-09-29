@@ -2193,7 +2193,12 @@ void toolbar_refresh_icon_sizes(void)
 
 /* ── GAP-90 — Preferences ▸ Tahoe: toolbar-group editor API ─────────── */
 
-typedef struct { char *group; char *name; int place; } TbEditRow;
+typedef struct {
+    char *group; char *name; int place;
+    gboolean stale;   /* GAP-200 — conf-file name no live plugin registers
+                       * (renamed tooltip, uninstalled plugin, tooltip
+                       * captured under another UI language). */
+} TbEditRow;
 static GPtrArray *s_tb_edit;   /* TbEditRow*, snapshot for the dialog */
 
 static int placement_in_lists(const char *name, char **prim, char **over,
@@ -2269,6 +2274,9 @@ int toolbar_tahoe_item_count(void)
             r->group = g_strdup("Plugins");
             r->name  = g_strdup(lists[k][i]);
             r->place = k;
+            /* GAP-200 (macOS eb39484 #358) — this name came only from
+             * the conf file, no live plugin registers it. */
+            r->stale = TRUE;
             g_ptr_array_add(s_tb_edit, r);
         }
     g_strfreev(prim); g_strfreev(over); g_strfreev(hid);
@@ -2286,6 +2294,14 @@ void toolbar_tahoe_item_get(int i, const char **group, const char **name,
     if (group) *group = r->group;
     if (name)  *name  = r->name;
     if (placement) *placement = r->place;
+}
+
+/* GAP-200 — TRUE when row i is a conf-file leftover no live plugin
+ * registers (valid until the next toolbar_tahoe_item_count()). */
+gboolean toolbar_tahoe_item_stale(int i)
+{
+    if (!s_tb_edit || i < 0 || (guint)i >= s_tb_edit->len) return FALSE;
+    return ((TbEditRow *)g_ptr_array_index(s_tb_edit, i))->stale;
 }
 
 void toolbar_tahoe_set_placement(const char *group, const char *name,

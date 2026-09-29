@@ -1055,20 +1055,65 @@ static void action_toggle_fold(GSimpleAction *a, GVariant *p, gpointer u) {
 
 /* Q-fix View → Fold Level / Unfold Level (16 items, matches macOS).
  * Walks visible lines, finds header lines at the requested fold level,
- * and contracts or expands them. SC_FOLDLEVELBASE is the base for
- * user-meaningful level "1" so we add (level - 1) for the comparison. */
+ * and contracts or expands them — each header ALONE (SCI_FOLDLINE, the
+ * Windows SCI_TOGGLEFOLD semantic), so descendants keep their state.
+ *
+ * GAP-197 (macOS b3c6e03, issue #343, Windows foldIndentationBasedLevel):
+ * indentation-folded lexers derive the raw fold-level NUMBER from the
+ * indent amount, so it is gappy — an 8-space body under a column-0
+ * header is numerically level 2 with no level-1 header in between, and
+ * raw-number matching folds the wrong set. For those lexers the level
+ * is the RELATIVE nesting depth, counted with a stack of strictly-
+ * increasing raw levels; after acting on a header its whole subtree is
+ * skipped via SCI_GETLASTCHILD (Windows parity, and keeps the walk
+ * linear). UDL buffers report lexer "user" → raw branch, like Windows. */
+static gboolean fold_lexer_is_indent_based(void) {
+    char name[64] = { 0 };
+    sci_send(SCI_GETLEXERLANGUAGE, 0, (sptr_t)name);
+    static const char *const k[] = {
+        "python", "coffeescript", "haskell", "nimrod", "vb", "yaml",
+    };
+    for (size_t i = 0; i < G_N_ELEMENTS(k); i++)
+        if (strcmp(name, k[i]) == 0) return TRUE;
+    return FALSE;
+}
+
+static void fold_apply_header(int line, gboolean fold) {
+    int expanded = (int)sci_send(SCI_GETFOLDEXPANDED, (uptr_t)line, 0);
+    if (fold && expanded)
+        sci_send(SCI_FOLDLINE, (uptr_t)line, SC_FOLDACTION_CONTRACT);
+    else if (!fold && !expanded)
+        sci_send(SCI_FOLDLINE, (uptr_t)line, SC_FOLDACTION_EXPAND);
+}
+
 static void fold_at_level(int level_1based, gboolean fold) {
     int n = (int)sci_send(SCI_GETLINECOUNT, 0, 0);
+    if (fold_lexer_is_indent_based()) {
+        /* target = 1-based nesting depth (menu "Fold Level 1" → 1). */
+        enum { MAX_DEPTH = 64 };   /* Windows caps at 8; roomier here */
+        int stack[MAX_DEPTH];
+        int depth = 0;
+        for (int line = 0; line < n; line++) {
+            int lvl = (int)sci_send(SCI_GETFOLDLEVEL, (uptr_t)line, 0);
+            if (!(lvl & SC_FOLDLEVELHEADERFLAG)) continue;
+            int num = lvl & SC_FOLDLEVELNUMBERMASK;
+            while (depth != 0 && num <= stack[depth - 1]) depth--;
+            if (depth < MAX_DEPTH) stack[depth] = num;
+            depth++;
+            if (depth == level_1based) {
+                fold_apply_header(line, fold);
+                line = (int)sci_send(SCI_GETLASTCHILD, (uptr_t)line,
+                                     (sptr_t)-1);
+            }
+        }
+        return;
+    }
     int target = SC_FOLDLEVELBASE + (level_1based - 1);
     for (int line = 0; line < n; line++) {
         int lvl = (int)sci_send(SCI_GETFOLDLEVEL, (uptr_t)line, 0);
         if (!(lvl & SC_FOLDLEVELHEADERFLAG)) continue;
         if ((lvl & SC_FOLDLEVELNUMBERMASK) != target) continue;
-        int expanded = (int)sci_send(SCI_GETFOLDEXPANDED, (uptr_t)line, 0);
-        if (fold && expanded)
-            sci_send(SCI_FOLDLINE, (uptr_t)line, SC_FOLDACTION_CONTRACT);
-        else if (!fold && !expanded)
-            sci_send(SCI_FOLDLINE, (uptr_t)line, SC_FOLDACTION_EXPAND);
+        fold_apply_header(line, fold);
     }
 }
 #define DEFINE_FOLD_LEVEL(N) \

@@ -2935,6 +2935,29 @@ static void on_prefs_response(GtkDialog *dlg, gint r, gpointer d)
 
 static GPtrArray *s_tahoe_combos;   /* GtkComboBoxText*, for Reset refresh */
 
+/* GAP-200 (macOS eb39484 #358) — deliberate all-hidden still works, but
+ * is never silent: when every LIVE plugin button is Hidden, an orange
+ * note beside Reset to Defaults says the capsule won't appear. Stale
+ * conf rows don't count — hiding dead names must not trigger it. */
+static GtkWidget *s_tahoe_allhidden_note;
+
+static void tahoe_allhidden_note_refresh(void)
+{
+    if (!s_tahoe_allhidden_note) return;
+    int n = toolbar_tahoe_item_count();
+    int live = 0, hidden = 0;
+    for (int i = 0; i < n; i++) {
+        const char *gname, *iname; int place;
+        toolbar_tahoe_item_get(i, &gname, &iname, &place);
+        if (!gname || strcmp(gname, "Plugins") != 0) continue;
+        if (toolbar_tahoe_item_stale(i)) continue;
+        live++;
+        if (place == NPP_TB_PLACE_HIDDEN) hidden++;
+    }
+    gtk_widget_set_visible(s_tahoe_allhidden_note,
+                           live > 0 && hidden == live);
+}
+
 static void on_tahoe_place_changed(GtkComboBox *c, gpointer d)
 {
     (void)d;
@@ -2943,6 +2966,7 @@ static void on_tahoe_place_changed(GtkComboBox *c, gpointer d)
     int place = gtk_combo_box_get_active(c);
     if (group && name && place >= 0)
         toolbar_tahoe_set_placement(group, name, place);
+    tahoe_allhidden_note_refresh();
 }
 
 static void tahoe_page_refresh_combos(void)
@@ -2973,6 +2997,7 @@ static void on_tahoe_reset(GtkButton *b, gpointer d)
     (void)b; (void)d;
     toolbar_tahoe_reset();
     tahoe_page_refresh_combos();
+    tahoe_allhidden_note_refresh();
 }
 
 static GtkWidget *page_tahoe(void)
@@ -3020,7 +3045,20 @@ static GtkWidget *page_tahoe(void)
             gtk_grid_attach(GTK_GRID(grid), gh, 0, row++, 2, 1);
             cur_group = gname;
         }
-        GtkWidget *lbl = gtk_label_new(iname);
+        GtkWidget *lbl;
+        if (toolbar_tahoe_item_stale(i)) {
+            /* GAP-200 — conf-file leftover no live plugin registers
+             * (renamed tooltip, uninstalled plugin, tooltip captured
+             * under another UI language): greyed with "(not loaded)"
+             * so users don't arrange dead rows (macOS eb39484, 90471). */
+            char *txt = g_strdup_printf("%s (%s)", iname,
+                                        i18n_translate("not loaded"));
+            lbl = gtk_label_new(txt);
+            g_free(txt);
+            gtk_widget_add_css_class(lbl, "dim-label");
+        } else {
+            lbl = gtk_label_new(iname);
+        }
         gtk_label_set_xalign(GTK_LABEL(lbl), 0.0f);
         gtk_widget_set_margin_start(lbl, 16);
         gtk_widget_set_hexpand(lbl, TRUE);
@@ -3043,11 +3081,29 @@ static GtkWidget *page_tahoe(void)
     }
     gtk_container_add(GTK_CONTAINER(v), grid);
 
+    /* Reset + the GAP-200 all-hidden note side by side (macOS: "an
+     * orange note beside Reset to Defaults"). */
+    GtkWidget *rrow = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 12);
+    gtk_widget_set_margin_top(rrow, 8);
     GtkWidget *reset = gtk_button_new_with_label(i18n_translate("Reset to Defaults"));
-    gtk_widget_set_halign(reset, GTK_ALIGN_START);
-    gtk_widget_set_margin_top(reset, 8);
     g_signal_connect(reset, "clicked", G_CALLBACK(on_tahoe_reset), NULL);
-    gtk_container_add(GTK_CONTAINER(v), reset);
+    npp_box_pack(GTK_BOX(rrow), reset, FALSE, 0);
+    {
+        GtkWidget *warn = gtk_label_new(NULL);
+        gchar *esc = g_markup_escape_text(i18n_translate(
+            "All plugin buttons are hidden, so the Plugins capsule is "
+            "not shown in the toolbar."), -1);
+        gchar *mk = g_strdup_printf(
+            "<span foreground=\"#e66100\">%s</span>", esc);
+        gtk_label_set_markup(GTK_LABEL(warn), mk);
+        g_free(mk); g_free(esc);
+        gtk_label_set_xalign(GTK_LABEL(warn), 0.0f);
+        gtk_label_set_wrap(GTK_LABEL(warn), TRUE);
+        gtk_widget_set_valign(warn, GTK_ALIGN_CENTER);
+        npp_box_pack(GTK_BOX(rrow), warn, TRUE, 0);
+        s_tahoe_allhidden_note = warn;
+    }
+    gtk_container_add(GTK_CONTAINER(v), rrow);
 
     GtkWidget *note = gtk_label_new(i18n_translate(
         "Capsule changes apply after restart; the Plugins group updates "
@@ -3055,6 +3111,7 @@ static GtkWidget *page_tahoe(void)
     gtk_label_set_xalign(GTK_LABEL(note), 0.0f);
     gtk_widget_add_css_class(note, "dim-label");
     gtk_container_add(GTK_CONTAINER(v), note);
+    tahoe_allhidden_note_refresh();
     return v;
 }
 
