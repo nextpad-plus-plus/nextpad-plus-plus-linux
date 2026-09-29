@@ -13,6 +13,7 @@
 #include "gtk_compat.h"
 #include <glib/gstdio.h>
 #include <string.h>
+#include "i18n.h"
 
 /* Raw GitHub base of the catalog fork (macOS kForkRawBase, 647b382).
  * NPP_UDL_RAW_BASE overrides for mirrors and for the test harness. */
@@ -716,7 +717,7 @@ void udladmin_show(GtkWindow *parent)
     s_ui = g_new0(UdlUi, 1);
     s_ui->window = gtk_window_new();
     gtk_window_set_title(GTK_WINDOW(s_ui->window),
-                         "User Defined Language Admin");
+                         i18n_translate("User Defined Language Admin"));
     gtk_window_set_default_size(GTK_WINDOW(s_ui->window), 820, 560);
     if (parent)
         gtk_window_set_transient_for(GTK_WINDOW(s_ui->window), parent);
@@ -756,7 +757,7 @@ void udladmin_show(GtkWindow *parent)
 
     /* macOS bottom bar: Install left, status centered, Close right. */
     GtkWidget *hb = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    s_ui->btn_action = gtk_button_new_with_label("Install");
+    s_ui->btn_action = gtk_button_new_with_label(i18n_translate("Install"));
     gtk_widget_set_sensitive(s_ui->btn_action, FALSE);
     g_signal_connect(s_ui->btn_action, "clicked",
                      G_CALLBACK(on_action), NULL);
@@ -765,7 +766,7 @@ void udladmin_show(GtkWindow *parent)
     gtk_widget_set_hexpand(s_ui->status, TRUE);
     gtk_label_set_xalign(GTK_LABEL(s_ui->status), 0.5f);
     gtk_box_append(GTK_BOX(hb), s_ui->status);
-    GtkWidget *btn_close = gtk_button_new_with_label("Close");
+    GtkWidget *btn_close = gtk_button_new_with_label(i18n_translate("Close"));
     g_signal_connect_swapped(btn_close, "clicked",
                              G_CALLBACK(gtk_window_close),
                              s_ui->window);

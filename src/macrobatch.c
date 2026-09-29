@@ -18,6 +18,7 @@
 #include "gtk_compat.h"
 #include <glib/gstdio.h>
 #include <string.h>
+#include "i18n.h"
 
 /* ================================================================== */
 /* Enumeration                                                         */
@@ -184,7 +185,7 @@ static void bp_init(BatchProgress *bp, GtkWindow *parent)
 {
     memset(bp, 0, sizeof(*bp));
     bp->window = gtk_window_new();
-    gtk_window_set_title(GTK_WINDOW(bp->window), "Running Macro on Files");
+    gtk_window_set_title(GTK_WINDOW(bp->window), i18n_translate("Running Macro on Files"));
     gtk_window_set_modal(GTK_WINDOW(bp->window), TRUE);
     gtk_window_set_resizable(GTK_WINDOW(bp->window), FALSE);
     gtk_window_set_default_size(GTK_WINDOW(bp->window), 420, -1);
@@ -202,7 +203,7 @@ static void bp_init(BatchProgress *bp, GtkWindow *parent)
     npp_box_pack(GTK_BOX(box), bp->file_lbl, FALSE, 0);
     bp->counts_lbl = gtk_label_new("");
     npp_box_pack(GTK_BOX(box), bp->counts_lbl, FALSE, 0);
-    GtkWidget *btn = gtk_button_new_with_label("Cancel");
+    GtkWidget *btn = gtk_button_new_with_label(i18n_translate("Cancel"));
     gtk_widget_set_halign(btn, GTK_ALIGN_CENTER);
     g_signal_connect(btn, "clicked", G_CALLBACK(bp_cancel), bp);
     npp_box_pack(GTK_BOX(box), btn, FALSE, 0);
@@ -439,13 +440,13 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
     int row = 0;
 
     /* Macro */
-    GtkWidget *l = gtk_label_new("Macro:");
+    GtkWidget *l = gtk_label_new(i18n_translate("Macro:"));
     gtk_widget_set_halign(l, GTK_ALIGN_END);
     gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
     bd.combo_macro = gtk_combo_box_text_new();
     if (has_current)
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_macro),
-                                       "Current recorded macro");
+                                       i18n_translate("Current recorded macro"));
     for (int i = 0; i < macro_named_count(); i++)
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_macro),
                                        macro_named_at(i));
@@ -455,7 +456,7 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
 
     /* Scope: folder + Browse, or source label in files mode */
     if (!fixed_files) {
-        l = gtk_label_new("Folder:");
+        l = gtk_label_new(i18n_translate("Folder:"));
         gtk_widget_set_halign(l, GTK_ALIGN_END);
         gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
         bd.folder_entry = gtk_entry_new();
@@ -463,11 +464,11 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
         if (preselect_folder)
             gtk_entry_set_text(GTK_ENTRY(bd.folder_entry), preselect_folder);
         gtk_grid_attach(GTK_GRID(grid), bd.folder_entry, 1, row, 1, 1);
-        GtkWidget *browse = gtk_button_new_with_label("Browse…");
+        GtkWidget *browse = gtk_button_new_with_label(i18n_translate("Browse…"));
         g_signal_connect(browse, "clicked", G_CALLBACK(on_browse), &bd);
         gtk_grid_attach(GTK_GRID(grid), browse, 2, row++, 1, 1);
     } else {
-        l = gtk_label_new("Files from:");
+        l = gtk_label_new(i18n_translate("Files from:"));
         gtk_widget_set_halign(l, GTK_ALIGN_END);
         gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
         GtkWidget *src = gtk_label_new(source_desc ? source_desc : "");
@@ -476,7 +477,7 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
     }
 
     /* Filters */
-    l = gtk_label_new("Filters:");
+    l = gtk_label_new(i18n_translate("Filters:"));
     gtk_widget_set_halign(l, GTK_ALIGN_END);
     gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
     bd.filter_entry = gtk_entry_new();
@@ -486,16 +487,16 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
 
     if (!fixed_files) {
         GtkWidget *hb = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 12);
-        bd.chk_recurse = gtk_check_button_new_with_label("In subfolders");
+        bd.chk_recurse = gtk_check_button_new_with_label(i18n_translate("In subfolders"));
         npp_toggle_set_active(bd.chk_recurse, TRUE);
-        bd.chk_hidden = gtk_check_button_new_with_label("Include hidden");
+        bd.chk_hidden = gtk_check_button_new_with_label(i18n_translate("Include hidden"));
         npp_box_pack(GTK_BOX(hb), bd.chk_recurse, FALSE, 0);
         npp_box_pack(GTK_BOX(hb), bd.chk_hidden, FALSE, 0);
         gtk_grid_attach(GTK_GRID(grid), hb, 1, row++, 2, 1);
     }
 
     /* Size cap */
-    l = gtk_label_new("Skip files over:");
+    l = gtk_label_new(i18n_translate("Skip files over:"));
     gtk_widget_set_halign(l, GTK_ALIGN_END);
     gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
     bd.combo_size = gtk_combo_box_text_new();
@@ -503,30 +504,30 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
     gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_size), "10 MB");
     gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_size), "50 MB");
     gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_size), "200 MB");
-    gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_size), "Unlimited");
+    gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_size), i18n_translate("Unlimited"));
     gtk_combo_box_set_active(GTK_COMBO_BOX(bd.combo_size), 2);  /* 50 MB */
     gtk_grid_attach(GTK_GRID(grid), bd.combo_size, 1, row++, 1, 1);
 
     /* Per-file behavior */
-    bd.chk_save = gtk_check_button_new_with_label("Save after running");
+    bd.chk_save = gtk_check_button_new_with_label(i18n_translate("Save after running"));
     npp_toggle_set_active(bd.chk_save, TRUE);
     gtk_grid_attach(GTK_GRID(grid), bd.chk_save, 1, row++, 2, 1);
-    bd.chk_close = gtk_check_button_new_with_label("Close after running");
+    bd.chk_close = gtk_check_button_new_with_label(i18n_translate("Close after running"));
     npp_toggle_set_active(bd.chk_close, TRUE);
     gtk_grid_attach(GTK_GRID(grid), bd.chk_close, 1, row++, 2, 1);
     bd.chk_close_pre = gtk_check_button_new_with_label(
-        "Also close tabs that were already open");
+        i18n_translate("Also close tabs that were already open"));
     gtk_grid_attach(GTK_GRID(grid), bd.chk_close_pre, 1, row++, 2, 1);
 
     /* Error policy */
-    l = gtk_label_new("On error:");
+    l = gtk_label_new(i18n_translate("On error:"));
     gtk_widget_set_halign(l, GTK_ALIGN_END);
     gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
     bd.combo_policy = gtk_combo_box_text_new();
     gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_policy),
-                                   "Skip file and continue");
+                                   i18n_translate("Skip file and continue"));
     gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(bd.combo_policy),
-                                   "Stop");
+                                   i18n_translate("Stop"));
     gtk_combo_box_set_active(GTK_COMBO_BOX(bd.combo_policy), 0);
     gtk_grid_attach(GTK_GRID(grid), bd.combo_policy, 1, row++, 1, 1);
 

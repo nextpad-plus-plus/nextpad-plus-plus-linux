@@ -41,6 +41,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <glib/gstdio.h>
+#include "i18n.h"
 
 static void udl_styler_clicked(GtkButton *b, gpointer ud);
 
@@ -176,7 +177,7 @@ typedef struct {
 /* ────────────────────────────────────────────────────────────────────── */
 
 static GtkWidget *frame_with_inner(const char *title, GtkWidget **inner_out) {
-    GtkWidget *fr = gtk_frame_new(title);
+    GtkWidget *fr = gtk_frame_new(i18n_translate(title));
     GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 4);
     gtk_container_set_border_width(GTK_CONTAINER(box), 8);
     gtk_container_add(GTK_CONTAINER(fr), box);
@@ -187,7 +188,7 @@ static GtkWidget *frame_with_inner(const char *title, GtkWidget **inner_out) {
 /* Labeled row [label: ][entry] inside a horizontal box. */
 static GtkWidget *labeled_entry_row(const char *label, GtkWidget **entry_out) {
     GtkWidget *row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    GtkWidget *lbl = gtk_label_new(label);
+    GtkWidget *lbl = gtk_label_new(i18n_translate(label));
     gtk_label_set_xalign(GTK_LABEL(lbl), 0.0f);
     gtk_widget_set_size_request(lbl, 60, -1);
     GtkWidget *e = gtk_entry_new();
@@ -200,7 +201,7 @@ static GtkWidget *labeled_entry_row(const char *label, GtkWidget **entry_out) {
 
 static GtkWidget *styler_button(UDLEditor *ui, int style_idx,
                                 gboolean nesting) {
-    GtkWidget *b = gtk_button_new_with_label("Styler");
+    GtkWidget *b = gtk_button_new_with_label(i18n_translate("Styler"));
     gtk_widget_set_halign(b, GTK_ALIGN_START);
     g_object_set_data(G_OBJECT(b), "style-idx", GINT_TO_POINTER(style_idx));
     g_object_set_data(G_OBJECT(b), "style-nesting",
@@ -216,7 +217,7 @@ static GtkWidget *styler_button(UDLEditor *ui, int style_idx,
  * Comment line style box). */
 static void add_styler_topright(GtkWidget *inner) {
     GtkWidget *row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
-    GtkWidget *btn = gtk_button_new_with_label("Styler");
+    GtkWidget *btn = gtk_button_new_with_label(i18n_translate("Styler"));
     gtk_widget_set_halign(btn, GTK_ALIGN_END);
     g_signal_connect(btn, "clicked", G_CALLBACK(udl_styler_clicked), NULL);
     npp_box_pack_end(GTK_BOX(row), btn, FALSE, 0);
@@ -301,17 +302,17 @@ static void run_styler_dialog(UDLEditor *ui, int idx, gboolean nesting)
         g_ptr_array_free(names, TRUE);
         gtk_combo_box_set_active(GTK_COMBO_BOX(font), sel);
     }
-    gtk_grid_attach(GTK_GRID(grid), gtk_label_new("Name:"), 0, r, 1, 1);
+    gtk_grid_attach(GTK_GRID(grid), gtk_label_new(i18n_translate("Name:")), 0, r, 1, 1);
     gtk_grid_attach(GTK_GRID(grid), font, 1, r++, 2, 1);
 
     GtkWidget *size = gtk_spin_button_new_with_range(0, 99, 1);
     gtk_spin_button_set_value(GTK_SPIN_BUTTON(size), atoi(d->font_size));
-    gtk_grid_attach(GTK_GRID(grid), gtk_label_new("Size:"), 0, r, 1, 1);
+    gtk_grid_attach(GTK_GRID(grid), gtk_label_new(i18n_translate("Size:")), 0, r, 1, 1);
     gtk_grid_attach(GTK_GRID(grid), size, 1, r++, 1, 1);
 
-    GtkWidget *bold = gtk_check_button_new_with_label("Bold");
-    GtkWidget *ital = gtk_check_button_new_with_label("Italic");
-    GtkWidget *und  = gtk_check_button_new_with_label("Underline");
+    GtkWidget *bold = gtk_check_button_new_with_label(i18n_translate("Bold"));
+    GtkWidget *ital = gtk_check_button_new_with_label(i18n_translate("Italic"));
+    GtkWidget *und  = gtk_check_button_new_with_label(i18n_translate("Underline"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(bold), d->font_style & 1);
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(ital), d->font_style & 2);
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(und),  d->font_style & 4);
@@ -326,9 +327,9 @@ static void run_styler_dialog(UDLEditor *ui, int idx, gboolean nesting)
     hex_to_rgba(d->bg, &bg);
     GtkWidget *fgb = gtk_color_button_new_with_rgba(&fg);
     GtkWidget *bgb = gtk_color_button_new_with_rgba(&bg);
-    gtk_grid_attach(GTK_GRID(grid), gtk_label_new("Foreground colour:"), 0, r, 1, 1);
+    gtk_grid_attach(GTK_GRID(grid), gtk_label_new(i18n_translate("Foreground colour:")), 0, r, 1, 1);
     gtk_grid_attach(GTK_GRID(grid), fgb, 1, r++, 1, 1);
-    gtk_grid_attach(GTK_GRID(grid), gtk_label_new("Background colour:"), 0, r, 1, 1);
+    gtk_grid_attach(GTK_GRID(grid), gtk_label_new(i18n_translate("Background colour:")), 0, r, 1, 1);
     gtk_grid_attach(GTK_GRID(grid), bgb, 1, r++, 1, 1);
 
     GtkWidget *nest_check[G_N_ELEMENTS(UDL_NEST)] = { NULL };
@@ -431,7 +432,7 @@ static void populate_picker(GtkComboBoxText *combo) {
     /* macOS doesn't have a "(new language)" pseudo-row — the user starts
      * editing fields directly and uses Save as… / Create new… as the
      * action. We still expose one row labeled per the macOS look. */
-    gtk_combo_box_text_append_text(combo, "User Defined Language");
+    gtk_combo_box_text_append_text(combo, i18n_translate("User Defined Language"));
     int n = udl_count();
     for (int i = 0; i < n; i++)
         gtk_combo_box_text_append_text(combo, udl_name(i));
@@ -477,7 +478,7 @@ static GtkWidget *build_tab_folder(UDLEditor *ui) {
         npp_box_pack(GTK_BOX(tl), ds_fr, FALSE, 0);
     }
     ui->fold_compact = gtk_check_button_new_with_label(
-        "Fold compact (fold empty lines too)");
+        i18n_translate("Fold compact (fold empty lines too)"));
     npp_box_pack(GTK_BOX(tl), ui->fold_compact, FALSE, 0);
     gtk_widget_set_hexpand(tl, TRUE);
     gtk_grid_attach(GTK_GRID(outer), tl, 0, 0, 1, 1);
@@ -549,7 +550,7 @@ static GtkWidget *build_tab_keywords(UDLEditor *ui) {
 
         GtkWidget *row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 8);
         GtkWidget *st  = styler_button(ui, UDL_ST_KEYWORDS1 + i, FALSE);
-        ui->kw_prefix[i] = gtk_check_button_new_with_label("Prefix mode");
+        ui->kw_prefix[i] = gtk_check_button_new_with_label(i18n_translate("Prefix mode"));
         npp_box_pack(GTK_BOX(row), st, FALSE, 0);
         npp_box_pack(GTK_BOX(row), ui->kw_prefix[i], FALSE, 0);
         npp_box_pack(GTK_BOX(inner), row, FALSE, 0);
@@ -579,11 +580,11 @@ static GtkWidget *build_tab_comment_number(UDLEditor *ui) {
     GtkWidget *lcp_inner = NULL;
     GtkWidget *lcp = frame_with_inner("Line comment position", &lcp_inner);
     ui->lc_pos_anywhere   = gtk_radio_button_new_with_label(NULL,
-        "Allow anywhere");
+        i18n_translate("Allow anywhere"));
     ui->lc_pos_force_bol  = gtk_radio_button_new_with_label_from_widget(
-        GTK_RADIO_BUTTON(ui->lc_pos_anywhere), "Force at beginning of line");
+        GTK_RADIO_BUTTON(ui->lc_pos_anywhere), i18n_translate("Force at beginning of line"));
     ui->lc_pos_allow_ws   = gtk_radio_button_new_with_label_from_widget(
-        GTK_RADIO_BUTTON(ui->lc_pos_anywhere), "Allow preceding whitespace");
+        GTK_RADIO_BUTTON(ui->lc_pos_anywhere), i18n_translate("Allow preceding whitespace"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(ui->lc_pos_anywhere), TRUE);
     npp_box_pack(GTK_BOX(lcp_inner), ui->lc_pos_anywhere, FALSE, 0);
     npp_box_pack(GTK_BOX(lcp_inner), ui->lc_pos_force_bol, FALSE, 0);
@@ -592,7 +593,7 @@ static GtkWidget *build_tab_comment_number(UDLEditor *ui) {
     gtk_grid_attach(GTK_GRID(top), lcp, 0, 0, 1, 1);
 
     ui->allow_fold_of_comments = gtk_check_button_new_with_label(
-        "Allow folding of comments");
+        i18n_translate("Allow folding of comments"));
     gtk_widget_set_valign(ui->allow_fold_of_comments, GTK_ALIGN_START);
     gtk_widget_set_margin_top(ui->allow_fold_of_comments, 6);
     gtk_grid_attach(GTK_GRID(top), ui->allow_fold_of_comments, 1, 0, 1, 1);
@@ -651,11 +652,11 @@ static GtkWidget *build_tab_comment_number(UDLEditor *ui) {
     GtkWidget *dec_inner = NULL;
     GtkWidget *dec_frame = frame_with_inner("Decimal separator", &dec_inner);
     GtkWidget *dec_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 8);
-    ui->dec_dot   = gtk_radio_button_new_with_label(NULL, "Dot");
+    ui->dec_dot   = gtk_radio_button_new_with_label(NULL, i18n_translate("Dot"));
     ui->dec_comma = gtk_radio_button_new_with_label_from_widget(
-        GTK_RADIO_BUTTON(ui->dec_dot), "Comma");
+        GTK_RADIO_BUTTON(ui->dec_dot), i18n_translate("Comma"));
     ui->dec_both  = gtk_radio_button_new_with_label_from_widget(
-        GTK_RADIO_BUTTON(ui->dec_dot), "Both");
+        GTK_RADIO_BUTTON(ui->dec_dot), i18n_translate("Both"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(ui->dec_dot), TRUE);
     npp_box_pack(GTK_BOX(dec_row), ui->dec_dot, FALSE, 0);
     npp_box_pack(GTK_BOX(dec_row), ui->dec_comma, FALSE, 0);
@@ -686,9 +687,9 @@ static GtkWidget *build_tab_operators(UDLEditor *ui) {
     GtkWidget *op_grid = gtk_grid_new();
     gtk_grid_set_column_spacing(GTK_GRID(op_grid), 12);
     gtk_grid_set_row_spacing   (GTK_GRID(op_grid), 4);
-    GtkWidget *l_op1 = gtk_label_new("Operators 1");
+    GtkWidget *l_op1 = gtk_label_new(i18n_translate("Operators 1"));
     gtk_label_set_xalign(GTK_LABEL(l_op1), 0.0f);
-    GtkWidget *l_op2 = gtk_label_new("Operators 2 (separators required)");
+    GtkWidget *l_op2 = gtk_label_new(i18n_translate("Operators 2 (separators required)"));
     gtk_label_set_xalign(GTK_LABEL(l_op2), 0.0f);
     ui->op1 = gtk_entry_new();
     ui->op2 = gtk_entry_new();
@@ -777,7 +778,7 @@ static gchar *prompt_for_name(GtkWindow *parent, const char *title,
     if (prefill) gtk_entry_set_text(GTK_ENTRY(e), prefill);
     gtk_entry_set_activates_default(GTK_ENTRY(e), TRUE);
     gtk_dialog_set_default_response(GTK_DIALOG(d), GTK_RESPONSE_ACCEPT);
-    npp_box_pack(GTK_BOX(box), gtk_label_new("Language name:"), FALSE, 4);
+    npp_box_pack(GTK_BOX(box), gtk_label_new(i18n_translate("Language name:")), FALSE, 4);
     npp_box_pack(GTK_BOX(box), e, FALSE, 4);
     gtk_widget_show_all(d);
     gchar *result = NULL;
@@ -1291,17 +1292,17 @@ void udl_editor_show(GtkWindow *parent) {
 
     /* Row 1 — User language combo + Create new / Save as / Rename / Remove. */
     GtkWidget *row1 = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
-    GtkWidget *lbl1 = gtk_label_new("User language:");
+    GtkWidget *lbl1 = gtk_label_new(i18n_translate("User language:"));
     gtk_label_set_xalign(GTK_LABEL(lbl1), 0.0f);
     ui->lang_picker = gtk_combo_box_text_new_with_entry();
     populate_picker(GTK_COMBO_BOX_TEXT(ui->lang_picker));
     gtk_widget_set_hexpand(ui->lang_picker, TRUE);
     g_signal_connect(ui->lang_picker, "changed",
                      G_CALLBACK(on_picker_changed), ui);
-    GtkWidget *btn_new    = gtk_button_new_with_label("Create new…");
-    GtkWidget *btn_saveas = gtk_button_new_with_label("Save as…");
-    GtkWidget *btn_rename = gtk_button_new_with_label("Rename");
-    GtkWidget *btn_remove = gtk_button_new_with_label("Remove");
+    GtkWidget *btn_new    = gtk_button_new_with_label(i18n_translate("Create new…"));
+    GtkWidget *btn_saveas = gtk_button_new_with_label(i18n_translate("Save as…"));
+    GtkWidget *btn_rename = gtk_button_new_with_label(i18n_translate("Rename"));
+    GtkWidget *btn_remove = gtk_button_new_with_label(i18n_translate("Remove"));
     g_signal_connect(btn_new,    "clicked", G_CALLBACK(on_create_new_clicked), ui);
     g_signal_connect(btn_saveas, "clicked", G_CALLBACK(on_save_as_clicked),    ui);
     g_signal_connect(btn_rename, "clicked", G_CALLBACK(on_rename_clicked),     ui);
@@ -1316,15 +1317,15 @@ void udl_editor_show(GtkWindow *parent) {
 
     /* Row 2 — Import / Export + Ext + Ignore case. */
     GtkWidget *row2 = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 8);
-    GtkWidget *btn_import = gtk_button_new_with_label("Import…");
-    GtkWidget *btn_export = gtk_button_new_with_label("Export…");
+    GtkWidget *btn_import = gtk_button_new_with_label(i18n_translate("Import…"));
+    GtkWidget *btn_export = gtk_button_new_with_label(i18n_translate("Export…"));
     g_signal_connect(btn_import, "clicked", G_CALLBACK(on_import_clicked), ui);
     g_signal_connect(btn_export, "clicked", G_CALLBACK(on_export_clicked), ui);
-    GtkWidget *ext_lbl = gtk_label_new("Ext.:");
+    GtkWidget *ext_lbl = gtk_label_new(i18n_translate("Ext.:"));
     ui->ext_entry = gtk_entry_new();
     gtk_widget_set_hexpand(ui->ext_entry, FALSE);
     gtk_entry_set_width_chars(GTK_ENTRY(ui->ext_entry), 24);
-    ui->ignore_case = gtk_check_button_new_with_label("Ignore case");
+    ui->ignore_case = gtk_check_button_new_with_label(i18n_translate("Ignore case"));
     npp_box_pack(GTK_BOX(row2), btn_import, FALSE, 0);
     npp_box_pack(GTK_BOX(row2), btn_export, FALSE, 0);
     npp_box_pack(GTK_BOX(row2), ext_lbl, FALSE, 6);
@@ -1336,13 +1337,13 @@ void udl_editor_show(GtkWindow *parent) {
     GtkWidget *nb = gtk_notebook_new();
     gtk_widget_set_vexpand(nb, TRUE);
     gtk_notebook_append_page(GTK_NOTEBOOK(nb), build_tab_folder(ui),
-                             gtk_label_new("Folder & Default"));
+                             gtk_label_new(i18n_translate("Folder & Default")));
     gtk_notebook_append_page(GTK_NOTEBOOK(nb), build_tab_keywords(ui),
-                             gtk_label_new("Keywords Lists"));
+                             gtk_label_new(i18n_translate("Keywords Lists")));
     gtk_notebook_append_page(GTK_NOTEBOOK(nb), build_tab_comment_number(ui),
-                             gtk_label_new("Comment & Number"));
+                             gtk_label_new(i18n_translate("Comment & Number")));
     gtk_notebook_append_page(GTK_NOTEBOOK(nb), build_tab_operators(ui),
-                             gtk_label_new("Operators & Delimiters"));
+                             gtk_label_new(i18n_translate("Operators & Delimiters")));
     npp_box_pack(GTK_BOX(root), nb, TRUE, 0);
 
     s_udl_editor = dlg;

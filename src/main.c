@@ -2405,7 +2405,7 @@ static void action_insert_datetime_custom(GSimpleAction *a, GVariant *p, gpointe
         "_Cancel", GTK_RESPONSE_CANCEL, "_Insert", GTK_RESPONSE_ACCEPT, NULL);
     GtkWidget *box = gtk_dialog_get_content_area(GTK_DIALOG(dlg));
     gtk_container_set_border_width(GTK_CONTAINER(box), 10);
-    npp_box_pack(GTK_BOX(box), gtk_label_new("strftime format (e.g. %Y-%m-%d %H:%M):"), FALSE, 4);
+    npp_box_pack(GTK_BOX(box), gtk_label_new(i18n_translate("strftime format (e.g. %Y-%m-%d %H:%M):")), FALSE, 4);
     GtkWidget *entry = gtk_entry_new();
     gtk_entry_set_text(GTK_ENTRY(entry), "%Y-%m-%d %H:%M:%S");
     gtk_entry_set_activates_default(GTK_ENTRY(entry), TRUE);
@@ -2683,13 +2683,13 @@ static void action_find_chars_in_range(GSimpleAction *a, GVariant *p, gpointer u
         "_Cancel", GTK_RESPONSE_CANCEL, "_Find", GTK_RESPONSE_ACCEPT, NULL);
     GtkWidget *box = gtk_dialog_get_content_area(GTK_DIALOG(dlg));
     gtk_container_set_border_width(GTK_CONTAINER(box), 10);
-    npp_box_pack(GTK_BOX(box), gtk_label_new("Find any character with codepoint in range:"), FALSE, 4);
+    npp_box_pack(GTK_BOX(box), gtk_label_new(i18n_translate("Find any character with codepoint in range:")), FALSE, 4);
     GtkWidget *row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
     GtkWidget *e1 = gtk_entry_new(); gtk_entry_set_text(GTK_ENTRY(e1), "0");
     GtkWidget *e2 = gtk_entry_new(); gtk_entry_set_text(GTK_ENTRY(e2), "31");
-    npp_box_pack(GTK_BOX(row), gtk_label_new("Min:"), FALSE, 0);
+    npp_box_pack(GTK_BOX(row), gtk_label_new(i18n_translate("Min:")), FALSE, 0);
     npp_box_pack(GTK_BOX(row), e1, TRUE, 0);
-    npp_box_pack(GTK_BOX(row), gtk_label_new("Max:"), FALSE, 0);
+    npp_box_pack(GTK_BOX(row), gtk_label_new(i18n_translate("Max:")), FALSE, 0);
     npp_box_pack(GTK_BOX(row), e2, TRUE, 0);
     npp_box_pack(GTK_BOX(box), row, FALSE, 4);
     gtk_widget_show_all(dlg);
@@ -2763,7 +2763,7 @@ static void action_view_in_custom(GSimpleAction *a, GVariant *p, gpointer u) {
     gtk_container_set_border_width(GTK_CONTAINER(ca), 12);
     gtk_box_set_spacing(GTK_BOX(ca), 8);
     GtkWidget *lbl = gtk_label_new(
-        "Browser command (e.g. \"brave\", \"epiphany\", or a full path):");
+        i18n_translate("Browser command (e.g. \"brave\", \"epiphany\", or a full path):"));
     gtk_label_set_xalign(GTK_LABEL(lbl), 0.0f);
     GtkWidget *entry = gtk_entry_new();
     gtk_entry_set_width_chars(GTK_ENTRY(entry), 40);
@@ -5580,7 +5580,7 @@ static GtkWidget *on_print_create_size_tab(GtkPrintOperation *op, gpointer user)
     GtkWidget *box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 8);
     gtk_widget_set_margin_top(box, 12);   gtk_widget_set_margin_bottom(box, 12);
     gtk_widget_set_margin_start(box, 12); gtk_widget_set_margin_end(box, 12);
-    GtkWidget *lbl = gtk_label_new("Print text size (points, relative to the editor):");
+    GtkWidget *lbl = gtk_label_new(i18n_translate("Print text size (points, relative to the editor):"));
     g_print_size_spin = gtk_spin_button_new_with_range(-10, 20, 1);
     gtk_spin_button_set_value(GTK_SPIN_BUTTON(g_print_size_spin), pc->magnification);
     npp_box_pack(GTK_BOX(box), lbl, FALSE, 0);
@@ -6931,7 +6931,7 @@ static void action_command_palette(GSimpleAction *a, GVariant *p, gpointer u) {
 
     if (!g_cmd_dialog) {
         g_cmd_dialog = gtk_dialog_new();
-        gtk_window_set_title(GTK_WINDOW(g_cmd_dialog), "Command Palette");
+        gtk_window_set_title(GTK_WINDOW(g_cmd_dialog), i18n_translate("Command Palette"));
         gtk_window_set_transient_for(GTK_WINDOW(g_cmd_dialog), GTK_WINDOW(g_window));
         gtk_window_set_modal(GTK_WINDOW(g_cmd_dialog), TRUE);
         gtk_window_set_decorated(GTK_WINDOW(g_cmd_dialog), TRUE);
@@ -7031,9 +7031,9 @@ static void action_change_search_engine(GSimpleAction *a, GVariant *p,
     GtkWidget *ca = gtk_dialog_get_content_area(GTK_DIALOG(dlg));
     gtk_container_set_border_width(GTK_CONTAINER(ca), 12);
     gtk_box_set_spacing(GTK_BOX(ca), 8);
-    GtkWidget *lbl = gtk_label_new(
+    GtkWidget *lbl = gtk_label_new(i18n_translate(
         "Search URL — use %s as the query placeholder\n"
-        "(or omit it to append the query at the end):");
+        "(or omit it to append the query at the end):"));
     gtk_label_set_xalign(GTK_LABEL(lbl), 0.0f);
     GtkWidget *entry = gtk_entry_new();
     gtk_entry_set_width_chars(GTK_ENTRY(entry), 48);
@@ -9992,7 +9992,7 @@ static void build_main_window(GtkApplication *app)
                      gtk_separator_new(GTK_ORIENTATION_HORIZONTAL), FALSE, 0);
         GtkWidget *bar = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
         gtk_container_set_border_width(GTK_CONTAINER(bar), 4);
-        GtkWidget *lbl = gtk_label_new("Find:");
+        GtkWidget *lbl = gtk_label_new(i18n_translate("Find:"));
         g_isearch_entry = gtk_search_entry_new();
         gtk_widget_set_hexpand(g_isearch_entry, TRUE);
         g_object_set(g_isearch_entry, "placeholder-text",
@@ -10012,11 +10012,11 @@ static void build_main_window(GtkApplication *app)
         }
         GtkWidget *prev = gtk_button_new_with_label("◀");
         GtkWidget *next = gtk_button_new_with_label("▶");
-        gtk_widget_set_tooltip_text(prev, "Find Previous (Shift+Enter)");
-        gtk_widget_set_tooltip_text(next, "Find Next (Enter)");
+        gtk_widget_set_tooltip_text(prev, i18n_translate("Find Previous (Shift+Enter)"));
+        gtk_widget_set_tooltip_text(next, i18n_translate("Find Next (Enter)"));
         g_signal_connect(prev, "clicked", G_CALLBACK(on_isearch_prev), NULL);
         g_signal_connect(next, "clicked", G_CALLBACK(on_isearch_next), NULL);
-        g_isearch_case = gtk_check_button_new_with_label("Match Case");
+        g_isearch_case = gtk_check_button_new_with_label(i18n_translate("Match Case"));
         g_signal_connect(g_isearch_case, "toggled",
                          G_CALLBACK(on_isearch_case_toggled), NULL);
         g_isearch_status = gtk_label_new("");
@@ -10024,7 +10024,7 @@ static void build_main_window(GtkApplication *app)
         gtk_label_set_xalign(GTK_LABEL(g_isearch_status), 0.0f);
         GtkWidget *close = gtk_button_new_with_label("✕");
         gtk_button_set_has_frame(GTK_BUTTON(close), FALSE);
-        gtk_widget_set_tooltip_text(close, "Close (Esc)");
+        gtk_widget_set_tooltip_text(close, i18n_translate("Close (Esc)"));
         g_signal_connect(close, "clicked",
                          G_CALLBACK(on_isearch_close_clicked), NULL);
         npp_box_pack(GTK_BOX(bar), lbl, FALSE, 0);

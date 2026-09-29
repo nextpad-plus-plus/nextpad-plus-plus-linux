@@ -2,6 +2,7 @@
 #include "gtk_compat.h"
 #include "editor.h"
 #include <string.h>
+#include "i18n.h"
 
 /* GAP-71 — 30 entries, matching macOS ClipboardHistoryPanel. */
 #define CLIP_MAX 30
@@ -176,7 +177,7 @@ GtkWidget *cliphistory_init(GtkWidget *window)
     /* Q-fix: title-bar + close removed — panel_frame owns chrome. Keep a
      * small toolbar with the "Clear" action just inside the panel body. */
     GtkWidget *hdr = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
-    GtkWidget *clr_btn = gtk_button_new_with_label("Clear");
+    GtkWidget *clr_btn = gtk_button_new_with_label(i18n_translate("Clear"));
     gtk_button_set_has_frame(GTK_BUTTON(clr_btn), FALSE);
     g_signal_connect(clr_btn, "clicked", G_CALLBACK(on_clear), NULL);
     npp_box_pack(GTK_BOX(hdr), clr_btn, FALSE, 4);

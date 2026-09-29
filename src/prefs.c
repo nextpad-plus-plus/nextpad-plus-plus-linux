@@ -1807,13 +1807,27 @@ static GtkWidget *page_general(void)
      * layout. "-inspired" on Linux: there is no actual Tahoe/Liquid Glass
      * here, only our flat interpretation. Restart-gated. */
     GtkWidget *th = gtk_label_new(NULL);
-    prefs_markup_bold(GTK_LABEL(th), "Tahoe-inspired");
+    prefs_markup_bold(GTK_LABEL(th), "Tahoe");
     gtk_widget_set_halign(th, GTK_ALIGN_START);
     gtk_widget_set_margin_top(th, 8);
     gtk_grid_attach(GTK_GRID(g), th, 0, r++, 2, 1);
-    make_check(g, r++, "Switch to the New Tahoe-inspired look (Beta)",
-               g_prefs.appearance_style == 1, G_CALLBACK(on_modern_style));
-    GtkWidget *tn = gtk_label_new(i18n_translate("Takes effect on next launch."));
+    {   /* GAP-199(b) — macOS PreferencesWindowController.mm:1025:
+         * translate the historical catalog literal so row 90362 still
+         * resolves in every language, then strip the " (Beta)" tail
+         * from the RESOLVED string for display. */
+        char *tl =
+            g_strdup(i18n_translate("Switch to the New Tahoe look (Beta)"));
+        for (char *beta; (beta = strstr(tl, " (Beta)")) != NULL; )
+            memmove(beta, beta + 7, strlen(beta + 7) + 1);
+        GtkWidget *c = gtk_check_button_new_with_label(tl);
+        g_free(tl);
+        gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(c),
+                                     g_prefs.appearance_style == 1);
+        gtk_grid_attach(GTK_GRID(g), c, 0, r++, 2, 1);
+        g_signal_connect(c, "toggled", G_CALLBACK(on_modern_style), NULL);
+    }
+    GtkWidget *tn = gtk_label_new(i18n_translate(
+        "The new Tahoe look will be applied after you restart Nextpad++."));
     gtk_widget_set_halign(tn, GTK_ALIGN_START);
     gtk_grid_attach(GTK_GRID(g), tn, 0, r++, 2, 1);
 
@@ -1887,9 +1901,9 @@ static GtkWidget *page_dark_mode(void)
     gtk_grid_attach(GTK_GRID(g), l, 0, r++, 2, 1);
     gtk_grid_attach(GTK_GRID(g), d, 0, r++, 2, 1);
 
-    GtkWidget *note = gtk_label_new(
+    GtkWidget *note = gtk_label_new(i18n_translate(
         "Applies immediately. Panels already open keep their old title-bar "
-        "shade until reopened.");
+        "shade until reopened."));
     gtk_widget_set_halign(note, GTK_ALIGN_START);
     gtk_widget_set_margin_top(note, 8);
     gtk_grid_attach(GTK_GRID(g), note, 0, r++, 2, 1);
@@ -2646,7 +2660,7 @@ static GtkWidget *page_cloud_link(void)
 
     GtkWidget *rb_none = npp_radio_new(NULL, i18n_translate("No Cloud"));
     GtkWidget *rb_path = npp_radio_new(rb_none,
-                                       "Set your cloud location path here:");
+                                       i18n_translate("Set your cloud location path here:"));
     GtkWidget *path_entry = gtk_entry_new();
     gtk_widget_set_hexpand(path_entry, TRUE);
     if (saved && *saved)
@@ -2660,7 +2674,7 @@ static GtkWidget *page_cloud_link(void)
     {   /* GAP-160 — entry + "…" chooser side by side + status line. */
         GtkWidget *hb = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
         GtkWidget *browse = gtk_button_new_with_label(i18n_translate("…"));
-        gtk_widget_set_tooltip_text(browse, "Choose folder");
+        gtk_widget_set_tooltip_text(browse, i18n_translate("Choose folder"));
         npp_box_pack(GTK_BOX(hb), path_entry, TRUE, 0);
         npp_box_pack(GTK_BOX(hb), browse, FALSE, 0);
         gtk_grid_attach(GTK_GRID(g), hb, 0, r++, 2, 1);
@@ -2737,7 +2751,7 @@ static void backup_dir_update_status(void)
     const char *v = g_prefs.backup_custom_dir;
     if (!v[0]) {
         gtk_label_set_text(GTK_LABEL(s_backup_dir_status),
-                           "Using the default backup folder.");
+                           i18n_translate("Using the default backup folder."));
         return;
     }
     gchar *resolved = npp_backup_dir();
@@ -2817,7 +2831,7 @@ static GtkWidget *page_backup(void)
     GtkWidget *g = make_grid();
     int r = 0;
 
-    GtkWidget *chk = gtk_check_button_new_with_label("Enable auto-backup");
+    GtkWidget *chk = gtk_check_button_new_with_label(i18n_translate("Enable auto-backup"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(chk), g_prefs.backup_enabled);
     gtk_grid_attach(GTK_GRID(g), chk, 0, r++, 2, 1);
     g_signal_connect(chk, "toggled", G_CALLBACK(on_backup_enabled), NULL);
@@ -2875,8 +2889,8 @@ static GtkWidget *page_backup(void)
     gtk_grid_attach(GTK_GRID(g), s_backup_dir_status, 0, r++, 2, 1);
     backup_dir_update_status();
 
-    GtkWidget *info = gtk_label_new("Backups are removed when the file "
-                                    "is saved or closed.");
+    GtkWidget *info = gtk_label_new(i18n_translate(
+        "Backups are removed when the file is saved or closed."));
     gtk_widget_set_halign(info, GTK_ALIGN_START);
     gtk_widget_set_margin_top(info, 8);
     gtk_label_set_line_wrap(GTK_LABEL(info), TRUE);
@@ -2971,10 +2985,12 @@ static GtkWidget *page_tahoe(void)
     gtk_label_set_xalign(GTK_LABEL(title), 0.0f);
     gtk_container_add(GTK_CONTAINER(v), title);
 
-    GtkWidget *help = gtk_label_new(
+    /* Translates through the macOS sentence (MacStrings 90457) via a
+     * kAliases entry — the English wording stays Linux's own. */
+    GtkWidget *help = gtk_label_new(i18n_translate(
         "Choose where each button appears in the Tahoe-inspired toolbar: "
         "on the group capsule (Toolbar), in the group's \xE2\x96\xBE "
-        "overflow menu, or Hidden.");
+        "overflow menu, or Hidden."));
     gtk_label_set_xalign(GTK_LABEL(help), 0.0f);
     gtk_label_set_wrap(GTK_LABEL(help), TRUE);
     gtk_widget_add_css_class(help, "dim-label");
@@ -2993,7 +3009,9 @@ static GtkWidget *page_tahoe(void)
         toolbar_tahoe_item_get(i, &gname, &iname, &place);
         if (!cur_group || strcmp(cur_group, gname) != 0) {
             GtkWidget *gh = gtk_label_new(NULL);
-            gchar *esc = g_markup_escape_text(gname, -1);
+            /* Display copy only — cur_group and the "tb-group" data must
+             * stay raw English, they key the toolbar config. */
+            gchar *esc = g_markup_escape_text(i18n_translate(gname), -1);
             gchar *mk = g_strdup_printf("<b>%s</b>", esc);
             gtk_label_set_markup(GTK_LABEL(gh), mk);
             g_free(mk); g_free(esc);
@@ -3009,7 +3027,7 @@ static GtkWidget *page_tahoe(void)
         GtkWidget *combo = gtk_combo_box_text_new();
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(combo), i18n_translate("Toolbar"));
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(combo),
-                                       "Overflow menu");
+                                       i18n_translate("Overflow menu"));
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(combo), i18n_translate("Hidden"));
         gtk_combo_box_set_active(GTK_COMBO_BOX(combo), place);
         /* The snapshot strings die on the next item_count() — copy. */
@@ -3031,9 +3049,9 @@ static GtkWidget *page_tahoe(void)
     g_signal_connect(reset, "clicked", G_CALLBACK(on_tahoe_reset), NULL);
     gtk_container_add(GTK_CONTAINER(v), reset);
 
-    GtkWidget *note = gtk_label_new(
+    GtkWidget *note = gtk_label_new(i18n_translate(
         "Capsule changes apply after restart; the Plugins group updates "
-        "immediately.");
+        "immediately."));
     gtk_label_set_xalign(GTK_LABEL(note), 0.0f);
     gtk_widget_add_css_class(note, "dim-label");
     gtk_container_add(GTK_CONTAINER(v), note);
@@ -3169,7 +3187,7 @@ static void on_fa_add_custom(GtkButton *b, gpointer u)
     char *norm = fileassoc_normalize_input(raw);
     if (!norm) {
         gtk_label_set_text(GTK_LABEL(fa_status),
-                           "Not a valid extension — use e.g. \".foo\"");
+                           i18n_translate("Not a valid extension — use e.g. \".foo\""));
         return;
     }
     if (fileassoc_custom_add(norm)) {
@@ -3185,7 +3203,7 @@ static void on_fa_add_custom(GtkButton *b, gpointer u)
         g_free(mime);
     } else {
         gtk_label_set_text(GTK_LABEL(fa_status),
-                           "Already in the extension table");
+                           i18n_translate("Already in the extension table"));
     }
     g_free(norm);
 }
@@ -3239,7 +3257,7 @@ static GtkWidget *page_file_association(void)
     /* customize row — visible only for the customize category */
     fa_custom_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
     fa_custom_entry = gtk_entry_new();
-    gtk_entry_set_placeholder_text(GTK_ENTRY(fa_custom_entry), ".ext");
+    gtk_entry_set_placeholder_text(GTK_ENTRY(fa_custom_entry), i18n_translate(".ext"));
     gtk_widget_set_hexpand(fa_custom_entry, TRUE);
     GtkWidget *add = gtk_button_new_with_label(i18n_translate("Add"));
     g_signal_connect(add, "clicked", G_CALLBACK(on_fa_add_custom), NULL);

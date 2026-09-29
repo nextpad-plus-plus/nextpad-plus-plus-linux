@@ -28,6 +28,7 @@
 #include <string.h>
 #include <stdlib.h>
 #include <stdio.h>
+#include "i18n.h"
 
 /* plugin.c — dispatch one plugin FuncItem by its host-assigned cmdID. */
 extern gboolean plugin_run_command_by_id(int cmd_id);
@@ -916,7 +917,7 @@ static void run_progress_init(RunProgress *rp, GtkWindow *parent)
     rp->t0 = g_get_monotonic_time();
 
     rp->window = gtk_window_new();
-    gtk_window_set_title(GTK_WINDOW(rp->window), "Running Macro");
+    gtk_window_set_title(GTK_WINDOW(rp->window), i18n_translate("Running Macro"));
     gtk_window_set_modal(GTK_WINDOW(rp->window), TRUE);
     gtk_window_set_resizable(GTK_WINDOW(rp->window), FALSE);
     gtk_window_set_default_size(GTK_WINDOW(rp->window), 320, -1);
@@ -927,9 +928,9 @@ static void run_progress_init(RunProgress *rp, GtkWindow *parent)
 
     GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 10);
     gtk_container_set_border_width(GTK_CONTAINER(box), 16);
-    rp->label = gtk_label_new("Running macro…");
+    rp->label = gtk_label_new(i18n_translate("Running macro…"));
     npp_box_pack(GTK_BOX(box), rp->label, FALSE, 0);
-    GtkWidget *btn = gtk_button_new_with_label("Cancel");
+    GtkWidget *btn = gtk_button_new_with_label(i18n_translate("Cancel"));
     gtk_widget_set_halign(btn, GTK_ALIGN_CENTER);
     g_signal_connect(btn, "clicked", G_CALLBACK(run_progress_cancel), rp);
     npp_box_pack(GTK_BOX(box), btn, FALSE, 0);
@@ -1048,14 +1049,14 @@ void macro_run_multiple_dialog(GtkWidget *sci, GtkWindow *parent)
     gtk_container_set_border_width(GTK_CONTAINER(vbox), 12);
     npp_box_pack(GTK_BOX(content), vbox, FALSE, 0);
 
-    GtkWidget *lbl = gtk_label_new("Macro to run");
+    GtkWidget *lbl = gtk_label_new(i18n_translate("Macro to run"));
     gtk_widget_set_halign(lbl, GTK_ALIGN_START);
     npp_box_pack(GTK_BOX(vbox), lbl, FALSE, 0);
 
     GtkWidget *combo = gtk_combo_box_text_new();
     if (has_current)
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(combo),
-                                       "Current recorded macro");
+                                       i18n_translate("Current recorded macro"));
     for (guint i = 0; i < s_named->len; i++) {
         const NamedMacro *nm = g_ptr_array_index(s_named, i);
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(combo), nm->name);
@@ -1075,18 +1076,18 @@ void macro_run_multiple_dialog(GtkWidget *sci, GtkWindow *parent)
 
     /* Mutex radios: "Run N times" / "Run until the end of file". */
     GtkWidget *row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    GtkWidget *radio_n = npp_radio_new(NULL, "Run");
+    GtkWidget *radio_n = npp_radio_new(NULL, i18n_translate("Run"));
     npp_toggle_set_active(radio_n, TRUE);
     GtkWidget *spin = gtk_spin_button_new_with_range(1, 100000, 1);
     gtk_spin_button_set_value(GTK_SPIN_BUTTON(spin), 1);
     npp_spin_activates_default(spin);
     npp_box_pack(GTK_BOX(row), radio_n, FALSE, 0);
     npp_box_pack(GTK_BOX(row), spin, FALSE, 0);
-    npp_box_pack(GTK_BOX(row), gtk_label_new("times"), FALSE, 0);
+    npp_box_pack(GTK_BOX(row), gtk_label_new(i18n_translate("times")), FALSE, 0);
     npp_box_pack(GTK_BOX(vbox), row, FALSE, 0);
 
     GtkWidget *radio_eof = npp_radio_new(radio_n,
-                                         "Run until the end of file");
+                                         i18n_translate("Run until the end of file"));
     npp_box_pack(GTK_BOX(vbox), radio_eof, FALSE, 0);
 
     gtk_widget_show_all(dlg);
@@ -1151,7 +1152,7 @@ void macro_save_as_dialog(GtkWidget *sci, GtkWindow *parent)
     gtk_container_set_border_width(GTK_CONTAINER(grid), 8);
     npp_box_pack(GTK_BOX(box), grid, FALSE, 0);
 
-    GtkWidget *name_lbl = gtk_label_new("Name:");
+    GtkWidget *name_lbl = gtk_label_new(i18n_translate("Name:"));
     gtk_widget_set_halign(name_lbl, GTK_ALIGN_END);
     GtkWidget *name_ent = gtk_entry_new();
     gtk_entry_set_activates_default(GTK_ENTRY(name_ent), TRUE);
@@ -1241,7 +1242,7 @@ void macro_manage_dialog(GtkWidget *sci, GtkWindow *parent)
 
     GtkWidget *btn_bar = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
     gtk_container_set_border_width(GTK_CONTAINER(btn_bar), 4);
-    GtkWidget *del_btn = gtk_button_new_with_label("Delete");
+    GtkWidget *del_btn = gtk_button_new_with_label(i18n_translate("Delete"));
     npp_box_pack_end(GTK_BOX(btn_bar), del_btn, FALSE, 0);
     npp_box_pack(GTK_BOX(box), btn_bar, FALSE, 0);
 

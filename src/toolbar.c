@@ -23,6 +23,7 @@
 #include "paths.h"
 #include <string.h>
 #include <stdio.h>
+#include "i18n.h"
 
 /* ------------------------------------------------------------------ */
 /* SCI view-toggle constants                                           */
@@ -478,7 +479,7 @@ static GtkWidget *make_allchars_dropdown(void) {
                            g_strdup("allChars"), g_free);
     gtk_button_set_has_frame(GTK_BUTTON(toggle), FALSE);
     gtk_widget_set_focus_on_click(toggle, FALSE);
-    gtk_widget_set_tooltip_text(toggle, "Show All Characters");
+    gtk_widget_set_tooltip_text(toggle, i18n_translate("Show All Characters"));
     g_signal_connect(toggle, "toggled",
                      G_CALLBACK(on_allchars_button_toggled), NULL);
     s_tgl_allchars = toggle;  /* re-use the existing static for sync code */
@@ -490,7 +491,7 @@ static GtkWidget *make_allchars_dropdown(void) {
     gtk_menu_button_set_popover(GTK_MENU_BUTTON(arrow_btn), make_allchars_popover());
     gtk_widget_set_focus_on_click(arrow_btn, FALSE);
     gtk_widget_set_tooltip_text(arrow_btn,
-        "Show specific characters (Space, EOL, Control, Unicode)");
+        i18n_translate("Show specific characters (Space, EOL, Control, Unicode)"));
 
     gtk_box_append(GTK_BOX(box), toggle);
     gtk_box_append(GTK_BOX(box), arrow_btn);
@@ -1502,7 +1503,7 @@ GtkWidget *toolbar_init(GtkWidget *parent_window)
     gtk_menu_button_set_has_frame(GTK_MENU_BUTTON(s_ovf_btn), FALSE);
     gtk_menu_button_set_popover(GTK_MENU_BUTTON(s_ovf_btn), s_ovf_pop);
     gtk_widget_add_css_class(s_ovf_btn, "npp-tb-overflow");
-    gtk_widget_set_tooltip_text(s_ovf_btn, "More toolbar items");
+    gtk_widget_set_tooltip_text(s_ovf_btn, i18n_translate("More toolbar items"));
     gtk_widget_set_visible(s_ovf_btn, FALSE);
     gtk_box_append(GTK_BOX(tb), s_ovf_btn);
 

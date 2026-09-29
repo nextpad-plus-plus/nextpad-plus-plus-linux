@@ -44,6 +44,7 @@
  * project_work_space_dirty (macOS ProjectPanel.mm:1075-1076).
  */
 #include "project.h"
+#include "i18n.h"
 #include "paths.h"
 #include "gtk_compat.h"
 #include "npp_menu.h"
@@ -482,15 +483,15 @@ static GtkTreeIter *target_parent_iter(Workspace *w, NodeKind require_one_of_a,
 static gboolean prompt_text(const char *title, const char *label,
                              const char *initial, char *out, size_t outsz)
 {
-    GtkWidget *dlg = gtk_dialog_new_with_buttons(title,
+    GtkWidget *dlg = gtk_dialog_new_with_buttons(i18n_translate(title),
         GTK_WINDOW(s_window), GTK_DIALOG_MODAL,
-        "_Cancel", GTK_RESPONSE_CANCEL,
-        "_OK",     GTK_RESPONSE_OK, NULL);
+        i18n_translate("_Cancel"), GTK_RESPONSE_CANCEL,
+        i18n_translate("_OK"),     GTK_RESPONSE_OK, NULL);
     gtk_dialog_set_default_response(GTK_DIALOG(dlg), GTK_RESPONSE_OK);
     GtkWidget *box = gtk_dialog_get_content_area(GTK_DIALOG(dlg));
     gtk_container_set_border_width(GTK_CONTAINER(box), 10);
     GtkWidget *row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    npp_box_pack(GTK_BOX(row), gtk_label_new(label), FALSE, 0);
+    npp_box_pack(GTK_BOX(row), gtk_label_new(i18n_translate(label)), FALSE, 0);
     GtkWidget *entry = gtk_entry_new();
     gtk_entry_set_text(GTK_ENTRY(entry), initial ? initial : "");
     gtk_entry_set_activates_default(GTK_ENTRY(entry), TRUE);

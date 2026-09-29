@@ -340,7 +340,7 @@ static void populate_lang_combo(SEState *s)
         const char *id = stylestore_block_id(i);
         if (id && strcmp(id, "global") == 0) {
             gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(s->lang_combo),
-                                           "Global Styles");
+                                           i18n_translate("Global Styles"));
             g_array_append_val(s->lang_block_idx, i);
             break;
         }
@@ -603,7 +603,7 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     GtkWidget *spacer = gtk_label_new("");
     gtk_widget_set_hexpand(spacer, TRUE);
     npp_box_pack(GTK_BOX(top), spacer, TRUE, 0);
-    npp_box_pack(GTK_BOX(top), gtk_label_new("Select theme:"), FALSE, 0);
+    npp_box_pack(GTK_BOX(top), gtk_label_new(i18n_translate("Select theme:")), FALSE, 0);
     s->theme_combo = gtk_combo_box_text_new();
     gtk_widget_set_size_request(s->theme_combo, 220, -1);
     npp_box_pack(GTK_BOX(top), s->theme_combo, FALSE, 0);
@@ -618,13 +618,13 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     gtk_widget_set_size_request(left, 210, -1);
     npp_box_pack(GTK_BOX(main_hbox), left, FALSE, 0);
 
-    GtkWidget *lang_lbl = gtk_label_new("Language:");
+    GtkWidget *lang_lbl = gtk_label_new(i18n_translate("Language:"));
     gtk_label_set_xalign(GTK_LABEL(lang_lbl), 0.0f);
     npp_box_pack(GTK_BOX(left), lang_lbl, FALSE, 0);
     s->lang_combo = gtk_combo_box_text_new();
     npp_box_pack(GTK_BOX(left), s->lang_combo, FALSE, 0);
 
-    GtkWidget *style_lbl = gtk_label_new("Style:");
+    GtkWidget *style_lbl = gtk_label_new(i18n_translate("Style:"));
     gtk_label_set_xalign(GTK_LABEL(style_lbl), 0.0f);
     gtk_widget_set_margin_top(style_lbl, 6);
     npp_box_pack(GTK_BOX(left), style_lbl, FALSE, 0);
@@ -655,7 +655,7 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     npp_box_pack(GTK_BOX(right), boxes, FALSE, 0);
 
     /* Colour Style frame */
-    GtkWidget *cs = gtk_frame_new("Colour Style");
+    GtkWidget *cs = gtk_frame_new(i18n_translate("Colour Style"));
     npp_box_pack(GTK_BOX(boxes), cs, TRUE, 0);
     GtkWidget *cs_grid = gtk_grid_new();
     gtk_grid_set_row_spacing(GTK_GRID(cs_grid), 8);
@@ -667,7 +667,7 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     gtk_container_add(GTK_CONTAINER(cs), cs_grid);
 
     /* Foreground row: "Foreground colour" label + color well, side by side */
-    GtkWidget *fg_lbl = gtk_label_new("Foreground colour");
+    GtkWidget *fg_lbl = gtk_label_new(i18n_translate("Foreground colour"));
     gtk_label_set_xalign(GTK_LABEL(fg_lbl), 0.0f);
     gtk_widget_set_hexpand(fg_lbl, TRUE);
     gtk_grid_attach(GTK_GRID(cs_grid), fg_lbl, 0, 0, 1, 1);
@@ -677,7 +677,7 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     gtk_widget_set_halign(s->fg_btn, GTK_ALIGN_END);
     gtk_grid_attach(GTK_GRID(cs_grid), s->fg_btn, 1, 0, 1, 1);
 
-    GtkWidget *bg_lbl = gtk_label_new("Background colour");
+    GtkWidget *bg_lbl = gtk_label_new(i18n_translate("Background colour"));
     gtk_label_set_xalign(GTK_LABEL(bg_lbl), 0.0f);
     gtk_widget_set_hexpand(bg_lbl, TRUE);
     gtk_widget_set_margin_top(bg_lbl, 8);
@@ -690,7 +690,7 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     gtk_grid_attach(GTK_GRID(cs_grid), s->bg_btn, 1, 1, 1, 1);
 
     /* Font Style frame */
-    GtkWidget *fs = gtk_frame_new("Font Style");
+    GtkWidget *fs = gtk_frame_new(i18n_translate("Font Style"));
     npp_box_pack(GTK_BOX(boxes), fs, TRUE, 0);
     GtkWidget *fs_grid = gtk_grid_new();
     gtk_grid_set_row_spacing(GTK_GRID(fs_grid), 6);
@@ -701,22 +701,22 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     gtk_widget_set_margin_bottom(fs_grid, 10);
     gtk_container_add(GTK_CONTAINER(fs), fs_grid);
 
-    GtkWidget *fn_lbl = gtk_label_new("Font name:");
+    GtkWidget *fn_lbl = gtk_label_new(i18n_translate("Font name:"));
     gtk_label_set_xalign(GTK_LABEL(fn_lbl), 0.0f);
     gtk_grid_attach(GTK_GRID(fs_grid), fn_lbl, 0, 0, 1, 1);
     s->font_name_combo = gtk_combo_box_text_new_with_entry();
     gtk_widget_set_hexpand(s->font_name_combo, TRUE);
     gtk_grid_attach(GTK_GRID(fs_grid), s->font_name_combo, 1, 0, 1, 1);
 
-    GtkWidget *fz_lbl = gtk_label_new("Font size:");
+    GtkWidget *fz_lbl = gtk_label_new(i18n_translate("Font size:"));
     gtk_label_set_xalign(GTK_LABEL(fz_lbl), 0.0f);
     gtk_grid_attach(GTK_GRID(fs_grid), fz_lbl, 0, 1, 1, 1);
     s->font_size_combo = gtk_combo_box_text_new_with_entry();
     gtk_grid_attach(GTK_GRID(fs_grid), s->font_size_combo, 1, 1, 1, 1);
 
-    s->bold_check      = gtk_check_button_new_with_label("Bold");
-    s->italic_check    = gtk_check_button_new_with_label("Italic");
-    s->underline_check = gtk_check_button_new_with_label("Underline");
+    s->bold_check      = gtk_check_button_new_with_label(i18n_translate("Bold"));
+    s->italic_check    = gtk_check_button_new_with_label(i18n_translate("Italic"));
+    s->underline_check = gtk_check_button_new_with_label(i18n_translate("Underline"));
     GtkWidget *style_hbox = gtk_box_new(GTK_ORIENTATION_VERTICAL, 2);
     npp_box_pack(GTK_BOX(style_hbox), s->bold_check, FALSE, 0);
     npp_box_pack(GTK_BOX(style_hbox), s->italic_check, FALSE, 0);
@@ -746,7 +746,7 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     npp_box_pack(GTK_BOX(right), s->gov_box, FALSE, 0);
     gtk_widget_set_visible(s->gov_box, FALSE);
 
-    GtkWidget *de_lbl = gtk_label_new("Default ext.:");
+    GtkWidget *de_lbl = gtk_label_new(i18n_translate("Default ext.:"));
     gtk_label_set_xalign(GTK_LABEL(de_lbl), 0.0f);
     gtk_grid_attach(GTK_GRID(ext_grid), de_lbl, 0, 0, 1, 1);
     s->default_ext_entry = gtk_entry_new();
@@ -754,7 +754,7 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
     gtk_widget_set_hexpand(s->default_ext_entry, TRUE);
     gtk_grid_attach(GTK_GRID(ext_grid), s->default_ext_entry, 1, 0, 1, 1);
 
-    GtkWidget *ue_lbl = gtk_label_new("User ext.:");
+    GtkWidget *ue_lbl = gtk_label_new(i18n_translate("User ext.:"));
     gtk_label_set_xalign(GTK_LABEL(ue_lbl), 0.0f);
     gtk_grid_attach(GTK_GRID(ext_grid), ue_lbl, 0, 1, 1, 1);
     s->user_ext_entry = gtk_entry_new();

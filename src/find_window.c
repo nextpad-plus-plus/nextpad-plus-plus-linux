@@ -95,7 +95,7 @@ static FW *s_fw = NULL;
 /* ────────────────────────────────────────────────────────────────────── */
 
 static GtkWidget *make_label(const char *text, float xalign) {
-    GtkWidget *l = gtk_label_new(text);
+    GtkWidget *l = gtk_label_new(i18n_translate(text));
     gtk_label_set_xalign(GTK_LABEL(l), xalign);
     return l;
 }
@@ -124,14 +124,14 @@ static GtkWidget *make_search_mode_frame(GtkWidget **rb_normal,
                                          GtkWidget **dot_newline_or_null,
                                          GtkWidget **rb_fuzzy_or_null)
 {
-    GtkWidget *frame = gtk_frame_new("Search Mode");
+    GtkWidget *frame = gtk_frame_new(i18n_translate("Search Mode"));
     GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 4);
     gtk_container_set_border_width(GTK_CONTAINER(box), 6);
-    *rb_normal = gtk_radio_button_new_with_label(NULL, "Normal");
+    *rb_normal = gtk_radio_button_new_with_label(NULL, i18n_translate("Normal"));
     *rb_ext    = gtk_radio_button_new_with_label_from_widget(
-        GTK_RADIO_BUTTON(*rb_normal), "Extended (\\n, \\r, \\t, \\0, \\x…)");
+        GTK_RADIO_BUTTON(*rb_normal), i18n_translate("Extended (\\n, \\r, \\t, \\0, \\x…)"));
     *rb_regex  = gtk_radio_button_new_with_label_from_widget(
-        GTK_RADIO_BUTTON(*rb_normal), "Regular expression");
+        GTK_RADIO_BUTTON(*rb_normal), i18n_translate("Regular expression"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(*rb_normal), TRUE);
     npp_box_pack(GTK_BOX(box), *rb_normal, FALSE, 0);
     npp_box_pack(GTK_BOX(box), *rb_ext, FALSE, 0);
@@ -139,7 +139,7 @@ static GtkWidget *make_search_mode_frame(GtkWidget **rb_normal,
     npp_box_pack(GTK_BOX(regex_row), *rb_regex, FALSE, 0);
     if (dot_newline_or_null) {
         *dot_newline_or_null = gtk_check_button_new_with_label(
-            ". matches newline");
+            i18n_translate(". matches newline"));
         gtk_widget_set_sensitive(*dot_newline_or_null, FALSE);
         npp_box_pack(GTK_BOX(regex_row), *dot_newline_or_null, FALSE, 0);
         /* Enable when regex selected. */
@@ -149,7 +149,7 @@ static GtkWidget *make_search_mode_frame(GtkWidget **rb_normal,
     npp_box_pack(GTK_BOX(box), regex_row, FALSE, 0);
     if (rb_fuzzy_or_null) {
         *rb_fuzzy_or_null = gtk_radio_button_new_with_label_from_widget(
-            GTK_RADIO_BUTTON(*rb_normal), "Fuzzy search");
+            GTK_RADIO_BUTTON(*rb_normal), i18n_translate("Fuzzy search"));
         npp_box_pack(GTK_BOX(box), *rb_fuzzy_or_null, FALSE, 0);
     }
     gtk_container_add(GTK_CONTAINER(frame), box);
@@ -455,13 +455,13 @@ static void on_fif_find_all(GtkButton *b, gpointer u) {
     const char *filt   = combo_text(w->fif_filters);
     if (!needle || !*needle || !dir || !*dir) {
         gtk_label_set_text(GTK_LABEL(w->status),
-            "Enter a search term and pick a directory.");
+            i18n_translate("Enter a search term and pick a directory."));
         return;
     }
     hist_add(w, PREFS_HIST_FIND,   w->fif_find);
     hist_add(w, PREFS_HIST_FILTER, w->fif_filters);
     hist_add(w, PREFS_HIST_DIR,    w->fif_dir);
-    gtk_label_set_text(GTK_LABEL(w->status), "Searching…");
+    gtk_label_set_text(GTK_LABEL(w->status), i18n_translate("Searching…"));
     /* Hand off to the existing findinfiles backend, which feeds the
      * shared Search Results panel via searchresults_*. GAP-141: the
      * sub-folder / hidden-folder checkboxes and ". matches newline"
@@ -523,7 +523,7 @@ static void on_fif_replace(GtkButton *b, gpointer u) {
     const char *filt   = combo_text(w->fif_filters);
     if (!needle || !*needle || !dir || !*dir) {
         gtk_label_set_text(GTK_LABEL(w->status),
-            "Enter a search term and pick a directory.");
+            i18n_translate("Enter a search term and pick a directory."));
         return;
     }
     /* Confirmation, exactly as macOS: this cannot be undone. */
@@ -544,7 +544,7 @@ static void on_fif_replace(GtkButton *b, gpointer u) {
     hist_add(w, PREFS_HIST_REPLACE, w->fif_repl);
     hist_add(w, PREFS_HIST_FILTER,  w->fif_filters);
     hist_add(w, PREFS_HIST_DIR,     w->fif_dir);
-    gtk_label_set_text(GTK_LABEL(w->status), "Replacing in files…");
+    gtk_label_set_text(GTK_LABEL(w->status), i18n_translate("Replacing in files…"));
     findinfiles_replace_run(needle, repl, dir, filt,
         gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(w->fif_case)),
         gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(w->fif_word)),
@@ -614,9 +614,9 @@ static void on_copy_marked(GtkButton *b, gpointer u) {
     if (copied->len) {
         npp_clipboard_set_text(copied->str);
         gtk_label_set_text(GTK_LABEL(w->status),
-                           "Marked text copied to clipboard.");
+                           i18n_translate("Marked text copied to clipboard."));
     } else {
-        gtk_label_set_text(GTK_LABEL(w->status), "No marked text to copy.");
+        gtk_label_set_text(GTK_LABEL(w->status), i18n_translate("No marked text to copy."));
         npp_beep();
     }
     g_string_free(copied, TRUE);
@@ -637,7 +637,7 @@ static GPtrArray *fip_collect(FW *w)
     };
     if (!want[0] && !want[1] && !want[2]) {
         gtk_label_set_text(GTK_LABEL(w->status),
-            "Select at least one Project Panel to search.");
+            i18n_translate("Select at least one Project Panel to search."));
         return NULL;
     }
 
@@ -692,7 +692,7 @@ static void on_fip_find_all(GtkButton *b, gpointer u) {
     if (!paths) return;
     hist_add(w, PREFS_HIST_FIND,   w->fip_find);
     hist_add(w, PREFS_HIST_FILTER, w->fip_filters);
-    gtk_label_set_text(GTK_LABEL(w->status), "Searching...");
+    gtk_label_set_text(GTK_LABEL(w->status), i18n_translate("Searching..."));
     findinfiles_run_paths(needle, paths, combo_text(w->fip_filters),
         gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(w->fip_case)),
         gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(w->fip_word)),
@@ -742,7 +742,7 @@ static void on_fip_replace(GtkButton *b, gpointer u) {
     hist_add(w, PREFS_HIST_FIND,    w->fip_find);
     hist_add(w, PREFS_HIST_REPLACE, w->fip_repl);
     hist_add(w, PREFS_HIST_FILTER,  w->fip_filters);
-    gtk_label_set_text(GTK_LABEL(w->status), "Replacing in files…");
+    gtk_label_set_text(GTK_LABEL(w->status), i18n_translate("Replacing in files…"));
     findinfiles_replace_run_paths(needle, repl, paths,
         combo_text(w->fip_filters),
         gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(w->fip_case)),
@@ -840,7 +840,7 @@ static GtkWidget *build_find_tab(FW *w) {
     w->f_find = make_combo_entry();
     labeled_combo_row(grid, 0, "Find what:", w->f_find);
     /* In selection (right-aligned under entry). */
-    w->f_in_sel = gtk_check_button_new_with_label("In selection");
+    w->f_in_sel = gtk_check_button_new_with_label(i18n_translate("In selection"));
     GtkWidget *insel_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
     gtk_widget_set_halign(insel_row, GTK_ALIGN_END);
     npp_box_pack(GTK_BOX(insel_row), w->f_in_sel, FALSE, 0);
@@ -848,10 +848,10 @@ static GtkWidget *build_find_tab(FW *w) {
     npp_box_pack(GTK_BOX(left), grid, FALSE, 0);
 
     GtkWidget *opts = gtk_box_new(GTK_ORIENTATION_VERTICAL, 2);
-    w->f_back = gtk_check_button_new_with_label("Backward direction");
-    w->f_word = gtk_check_button_new_with_label("Match whole word only");
-    w->f_case = gtk_check_button_new_with_label("Match case");
-    w->f_wrap = gtk_check_button_new_with_label("Wrap around");
+    w->f_back = gtk_check_button_new_with_label(i18n_translate("Backward direction"));
+    w->f_word = gtk_check_button_new_with_label(i18n_translate("Match whole word only"));
+    w->f_case = gtk_check_button_new_with_label(i18n_translate("Match case"));
+    w->f_wrap = gtk_check_button_new_with_label(i18n_translate("Wrap around"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(w->f_wrap), TRUE);
     npp_box_pack(GTK_BOX(opts), w->f_back, FALSE, 0);
     npp_box_pack(GTK_BOX(opts), w->f_word, FALSE, 0);
@@ -867,15 +867,15 @@ static GtkWidget *build_find_tab(FW *w) {
 
     /* Right column — buttons. */
     GtkWidget *right = gtk_box_new(GTK_ORIENTATION_VERTICAL, 8);
-    GtkWidget *b_next  = gtk_button_new_with_label("Find Next");
-    GtkWidget *b_cnt   = gtk_button_new_with_label("Count");
+    GtkWidget *b_next  = gtk_button_new_with_label(i18n_translate("Find Next"));
+    GtkWidget *b_cnt   = gtk_button_new_with_label(i18n_translate("Count"));
     /* GAP-183 — the GAP-182 aliases map these onto the Windows Find
      * dialog's own captions (dlg:Find:1641/1636). */
     GtkWidget *b_all_c = gtk_button_new_with_label(
         i18n_translate("Find in Current Document"));
     GtkWidget *b_all_a = gtk_button_new_with_label(
         i18n_translate("Find in All Documents"));
-    GtkWidget *b_close = gtk_button_new_with_label("Close");
+    GtkWidget *b_close = gtk_button_new_with_label(i18n_translate("Close"));
     gtk_widget_set_size_request(b_next,  180, -1);
     g_signal_connect(b_next,  "clicked", G_CALLBACK(on_find_next),       NULL);
     g_signal_connect(b_cnt,   "clicked", G_CALLBACK(on_find_count),      NULL);
@@ -903,7 +903,7 @@ static GtkWidget *build_replace_tab(FW *w) {
     w->r_repl = make_combo_entry();
     labeled_combo_row(grid, 0, "Find what:",    w->r_find);
     labeled_combo_row(grid, 1, "Replace with:", w->r_repl);
-    w->r_in_sel = gtk_check_button_new_with_label("In selection");
+    w->r_in_sel = gtk_check_button_new_with_label(i18n_translate("In selection"));
     GtkWidget *insel_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
     gtk_widget_set_halign(insel_row, GTK_ALIGN_END);
     npp_box_pack(GTK_BOX(insel_row), w->r_in_sel, FALSE, 0);
@@ -911,10 +911,10 @@ static GtkWidget *build_replace_tab(FW *w) {
     npp_box_pack(GTK_BOX(left), grid, FALSE, 0);
 
     GtkWidget *opts = gtk_box_new(GTK_ORIENTATION_VERTICAL, 2);
-    w->r_back = gtk_check_button_new_with_label("Backward direction");
-    w->r_word = gtk_check_button_new_with_label("Match whole word only");
-    w->r_case = gtk_check_button_new_with_label("Match case");
-    w->r_wrap = gtk_check_button_new_with_label("Wrap around");
+    w->r_back = gtk_check_button_new_with_label(i18n_translate("Backward direction"));
+    w->r_word = gtk_check_button_new_with_label(i18n_translate("Match whole word only"));
+    w->r_case = gtk_check_button_new_with_label(i18n_translate("Match case"));
+    w->r_wrap = gtk_check_button_new_with_label(i18n_translate("Wrap around"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(w->r_wrap), TRUE);
     npp_box_pack(GTK_BOX(opts), w->r_back, FALSE, 0);
     npp_box_pack(GTK_BOX(opts), w->r_word, FALSE, 0);
@@ -929,11 +929,11 @@ static GtkWidget *build_replace_tab(FW *w) {
     npp_box_pack(GTK_BOX(outer), left, TRUE, 0);
 
     GtkWidget *right = gtk_box_new(GTK_ORIENTATION_VERTICAL, 8);
-    GtkWidget *b_next  = gtk_button_new_with_label("Find Next");
-    GtkWidget *b_repl  = gtk_button_new_with_label("Replace");
-    GtkWidget *b_all   = gtk_button_new_with_label("Replace All");
-    GtkWidget *b_all_d = gtk_button_new_with_label("Replace in All Documents");
-    GtkWidget *b_close = gtk_button_new_with_label("Close");
+    GtkWidget *b_next  = gtk_button_new_with_label(i18n_translate("Find Next"));
+    GtkWidget *b_repl  = gtk_button_new_with_label(i18n_translate("Replace"));
+    GtkWidget *b_all   = gtk_button_new_with_label(i18n_translate("Replace All"));
+    GtkWidget *b_all_d = gtk_button_new_with_label(i18n_translate("Replace in All Documents"));
+    GtkWidget *b_close = gtk_button_new_with_label(i18n_translate("Close"));
     gtk_widget_set_size_request(b_next, 180, -1);
     g_signal_connect(b_next,  "clicked", G_CALLBACK(on_find_next),         NULL);
     g_signal_connect(b_repl,  "clicked", G_CALLBACK(on_replace_one),       NULL);
@@ -972,8 +972,8 @@ static GtkWidget *build_fif_tab(FW *w) {
     npp_box_pack(GTK_BOX(dirrow), w->fif_dir, TRUE, 0);
     GtkWidget *dir_btn = gtk_button_new_with_label("…");
     GtkWidget *current_btn = gtk_button_new_with_label("<<");
-    gtk_widget_set_tooltip_text(dir_btn,     "Choose directory…");
-    gtk_widget_set_tooltip_text(current_btn, "Use current file's directory");
+    gtk_widget_set_tooltip_text(dir_btn,     i18n_translate("Choose directory…"));
+    gtk_widget_set_tooltip_text(current_btn, i18n_translate("Use current file's directory"));
     g_signal_connect(dir_btn, "clicked",
                      G_CALLBACK(on_fif_choose_dir), NULL);
     g_signal_connect(current_btn, "clicked",              /* GAP-141 */
@@ -986,10 +986,10 @@ static GtkWidget *build_fif_tab(FW *w) {
     /* Two-column options row: left two checks + right two checks. */
     GtkWidget *opts_grid = gtk_grid_new();
     gtk_grid_set_column_spacing(GTK_GRID(opts_grid), 16);
-    w->fif_word        = gtk_check_button_new_with_label("Match whole word only");
-    w->fif_case        = gtk_check_button_new_with_label("Match case");
-    w->fif_subfolders  = gtk_check_button_new_with_label("In all sub-folders");
-    w->fif_hidden      = gtk_check_button_new_with_label("In hidden folders");
+    w->fif_word        = gtk_check_button_new_with_label(i18n_translate("Match whole word only"));
+    w->fif_case        = gtk_check_button_new_with_label(i18n_translate("Match case"));
+    w->fif_subfolders  = gtk_check_button_new_with_label(i18n_translate("In all sub-folders"));
+    w->fif_hidden      = gtk_check_button_new_with_label(i18n_translate("In hidden folders"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(w->fif_subfolders), TRUE);
     gtk_grid_attach(GTK_GRID(opts_grid), w->fif_word,       0, 0, 1, 1);
     gtk_grid_attach(GTK_GRID(opts_grid), w->fif_subfolders, 1, 0, 1, 1);
@@ -1004,9 +1004,9 @@ static GtkWidget *build_fif_tab(FW *w) {
     npp_box_pack(GTK_BOX(outer), left, TRUE, 0);
 
     GtkWidget *right = gtk_box_new(GTK_ORIENTATION_VERTICAL, 8);
-    GtkWidget *b_find   = gtk_button_new_with_label("Find All");
-    GtkWidget *b_repl   = gtk_button_new_with_label("Replace in Files");
-    GtkWidget *b_close  = gtk_button_new_with_label("Close");
+    GtkWidget *b_find   = gtk_button_new_with_label(i18n_translate("Find All"));
+    GtkWidget *b_repl   = gtk_button_new_with_label(i18n_translate("Replace in Files"));
+    GtkWidget *b_close  = gtk_button_new_with_label(i18n_translate("Close"));
     gtk_widget_set_size_request(b_find, 180, -1);
     g_signal_connect(b_find,  "clicked", G_CALLBACK(on_fif_find_all),  NULL);
     g_signal_connect(b_repl,  "clicked", G_CALLBACK(on_fif_replace),   NULL);
@@ -1037,8 +1037,8 @@ static GtkWidget *build_fip_tab(FW *w) {
     npp_box_pack(GTK_BOX(left), grid, FALSE, 0);
 
     GtkWidget *opts = gtk_box_new(GTK_ORIENTATION_VERTICAL, 2);
-    w->fip_word = gtk_check_button_new_with_label("Match whole word only");
-    w->fip_case = gtk_check_button_new_with_label("Match case");
+    w->fip_word = gtk_check_button_new_with_label(i18n_translate("Match whole word only"));
+    w->fip_case = gtk_check_button_new_with_label(i18n_translate("Match case"));
     npp_box_pack(GTK_BOX(opts), w->fip_word, FALSE, 0);
     npp_box_pack(GTK_BOX(opts), w->fip_case, FALSE, 0);
     npp_box_pack(GTK_BOX(left), opts, FALSE, 0);
@@ -1051,17 +1051,17 @@ static GtkWidget *build_fip_tab(FW *w) {
 
     GtkWidget *right = gtk_box_new(GTK_ORIENTATION_VERTICAL, 8);
     /* Project Panel 1/2/3 above the action buttons. */
-    w->fip_proj1 = gtk_check_button_new_with_label("Project Panel 1");
-    w->fip_proj2 = gtk_check_button_new_with_label("Project Panel 2");
-    w->fip_proj3 = gtk_check_button_new_with_label("Project Panel 3");
+    w->fip_proj1 = gtk_check_button_new_with_label(i18n_translate("Project Panel 1"));
+    w->fip_proj2 = gtk_check_button_new_with_label(i18n_translate("Project Panel 2"));
+    w->fip_proj3 = gtk_check_button_new_with_label(i18n_translate("Project Panel 3"));
     npp_box_pack(GTK_BOX(right), w->fip_proj1, FALSE, 0);
     npp_box_pack(GTK_BOX(right), w->fip_proj2, FALSE, 0);
     npp_box_pack(GTK_BOX(right), w->fip_proj3, FALSE, 0);
     npp_box_pack(GTK_BOX(right), gtk_separator_new(
         GTK_ORIENTATION_HORIZONTAL), FALSE, 4);
-    GtkWidget *b_find  = gtk_button_new_with_label("Find All");
-    GtkWidget *b_repl  = gtk_button_new_with_label("Replace in Projects");
-    GtkWidget *b_close = gtk_button_new_with_label("Close");
+    GtkWidget *b_find  = gtk_button_new_with_label(i18n_translate("Find All"));
+    GtkWidget *b_repl  = gtk_button_new_with_label(i18n_translate("Replace in Projects"));
+    GtkWidget *b_close = gtk_button_new_with_label(i18n_translate("Close"));
     gtk_widget_set_size_request(b_find, 180, -1);
     g_signal_connect(b_find,  "clicked", G_CALLBACK(on_fip_find_all), NULL);
     g_signal_connect(b_repl,  "clicked", G_CALLBACK(on_fip_replace),  NULL);
@@ -1083,7 +1083,7 @@ static GtkWidget *build_mark_tab(FW *w) {
     gtk_grid_set_row_spacing   (GTK_GRID(grid), 4);
     w->m_find = make_combo_entry();
     labeled_combo_row(grid, 0, "Find what:", w->m_find);
-    w->m_in_sel = gtk_check_button_new_with_label("In selection");
+    w->m_in_sel = gtk_check_button_new_with_label(i18n_translate("In selection"));
     GtkWidget *insel_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
     gtk_widget_set_halign(insel_row, GTK_ALIGN_END);
     npp_box_pack(GTK_BOX(insel_row), w->m_in_sel, FALSE, 0);
@@ -1091,12 +1091,12 @@ static GtkWidget *build_mark_tab(FW *w) {
     npp_box_pack(GTK_BOX(left), grid, FALSE, 0);
 
     GtkWidget *opts = gtk_box_new(GTK_ORIENTATION_VERTICAL, 2);
-    w->m_bookmark_line = gtk_check_button_new_with_label("Bookmark line");
-    w->m_purge         = gtk_check_button_new_with_label("Purge for each search");
-    w->m_back          = gtk_check_button_new_with_label("Backward direction");
-    w->m_word          = gtk_check_button_new_with_label("Match whole word only");
-    w->m_case          = gtk_check_button_new_with_label("Match case");
-    w->m_wrap          = gtk_check_button_new_with_label("Wrap around");
+    w->m_bookmark_line = gtk_check_button_new_with_label(i18n_translate("Bookmark line"));
+    w->m_purge         = gtk_check_button_new_with_label(i18n_translate("Purge for each search"));
+    w->m_back          = gtk_check_button_new_with_label(i18n_translate("Backward direction"));
+    w->m_word          = gtk_check_button_new_with_label(i18n_translate("Match whole word only"));
+    w->m_case          = gtk_check_button_new_with_label(i18n_translate("Match case"));
+    w->m_wrap          = gtk_check_button_new_with_label(i18n_translate("Wrap around"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(w->m_wrap), TRUE);
     npp_box_pack(GTK_BOX(opts), w->m_bookmark_line, FALSE, 0);
     npp_box_pack(GTK_BOX(opts), w->m_purge, FALSE, 0);
@@ -1113,10 +1113,10 @@ static GtkWidget *build_mark_tab(FW *w) {
     npp_box_pack(GTK_BOX(outer), left, TRUE, 0);
 
     GtkWidget *right = gtk_box_new(GTK_ORIENTATION_VERTICAL, 8);
-    GtkWidget *b_mark   = gtk_button_new_with_label("Mark All");
-    GtkWidget *b_clear  = gtk_button_new_with_label("Clear all marks");
-    GtkWidget *b_copy   = gtk_button_new_with_label("Copy Marked Text");
-    GtkWidget *b_close  = gtk_button_new_with_label("Close");
+    GtkWidget *b_mark   = gtk_button_new_with_label(i18n_translate("Mark All"));
+    GtkWidget *b_clear  = gtk_button_new_with_label(i18n_translate("Clear all marks"));
+    GtkWidget *b_copy   = gtk_button_new_with_label(i18n_translate("Copy Marked Text"));
+    GtkWidget *b_close  = gtk_button_new_with_label(i18n_translate("Close"));
     gtk_widget_set_size_request(b_mark, 180, -1);
     g_signal_connect(b_mark,  "clicked", G_CALLBACK(on_mark_all),    NULL);
     g_signal_connect(b_clear, "clicked", G_CALLBACK(on_clear_marks), NULL);
@@ -1159,7 +1159,8 @@ static void retitle_on_switch(GtkNotebook *nb, GtkWidget *page,
         "Find", "Replace", "Find in Files", "Find in Projects", "Mark"
     };
     if (num < G_N_ELEMENTS(titles))
-        gtk_window_set_title(GTK_WINDOW(s_fw->window), titles[num]);
+        gtk_window_set_title(GTK_WINDOW(s_fw->window),
+                             i18n_translate(titles[num]));
     (void)ud;
 }
 
@@ -1209,9 +1210,9 @@ static void on_tr_alpha(GtkRange *r, gpointer u) {
 
 static GtkWidget *build_transparency_group(FW *w) {
     GtkWidget *box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    w->tr_check  = gtk_check_button_new_with_label("Transparency");
-    w->tr_focus  = npp_radio_new(NULL, "On losing focus");
-    w->tr_always = npp_radio_new(w->tr_focus, "Always");
+    w->tr_check  = gtk_check_button_new_with_label(i18n_translate("Transparency"));
+    w->tr_focus  = npp_radio_new(NULL, i18n_translate("On losing focus"));
+    w->tr_always = npp_radio_new(w->tr_focus, i18n_translate("Always"));
     w->tr_slider = gtk_scale_new_with_range(GTK_ORIENTATION_HORIZONTAL,
                                             20, 90, 5);
     gtk_scale_set_draw_value(GTK_SCALE(w->tr_slider), FALSE);
@@ -1241,7 +1242,7 @@ void find_window_show(GtkWindow *parent, FwTab tab, const char *initial_text) {
     if (!s_fw) {
         s_fw = g_new0(FW, 1);
         s_fw->window = gtk_window_new();
-        gtk_window_set_title(GTK_WINDOW(s_fw->window), "Find");
+        gtk_window_set_title(GTK_WINDOW(s_fw->window), i18n_translate("Find"));
         gtk_window_set_default_size(GTK_WINDOW(s_fw->window), 880, 500);
         gtk_window_set_resizable(GTK_WINDOW(s_fw->window), FALSE);
         if (parent) gtk_window_set_transient_for(
@@ -1250,15 +1251,15 @@ void find_window_show(GtkWindow *parent, FwTab tab, const char *initial_text) {
 
         s_fw->notebook = gtk_notebook_new();
         gtk_notebook_append_page(GTK_NOTEBOOK(s_fw->notebook),
-            build_find_tab   (s_fw), gtk_label_new("Find"));
+            build_find_tab   (s_fw), gtk_label_new(i18n_translate("Find")));
         gtk_notebook_append_page(GTK_NOTEBOOK(s_fw->notebook),
-            build_replace_tab(s_fw), gtk_label_new("Replace"));
+            build_replace_tab(s_fw), gtk_label_new(i18n_translate("Replace")));
         gtk_notebook_append_page(GTK_NOTEBOOK(s_fw->notebook),
-            build_fif_tab    (s_fw), gtk_label_new("Find in Files"));
+            build_fif_tab    (s_fw), gtk_label_new(i18n_translate("Find in Files")));
         gtk_notebook_append_page(GTK_NOTEBOOK(s_fw->notebook),
-            build_fip_tab    (s_fw), gtk_label_new("Find in Projects"));
+            build_fip_tab    (s_fw), gtk_label_new(i18n_translate("Find in Projects")));
         gtk_notebook_append_page(GTK_NOTEBOOK(s_fw->notebook),
-            build_mark_tab   (s_fw), gtk_label_new("Mark"));
+            build_mark_tab   (s_fw), gtk_label_new(i18n_translate("Mark")));
         g_signal_connect(s_fw->notebook, "switch-page",
                          G_CALLBACK(retitle_on_switch), NULL);
 

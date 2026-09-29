@@ -314,7 +314,7 @@ static void ctx_rename(GtkButton *mi, gpointer u) {
     gtk_entry_set_activates_default(GTK_ENTRY(entry), TRUE);
     gtk_widget_set_size_request(entry, 280, -1);
     g_free(base);
-    npp_box_pack(GTK_BOX(content), gtk_label_new("New name:"), FALSE, 4);
+    npp_box_pack(GTK_BOX(content), gtk_label_new(i18n_translate("New name:")), FALSE, 4);
     npp_box_pack(GTK_BOX(content), entry, FALSE, 4);
     gtk_widget_show_all(d);
 
@@ -760,10 +760,10 @@ GtkWidget *workspace_init(GtkWidget *parent_window)
         "pan-up-symbolic");
     GtkWidget *locate_btn  = gtk_button_new_from_icon_name(
         "find-location-symbolic");
-    gtk_widget_set_tooltip_text(refresh_btn, "Refresh");
-    gtk_widget_set_tooltip_text(expand_btn,  "Expand all");
-    gtk_widget_set_tooltip_text(fold_btn,    "Fold all");
-    gtk_widget_set_tooltip_text(locate_btn,  "Locate current file");
+    gtk_widget_set_tooltip_text(refresh_btn, i18n_translate("Refresh"));
+    gtk_widget_set_tooltip_text(expand_btn,  i18n_translate("Expand all"));
+    gtk_widget_set_tooltip_text(fold_btn,    i18n_translate("Fold all"));
+    gtk_widget_set_tooltip_text(locate_btn,  i18n_translate("Locate current file"));
     gtk_button_set_has_frame(GTK_BUTTON(refresh_btn), FALSE);
     gtk_button_set_has_frame(GTK_BUTTON(expand_btn), FALSE);
     gtk_button_set_has_frame(GTK_BUTTON(fold_btn), FALSE);

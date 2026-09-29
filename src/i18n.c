@@ -752,14 +752,33 @@ static void xl_elem_start(GMarkupParseContext *ctx, const char *elem,
          * exactly these; PanelTitle is deliberately excluded there). */
         g_hash_table_insert(p->out, g_strconcat("pm:", elem, NULL),
                             g_strdup(xl_attr(anames, avalues, "name")));
-    } else if (xl_attr(anames, avalues, "title") != NULL &&
-               strcmp(elem, "Item") != 0) {
+    } else if (strcmp(elem, "Item") != 0 &&
+               (xl_attr(anames, avalues, "title") != NULL ||
+                xl_in(p, "Dialog"))) {
         /* GAP-i18n — section elements carry their display text in a
          * `title` attribute (<Global title="General">, <Toolbar
          * title="Toolbar">, <Preference title="Preferences"> …); the
          * Preferences pane names translate through these. */
-        g_hash_table_insert(p->out, g_strconcat("title:", elem, NULL),
-                            g_strdup(xl_attr(anames, avalues, "title")));
+        const char *title = xl_attr(anames, avalues, "title");
+        if (title)
+            g_hash_table_insert(p->out, g_strconcat("title:", elem, NULL),
+                                g_strdup(title));
+        /* L10n sweep 2026-09-29 — macOS _parseDialogElement
+         * (NppLocalizer.mm:552) stores EVERY attribute of every dialog
+         * element as dlgattr:<elem>:<attr>; strings that live only in a
+         * non-title attribute (<PluginsAdminDlg titleUpdates="Updates">,
+         * the Find dialog's titleFind/titleReplace, …) were unreachable
+         * here. Dialog subtree only: MessageBox/MiscStrings are siblings
+         * of <Dialog> and keep their harvest-only routes above/below. */
+        if (xl_in(p, "Dialog")) {
+            for (int i = 0; anames[i]; i++) {
+                if (!avalues[i] || !avalues[i][0]) continue;
+                if (strcmp(anames[i], "title") == 0) continue;
+                g_hash_table_insert(p->out,
+                    g_strconcat("dlgattr:", elem, ":", anames[i], NULL),
+                    g_strdup(avalues[i]));
+            }
+        }
         /* fall through below for elements that ALSO nest Items — the
          * stack push at the end of this handler is shared. */
     } else if (strcmp(elem, "Item") == 0) {
@@ -1101,6 +1120,12 @@ static const struct { const char *key; const char *xml; } kAliases[] = {
      * catalog item (6869) doesn't; every other string on that page
      * auto-pairs through the Pass-1 harvest. */
     { "insert selection:",              "dlg:AutoCompletion:6869" },
+    /* Preferences ▸ Tahoe — the help paragraph keeps Linux wording
+     * ("Tahoe-inspired toolbar": there is no Liquid Glass here) but
+     * translates through the macOS sentence, MacStrings 90457. */
+    { "choose where each button appears in the tahoe-inspired toolbar: "
+      "on the group capsule (toolbar), in the group's \xe2\x96\xbe "
+      "overflow menu, or hidden.",      "dlg:MacStrings:90457" },
     /* Preferences panes */
     { "preferences",                    "title:Preference" },
     { "general",                        "title:Global" },
@@ -1321,6 +1346,28 @@ const char *i18n_translate(const char *english)
             g_strchomp(norm);
             if (strlen(norm) > 1)
                 t = g_hash_table_lookup(s_xlate, norm);
+        }
+    }
+    /* L10n sweep 2026-09-29 — trailing-colon fallback, same idea as the
+     * ellipsis retry above: Linux bakes ":" into grid labels ("Toolbar
+     * icon size:") while the catalog rows are colonless (macOS passes
+     * the bare string, PreferencesWindowController.mm:3246). On a hit
+     * the re-suffixed value is CACHED in s_xlate under the caller's
+     * normalized key, so the returned pointer has table lifetime like
+     * every other result and later lookups hit directly. */
+    if (!t) {
+        size_t n = strlen(norm);
+        if (n > 1 && norm[n - 1] == ':') {
+            norm[n - 1] = '\0';
+            g_strchomp(norm);
+            const char *base = norm[0]
+                ? g_hash_table_lookup(s_xlate, norm) : NULL;
+            if (base) {
+                char *key = xl_normalize(english);
+                char *val = g_strconcat(base, ":", NULL);
+                g_hash_table_insert(s_xlate, key, val);  /* takes both */
+                t = val;
+            }
         }
     }
     g_free(norm);

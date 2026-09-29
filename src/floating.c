@@ -11,6 +11,7 @@
 #include "gtk_compat.h"
 #include "panel_frame.h"
 #include <string.h>
+#include "i18n.h"
 
 typedef enum {
     SLOT_NONE,
@@ -288,7 +289,7 @@ void floating_popout(const char *name) {
             panel_frame_sfsymbol_image("arrow.down.forward.square", 16,
                                        "go-down"));
         gtk_button_set_has_frame(GTK_BUTTON(popin), FALSE);
-        gtk_widget_set_tooltip_text(popin, "Dock back");
+        gtk_widget_set_tooltip_text(popin, i18n_translate("Dock back"));
         g_signal_connect(popin, "clicked",
                          G_CALLBACK(on_popin_clicked), e);
         gtk_header_bar_pack_end(GTK_HEADER_BAR(hb), popin);

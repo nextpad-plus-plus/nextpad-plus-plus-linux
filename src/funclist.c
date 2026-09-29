@@ -6,6 +6,7 @@
 #include "sci_c.h"
 #include <gtk/gtk.h>
 #include <string.h>
+#include "i18n.h"
 
 /* ------------------------------------------------------------------ */
 /* Tree model columns                                                 */
@@ -597,8 +598,8 @@ GtkWidget *funclist_init(void)
         "view-sort-ascending-symbolic");
     GtkWidget *refresh_btn = gtk_button_new_from_icon_name(
         "view-refresh-symbolic");
-    gtk_widget_set_tooltip_text(sort_btn,    "Sort alphabetically");
-    gtk_widget_set_tooltip_text(refresh_btn, "Reparse current document");
+    gtk_widget_set_tooltip_text(sort_btn,    i18n_translate("Sort alphabetically"));
+    gtk_widget_set_tooltip_text(refresh_btn, i18n_translate("Reparse current document"));
     gtk_button_set_has_frame(GTK_BUTTON(sort_btn), FALSE);
     gtk_button_set_has_frame(GTK_BUTTON(refresh_btn), FALSE);
     g_signal_connect(sort_btn,    "clicked",

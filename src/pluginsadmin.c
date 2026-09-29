@@ -44,6 +44,7 @@
 #include <string.h>
 #include <sys/stat.h>
 #include <time.h>
+#include "i18n.h"
 
 /* ═══════════════════════════════════════════════════════════════════════
  * Constants
@@ -1808,7 +1809,7 @@ static AdminUI *adminui_create(GtkWindow *parent) {
     ui->search_text = g_strdup("");
 
     ui->window = gtk_window_new();
-    gtk_window_set_title(GTK_WINDOW(ui->window), "Plugins Admin");
+    gtk_window_set_title(GTK_WINDOW(ui->window), i18n_translate("Plugins Admin"));
     gtk_window_set_default_size(GTK_WINDOW(ui->window), 880, 640);
     /* GTK4 has no explicit window positioning; transient-for centres it. */
     if (parent) gtk_window_set_transient_for(GTK_WINDOW(ui->window), parent);
@@ -1833,7 +1834,7 @@ static AdminUI *adminui_create(GtkWindow *parent) {
         G_CALLBACK(on_search_changed), ui);
     npp_box_pack(GTK_BOX(top), ui->search, TRUE, 0);
 
-    ui->refresh_btn = gtk_button_new_with_label("Refresh catalog");
+    ui->refresh_btn = gtk_button_new_with_label(i18n_translate("Refresh catalog"));
     g_signal_connect(ui->refresh_btn, "clicked",
         G_CALLBACK(on_refresh_clicked), ui);
     npp_box_pack(GTK_BOX(top), ui->refresh_btn, FALSE, 0);
@@ -1845,16 +1846,16 @@ static AdminUI *adminui_create(GtkWindow *parent) {
 
     gtk_notebook_append_page(GTK_NOTEBOOK(ui->notebook),
         build_tab_view(ui, TAB_AVAILABLE, TRUE),
-        gtk_label_new("Available"));
+        gtk_label_new(i18n_translate("Available")));
     gtk_notebook_append_page(GTK_NOTEBOOK(ui->notebook),
         build_tab_view(ui, TAB_UPDATES, TRUE),
-        gtk_label_new("Updates"));
+        gtk_label_new(i18n_translate("Updates")));
     gtk_notebook_append_page(GTK_NOTEBOOK(ui->notebook),
         build_tab_view(ui, TAB_INSTALLED, TRUE),
-        gtk_label_new("Installed"));
+        gtk_label_new(i18n_translate("Installed")));
     gtk_notebook_append_page(GTK_NOTEBOOK(ui->notebook),
         build_tab_view(ui, TAB_INCOMPATIBLE, FALSE),
-        gtk_label_new("Incompatible"));
+        gtk_label_new(i18n_translate("Incompatible")));
 
     g_signal_connect(ui->notebook, "switch-page",
         G_CALLBACK(on_tab_switched), ui);
@@ -1900,12 +1901,12 @@ static AdminUI *adminui_create(GtkWindow *parent) {
 
     /* Bottom button row */
     GtkWidget *bottom = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    ui->action_btn = gtk_button_new_with_label("Install");
+    ui->action_btn = gtk_button_new_with_label(i18n_translate("Install"));
     g_signal_connect(ui->action_btn, "clicked",
         G_CALLBACK(on_action_clicked), ui);
     npp_box_pack(GTK_BOX(bottom), ui->action_btn, FALSE, 0);
 
-    ui->close_btn = gtk_button_new_with_label("Close");
+    ui->close_btn = gtk_button_new_with_label(i18n_translate("Close"));
     g_signal_connect(ui->close_btn, "clicked",
         G_CALLBACK(on_close_clicked), ui);
     npp_box_pack_end(GTK_BOX(bottom), ui->close_btn, FALSE, 0);

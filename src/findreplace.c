@@ -381,7 +381,7 @@ static gboolean find_in_sci(gboolean forward)
         gtk_label_set_text(GTK_LABEL(s_status), "");
         return TRUE;
     }
-    gtk_label_set_text(GTK_LABEL(s_status), "Not found");
+    gtk_label_set_text(GTK_LABEL(s_status), i18n_translate("Not found"));
     npp_beep();
     return FALSE;
 }
@@ -600,9 +600,9 @@ static void build_dialog(GtkWidget *parent_window)
     /* ---- Search mode ---- */
     GtkWidget *mode_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 12);
     npp_box_pack(GTK_BOX(vbox), mode_box, FALSE, 0);
-    s_radio_normal  = gtk_radio_button_new_with_label(NULL,               "Normal");
-    s_radio_extend  = gtk_radio_button_new_with_label_from_widget(GTK_RADIO_BUTTON(s_radio_normal),  "Extended (\\n \\r \\t \\0 \\x...)");
-    s_radio_regex   = gtk_radio_button_new_with_label_from_widget(GTK_RADIO_BUTTON(s_radio_normal),  "Regular expression");
+    s_radio_normal  = gtk_radio_button_new_with_label(NULL,               i18n_translate("Normal"));
+    s_radio_extend  = gtk_radio_button_new_with_label_from_widget(GTK_RADIO_BUTTON(s_radio_normal),  i18n_translate("Extended (\\n \\r \\t \\0 \\x...)"));
+    s_radio_regex   = gtk_radio_button_new_with_label_from_widget(GTK_RADIO_BUTTON(s_radio_normal),  i18n_translate("Regular expression"));
     npp_box_pack(GTK_BOX(mode_box), s_radio_normal, FALSE, 0);
     npp_box_pack(GTK_BOX(mode_box), s_radio_extend, FALSE, 0);
     npp_box_pack(GTK_BOX(mode_box), s_radio_regex, FALSE, 0);

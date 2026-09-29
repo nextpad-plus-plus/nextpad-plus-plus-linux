@@ -19,6 +19,7 @@
 #include <gtk/gtk.h>
 #include <string.h>
 #include <stdio.h>
+#include "i18n.h"
 
 /* ---- Scintilla constants (guard-defined in case the headers omit any) -- */
 #ifndef SC_FOLDLEVELBASE
@@ -642,7 +643,7 @@ GtkWidget *searchresults_init(void)
     gtk_widget_set_margin_end(s_filter_bar, 4);
     gtk_widget_set_margin_top(s_filter_bar, 2);
     gtk_widget_set_margin_bottom(s_filter_bar, 2);
-    npp_box_pack(GTK_BOX(s_filter_bar), gtk_label_new("Find:"), FALSE, 0);
+    npp_box_pack(GTK_BOX(s_filter_bar), gtk_label_new(i18n_translate("Find:")), FALSE, 0);
     s_filter_entry = gtk_search_entry_new();
 #if GTK_CHECK_VERSION(4, 10, 0)
     gtk_search_entry_set_placeholder_text(GTK_SEARCH_ENTRY(s_filter_entry),
@@ -655,11 +656,11 @@ GtkWidget *searchresults_init(void)
     g_signal_connect(s_filter_entry, "stop-search",
                      G_CALLBACK(on_filter_close), NULL);
     npp_box_pack(GTK_BOX(s_filter_bar), s_filter_entry, TRUE, 0);
-    s_filter_case = gtk_check_button_new_with_label("Match case");
+    s_filter_case = gtk_check_button_new_with_label(i18n_translate("Match case"));
     g_signal_connect(s_filter_case, "toggled",
                      G_CALLBACK(on_filter_changed), NULL);
     npp_box_pack(GTK_BOX(s_filter_bar), s_filter_case, FALSE, 0);
-    s_filter_word = gtk_check_button_new_with_label("Whole word");
+    s_filter_word = gtk_check_button_new_with_label(i18n_translate("Whole word"));
     g_signal_connect(s_filter_word, "toggled",
                      G_CALLBACK(on_filter_changed), NULL);
     npp_box_pack(GTK_BOX(s_filter_bar), s_filter_word, FALSE, 0);
@@ -670,7 +671,7 @@ GtkWidget *searchresults_init(void)
     {
         GtkWidget *fx = gtk_button_new_from_icon_name("window-close-symbolic");
         gtk_button_set_has_frame(GTK_BUTTON(fx), FALSE);
-        gtk_widget_set_tooltip_text(fx, "Close filter");
+        gtk_widget_set_tooltip_text(fx, i18n_translate("Close filter"));
         g_signal_connect(fx, "clicked", G_CALLBACK(on_filter_close), NULL);
         npp_box_pack(GTK_BOX(s_filter_bar), fx, FALSE, 0);
     }

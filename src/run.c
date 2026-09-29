@@ -21,6 +21,7 @@
 #include <glib/gstdio.h>   /* g_rename */
 #include <string.h>
 #include <stdlib.h>
+#include "i18n.h"
 
 /* ------------------------------------------------------------------ */
 /* Saved commands — shortcuts.xml <UserDefinedCommands>                */
@@ -519,7 +520,7 @@ static void save_check_conflict(GtkWidget *w, gpointer ud)
         g_free(markup); g_free(msg); g_free(conflict_with);
         gtk_widget_set_sensitive(ui->ok_btn, FALSE);   /* macOS gating */
     } else {
-        gtk_label_set_text(GTK_LABEL(ui->conflict), "No shortcut conflicts.");
+        gtk_label_set_text(GTK_LABEL(ui->conflict), i18n_translate("No shortcut conflicts."));
         gtk_widget_set_sensitive(ui->ok_btn, TRUE);
     }
     g_free(accel);
@@ -544,7 +545,7 @@ static void on_run_save(GtkButton *b, gpointer ud)
     gtk_container_set_border_width(GTK_CONTAINER(grid), 10);
     npp_box_pack(GTK_BOX(nb), grid, FALSE, 0);
 
-    gtk_grid_attach(GTK_GRID(grid), gtk_label_new("Name:"), 0, 0, 1, 1);
+    gtk_grid_attach(GTK_GRID(grid), gtk_label_new(i18n_translate("Name:")), 0, 0, 1, 1);
     GtkWidget *ne = gtk_entry_new();
     gtk_entry_set_activates_default(GTK_ENTRY(ne), TRUE);
     gtk_entry_set_width_chars(GTK_ENTRY(ne), 30);
@@ -552,10 +553,10 @@ static void on_run_save(GtkButton *b, gpointer ud)
     gtk_grid_attach(GTK_GRID(grid), ne, 1, 0, 3, 1);
 
     SaveDlgUI ui = { 0 };
-    ui.chk_ctrl  = gtk_check_button_new_with_label("Ctrl");
-    ui.chk_alt   = gtk_check_button_new_with_label("Alt");
-    ui.chk_shift = gtk_check_button_new_with_label("Shift");
-    ui.chk_super = gtk_check_button_new_with_label("Super");
+    ui.chk_ctrl  = gtk_check_button_new_with_label(i18n_translate("Ctrl"));
+    ui.chk_alt   = gtk_check_button_new_with_label(i18n_translate("Alt"));
+    ui.chk_shift = gtk_check_button_new_with_label(i18n_translate("Shift"));
+    ui.chk_super = gtk_check_button_new_with_label(i18n_translate("Super"));
     gtk_grid_attach(GTK_GRID(grid), ui.chk_ctrl,  0, 1, 1, 1);
     gtk_grid_attach(GTK_GRID(grid), ui.chk_alt,   1, 1, 1, 1);
     gtk_grid_attach(GTK_GRID(grid), ui.chk_shift, 2, 1, 1, 1);
@@ -711,7 +712,7 @@ void run_dialog(GtkWindow *parent, const char *filepath)
     gtk_container_set_border_width(GTK_CONTAINER(grid), 8);
     npp_box_pack(GTK_BOX(box), grid, TRUE, 0);
 
-    GtkWidget *title = gtk_label_new("The Program to Run");
+    GtkWidget *title = gtk_label_new(i18n_translate("The Program to Run"));
     gtk_widget_set_halign(title, GTK_ALIGN_CENTER);
     gtk_grid_attach(GTK_GRID(grid), title, 0, 0, 2, 1);
 
@@ -727,12 +728,12 @@ void run_dialog(GtkWindow *parent, const char *filepath)
     RunDlgData rd = { combo, parent, filepath, dlg };
 
     GtkWidget *browse_btn = gtk_button_new_with_label("…");
-    gtk_widget_set_tooltip_text(browse_btn, "Browse for program…");
+    gtk_widget_set_tooltip_text(browse_btn, i18n_translate("Browse for program…"));
     g_signal_connect(browse_btn, "clicked", G_CALLBACK(on_run_browse), &rd);
 
     GtkWidget *vars_btn = gtk_button_new_with_label("+");
     gtk_widget_set_tooltip_text(vars_btn,
-        "Insert variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)");
+        i18n_translate("Insert variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"));
     g_signal_connect(vars_btn, "clicked",
                      G_CALLBACK(run_dialog_show_vars_menu), combo);
 
@@ -749,7 +750,7 @@ void run_dialog(GtkWindow *parent, const char *filepath)
     gtk_widget_set_halign(hint, GTK_ALIGN_START);
     gtk_grid_attach(GTK_GRID(grid), hint, 0, 2, 2, 1);
 
-    GtkWidget *save_btn = gtk_button_new_with_label("Save…");
+    GtkWidget *save_btn = gtk_button_new_with_label(i18n_translate("Save…"));
     gtk_grid_attach(GTK_GRID(grid), save_btn, 1, 3, 1, 1);
     gtk_widget_set_halign(save_btn, GTK_ALIGN_END);
     g_signal_connect(save_btn, "clicked", G_CALLBACK(on_run_save), &rd);

@@ -396,8 +396,8 @@ static GtkWidget *make_status_pane(void) {
      * Mirrors macOS panels/git_panel.png. */
     GtkWidget *all_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
     gtk_container_set_border_width(GTK_CONTAINER(all_row), 4);
-    GtkWidget *stage_all_btn   = gtk_button_new_with_label("Stage All");
-    GtkWidget *unstage_all_btn = gtk_button_new_with_label("Unstage All");
+    GtkWidget *stage_all_btn   = gtk_button_new_with_label(i18n_translate("Stage All"));
+    GtkWidget *unstage_all_btn = gtk_button_new_with_label(i18n_translate("Unstage All"));
     g_signal_connect(stage_all_btn,   "clicked", G_CALLBACK(on_stage_all_clicked),   NULL);
     g_signal_connect(unstage_all_btn, "clicked", G_CALLBACK(on_unstage_all_clicked), NULL);
     npp_box_pack(GTK_BOX(all_row), stage_all_btn, FALSE, 0);
@@ -408,9 +408,9 @@ static GtkWidget *make_status_pane(void) {
     gtk_container_set_border_width(GTK_CONTAINER(cb), 4);
     s_commit_entry = gtk_entry_new();
     gtk_entry_set_placeholder_text(GTK_ENTRY(s_commit_entry),
-                                   "Commit message…");
+                                   i18n_translate("Commit message…"));
     gtk_widget_set_hexpand(s_commit_entry, TRUE);
-    GtkWidget *commit_btn = gtk_button_new_with_label("Commit");
+    GtkWidget *commit_btn = gtk_button_new_with_label(i18n_translate("Commit"));
     g_signal_connect(commit_btn, "clicked", G_CALLBACK(on_commit_clicked), NULL);
     npp_box_pack(GTK_BOX(cb), s_commit_entry, TRUE, 0);
     npp_box_pack(GTK_BOX(cb), commit_btn, FALSE, 0);
@@ -627,9 +627,9 @@ GtkWidget *gitpanel_init(GtkWidget *parent_window) {
     /* Tab buttons */
     GtkWidget *tabs = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
     gtk_container_set_border_width(GTK_CONTAINER(tabs), 4);
-    GtkWidget *bs = gtk_button_new_with_label("Status");
-    GtkWidget *bl = gtk_button_new_with_label("Log");
-    GtkWidget *bb = gtk_button_new_with_label("Blame");
+    GtkWidget *bs = gtk_button_new_with_label(i18n_translate("Status"));
+    GtkWidget *bl = gtk_button_new_with_label(i18n_translate("Log"));
+    GtkWidget *bb = gtk_button_new_with_label(i18n_translate("Blame"));
     g_signal_connect(bs, "clicked", G_CALLBACK(on_show_status), NULL);
     g_signal_connect(bl, "clicked", G_CALLBACK(on_show_log),    NULL);
     g_signal_connect(bb, "clicked", G_CALLBACK(on_show_blame),  NULL);
@@ -778,7 +778,7 @@ void gitpanel_doc_changed(const char *file_path) {
     } else {
         s_repo_dir[0] = '\0';
         if (s_header_path)
-            gtk_label_set_text(GTK_LABEL(s_header_path), "(no git repo)");
+            gtk_label_set_text(GTK_LABEL(s_header_path), i18n_translate("(no git repo)"));
     }
     update_branch_label();
 }

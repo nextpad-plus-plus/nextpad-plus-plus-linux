@@ -30,6 +30,7 @@
 #include <stdlib.h>
 #include <stdio.h>
 #include <ctype.h>
+#include "i18n.h"
 
 /* ═══════════════════════════════════════════════════════════════════════ */
 /*  Data model                                                             */
@@ -1143,10 +1144,10 @@ static gboolean run_modify_dialog(GtkWindow *parent, ShortcutRow *row) {
     gtk_grid_set_column_spacing(GTK_GRID(grid), 12);
     gtk_grid_set_row_spacing(GTK_GRID(grid), 4);
 
-    GtkWidget *chk_ctrl  = gtk_check_button_new_with_label("Ctrl");
-    GtkWidget *chk_alt   = gtk_check_button_new_with_label("Alt");
-    GtkWidget *chk_shift = gtk_check_button_new_with_label("Shift");
-    GtkWidget *chk_super = gtk_check_button_new_with_label("Super");
+    GtkWidget *chk_ctrl  = gtk_check_button_new_with_label(i18n_translate("Ctrl"));
+    GtkWidget *chk_alt   = gtk_check_button_new_with_label(i18n_translate("Alt"));
+    GtkWidget *chk_shift = gtk_check_button_new_with_label(i18n_translate("Shift"));
+    GtkWidget *chk_super = gtk_check_button_new_with_label(i18n_translate("Super"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(chk_ctrl),  row->has_ctrl);
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(chk_alt),   row->has_alt);
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(chk_shift), row->has_shift);
@@ -1159,7 +1160,7 @@ static gboolean run_modify_dialog(GtkWindow *parent, ShortcutRow *row) {
 
     /* Key dropdown */
     GtkWidget *key_row = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
-    npp_box_pack(GTK_BOX(key_row), gtk_label_new("Key:"), FALSE, 0);
+    npp_box_pack(GTK_BOX(key_row), gtk_label_new(i18n_translate("Key:")), FALSE, 0);
     GtkWidget *combo = gtk_combo_box_text_new();
     for (int i = 0; KEY_POPUP[i]; i++)
         gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(combo), KEY_POPUP[i]);
@@ -1627,7 +1628,7 @@ static gboolean on_window_delete(GtkWindow *w, gpointer ud) {
 
 static void build_ui(GtkWidget *parent) {
     G->window = gtk_window_new();
-    gtk_window_set_title(GTK_WINDOW(G->window), "Shortcut Mapper");
+    gtk_window_set_title(GTK_WINDOW(G->window), i18n_translate("Shortcut Mapper"));
     gtk_window_set_default_size(GTK_WINDOW(G->window), 860, 620);
     if (parent && GTK_IS_WINDOW(parent))
         gtk_window_set_transient_for(GTK_WINDOW(G->window), GTK_WINDOW(parent));
@@ -1680,10 +1681,10 @@ static void build_ui(GtkWidget *parent) {
     /* Toolbar */
     GtkWidget *bar = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
     gtk_widget_set_halign(bar, GTK_ALIGN_END);
-    G->btn_modify = gtk_button_new_with_label("Modify…");
-    G->btn_delete = gtk_button_new_with_label("Delete");
-    G->btn_save   = gtk_button_new_with_label("Save");
-    G->btn_close  = gtk_button_new_with_label("Close");
+    G->btn_modify = gtk_button_new_with_label(i18n_translate("Modify…"));
+    G->btn_delete = gtk_button_new_with_label(i18n_translate("Delete"));
+    G->btn_save   = gtk_button_new_with_label(i18n_translate("Save"));
+    G->btn_close  = gtk_button_new_with_label(i18n_translate("Close"));
     g_signal_connect(G->btn_modify, "clicked",
                      G_CALLBACK(on_modify_clicked), NULL);
     g_signal_connect(G->btn_delete, "clicked",

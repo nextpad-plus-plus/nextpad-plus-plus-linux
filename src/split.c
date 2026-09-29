@@ -22,6 +22,7 @@
 #include "sci_c.h"
 #include "prefs.h"
 #include <string.h>
+#include "i18n.h"
 
 static GtkWidget *s_paned   = NULL;   /* outer GtkPaned */
 static GtkWidget *s_primary = NULL;   /* primary container */
@@ -54,11 +55,11 @@ GtkWidget *split_init(GtkWidget *primary, GtkWidget *parent_window) {
     gtk_notebook_set_show_border(GTK_NOTEBOOK(s_notebook), FALSE);
 
     GtkWidget *bar = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
-    GtkWidget *lbl = gtk_label_new("Split View");
+    GtkWidget *lbl = gtk_label_new(i18n_translate("Split View"));
     gtk_widget_set_margin_start(lbl, 6);
     gtk_widget_set_halign(lbl, GTK_ALIGN_START);
     GtkWidget *closebtn = gtk_button_new_with_label("✕");
-    gtk_widget_set_tooltip_text(closebtn, "Hide split view");
+    gtk_widget_set_tooltip_text(closebtn, i18n_translate("Hide split view"));
     g_signal_connect(closebtn, "clicked", G_CALLBACK(split_toggle), NULL);
     npp_box_pack(GTK_BOX(bar), lbl, FALSE, 0);
     npp_box_pack_end(GTK_BOX(bar), closebtn, FALSE, 0);

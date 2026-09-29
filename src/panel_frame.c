@@ -34,6 +34,7 @@
 
 #include <string.h>
 #include <gdk/gdkkeysyms.h>
+#include "i18n.h"
 
 /* ─────────────────────────────────────────────────────────────────────── */
 /* Per-frame state                                                        */
@@ -744,7 +745,7 @@ GtkWidget *panel_frame_new(const char *name,
     pf_apply_css(st->pop_button);
     st->pop_image = pf_make_pop_image(FALSE);
     gtk_container_add(GTK_CONTAINER(st->pop_button), st->pop_image);
-    gtk_widget_set_tooltip_text(st->pop_button, "Detach");
+    gtk_widget_set_tooltip_text(st->pop_button, i18n_translate("Detach"));
     g_signal_connect(st->pop_button, "clicked",
                      G_CALLBACK(on_pop_clicked), frame);
 
@@ -770,7 +771,7 @@ GtkWidget *panel_frame_new(const char *name,
         gtk_image_set_pixel_size(GTK_IMAGE(x_img), 11);
         gtk_container_add(GTK_CONTAINER(st->close_button), x_img);
     }
-    gtk_widget_set_tooltip_text(st->close_button, "Close panel");
+    gtk_widget_set_tooltip_text(st->close_button, i18n_translate("Close panel"));
     g_signal_connect(st->close_button, "clicked",
                      G_CALLBACK(on_close_clicked), frame);
 

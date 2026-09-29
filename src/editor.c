@@ -3544,12 +3544,12 @@ GtkWidget *editor_init(GtkWidget *window)
 
     /* Incremental search bar — hidden by default, shown via Ctrl+I */
     s_search_bar = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
-    GtkWidget *lbl  = gtk_label_new("Find:");
+    GtkWidget *lbl  = gtk_label_new(i18n_translate("Find:"));
     s_search_entry  = gtk_entry_new();
     gtk_entry_set_width_chars(GTK_ENTRY(s_search_entry), 30);
-    s_search_case   = gtk_check_button_new_with_label("Match case");
+    s_search_case   = gtk_check_button_new_with_label(i18n_translate("Match case"));
     GtkWidget *close_btn = gtk_button_new_with_label("✕");
-    gtk_widget_set_tooltip_text(close_btn, "Close (Escape)");
+    gtk_widget_set_tooltip_text(close_btn, i18n_translate("Close (Escape)"));
     npp_box_pack(GTK_BOX(s_search_bar), lbl, FALSE, 4);
     npp_box_pack(GTK_BOX(s_search_bar), s_search_entry, FALSE, 0);
     npp_box_pack(GTK_BOX(s_search_bar), s_search_case, FALSE, 4);
@@ -5385,7 +5385,7 @@ gboolean editor_rename(void)
         gtk_widget_set_margin_top(hbox, 8);
         gtk_widget_set_margin_bottom(hbox, 8);
         npp_box_pack(GTK_BOX(content), hbox, FALSE, 0);
-        npp_box_pack(GTK_BOX(hbox), gtk_label_new("Tab name:"), FALSE, 0);
+        npp_box_pack(GTK_BOX(hbox), gtk_label_new(i18n_translate("Tab name:")), FALSE, 0);
         GtkWidget *entry = gtk_entry_new();
         gtk_entry_set_text(GTK_ENTRY(entry), cur);
         gtk_entry_set_width_chars(GTK_ENTRY(entry), 30);
@@ -5427,7 +5427,7 @@ gboolean editor_rename(void)
     gtk_widget_set_margin_top(hbox, 8);
     gtk_widget_set_margin_bottom(hbox, 8);
     npp_box_pack(GTK_BOX(content), hbox, FALSE, 0);
-    npp_box_pack(GTK_BOX(hbox), gtk_label_new("New name:"), FALSE, 0);
+    npp_box_pack(GTK_BOX(hbox), gtk_label_new(i18n_translate("New name:")), FALSE, 0);
 
     GtkWidget *entry = gtk_entry_new();
     gtk_entry_set_text(GTK_ENTRY(entry), base);
