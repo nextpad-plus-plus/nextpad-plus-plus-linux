@@ -79,6 +79,15 @@ static void css_once(void)
         "  background-image: none;"
         "  background-color: @theme_selected_bg_color;"
         "  color: @theme_selected_fg_color;"
+        "}"
+        /* GAP-193 polish (user, 2026-09-29): the theme underlines link
+         * buttons, which reads badly under the ♥ — keep link color and
+         * behavior, drop the underline in every state. */
+        ".npp-update-card button.link label,"
+        ".npp-update-card button.link:hover label,"
+        ".npp-update-card button.link:active label,"
+        ".npp-update-card button.link:visited label {"
+        "  text-decoration-line: none;"
         "}";
     GtkCssProvider *p = gtk_css_provider_new();
     gtk_css_provider_load_from_data(p, css, -1);
