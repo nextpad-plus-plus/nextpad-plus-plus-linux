@@ -63,6 +63,18 @@ static GtkWidget *rlabel(const char *text)
     GtkWidget *l = gtk_label_new(text);
     gtk_widget_set_margin_start(l, 4);
     gtk_widget_set_margin_end(l, 4);
+    /* GAP-195 (macOS #345/d88ac40): a GtkLabel's MINIMUM width is its
+     * full text, so the bar's natural width put a floor under the
+     * window's minimum — growing text (click fills Ln/Col digits,
+     * selecting adds Sel counts) widened it in jumps (+80px measured).
+     * Ellipsized, the text yields and the window never does; at normal
+     * widths the box still allocates natural sizes, so nothing changes
+     * visually. macOS ranks the sacrifice (middle 250 → git 480 → left
+     * 485 → right 495); GtkBox has no per-child compression priority —
+     * the hexpand plugin middle still gives first, the rest share the
+     * shortfall. Token double-clicks stay exact under truncation: each
+     * token is its own widget, so no macOS-style hit-test guard. */
+    gtk_label_set_ellipsize(GTK_LABEL(l), PANGO_ELLIPSIZE_END);
     return l;
 }
 
@@ -153,6 +165,9 @@ void statusbar_update_from_sci(GtkWidget *sci)
     char   buf[64];
     snprintf(buf, sizeof(buf), "Ln %d, Col %d", line + 1, col + 1);
     gtk_label_set_text(GTK_LABEL(s_lbl_pos), buf);
+    /* Truncated at narrow widths (GAP-195/#345) — hover shows the full
+     * text, macOS tooltips its left block the same way. */
+    gtk_widget_set_tooltip_text(s_lbl_pos, buf);
 
     int eol = (int)scintilla_send_message(SCINTILLA(sci), SCI_GETEOLMODE, 0, 0);
     gtk_label_set_text(GTK_LABEL(s_lbl_eol),
@@ -181,6 +196,7 @@ void statusbar_update_from_sci(GtkWidget *sci)
         snprintf(buf, sizeof(buf), "length : %ld    lines : %ld",
                  (long)doclen, (long)nlines);
         gtk_label_set_text(GTK_LABEL(s_lbl_docstat), buf);
+        gtk_widget_set_tooltip_text(s_lbl_docstat, buf);
     }
 
     /* Selection stats: "Sel : chars | lines"; multi-caret / column
@@ -206,6 +222,7 @@ void statusbar_update_from_sci(GtkWidget *sci)
         else
             snprintf(buf, sizeof(buf), "Sel : %ld | %ld", chars, lines);
         gtk_label_set_text(GTK_LABEL(s_lbl_sel), buf);
+        gtk_widget_set_tooltip_text(s_lbl_sel, buf);
     }
 }
 
@@ -225,8 +242,12 @@ void statusbar_set_git_branch(const char *branch)
 
 void statusbar_set_plugin_text(const char *text)
 {
-    if (s_lbl_plugin)
-        gtk_label_set_text(GTK_LABEL(s_lbl_plugin), text ? text : "");
+    if (!s_lbl_plugin) return;
+    gtk_label_set_text(GTK_LABEL(s_lbl_plugin), text ? text : "");
+    /* Narrow windows truncate this field first (GAP-195/#345) — the
+     * tooltip keeps the plugin's full text reachable by hover. */
+    gtk_widget_set_tooltip_text(s_lbl_plugin,
+                                (text && *text) ? text : NULL);
 }
 
 void statusbar_set_language(const char *lang)
