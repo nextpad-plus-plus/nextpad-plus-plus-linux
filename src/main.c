@@ -1577,6 +1577,19 @@ static void action_help_about(GSimpleAction *a, GVariant *p, gpointer u) {
             gtk_label_set_markup(GTK_LABEL(dl), mk);
             g_free(mk); g_free(esc);
         }
+        /* Nudge both action buttons off the dialog's bottom-right corner
+         * (user request 2026-09-29): margin_bottom raises, margin_end
+         * shifts left. Donate up 10 / left 20, OK up 10 / left 10. */
+        if (db) {
+            gtk_widget_set_margin_bottom(db, 10);
+            gtk_widget_set_margin_end(db, 20);
+        }
+        GtkWidget *okb = gtk_dialog_get_widget_for_response(
+            GTK_DIALOG(dlg), GTK_RESPONSE_CLOSE);
+        if (okb) {
+            gtk_widget_set_margin_bottom(okb, 10);
+            gtk_widget_set_margin_end(okb, 10);
+        }
     }
     GtkWidget *ca = gtk_dialog_get_content_area(GTK_DIALOG(dlg));
     gtk_container_set_border_width(GTK_CONTAINER(ca), 18);
