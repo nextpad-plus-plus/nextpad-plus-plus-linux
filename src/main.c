@@ -1337,12 +1337,13 @@ static void action_print(GSimpleAction *a, GVariant *p, gpointer u) {
 static void action_help_home(GSimpleAction *a, GVariant *p, gpointer u) {
     (void)a;(void)p;(void)u;
     gtk_show_uri_on_window(GTK_WINDOW(g_window),
-        "https://nextpad.org", GDK_CURRENT_TIME, NULL);
+        "https://nextpad.org/", GDK_CURRENT_TIME, NULL);
 }
 static void action_help_project(GSimpleAction *a, GVariant *p, gpointer u) {
     (void)a;(void)p;(void)u;
     gtk_show_uri_on_window(GTK_WINDOW(g_window),
-        "https://github.com/nextpad-plus-plus", GDK_CURRENT_TIME, NULL);
+        "https://github.com/nextpad-plus-plus/nextpad-plus-plus-linux",
+        GDK_CURRENT_TIME, NULL);
 }
 static void action_help_manual(GSimpleAction *a, GVariant *p, gpointer u) {
     (void)a;(void)p;(void)u;
@@ -9051,8 +9052,12 @@ static GMenuModel *build_menu_model(void)
 
     GMenu *help = g_menu_new();
     g_menu_append(help, "Command Line Arguments…", "app.help-cli-args");
-    g_menu_append(help, "Nextpad++ macOS Home",          "app.help-home");
-    g_menu_append(help, "Nextpad++ macOS Project Page",  "app.help-project");
+    /* "Nextpad++ Home" = catalog cmd:47001 verbatim (translates in every
+     * language); the Linux Project Page label translates via a kAliases
+     * entry to cmd:47002 — non-English locales show their generic
+     * "Nextpad++ Project Page" wording (user request 2026-09-29). */
+    g_menu_append(help, "Nextpad++ Home",                "app.help-home");
+    g_menu_append(help, "Nextpad++ Linux Project Page",  "app.help-project");
     g_menu_append(help, "Online User Manual",      "app.help-manual");
     /* Q-fix Help → Debug Info (macOS parity). */
     g_menu_append(help, "Debug Info…",             "app.debug-info");

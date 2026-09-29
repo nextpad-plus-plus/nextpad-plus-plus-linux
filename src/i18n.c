@@ -1129,6 +1129,10 @@ static const struct { const char *key; const char *xml; } kAliases[] = {
      * catalog item (6869) doesn't; every other string on that page
      * auto-pairs through the Pass-1 harvest. */
     { "insert selection:",              "dlg:AutoCompletion:6869" },
+    /* Help menu — the English label carries "Linux" (user request
+     * 2026-09-29); other locales show their generic cmd:47002
+     * "Nextpad++ Project Page" translation. */
+    { "nextpad++ linux project page",   "cmd:47002" },
     /* Preferences ▸ Tahoe — the help paragraph keeps Linux wording
      * ("Tahoe-inspired toolbar": there is no Liquid Glass here) but
      * translates through the macOS sentence, MacStrings 90457. */
