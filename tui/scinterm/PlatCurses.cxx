@@ -108,16 +108,16 @@ Colors::Colors() {
 	colors.emplace(Magenta.OpaqueRGB(), COLOR_MAGENTA);
 	colors.emplace(Cyan.OpaqueRGB(), COLOR_CYAN);
 	colors.emplace(White.OpaqueRGB(), COLOR_WHITE);
-	if (COLORS >= 16) {
-		get(LBlack);
-		get(LRed);
-		get(LGreen);
-		get(LYellow);
-		get(LBlue);
-		get(LMagenta);
-		get(LCyan);
-		get(LWhite);
-	}
+	// Nextpad++ deviation (issue #342): upstream additionally seeded the
+	// bright variants here via get(), whose init_color() emits OSC 4 and
+	// permanently REDEFINES the terminal's visible bright ANSI palette
+	// (slots 8-15) to stock values — a user with a custom terminal color
+	// preset (iTerm2 etc.) got their prompt/theme colors overwritten, and
+	// the damage outlived quit (Apple's xterm-256color terminfo has initc
+	// but no oc, so endwin cannot restore the palette). The seeding is
+	// dropped: a theme color that happens to equal a bright constant now
+	// allocates a redefinable slot >= 16 like any other RGB value, so it
+	// still renders at its EXACT color — and slots 0-15 are never redefined.
 }
 
 Colors &Colors::instance() {
@@ -128,8 +128,13 @@ Colors &Colors::instance() {
 short Colors::get(const ColourRGBA &color) {
 	if (const auto entry = colors.find(color.OpaqueRGB()); entry != colors.end())
 		return entry->second;
-	if (colors.size() >= std::numeric_limits<short>::max()) return COLOR_WHITE;
-	const auto c = static_cast<short>(colors.size());
+	// Nextpad++ deviation (issue #342): allocate redefinable slots from 16
+	// upward (upstream used colors.size(), which handed out 8-15 — the
+	// terminal's visible bright ANSI palette). Slots 0-15 are never passed
+	// to init_color, so the user's prompt/theme colors survive.
+	static short nextSlot = 16;
+	if (nextSlot >= std::numeric_limits<short>::max()) return COLOR_WHITE;
+	const short c = nextSlot++;
 	init_color(c, color.GetRed() * 1000.0 / 255, color.GetGreen() * 1000.0 / 255,
 		color.GetBlue() * 1000.0 / 255);
 	colors.emplace(color.OpaqueRGB(), c);

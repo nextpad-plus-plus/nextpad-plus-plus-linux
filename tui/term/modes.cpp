@@ -25,6 +25,14 @@ static const char kDisableBracketedPaste[] = "\x1b[?2004l";
 static const char kResetCursorStyle[] = "\x1b[0 q";
 static const char kResetAttributes[] = "\x1b[0m";
 static const char kPopKeyboardFlags[] = "\x1b[<u";
+// OSC 104 with no arguments: reset ALL palette entries to the terminal's
+// configured defaults (issue #342). The editor renders through ncurses
+// palette slots (init_color -> OSC 4), and Apple's xterm-256color terminfo
+// defines initc but no oc — endwin() cannot restore what init_color changed,
+// so redefined cube entries (>=16) survived quit in OSC-4-honoring terminals
+// (iTerm2). Emitted unconditionally at teardown; terminals without OSC 104
+// support ignore it, and a reset restores the USER'S palette, never stock.
+static const char kResetColorPalette[] = "\x1b]104\x07";
 
 // Async-signal-safe write of a NUL-terminated sequence.
 static void put(int fd, const char *seq) {
@@ -103,6 +111,7 @@ void TermModesUndo(TermModes &state, int fd) {
 
   put(fd, kResetCursorStyle);
   put(fd, kResetAttributes);
+  put(fd, kResetColorPalette);
 
   if (state.keyboardFlags != 0) {
     put(fd, kPopKeyboardFlags);
@@ -119,6 +128,7 @@ void TermModesEmergencyCleanup(int fd) {
   put(fd, kDisableBracketedPaste);
   put(fd, kResetCursorStyle);
   put(fd, kResetAttributes);
+  put(fd, kResetColorPalette);
   put(fd, kPopKeyboardFlags);
 }
 

@@ -47,9 +47,9 @@ int main() {
            "\x1b[>5u\x1b[?1002h\x1b[?1006h\x1b[?2004h");
     expect("undo(default): SGR, drag, paste, cursor, attrs, pop",
            capture([&](int fd) { TermModesUndo(state, fd); }),
-           "\x1b[?1006l\x1b[?1002l\x1b[?2004l\x1b[0 q\x1b[0m\x1b[<u");
+           "\x1b[?1006l\x1b[?1002l\x1b[?2004l\x1b[0 q\x1b[0m\x1b]104\x07\x1b[<u");
     expect("undo is repeat-safe: second call only re-resets cursor+attrs",
-           capture([&](int fd) { TermModesUndo(state, fd); }), "\x1b[0 q\x1b[0m");
+           capture([&](int fd) { TermModesUndo(state, fd); }), "\x1b[0 q\x1b[0m\x1b]104\x07");
   }
 
   // Everything on: keyboard flags push first (already on the alt screen),
@@ -67,7 +67,7 @@ int main() {
            "\x1b[>5u\x1b[?1002h\x1b[?1006h\x1b[?1004h\x1b[?2004h");
     expect("undo(all) order: SGR, drag, focus, paste, cursor, attrs, pop",
            capture([&](int fd) { TermModesUndo(state, fd); }),
-           "\x1b[?1006l\x1b[?1002l\x1b[?1004l\x1b[?2004l\x1b[0 q\x1b[0m\x1b[<u");
+           "\x1b[?1006l\x1b[?1002l\x1b[?1004l\x1b[?2004l\x1b[0 q\x1b[0m\x1b]104\x07\x1b[<u");
   }
 
   // Nothing on: enable writes nothing; undo still resets cursor+attrs.
@@ -81,13 +81,13 @@ int main() {
     expect("enable(none) writes nothing",
            capture([&](int fd) { state = TermModesEnable(cfg, fd); }), "");
     expect("undo(none) resets cursor+attrs only",
-           capture([&](int fd) { TermModesUndo(state, fd); }), "\x1b[0 q\x1b[0m");
+           capture([&](int fd) { TermModesUndo(state, fd); }), "\x1b[0 q\x1b[0m\x1b]104\x07");
   }
 
   // Emergency cleanup: unconditional full disable set.
   expect("emergency cleanup disables everything",
          capture([](int fd) { npptui::TermModesEmergencyCleanup(fd); }),
-         "\x1b[?1006l\x1b[?1002l\x1b[?1004l\x1b[?2004l\x1b[0 q\x1b[0m\x1b[<u");
+         "\x1b[?1006l\x1b[?1002l\x1b[?1004l\x1b[?2004l\x1b[0 q\x1b[0m\x1b]104\x07\x1b[<u");
 
   fprintf(stderr, failures ? "%d FAILURE(S)\n" : "all modes tests passed\n", failures);
   return failures ? 1 : 0;
