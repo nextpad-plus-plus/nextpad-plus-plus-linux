@@ -897,7 +897,16 @@ static GPtrArray *xl_specs(const char *str)
 
 static gboolean xl_specs_match(const char *a, const char *b)
 {
-    GPtrArray *sa = xl_specs(a), *sb = xl_specs(b);
+    /* Case-fold BOTH sides before tokenizing: the key side is
+     * xl_normalize'd (lowercased), so an uppercase specifier in the
+     * English ("%Y-%m-%d %H:%M") tokenized differently from its own
+     * translation ("%h" parses as a length MODIFIER, "%H" as a
+     * conversion char) and the row was silently dropped. Folding first
+     * makes both sides tokenize identically; the guard's job is
+     * count+shape, which case-folding keeps. */
+    char *fa = g_ascii_strdown(a, -1), *fb = g_ascii_strdown(b, -1);
+    GPtrArray *sa = xl_specs(fa), *sb = xl_specs(fb);
+    g_free(fa); g_free(fb);
     gboolean ok = sa->len == sb->len;
     for (guint i = 0; ok && i < sa->len; i++)
         ok = strcmp(g_ptr_array_index(sa, i), g_ptr_array_index(sb, i)) == 0;
