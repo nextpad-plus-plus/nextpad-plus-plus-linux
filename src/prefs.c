@@ -444,6 +444,11 @@ static void apply_attr(const char *group, const char *attr, const char *val)
     }
     else if (!strcmp(group, "Localization")) {
         if (!strcmp(attr, "language")) {
+            /* Legacy/phantom value: the Windows translation TEMPLATE was
+             * selectable in the picker until the build_lang_list skip —
+             * anyone who picked it carries this stem in config. Normalize
+             * to plain English (macOS NppLocalizer.mm:189-190 parity). */
+            if (!strcmp(val, "english_customizable")) val = "english";
             strncpy(g_prefs.ui_language, val, sizeof(g_prefs.ui_language) - 1);
             g_prefs.ui_language[sizeof(g_prefs.ui_language) - 1] = '\0';
         }

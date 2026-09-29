@@ -528,6 +528,12 @@ static void build_lang_list(void)
         g_strlcpy(L.stem, fn, sizeof(L.stem));
         char *dot = strrchr(L.stem, '.');
         if (dot) *dot = '\0';
+        /* Windows' user-editable translation TEMPLATE ships alongside the
+         * real catalogs and its header says name="English" — listing it
+         * put a second "English" in the language picker. Skip it, as
+         * macOS does (NppLocalizer.mm:510, f4e5dae); english.xml stays
+         * the one legitimate English row. */
+        if (!strcmp(L.stem, "english_customizable")) continue;
         char fpath[1024];
         snprintf(fpath, sizeof(fpath), "%s/%s", loc_dir(), fn);
         read_native_name(fpath, L.name, sizeof(L.name));
