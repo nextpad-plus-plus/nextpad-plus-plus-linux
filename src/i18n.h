@@ -44,6 +44,13 @@ int         i18n_translation_count(void);
 const char *i18n_misc(const char *key, const char *fallback);
 GMenuModel *i18n_translate_menu(GMenuModel *src);
 
+/* Register ONE menu model that i18n_translate_menu links SHARED into
+ * its copies instead of deep-copying: the owner mutates it in place
+ * with pre-translated labels, so single-item updates (the update badge)
+ * no longer force a whole-menubar model swap — swaps destroy OPEN
+ * popovers under the pointer (the startup-click crash class). */
+void        i18n_menu_set_live_model(GMenuModel *m);
+
 /* Convenience macros */
 #define T(key, fb)  i18n_str(key, fb)
 #define TM(key, fb) i18n_mnemonic(key, fb)

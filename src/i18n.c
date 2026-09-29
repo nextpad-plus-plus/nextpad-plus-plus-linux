@@ -1209,6 +1209,9 @@ const char *i18n_translate(const char *english)
     return t ? t : english;     /* translated value lives in s_xlate */
 }
 
+static GMenuModel *s_live_menu_model;   /* see i18n.h */
+void i18n_menu_set_live_model(GMenuModel *m) { s_live_menu_model = m; }
+
 GMenuModel *i18n_translate_menu(GMenuModel *src)
 {
     GMenu *dst = g_menu_new();
@@ -1258,9 +1261,17 @@ GMenuModel *i18n_translate_menu(GMenuModel *src)
         GMenuLinkIter *li = g_menu_model_iterate_item_links(src, i);
         const char *lname; GMenuModel *lmodel;
         while (g_menu_link_iter_get_next(li, &lname, &lmodel)) {
-            GMenuModel *tsub = i18n_translate_menu(lmodel);
-            g_menu_item_set_link(item, lname, tsub);
-            g_object_unref(tsub);
+            if (lmodel == s_live_menu_model) {
+                /* Shared live section (update badge): linked as-is so
+                 * in-place mutations reach the DISPLAYED menu without a
+                 * model swap; its items arrive pre-translated from the
+                 * owner (main.c rebuild_updates_section). */
+                g_menu_item_set_link(item, lname, lmodel);
+            } else {
+                GMenuModel *tsub = i18n_translate_menu(lmodel);
+                g_menu_item_set_link(item, lname, tsub);
+                g_object_unref(tsub);
+            }
             g_object_unref(lmodel);
         }
         g_object_unref(li);

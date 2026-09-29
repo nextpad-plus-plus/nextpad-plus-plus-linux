@@ -3556,19 +3556,37 @@ void main_retranslate_menu(void);   /* defined later in this file */
  * localizer. The previous code assigned hard-coded English here
  * ("Update Available (v%s)"), which is not a catalog key, so a
  * translated menu silently reverted to English. */
+/* The updates section is the i18n LIVE model (i18n_menu_set_live_model):
+ * translated copies link it SHARED, so rebuilding it here updates the
+ * DISPLAYED menu in place — GTK replaces just this section inside any
+ * open popover WITHOUT destroying its surface. The old idiom pushed a
+ * whole fresh menubar model per badge tick, which destroys OPEN
+ * popovers under the pointer (the startup-click crash class); it also
+ * means items here must arrive PRE-translated, and get re-labelled on
+ * every full push so a language switch reaches them. */
+static NppUpdateStatus s_badge_status = (NppUpdateStatus)-1;
+
+static void rebuild_updates_section(void)
+{
+    if (!g_updates_section) return;
+    const char *dot = (s_badge_status == NPP_UPDATE_AVAILABLE)  ? "🟡 "
+                    : (s_badge_status == NPP_UPDATE_UP_TO_DATE) ? "🟢 "
+                    : (s_badge_status == NPP_UPDATE_FAILED)     ? "🔴 "
+                    :                                             "";
+    char *lbl = g_strconcat(dot, i18n_translate("Check for Updates…"), NULL);
+    g_menu_remove_all(g_updates_section);
+    g_menu_append(g_updates_section, lbl, "app.check-updates");
+    g_menu_append(g_updates_section,
+                  i18n_translate("Install Command Line Tools…"),
+                  "app.install-cli");
+    g_free(lbl);
+}
+
 static void set_update_badge(NppUpdateStatus st) {
     if (!g_updates_section) return;
-    const char *base = "Check for Updates…";
-    char *full = (st == NPP_UPDATE_AVAILABLE)  ? g_strconcat("🟡 ", base, NULL)
-               : (st == NPP_UPDATE_UP_TO_DATE) ? g_strconcat("🟢 ", base, NULL)
-               : (st == NPP_UPDATE_FAILED)     ? g_strconcat("🔴 ", base, NULL)
-               :                                 g_strdup(base);
-    GMenuItem *it = g_menu_item_new(full, "app.check-updates");
-    g_free(full);
-    g_menu_remove(g_updates_section, 0);
-    g_menu_insert_item(g_updates_section, 0, it);
-    g_object_unref(it);
-    main_retranslate_menu();   /* push through the i18n menu copy */
+    if (st == s_badge_status) return;   /* unchanged — no churn at all */
+    s_badge_status = st;
+    rebuild_updates_section();          /* in place; NO model swap */
 }
 
 /* ── GAP-107 — the update card is the ONLY surface (no modal alerts) ── */
@@ -7710,9 +7728,72 @@ static void menubar_fix_submenu_scroll(void)
  * language is switched in Preferences). */
 static void menu_dump(GMenuModel *m, int depth);
 
+/* ── Startup-click crash fix: DEFER model swaps while a menu is open ──
+ * Every dynamic menu change funnels through main_retranslate_menu and
+ * pushes a whole fresh model; gtk_popover_menu_bar_set_menu_model
+ * destroys every bar popover — including one OPEN under the pointer
+ * with the grab held. GTK's crossing machinery then touches the freed
+ * surface (Gdk-CRITICAL gdk_surface_get_device_position here; a
+ * segfault on GTK builds without assertion guards — the metal-distro
+ * startup crash). While any bar popover is open the push is deferred,
+ * COALESCED to a flag: the flush simply re-invokes
+ * main_retranslate_menu, which re-derives from the LATEST
+ * g_menu_english (and re-defers if another menu opened meanwhile). */
+static gboolean s_menu_push_deferred;
+
+static gboolean menu_push_flush_idle(gpointer u)
+{
+    (void)u;
+    if (s_menu_push_deferred) {
+        s_menu_push_deferred = FALSE;
+        main_retranslate_menu();
+    }
+    return G_SOURCE_REMOVE;
+}
+
+static void on_bar_popover_closed(GtkPopover *p, gpointer u)
+{
+    (void)u;
+    g_signal_handlers_disconnect_by_func(p, on_bar_popover_closed, NULL);
+    /* Idle, never inline: pushing from inside the "closed" emission
+     * would run set_menu_model during GTK's own popover teardown. */
+    if (s_menu_push_deferred) g_idle_add(menu_push_flush_idle, NULL);
+}
+
+static GtkWidget *menubar_open_popover(GtkWidget *w)
+{
+    if (GTK_IS_POPOVER(w) && gtk_widget_get_mapped(w)) return w;
+    for (GtkWidget *c = gtk_widget_get_first_child(w); c;
+         c = gtk_widget_get_next_sibling(c)) {
+        GtkWidget *r = menubar_open_popover(c);
+        if (r) return r;
+    }
+    return NULL;
+}
+
 void main_retranslate_menu(void)
 {
     if (!g_menu_english) return;
+
+    /* Badge items live in the SHARED section skipped by the translate
+     * walk — re-label them first so a language switch reaches them
+     * (in-place mutation, safe even while the menu is open). */
+    rebuild_updates_section();
+
+    GtkWidget *open_pop = g_menubar_widget
+        ? menubar_open_popover(g_menubar_widget) : NULL;
+    if (open_pop) {
+        s_menu_push_deferred = TRUE;
+        g_signal_handlers_disconnect_by_func(open_pop,
+                                             on_bar_popover_closed, NULL);
+        g_signal_connect(open_pop, "closed",
+                         G_CALLBACK(on_bar_popover_closed), NULL);
+        if (g_getenv("NPP_MENU_SCROLLFIX_DEBUG"))
+            g_message("menubar push DEFERRED (popover %p open)",
+                      (void *)open_pop);
+        return;
+    }
+
     GMenuModel *t = i18n_translate_menu(g_menu_english);
     if (g_getenv("NPP_MENU_DUMP")) {
         fputs("== translated ==\n", stderr);
@@ -8901,6 +8982,10 @@ static GMenuModel *build_menu_model(void)
                       "app.install-cli");
         g_menu_append_section(help, NULL, G_MENU_MODEL(upd_grp));
         g_updates_section = upd_grp;   /* kept alive by the menu tree */
+        /* Shared live section — see rebuild_updates_section. Re-registered
+         * here so a full menubar rebuild (UDL changes) points i18n at the
+         * fresh section object. */
+        i18n_menu_set_live_model(G_MENU_MODEL(upd_grp));
         g_object_unref(upd_grp);
     }
     {
