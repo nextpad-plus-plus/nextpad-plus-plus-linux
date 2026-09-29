@@ -1507,10 +1507,32 @@ static void action_help_about(GSimpleAction *a, GVariant *p, gpointer u) {
     const char *arch = "unknown architecture";
 #endif
 
+    /* GAP-193 (macOS 6fa0969) — donate companion to the update-card link
+     * (the About dialog has room for the full ask — macOS
+     * docs/DONATION-APPROACH-2026-08.md). Added FIRST so it sits left of
+     * OK, mirroring the macOS alert's button order. */
+    enum { RESPONSE_DONATE = 100 };
     GtkWidget *dlg = gtk_dialog_new_with_buttons(
         i18n_translate("About Nextpad++"),
         g_window ? GTK_WINDOW(g_window) : NULL, GTK_DIALOG_MODAL,
+        i18n_translate("Donate to Support Development"), RESPONSE_DONATE,
         i18n_translate("_OK"), GTK_RESPONSE_CLOSE, NULL);
+    {   /* A text "♥" would lose its color to the button's own label
+         * styling on macOS; in GTK Pango markup survives the theme (the
+         * GAP-91 markup-for-menu-icons trick), so the red heart rides in
+         * the label itself. */
+        GtkWidget *db = gtk_dialog_get_widget_for_response(GTK_DIALOG(dlg),
+                                                           RESPONSE_DONATE);
+        GtkWidget *dl = db ? gtk_bin_get_child(GTK_BIN(db)) : NULL;
+        if (dl && GTK_IS_LABEL(dl)) {
+            gchar *esc = g_markup_escape_text(
+                i18n_translate("Donate to Support Development"), -1);
+            gchar *mk  = g_strdup_printf(
+                "<span foreground=\"#e01b24\">\xE2\x99\xA5</span> %s", esc);
+            gtk_label_set_markup(GTK_LABEL(dl), mk);
+            g_free(mk); g_free(esc);
+        }
+    }
     GtkWidget *ca = gtk_dialog_get_content_area(GTK_DIALOG(dlg));
     gtk_container_set_border_width(GTK_CONTAINER(ca), 18);
 
@@ -1580,8 +1602,12 @@ static void action_help_about(GSimpleAction *a, GVariant *p, gpointer u) {
     npp_box_pack(GTK_BOX(col), about_line("© 2026 Andrew Letov", FALSE), FALSE, 0);
 
     gtk_widget_show_all(dlg);
-    gtk_dialog_run(GTK_DIALOG(dlg));
+    gint resp = gtk_dialog_run(GTK_DIALOG(dlg));
     gtk_widget_destroy(dlg);
+    if (resp == RESPONSE_DONATE)
+        gtk_show_uri_on_window(g_window ? GTK_WINDOW(g_window) : NULL,
+                               "https://nextpad.org/donate/",
+                               GDK_CURRENT_TIME, NULL);
 }
 
 

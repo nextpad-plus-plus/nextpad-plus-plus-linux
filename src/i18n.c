@@ -1214,6 +1214,16 @@ static gboolean xl_quarantined(const char *key)
         "dlg:Scintillas:6252",     "dlg:Scintillas:6255",
         "dlg:Comment:23122",       "dlg:Comment:23123",
         "dlg:Comment:23323",       "dlg:Comment:23325",
+        /* GAP-193 follow-up — per-dialog OK rows that Windows localizes
+         * as ACTION verbs: ColumnEditor's is German "Ausfüh&ren" (Run) —
+         * and it sorted first among the tier-4 "OK" rows, so every
+         * generic OK button ("_OK" in About and prompt dialogs) rendered
+         * as "Ausführen"; StylerDialog's is French "Enregistrer" (Save).
+         * Context-bound → never index by text; the generic "ok" entry is
+         * PINNED to dlg:ShortcutMapperSubDialg:1 below (kPinned), whose
+         * value is the plain OK in every catalog. macOS shares this
+         * collision (no quarantine there) — backport candidate. */
+        "dlg:ColumnEditor:1", "dlg:StylerDialog:1",
     };
     for (gsize i = 0; i < G_N_ELEMENTS(q); i++)
         if (!strcmp(key, q[i])) return TRUE;
@@ -1257,6 +1267,19 @@ void i18n_build_translation(const char *stem)
          * context-bound rows never enter at all (xl_quarantined). Ties
          * within a tier break by key order — same-tier duplicates are
          * synonyms of the same meaning, any is fine, stably. */
+        /* Pinned winners (GAP-193 follow-up) — english texts whose
+         * pass-1 arbitration cannot be trusted because sibling rows
+         * localize the same English as action verbs (see xl_quarantined).
+         * Seeded before pass 1, so first-write-wins keeps them. */
+        static const struct { const char *norm; const char *xml; } kPinned[] = {
+            { "ok", "dlg:ShortcutMapperSubDialg:1" },
+        };
+        for (gsize pi = 0; pi < G_N_ELEMENTS(kPinned); pi++) {
+            const char *tval = g_hash_table_lookup(tgt, kPinned[pi].xml);
+            if (tval && tval[0])
+                xl_insert(s_xlate, g_strdup(kPinned[pi].norm), tval, FALSE);
+        }
+
         for (GList *l = keys; l; l = l->next) {
             const char *key = l->data;
             if (key[0] == '_' && key[1] == '_') continue;   /* metadata */

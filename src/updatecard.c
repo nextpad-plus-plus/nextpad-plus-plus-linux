@@ -30,8 +30,10 @@
 #define BTN_MIN_CLOSE  72
 #define BTN_MIN_PRIM   92
 /* "You're up to date" is an acknowledgement, not a decision — it leaves
- * on its own rather than demanding the click a modal would have. */
-#define UPTODATE_AUTO_DISMISS_MS 4500
+ * on its own rather than demanding the click a modal would have.
+ * Long enough to notice and click the donate link, still self-clearing
+ * (GAP-193, macOS 21afd67: 4.5s → 7s). */
+#define UPTODATE_AUTO_DISMISS_MS 7000
 #define FADE_IN_US   (280 * 1000)
 #define FADE_OUT_US  (180 * 1000)
 #define SLIDE_IN_PX   10
@@ -303,14 +305,52 @@ void updatecard_show(GtkWidget *host,
         npp_box_pack(GTK_BOX(card), c->never_check, FALSE, 0);
     }
 
-    /* ── Button row: [Close] [Primary], trailing-aligned ───────────── */
+    /* ── Button row: [♥ Donate] …spring… [Close] [Primary] ─────────── */
     GtkWidget *btns = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 8);
-    gtk_widget_set_halign(btns, GTK_ALIGN_END);
     gtk_widget_set_margin_start(btns, CARD_PAD);
     gtk_widget_set_margin_end(btns, CARD_PAD);
     gtk_widget_set_margin_top(btns, 12);
     gtk_widget_set_margin_bottom(btns, CARD_PAD);
     npp_box_pack(GTK_BOX(card), btns, FALSE, 0);
+
+    /* Quiet donate link on the update-available AND up-to-date cards
+     * (GAP-193, macOS e1273cf + 21afd67; the placement the donation
+     * discussion settled on: ask at the moment the app just delivered
+     * something / confirmed it's current — macOS
+     * docs/DONATION-APPROACH-2026-08.md). Deliberately a text link, far
+     * left of the button row: the ask reads as optional, and Download
+     * stays the available-card's only loud action. Never on the error
+     * card. A GtkLinkButton keeps the card's pure-presentation contract
+     * almost intact — it opens the one fixed public URL itself and the
+     * card stays OPEN (the user still has Download pending). */
+    if (style == NPP_CARD_UPDATE_AVAILABLE || style == NPP_CARD_UP_TO_DATE) {
+        const char *word = i18n_translate("Donate");
+        GtkWidget *donate =
+            gtk_link_button_new_with_label("https://nextpad.org/donate/", "");
+        GtkWidget *dl = gtk_bin_get_child(GTK_BIN(donate));
+        if (GTK_IS_LABEL(dl)) {
+            /* Heart ~30% larger than the label text, baseline-nudged so
+             * the bigger glyph stays optically centered; its explicit red
+             * overrides the link styling, "Donate" keeps link color. */
+            gchar *esc = g_markup_escape_text(word, -1);
+            gchar *mk  = g_strdup_printf(
+                "<span foreground=\"#e01b24\" size=\"130%%\" "
+                "rise=\"-1pt\">\xE2\x99\xA5</span> %s", esc);
+            gtk_label_set_markup(GTK_LABEL(dl), mk);
+            g_free(mk); g_free(esc);
+        }
+        gtk_widget_set_tooltip_text(donate, "https://nextpad.org/donate/");
+        /* macOS pins the link to the title's leading edge: text column =
+         * icon + gap left of the row's own pad. Left-aligned, the spring
+         * keeps it clear of the Close/Download cluster at narrow widths. */
+        gtk_widget_set_margin_start(donate, ICON_SIZE + ICON_GAP);
+        gtk_widget_set_halign(donate, GTK_ALIGN_START);
+        gtk_widget_set_valign(donate, GTK_ALIGN_CENTER);
+        npp_box_pack(GTK_BOX(btns), donate, TRUE, 0);
+    } else {
+        GtkWidget *spring = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 0);
+        npp_box_pack(GTK_BOX(btns), spring, TRUE, 0);
+    }
 
     GtkWidget *close = gtk_button_new_with_label(i18n_translate("Close"));
     gtk_widget_set_size_request(close, BTN_MIN_CLOSE, BTN_HEIGHT);
