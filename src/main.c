@@ -7594,6 +7594,118 @@ static void set_accel2(GtkApplication *app, const char *action_detail,
 static GMenuModel *g_menu_english;
 static GtkWidget  *g_menubar_widget;
 
+/* ── GH #10 — tall menubar menus stop wheel-scrolling once a nested
+ * submenu opens. The submenu is a SEPARATE autohide popover
+ * (gtkmodelbutton.c open_submenu, 80 ms hover timer) and takes the GTK
+ * grab, so wheel events over the parent menu are redirected to the
+ * submenu surface and dropped — worst case, scrolling slides a submenu
+ * item under the pointer, the popout self-opens and freezes the very
+ * scroll that summoned it. Since the submenu is the one RECEIVING the
+ * redirected events, hang a capture-phase scroll controller on every
+ * nested popover: pop the submenu down (the grab returns to the parent
+ * menu) and forward the delta to the parent's scrolled window so the
+ * gesture continues seamlessly. Events whose surface IS the submenu's
+ * own (pointer genuinely over a tall submenu, e.g. Character sets)
+ * pass through untouched so the submenu keeps its own scrolling. */
+static GtkWidget *menu_scroll_find_sw(GtkWidget *w)
+{
+    if (GTK_IS_SCROLLED_WINDOW(w)) return w;
+    for (GtkWidget *c = gtk_widget_get_first_child(w); c;
+         c = gtk_widget_get_next_sibling(c)) {
+        if (GTK_IS_POPOVER(c)) continue;      /* stay on this surface */
+        GtkWidget *r = menu_scroll_find_sw(c);
+        if (r) return r;
+    }
+    return NULL;
+}
+
+static gboolean on_submenu_redirected_scroll(GtkEventControllerScroll *ctl,
+                                             double dx, double dy, gpointer d)
+{
+    (void)dx; (void)d;
+    GtkWidget *sub = gtk_event_controller_get_widget(GTK_EVENT_CONTROLLER(ctl));
+    GdkEvent *ev = gtk_event_controller_get_current_event(
+                       GTK_EVENT_CONTROLLER(ctl));
+    GtkNative *nat = gtk_widget_get_native(sub);
+    /* Same surface = the pointer is really over this submenu — let its
+     * own scrolled window handle the wheel. */
+    if (ev && nat && gdk_event_get_surface(ev) ==
+                     gtk_native_get_surface(nat))
+        return FALSE;
+
+    GtkWidget *btn = gtk_widget_get_parent(sub);
+    GtkWidget *parent_pop =
+        btn ? gtk_widget_get_ancestor(btn, GTK_TYPE_POPOVER) : NULL;
+    if (g_getenv("NPP_MENU_SCROLLFIX_DEBUG"))
+        g_message("scrollfix: redirected dy=%.2f sub=%p parent=%p",
+                  dy, (void *)sub, (void *)parent_pop);
+    /* Menu popovers all carry cascade-popdown (gtkpopovermenu.c sets it
+     * TRUE) and gtk_popover_popdown() SYNCHRONOUSLY hides every
+     * cascading ancestor — popping the submenu down would take the
+     * whole menu with it. Suspend the parent's cascade around the call;
+     * the walk in gtk_popover_popdown stops at the first non-cascading
+     * parent, so only the submenu closes. */
+    gboolean cascade = TRUE;
+    if (parent_pop) {
+        cascade = gtk_popover_get_cascade_popdown(GTK_POPOVER(parent_pop));
+        gtk_popover_set_cascade_popdown(GTK_POPOVER(parent_pop), FALSE);
+    }
+    gtk_popover_popdown(GTK_POPOVER(sub));
+    if (parent_pop)
+        gtk_popover_set_cascade_popdown(GTK_POPOVER(parent_pop), cascade);
+    if (parent_pop) {
+        GtkWidget *sw = menu_scroll_find_sw(parent_pop);
+        if (sw) {
+            GtkAdjustment *va = gtk_scrolled_window_get_vadjustment(
+                                    GTK_SCROLLED_WINDOW(sw));
+            double step = 30.0;               /* px per wheel notch */
+#if GTK_CHECK_VERSION(4, 8, 0)
+            if (ev && gdk_scroll_event_get_unit(ev) ==
+                          GDK_SCROLL_UNIT_SURFACE)
+                step = 1.0;                   /* smooth deltas are px */
+#endif
+            gtk_adjustment_set_value(va,
+                gtk_adjustment_get_value(va) + dy * step);
+        }
+    }
+    return TRUE;
+}
+
+static int s_menu_scrollfix_count;
+
+static void menu_scroll_walk(GtkWidget *w, gboolean inside_popover)
+{
+    if (GTK_IS_POPOVER_MENU(w)) {
+        if (inside_popover &&
+            !g_object_get_data(G_OBJECT(w), "npp-sub-scroll-fix")) {
+            s_menu_scrollfix_count++;
+            GtkEventController *c = gtk_event_controller_scroll_new(
+                GTK_EVENT_CONTROLLER_SCROLL_VERTICAL);
+            gtk_event_controller_set_propagation_phase(c, GTK_PHASE_CAPTURE);
+            g_signal_connect(c, "scroll",
+                             G_CALLBACK(on_submenu_redirected_scroll), NULL);
+            gtk_widget_add_controller(w, c);
+            g_object_set_data(G_OBJECT(w), "npp-sub-scroll-fix",
+                              GINT_TO_POINTER(1));
+        }
+        inside_popover = TRUE;
+    }
+    for (GtkWidget *c = gtk_widget_get_first_child(w); c;
+         c = gtk_widget_get_next_sibling(c))
+        menu_scroll_walk(c, inside_popover);
+}
+
+static GtkWidget *g_menubar_scrollfix_bar;   /* set at menubar creation */
+static void menubar_fix_submenu_scroll(void)
+{
+    if (!g_menubar_scrollfix_bar) return;
+    s_menu_scrollfix_count = 0;
+    menu_scroll_walk(g_menubar_scrollfix_bar, FALSE);
+    if (g_getenv("NPP_MENU_SCROLLFIX_DEBUG"))
+        g_message("menu scroll fix: %d submenu controllers attached",
+                  s_menu_scrollfix_count);
+}
+
 /* Rebuild the menu bar in the current UI language (called after the
  * language is switched in Preferences). */
 static void menu_dump(GMenuModel *m, int depth);
@@ -7606,9 +7718,13 @@ void main_retranslate_menu(void)
         fputs("== translated ==\n", stderr);
         menu_dump(t, 0);
     }
-    if (g_menubar_widget && GTK_IS_POPOVER_MENU_BAR(g_menubar_widget))
+    if (g_menubar_widget && GTK_IS_POPOVER_MENU_BAR(g_menubar_widget)) {
         gtk_popover_menu_bar_set_menu_model(
             GTK_POPOVER_MENU_BAR(g_menubar_widget), t);
+        /* GH #10 — the model swap rebuilt every popover; re-attach the
+         * submenu scroll controllers to the new widgets. */
+        menubar_fix_submenu_scroll();
+    }
     GApplication *app = g_application_get_default();
     if (app) gtk_application_set_menubar(GTK_APPLICATION(app), t);
     g_object_unref(t);
@@ -9857,6 +9973,8 @@ static void build_main_window(GtkApplication *app)
             g_menubar_widget = menubar;   /* #7 — for live retranslation */
             g_menubar_hide_ref = menubar; /* GAP-154 — chrome hiding */
             npp_box_pack(GTK_BOX(vbox), menubar, FALSE, 0);
+            g_menubar_scrollfix_bar = menubar;   /* GH #10 */
+            menubar_fix_submenu_scroll();
         }
         /* Tighten the menu-bar dropdowns 20%. GTK4's default is
          * `popover.menu modelbutton { min-height: 30px; padding: 0 12px }`
