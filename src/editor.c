@@ -2050,6 +2050,36 @@ const char *editor_doc_display_name(const NppDoc *doc, char *buf, size_t n)
     return buf;
 }
 
+/* GAP-194 (macOS 556e143, issue #354) — tab tooltip, resolved at DISPLAY
+ * time so Save As / renames and the untitled timestamp are always
+ * current: a saved file shows its full path (what the window title shows
+ * for the active tab); an untitled tab shows its name plus when it last
+ * changed — the info Windows Notepad++ offers for a buffer with no path.
+ * One handler covers both hosts: the same tab-box moves between the
+ * notebook slot and the Tahoe tabstrip (tabstrip_host_page). */
+static gboolean on_tab_query_tooltip(GtkWidget *w, gint x, gint y,
+                                     gboolean keyboard, GtkTooltip *tip,
+                                     gpointer user)
+{
+    (void)w; (void)x; (void)y; (void)keyboard;
+    NppDoc *doc = doc_of_sci(GTK_WIDGET(user));
+    if (!doc) return FALSE;
+    if (doc->filepath && *doc->filepath) {
+        gtk_tooltip_set_text(tip, doc->filepath);
+        return TRUE;
+    }
+    char name[128];
+    editor_doc_display_name(doc, name, sizeof(name));
+    GDateTime *dt = g_date_time_new_from_unix_local(doc->last_edit);
+    gchar *when = dt ? g_date_time_format(dt, "%x %R") : NULL;
+    gchar *text = g_strdup_printf("%s\n%s", name, when ? when : "");
+    gtk_tooltip_set_text(tip, text);
+    g_free(text);
+    g_free(when);
+    if (dt) g_date_time_unref(dt);
+    return TRUE;
+}
+
 static GtkWidget *make_tab_label(NppDoc *doc, GtkWidget *sci)
 {
     char buf[128];
@@ -2066,6 +2096,10 @@ static GtkWidget *make_tab_label(NppDoc *doc, GtkWidget *sci)
         g_signal_connect(gc, "pressed", G_CALLBACK(on_tab_button_press), sci);
         gtk_widget_add_controller(box, GTK_EVENT_CONTROLLER(gc));
     }
+    /* GAP-194 — dynamic tab tooltip (full path / untitled info). */
+    gtk_widget_set_has_tooltip(box, TRUE);
+    g_signal_connect(box, "query-tooltip",
+                     G_CALLBACK(on_tab_query_tooltip), sci);
     /* Tab labels: 10pt absolute — kept absolute so the size is stable
      * across themes/font settings. Text colour is set via CSS
      * (install_tab_color_css) so the per-tab colour feature still works.
@@ -3013,6 +3047,8 @@ brace_done:;
         maintain_indentation(sci, n->ch);
     } else if (code == SCN_MODIFIED &&
                (n->modificationType & (SC_MOD_INSERTTEXT | SC_MOD_DELETETEXT))) {
+        /* GAP-194 — tab-tooltip timestamp for untitled tabs (#354). */
+        doc->last_edit = g_get_real_time() / G_USEC_PER_SEC;
         auto_insert_track_modified(sci,
             (Sci_Position)n->position, (Sci_Position)n->length,
             (n->modificationType & SC_MOD_INSERTTEXT) != 0);
@@ -3694,6 +3730,7 @@ void editor_new_doc(void)
     NppDoc *doc = g_new0(NppDoc, 1);
     doc->new_index  = next_untitled_index();
     doc->encoding   = g_strdup(g_prefs.default_encoding);
+    doc->last_edit  = g_get_real_time() / G_USEC_PER_SEC;   /* GAP-194 */
 
     GtkWidget *sci = scintilla_new();
     doc->sci = sci;
@@ -3806,6 +3843,7 @@ gboolean editor_open_path(const char *path)
     } else {
         NppDoc *doc = g_new0(NppDoc, 1);
         doc->filepath = g_strdup(path);
+        doc->last_edit = g_get_real_time() / G_USEC_PER_SEC;   /* GAP-194 */
         sci = scintilla_new();
         doc->sci = sci;
         g_object_set_data(G_OBJECT(sci), "npp-doc", doc);
@@ -4467,6 +4505,11 @@ void editor_clone_to_view(gboolean vertical)
                                             : g_prefs.default_encoding);
     doc->filepath  = src->filepath ? g_strdup(src->filepath) : NULL;
     doc->language  = src->language ? g_strdup(src->language) : NULL;
+    doc->last_edit = src->last_edit;   /* GAP-194 — macOS copies the
+                                        * source's lastEditDate; afterwards
+                                        * each view's own SCN_MODIFIED
+                                        * keeps its doc current (Scintilla
+                                        * notifies every attached view). */
 
     GtkWidget *sci = scintilla_new();
     doc->sci = sci;

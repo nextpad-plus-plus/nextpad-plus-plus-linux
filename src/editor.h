@@ -45,6 +45,11 @@ typedef struct {
                                        * used to visually flag related docs. */
     gboolean      pinned;             /* user-pinned tab — sticks at the top of the
                                        * doc list and survives Close All but This. */
+    gint64        last_edit;          /* GAP-194 (macOS lastEditDate, #354) —
+                                       * unix seconds of the last content
+                                       * change (creation time until the
+                                       * first edit); shown in the tab
+                                       * tooltip for untitled tabs. */
 } NppDoc;
 
 /* Initialise — call once, returns the GtkNotebook to embed in the window */
