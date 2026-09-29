@@ -1630,6 +1630,18 @@ Beranduago mezu hau Hobespenak ataletik berriz aktibatu dezakezu."/>
 				<Item id="90455" name="Ezin izan da berriro kargatu &quot;%@&quot;"/>
 				<Item id="90456" name="Ezin izan da fitxategia irakurri."/>
 				<Item id="90457" name="Aukeratu botoi bakoitza non agertzen den Liquid Glass tresna-barran: taldeko kapsulan (Tresna-barra), taldearen ▾ gainezka-menuan edo Ezkutuan."/>
+				<Item id="90458" name="Eman garapena laguntzeko"/>
+				<Item id="90459" name="Instalatu Komando lerroko tresnak"/>
+				<Item id="90460" name="Erakutsi itzalak tresna-barrako kapsulen atzean"/>
+				<Item id="90461" name="Dohaintza eman"/>
+				<Item id="90462" name="Karaktere multzoak"/>
+				<Item id="90463" name="Minimizatu"/>
+				<Item id="90464" name="Ezkutatu Nextpad++"/>
+				<Item id="90465" name="Ezkutatu Besteak"/>
+				<Item id="90466" name="Erakutsi guztiak"/>
+				<Item id="90467" name="Irten Nextpad++"/>
+				<Item id="90468" name="Gorde uneko grabatutako makroa…"/>
+				<Item id="90469" name="Moztu amaierako espazioa eta gorde"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

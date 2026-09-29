@@ -1875,6 +1875,18 @@ Koj tuaj yeem rov qhib qhov kev sib tham no hauv Preferences tom qab."/>
 				<Item id="90455" name="Tsis tuaj yeem rov pib dua &quot;%@&quot;"/>
 				<Item id="90456" name="Cov ntaub ntawv tsis tuaj yeem nyeem tau."/>
 				<Item id="90457" name="Xaiv qhov twg txhua lub pob tshwm nyob rau hauv Liquid Glass toolbar: ntawm pab pawg capsule (Toolbar), nyob rau hauv pab pawg ▾ overflow menu, lossis Hidden."/>
+				<Item id="90458" name="Pub rau Txhawb Kev Txhim Kho"/>
+				<Item id="90459" name="Nruab Command Line Tools"/>
+				<Item id="90460" name="Qhia duab ntxoov ntxoo hauv qab toolbar capsules"/>
+				<Item id="90461" name="Pub dawb"/>
+				<Item id="90462" name="Cim cim"/>
+				<Item id="90463" name="Tsawg kawg"/>
+				<Item id="90464" name="Nkaum Nextpad++"/>
+				<Item id="90465" name="Nkaum Lwm Tus"/>
+				<Item id="90466" name="Qhia tag nrho"/>
+				<Item id="90467" name="Tawm ntawm Nextpad++"/>
+				<Item id="90468" name="Txuag Tam sim no kaw Macro…"/>
+				<Item id="90469" name="Trim Trailing Space thiab Txuag"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1079,6 +1079,18 @@
 				<Item id="90455" name="Kunne ikke laste &quot;%@&quot; på nytt"/>
 				<Item id="90456" name="Filen kunne ikke leses."/>
 				<Item id="90457" name="Velg hvor hver knapp skal vises på Liquid Glass-verktøylinjen: på gruppekapselen (verktøylinjen), i gruppens ▾-overløpsmeny eller Skjult."/>
+				<Item id="90458" name="Doner for å støtte utvikling"/>
+				<Item id="90459" name="Installer kommandolinjeverktøy"/>
+				<Item id="90460" name="Vis skygger bak verktøylinjekapsler"/>
+				<Item id="90461" name="Doner"/>
+				<Item id="90462" name="Karaktersett"/>
+				<Item id="90463" name="Minimer"/>
+				<Item id="90464" name="Skjul Nextpad++"/>
+				<Item id="90465" name="Skjul andre"/>
+				<Item id="90466" name="Vis alle"/>
+				<Item id="90467" name="Avslutt Nextpad++"/>
+				<Item id="90468" name="Lagre gjeldende innspilte makro..."/>
+				<Item id="90469" name="Trim etterfølgende plass og lagre"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1870,6 +1870,18 @@ Ebben az esetben a „Gépház” párbeszédpanel „Egyéb” szakasza alatt k
 				<Item id="90455" name="Nem sikerült újratölteni a következőt: &quot;%@&quot;"/>
 				<Item id="90456" name="A fájl nem olvasható."/>
 				<Item id="90457" name="Válassza ki, hogy az egyes gombok hol jelenjenek meg az Liquid Glass eszköztáron: a csoportkapszulában (Eszköztár), a csoport ▾ túlcsordulás menüjében vagy Rejtettben."/>
+				<Item id="90458" name="Adományozzon a fejlesztés támogatására"/>
+				<Item id="90459" name="Telepítse a Parancssori eszközöket"/>
+				<Item id="90460" name="Árnyékok megjelenítése az eszköztár kapszulák mögött"/>
+				<Item id="90461" name="Adományozni"/>
+				<Item id="90462" name="Karakterkészletek"/>
+				<Item id="90463" name="Minimalizálás"/>
+				<Item id="90464" name="Nextpad++ elrejtése"/>
+				<Item id="90465" name="Mások elrejtése"/>
+				<Item id="90466" name="Összes megjelenítése"/>
+				<Item id="90467" name="Kilépés a következőből: Nextpad++"/>
+				<Item id="90468" name="Aktuális rögzített makró mentése…"/>
+				<Item id="90469" name="Vágja le a követő helyet, és takarítson meg"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

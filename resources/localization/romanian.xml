@@ -1891,6 +1891,18 @@ Poți reactiva această casetă de dialog mai târziu, în Preferințe."/>
 				<Item id="90455" name="Nu s-a putut reîncărca „%@”"/>
 				<Item id="90456" name="Fișierul nu a putut fi citit."/>
 				<Item id="90457" name="Alegeți unde apare fiecare buton în bara de instrumente Liquid Glass: în capsula grupului (Bara de instrumente), în meniul de supraîncărcare ▾ al grupului sau Ascuns."/>
+				<Item id="90458" name="Donează pentru a sprijini dezvoltarea"/>
+				<Item id="90459" name="Instalați instrumentele de linie de comandă"/>
+				<Item id="90460" name="Afișați umbrele din spatele capsulelor din bara de instrumente"/>
+				<Item id="90461" name="Donează"/>
+				<Item id="90462" name="Seturi de caractere"/>
+				<Item id="90463" name="Minimizați"/>
+				<Item id="90464" name="Ascunde Nextpad++"/>
+				<Item id="90465" name="Ascunde pe alții"/>
+				<Item id="90466" name="Arată toate"/>
+				<Item id="90467" name="Ieșiți din Nextpad++"/>
+				<Item id="90468" name="Salvați macrocomanda înregistrată curent..."/>
+				<Item id="90469" name="Tăiați spațiul final și salvați"/>
 			</MacStrings>
 		</Dialog>
         <MessageBox> 

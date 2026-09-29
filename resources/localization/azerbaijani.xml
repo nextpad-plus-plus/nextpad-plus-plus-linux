@@ -1819,6 +1819,18 @@ Bu dialoqu daha sonra Nizamlamalarda yenidən aktivləşdirə bilərsiniz."/>
 				<Item id="90455" name="&quot;%@&quot; yenidən yüklənə bilmədi"/>
 				<Item id="90456" name="Faylı oxumaq mümkün olmadı."/>
 				<Item id="90457" name="Hər düymənin Liquid Glass alətlər panelində göründüyü yeri seçin: qrup kapsulunda (Alətlər paneli), qrupun ▾ daşqın menyusunda və ya Gizli."/>
+				<Item id="90458" name="İnkişafa Dəstək üçün Bağışlayın"/>
+				<Item id="90459" name="Komanda xətti alətlərini quraşdırın"/>
+				<Item id="90460" name="Alətlər paneli kapsullarının arxasında kölgələri göstərin"/>
+				<Item id="90461" name="Bağışlayın"/>
+				<Item id="90462" name="Xarakter dəstləri"/>
+				<Item id="90463" name="minimuma endir"/>
+				<Item id="90464" name="Nextpad++ gizlədin"/>
+				<Item id="90465" name="Başqalarını gizlət"/>
+				<Item id="90466" name="Hamısını göstər"/>
+				<Item id="90467" name="Nextpad++ çıxın"/>
+				<Item id="90468" name="Cari qeydə alınmış makronu yadda saxla..."/>
+				<Item id="90469" name="Arxadakı yerini kəsin və saxla"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

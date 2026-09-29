@@ -1870,6 +1870,18 @@ Du kan aktivera denna dialogruta i inställningarna senare."/>
 				<Item id="90455" name="Kunde inte ladda om &quot;%@&quot;"/>
 				<Item id="90456" name="Filen kunde inte läsas."/>
 				<Item id="90457" name="Välj var varje knapp ska visas i verktygsfältet Liquid Glass: i gruppkapseln (verktygsfältet), i gruppens ▾ översvämningsmeny eller Dold."/>
+				<Item id="90458" name="Donera för att stödja utveckling"/>
+				<Item id="90459" name="Installera kommandoradsverktyg"/>
+				<Item id="90460" name="Visa skuggor bakom verktygsfältskapslar"/>
+				<Item id="90461" name="Donera"/>
+				<Item id="90462" name="Karaktärsuppsättningar"/>
+				<Item id="90463" name="Minimera"/>
+				<Item id="90464" name="Dölj Nextpad++"/>
+				<Item id="90465" name="Göm andra"/>
+				<Item id="90466" name="Visa alla"/>
+				<Item id="90467" name="Avsluta Nextpad++"/>
+				<Item id="90468" name="Spara aktuellt inspelat makro..."/>
+				<Item id="90469" name="Trimma efterföljande utrymme och spara"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

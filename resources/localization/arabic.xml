@@ -1416,6 +1416,18 @@
 				<Item id="90455" name="تعذر إعادة تحميل &quot;%@&quot;"/>
 				<Item id="90456" name="لا يمكن قراءة الملف."/>
 				<Item id="90457" name="اختر مكان ظهور كل زر في شريط الأدوات Liquid Glass: في كبسولة المجموعة (شريط الأدوات)، أو في القائمة الكاملة ▾ الخاصة بالمجموعة، أو مخفي."/>
+				<Item id="90458" name="تبرع لدعم التنمية"/>
+				<Item id="90459" name="تثبيت أدوات سطر الأوامر"/>
+				<Item id="90460" name="إظهار الظلال خلف كبسولات شريط الأدوات"/>
+				<Item id="90461" name="تبرع"/>
+				<Item id="90462" name="مجموعات الأحرف"/>
+				<Item id="90463" name="تصغير"/>
+				<Item id="90464" name="إخفاء Nextpad++"/>
+				<Item id="90465" name="إخفاء الآخرين"/>
+				<Item id="90466" name="إظهار الكل"/>
+				<Item id="90467" name="إنهاء Nextpad++"/>
+				<Item id="90468" name="حفظ الماكرو المسجل الحالي..."/>
+				<Item id="90469" name="قطع المساحة الزائدة وحفظها"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

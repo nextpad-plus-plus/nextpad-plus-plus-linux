@@ -1491,7 +1491,7 @@ Translation note:
 				<Item id="90034" name="整个词"/>
 				<Item id="90035" name="整个词"/>
 				<Item id="90036" name="包裹"/>
-				<Item id="90037" name="人物"/>
+				<Item id="90037" name="字符"/>
 				<Item id="90038" name="HTML 名称"/>
 				<Item id="90039" name="HTML 十进制"/>
 				<Item id="90040" name="HTML 十六进制"/>
@@ -1703,11 +1703,11 @@ Translation note:
 				<Item id="90259" name="正在搜索…目前有 %ld 个匹配项"/>
 				<Item id="90260" name="%@（%ld匹配%@）"/>
 				<Item id="90261" name="模糊搜索"/>
-				<Item id="90266" name="计数：%ld 场比赛。"/>
-				<Item id="90267" name="全部替换：%ld 个事件已替换为 %@。"/>
+				<Item id="90266" name="计数：%ld 次匹配。"/>
+				<Item id="90267" name="全部替换：已替换 %ld 个匹配项 %@。"/>
 				<Item id="90268" name="在打开的文件中替换：已替换 %ld 个匹配项。"/>
 				<Item id="90269" name="Find in Files: %ld hit(s) in %ld file(s)."/>
-				<Item id="90270" name="在文件中查找：0 次点击。"/>
+				<Item id="90270" name="在文件中查找：0 次匹配。"/>
 				<Item id="90271" name="将目录中所有出现的“%@”替换为“%@”：&#10;%@&#10;&#10;此操作无法撤消。"/>
 				<Item id="90272" name="Replace in Files: %ld replacement(s) in %ld file(s)."/>
 				<Item id="90273" name="首先打开项目面板。"/>
@@ -1867,6 +1867,18 @@ Translation note:
 				<Item id="90455" name="无法重新加载“%@”"/>
 				<Item id="90456" name="无法读取该文件。"/>
 				<Item id="90457" name="选择每个按钮在 Liquid Glass 工具栏中的显示位置：在组胶囊（工具栏）上、在组的 ▾ 溢出菜单中或隐藏。"/>
+				<Item id="90458" name="捐赠支持发展"/>
+				<Item id="90459" name="安装命令行工具"/>
+				<Item id="90460" name="显示工具栏胶囊后面的阴影"/>
+				<Item id="90461" name="捐赠"/>
+				<Item id="90462" name="字符集"/>
+				<Item id="90463" name="最小化"/>
+				<Item id="90464" name="隐藏 Nextpad++"/>
+				<Item id="90465" name="隐藏其他"/>
+				<Item id="90466" name="全部显示"/>
+				<Item id="90467" name="退出 Nextpad++"/>
+				<Item id="90468" name="保存当前录制的宏..."/>
+				<Item id="90469" name="修剪尾随空格并保存"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

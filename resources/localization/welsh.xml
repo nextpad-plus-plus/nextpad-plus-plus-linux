@@ -1252,6 +1252,18 @@ gan/by Aled Powell
 				<Item id="90455" name="Methu ail-lwytho &quot;%@&quot;"/>
 				<Item id="90456" name="Nid oedd modd darllen y ffeil."/>
 				<Item id="90457" name="Dewiswch ble mae pob botwm yn ymddangos ym mar offer Liquid Glass: ar y capsiwl grŵp (Bar Offer), yn newislen gorlif ▾ y grŵp, neu Cudd."/>
+				<Item id="90458" name="Cyfrannu i Gefnogi Datblygiad"/>
+				<Item id="90459" name="Gosod Offer Llinell Reoli"/>
+				<Item id="90460" name="Dangos cysgodion tu ôl i gapsiwlau bar offer"/>
+				<Item id="90461" name="Rhoddwch"/>
+				<Item id="90462" name="Setiau cymeriadau"/>
+				<Item id="90463" name="Lleihewch"/>
+				<Item id="90464" name="Cuddio Nextpad++"/>
+				<Item id="90465" name="Cuddio Eraill"/>
+				<Item id="90466" name="Dangos Pawb"/>
+				<Item id="90467" name="Gadael Nextpad++"/>
+				<Item id="90468" name="Cadw'r Macro Presennol a Recordiwyd…"/>
+				<Item id="90469" name="Trimiwch y Gofod Traed ac Arbed"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

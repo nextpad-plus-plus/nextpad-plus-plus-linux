@@ -1885,6 +1885,18 @@ Ovaj dijalog možete kasnije ponovo aktivirati u Postavkama."/>
 				<Item id="90455" name="Nije moguće ponovno učitati &quot;%@&quot;"/>
 				<Item id="90456" name="Datoteka se ne može pročitati."/>
 				<Item id="90457" name="Odaberite gdje će se koji gumb pojaviti na Liquid Glass alatnoj traci: na grupnoj kapsuli (Alatnoj traci), u ▾ dodatnom izborniku grupe ili Skriveno."/>
+				<Item id="90458" name="Donirajte za podršku razvoju"/>
+				<Item id="90459" name="Instalirajte alate za naredbeni redak"/>
+				<Item id="90460" name="Prikaži sjene iza kapsula alatne trake"/>
+				<Item id="90461" name="Donirajte"/>
+				<Item id="90462" name="Skupovi znakova"/>
+				<Item id="90463" name="Minimiziraj"/>
+				<Item id="90464" name="Sakrij Nextpad++"/>
+				<Item id="90465" name="Sakrij ostale"/>
+				<Item id="90466" name="Prikaži sve"/>
+				<Item id="90467" name="Napusti Nextpad++"/>
+				<Item id="90468" name="Spremi trenutno snimljenu makronaredbu…"/>
+				<Item id="90469" name="Skratite razmak na kraju i spremite"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

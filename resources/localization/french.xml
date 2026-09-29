@@ -1863,6 +1863,18 @@ Vous pourrez réactiver cette boîte de dialogue dans les Préférences ultérie
 				<Item id="90455" name="Impossible de recharger &quot;%@&quot;"/>
 				<Item id="90456" name="Le fichier n'a pas pu être lu."/>
 				<Item id="90457" name="Choisissez où chaque bouton apparaît dans la barre d'outils Liquid Glass : sur la capsule du groupe (Barre d'outils), dans le menu à débordement ▾ du groupe ou Masqué."/>
+				<Item id="90458" name="Faire un don pour soutenir le développement"/>
+				<Item id="90459" name="Installer les outils de ligne de commande"/>
+				<Item id="90460" name="Afficher les ombres derrière les capsules de la barre d'outils"/>
+				<Item id="90461" name="Faire un don"/>
+				<Item id="90462" name="Jeux de caractères"/>
+				<Item id="90463" name="Réduire"/>
+				<Item id="90464" name="Masquer Nextpad++"/>
+				<Item id="90465" name="Masquer les autres"/>
+				<Item id="90466" name="Tout afficher"/>
+				<Item id="90467" name="Quitter Nextpad++"/>
+				<Item id="90468" name="Enregistrer la macro actuellement enregistrée…"/>
+				<Item id="90469" name="Coupez l'espace de fin et enregistrez"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1865,6 +1865,18 @@ Toto dialógové okno môžete neskôr znovu aktivovať v Predvoľbách."/>
 				<Item id="90455" name="Nepodarilo sa znova načítať „%@“"/>
 				<Item id="90456" name="Súbor sa nepodarilo prečítať."/>
 				<Item id="90457" name="Vyberte, kde sa na paneli s nástrojmi Liquid Glass zobrazia jednotlivé tlačidlá: na kapsule skupiny (Panel s nástrojmi), v ▾ rozbaľovacej ponuke skupiny alebo Skryté."/>
+				<Item id="90458" name="Darujte na podporu rozvoja"/>
+				<Item id="90459" name="Nainštalujte nástroje príkazového riadka"/>
+				<Item id="90460" name="Zobraziť tiene za kapsulami panela s nástrojmi"/>
+				<Item id="90461" name="Darovať"/>
+				<Item id="90462" name="Sady znakov"/>
+				<Item id="90463" name="Minimalizovať"/>
+				<Item id="90464" name="Skryť Nextpad++"/>
+				<Item id="90465" name="Skryť ostatných"/>
+				<Item id="90466" name="Zobraziť všetko"/>
+				<Item id="90467" name="Ukončiť Nextpad++"/>
+				<Item id="90468" name="Uložiť aktuálne zaznamenané makro…"/>
+				<Item id="90469" name="Orezajte koncový priestor a uložte"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

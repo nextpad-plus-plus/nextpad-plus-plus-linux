@@ -1875,6 +1875,18 @@ Mahimo nimong i-aktibo pag-usab kini nga dialog sa Mga Kagustuhan sa ulahi."/>
 				<Item id="90455" name="Dili ma-reload ang &quot;%@&quot;"/>
 				<Item id="90456" name="Dili mabasa ang file."/>
 				<Item id="90457" name="Pilia kung asa makita ang matag buton sa Liquid Glass toolbar: sa kapsula sa grupo (Toolbar), sa ▾ overflow menu sa grupo, o Nakatago."/>
+				<Item id="90458" name="Pagdonar sa Pagsuporta sa Pag-uswag"/>
+				<Item id="90459" name="I-install ang Command Line Tools"/>
+				<Item id="90460" name="Ipakita ang mga anino sa luyo sa mga kapsula sa toolbar"/>
+				<Item id="90461" name="Pagdonar"/>
+				<Item id="90462" name="Mga set sa karakter"/>
+				<Item id="90463" name="Pagmenos"/>
+				<Item id="90464" name="Tagoa Nextpad++"/>
+				<Item id="90465" name="Tagoa ang Uban"/>
+				<Item id="90466" name="Ipakita ang Tanan"/>
+				<Item id="90467" name="Hunong Nextpad++"/>
+				<Item id="90468" name="I-save ang Karon nga Narekord nga Macro…"/>
+				<Item id="90469" name="Guntinga ang Trailing Space ug I-save"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

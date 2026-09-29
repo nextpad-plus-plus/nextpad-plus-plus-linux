@@ -1419,7 +1419,7 @@
 				<Item id="90034" name="整個詞"/>
 				<Item id="90035" name="整個詞"/>
 				<Item id="90036" name="裹"/>
-				<Item id="90037" name="特點"/>
+				<Item id="90037" name="字元"/>
 				<Item id="90038" name="HTML 名稱"/>
 				<Item id="90039" name="HTML 十進位"/>
 				<Item id="90040" name="HTML 十六進位"/>
@@ -1631,11 +1631,11 @@
 				<Item id="90259" name="正在搜尋…目前有 %ld 個匹配項"/>
 				<Item id="90260" name="%@（%ld匹配%@）"/>
 				<Item id="90261" name="模糊搜尋"/>
-				<Item id="90266" name="計數：%ld 場比賽。"/>
-				<Item id="90267" name="全部替換：%ld 個事件已替換為 %@。"/>
+				<Item id="90266" name="計數：%ld 個相符。"/>
+				<Item id="90267" name="全部替換：已取代 %ld 個符合項目 %@。"/>
 				<Item id="90268" name="在開啟的檔案中取代：已取代 %ld 個符合項目。"/>
 				<Item id="90269" name="Find in Files: %ld hit(s) in %ld file(s)."/>
-				<Item id="90270" name="在文件中尋找：0 次點擊。"/>
+				<Item id="90270" name="在文件中尋找：0 個相符。"/>
 				<Item id="90271" name="將目錄中所有出現的「%@」替換為「%@」：&#10;%@&#10;&#10;此操作無法撤銷。"/>
 				<Item id="90272" name="Replace in Files: %ld replacement(s) in %ld file(s)."/>
 				<Item id="90273" name="首先打開項目面板。"/>
@@ -1796,6 +1796,18 @@
 				<Item id="90455" name="無法重新載入“%@”"/>
 				<Item id="90456" name="無法讀取該檔案。"/>
 				<Item id="90457" name="選擇每個按鈕在 Liquid Glass 工具列中的顯示位置：在群組膠囊（工具列）上、在群組的 ▾ 溢位選單中或隱藏。"/>
+				<Item id="90458" name="捐贈支持發展"/>
+				<Item id="90459" name="安裝命令列工具"/>
+				<Item id="90460" name="顯示工具列膠囊後面的陰影"/>
+				<Item id="90461" name="捐贈"/>
+				<Item id="90462" name="字元集"/>
+				<Item id="90463" name="最小化"/>
+				<Item id="90464" name="隱藏Nextpad++"/>
+				<Item id="90465" name="隱藏其他人"/>
+				<Item id="90466" name="顯示全部"/>
+				<Item id="90467" name="退出Nextpad++"/>
+				<Item id="90468" name="儲存目前錄製的巨集..."/>
+				<Item id="90469" name="修剪尾隨空格並保存"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

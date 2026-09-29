@@ -1853,6 +1853,18 @@ Il messaggio può essere riattivato da Preferenze."/>
 				<Item id="90455" name="Impossibile ricaricare &quot;%@&quot;"/>
 				<Item id="90456" name="Impossibile leggere il file."/>
 				<Item id="90457" name="Scegli dove visualizzare ciascun pulsante nella barra degli strumenti Liquid Glass: nella capsula del gruppo (barra degli strumenti), nel menu extra ▾ del gruppo o Nascosto."/>
+				<Item id="90458" name="Fai una donazione per sostenere lo sviluppo"/>
+				<Item id="90459" name="Installa gli strumenti da riga di comando"/>
+				<Item id="90460" name="Mostra le ombre dietro le capsule della barra degli strumenti"/>
+				<Item id="90461" name="Dona"/>
+				<Item id="90462" name="Set di caratteri"/>
+				<Item id="90463" name="Ridurre al minimo"/>
+				<Item id="90464" name="Nascondi Nextpad++"/>
+				<Item id="90465" name="Nascondi gli altri"/>
+				<Item id="90466" name="Mostra tutto"/>
+				<Item id="90467" name="Esci da Nextpad++"/>
+				<Item id="90468" name="Salva la macro registrata corrente…"/>
+				<Item id="90469" name="Taglia lo spazio finale e salva"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1869,6 +1869,18 @@ Bạn có thể mở lại hộp thoại này ở phần Thiết đặt về sau
 				<Item id="90455" name="Không thể tải lại &quot;%@&quot;"/>
 				<Item id="90456" name="Không thể đọc được tập tin."/>
 				<Item id="90457" name="Chọn vị trí mỗi nút xuất hiện trên thanh công cụ Liquid Glass: trên nhóm (Thanh công cụ), trong menu mục bổ sung ▾ của nhóm hoặc Ẩn."/>
+				<Item id="90458" name="Đóng góp để hỗ trợ phát triển"/>
+				<Item id="90459" name="Cài đặt công cụ dòng lệnh"/>
+				<Item id="90460" name="Hiển thị bóng phía sau viên nang thanh công cụ"/>
+				<Item id="90461" name="Đóng góp"/>
+				<Item id="90462" name="Bộ ký tự"/>
+				<Item id="90463" name="Giảm thiểu"/>
+				<Item id="90464" name="Ẩn Nextpad++"/>
+				<Item id="90465" name="Ẩn người khác"/>
+				<Item id="90466" name="Hiển thị tất cả"/>
+				<Item id="90467" name="Thoát khỏi Nextpad++"/>
+				<Item id="90468" name="Lưu Macro đã ghi hiện tại…"/>
+				<Item id="90469" name="Cắt bớt khoảng trống ở cuối và lưu"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

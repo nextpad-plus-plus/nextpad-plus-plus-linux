@@ -1617,6 +1617,18 @@ Updated to v8.2.1:
 				<Item id="90455" name="Could not reload &quot;%@&quot;"/>
 				<Item id="90456" name="The file could not be read."/>
 				<Item id="90457" name="Choose where each button appears in the Liquid Glass toolbar: on the group capsule (Toolbar), in the group's ▾ overflow menu, or Hidden."/>
+				<Item id="90458" name="Donate to Support Development"/>
+				<Item id="90459" name="Install Command Line Tools"/>
+				<Item id="90460" name="Show shadows behind toolbar capsules"/>
+				<Item id="90461" name="Donate"/>
+				<Item id="90462" name="Character sets"/>
+				<Item id="90463" name="Minimize"/>
+				<Item id="90464" name="Hide Nextpad++"/>
+				<Item id="90465" name="Hide Others"/>
+				<Item id="90466" name="Show All"/>
+				<Item id="90467" name="Quit Nextpad++"/>
+				<Item id="90468" name="Save Current Recorded Macro…"/>
+				<Item id="90469" name="Trim Trailing Space and Save"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

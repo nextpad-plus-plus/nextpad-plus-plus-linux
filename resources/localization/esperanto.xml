@@ -1282,6 +1282,18 @@
 				<Item id="90455" name="Ne eblis reŝargi &quot;%@&quot;"/>
 				<Item id="90456" name="La dosiero ne estis legita."/>
 				<Item id="90457" name="Elektu kie ĉiu butono aperas en la ilbreto Liquid Glass: sur la grupkapsulo (Ilbreto), en la ▾ superflua menuo de la grupo, aŭ Kaŝita."/>
+				<Item id="90458" name="Donacu por Subteni Evoluon"/>
+				<Item id="90459" name="Instalu Komandliniajn Ilojn"/>
+				<Item id="90460" name="Montru ombrojn malantaŭ ilobretaj kapsuloj"/>
+				<Item id="90461" name="Donacu"/>
+				<Item id="90462" name="Signaroj"/>
+				<Item id="90463" name="Minimumigi"/>
+				<Item id="90464" name="Kaŝi Nextpad++"/>
+				<Item id="90465" name="Kaŝi Aliajn"/>
+				<Item id="90466" name="Montri Ĉion"/>
+				<Item id="90467" name="Forlasu Nextpad++"/>
+				<Item id="90468" name="Konservi Nunan Registritan Makroon..."/>
+				<Item id="90469" name="Eltondu la Postan Spacon kaj Konservu"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

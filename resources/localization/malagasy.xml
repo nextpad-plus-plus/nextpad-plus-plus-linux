@@ -1876,6 +1876,18 @@ Azonao atao ny mamerina indray ity fifanakalozan-kevitra ity ao amin'ny Préfér
 				<Item id="90455" name="Tsy afaka namerina ny &quot;%@&quot;"/>
 				<Item id="90456" name="Tsy azo novakiana ilay rakitra."/>
 				<Item id="90457" name="Fidio ny toerana hisehoan'ny bokotra tsirairay ao amin'ny Liquid Glass Toolbar: ao amin'ny capsule groupe (Toolbar), ao amin'ny menu ▾ overflow an'ny vondrona, na Hidden."/>
+				<Item id="90458" name="Manome ho fanohanana ny fampandrosoana"/>
+				<Item id="90459" name="Mametraka Tools Command Line"/>
+				<Item id="90460" name="Asehoy ny aloka ao ambadiky ny kapsily fitaovana"/>
+				<Item id="90461" name="Manome"/>
+				<Item id="90462" name="Karazana karazana"/>
+				<Item id="90463" name="Manamaivana"/>
+				<Item id="90464" name="Afeno Nextpad++"/>
+				<Item id="90465" name="Afeno ny hafa"/>
+				<Item id="90466" name="Asehoy daholo"/>
+				<Item id="90467" name="Mialà Nextpad++"/>
+				<Item id="90468" name="Tehirizo ny Macro voarakitra ankehitriny…"/>
+				<Item id="90469" name="Hetezo ny Espace Trailing ary Tehirizo"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

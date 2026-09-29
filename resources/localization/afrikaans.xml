@@ -972,6 +972,18 @@
 				<Item id="90455" name="Kon nie &quot;%@&quot; herlaai nie"/>
 				<Item id="90456" name="Die lêer kon nie gelees word nie."/>
 				<Item id="90457" name="Kies waar elke knoppie in die Liquid Glass-nutsbalk verskyn: op die groepkapsule (nutsbalk), in die groep se ▾-oorloopkieslys, of Versteek."/>
+				<Item id="90458" name="Skenk om ontwikkeling te ondersteun"/>
+				<Item id="90459" name="Installeer Command Line Tools"/>
+				<Item id="90460" name="Wys skaduwees agter nutsbalkkapsules"/>
+				<Item id="90461" name="Skenk"/>
+				<Item id="90462" name="Karakterstelle"/>
+				<Item id="90463" name="Minimaliseer"/>
+				<Item id="90464" name="Versteek Nextpad++"/>
+				<Item id="90465" name="Versteek ander"/>
+				<Item id="90466" name="Wys alles"/>
+				<Item id="90467" name="Verlaat Nextpad++"/>
+				<Item id="90468" name="Stoor huidige opgeneemde makro..."/>
+				<Item id="90469" name="Knip sleepruimte af en stoor"/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

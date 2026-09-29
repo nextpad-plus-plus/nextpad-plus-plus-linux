@@ -933,6 +933,18 @@ Desc: Malay translation for Nextpad++
 				<Item id="90455" name="Tidak dapat memuat semula &quot;%@&quot;"/>
 				<Item id="90456" name="Fail tidak dapat dibaca."/>
 				<Item id="90457" name="Pilih tempat setiap butang muncul dalam bar alat Liquid Glass: pada kapsul kumpulan (Bar Alat), dalam menu limpahan ▾ kumpulan atau Tersembunyi."/>
+				<Item id="90458" name="Menderma untuk Menyokong Pembangunan"/>
+				<Item id="90459" name="Pasang Alat Baris Perintah"/>
+				<Item id="90460" name="Tunjukkan bayang-bayang di belakang kapsul bar alat"/>
+				<Item id="90461" name="Menderma"/>
+				<Item id="90462" name="Set watak"/>
+				<Item id="90463" name="Minimumkan"/>
+				<Item id="90464" name="Sembunyikan Nextpad++"/>
+				<Item id="90465" name="Sembunyikan Orang Lain"/>
+				<Item id="90466" name="Tunjukkan Semua"/>
+				<Item id="90467" name="Berhenti Nextpad++"/>
+				<Item id="90468" name="Simpan Makro Rakaman Semasa…"/>
+				<Item id="90469" name="Potong Ruang Trailing dan Jimat"/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

@@ -614,7 +614,14 @@ static char *xl_strip_accel(const char *s)
     for (const char *p = s ? s : ""; *p; p++) {
         if (*p == '&') {
             if (p[1] == '&') { g_string_append_c(o, '&'); p++; }
-            /* else: lone '&' is a mnemonic marker — drop it */
+            else if (p[1] == ' ' || p[1] == '\0')
+                /* GAP-192 (macOS cfd2fbd, issue #349): a SPACED ampersand
+                 * ("Ignore Case & Whole Word") is prose, not a mnemonic —
+                 * Win32 mnemonics always attach to the next character.
+                 * Dropping it made such titles unmatchable against their
+                 * XML rows (spelled "&&"). */
+                g_string_append_c(o, '&');
+            /* else: lone '&' before a letter is a mnemonic marker — drop */
         } else {
             g_string_append_c(o, *p);
         }
@@ -770,8 +777,26 @@ static void xl_elem_start(GMarkupParseContext *ctx, const char *elem,
                      (id = xl_attr(anames, avalues, "id")))
                 /* GAP-182 — panel context menus, harvest-only. */
                 key = g_strconcat("pm:", parent, ":", id, NULL);
-            else if ((id = xl_attr(anames, avalues, "id")))
+            /* GAP-192 (macOS cfd2fbd #349) — the two sections the loader
+             * never read as their own families: they hold the dotted
+             * twins of commands whose Menu/Main wording has no ellipsis,
+             * and rank ABOVE dialogs in duplicate-English arbitration. */
+            else if (!strcmp(parent, "TrayIcon") &&
+                     (id = xl_attr(anames, avalues, "id")))
+                key = g_strconcat("tray:", id, NULL);
+            else if (!strcmp(parent, "Menu") &&
+                     xl_in(p, "FolderAsWorkspace") &&
+                     (id = xl_attr(anames, avalues, "id")))
+                key = g_strconcat("faw:", id, NULL);
+            else if ((id = xl_attr(anames, avalues, "id"))) {
                 key = g_strconcat("dlg:", parent, ":", id, NULL);
+                /* GAP-192 — mark Preference sub-pages so pass 1 can rank
+                 * them below generic dialogs ("__" keys never index). */
+                if (xl_in(p, "Preference"))
+                    g_hash_table_insert(p->out,
+                        g_strconcat("__prefpage:", parent, NULL),
+                        g_strdup("1"));
+            }
         }
         if (key)
             g_hash_table_insert(p->out, key, g_strdup(name));
@@ -1096,6 +1121,65 @@ static gboolean xl_is_harvest(const char *key)
            g_str_has_prefix(key, "colext:") || g_str_has_prefix(key, "misc:");
 }
 
+/* GAP-192 (macOS cfd2fbd #349) — rank of a pass-1 key's section for
+ * duplicate-English arbitration: when the same English text exists under
+ * several ids, the section most likely to carry its GENERIC meaning must
+ * supply the translation — menu commands and dialog buttons before
+ * preference sub-items. Lower wins. Preference sub-pages rank below
+ * generic dialogs; membership comes from the parse-time __prefpage:
+ * markers (hardcoding english.xml's <Preference> child list would drift
+ * with catalog updates). */
+static int xl_section_tier(const char *key, GHashTable *eng)
+{
+    if (g_str_has_prefix(key, "cmd:"))     return 0;
+    if (g_str_has_prefix(key, "menu:") ||
+        g_str_has_prefix(key, "submenu:")) return 1;
+    if (g_str_has_prefix(key, "tabbar"))   return 2;  /* tabbar: + tabbar_alt: */
+    if (g_str_has_prefix(key, "tray:") ||
+        g_str_has_prefix(key, "faw:"))     return 3;
+    if (g_str_has_prefix(key, "dlg:")) {
+        if (g_str_has_prefix(key, "dlg:MacStrings:")) return 5;
+        const char *elem  = key + 4;
+        const char *colon = strchr(elem, ':');
+        if (colon && eng) {
+            char *mark = g_strdup_printf("__prefpage:%.*s",
+                                         (int)(colon - elem), elem);
+            gboolean pref = g_hash_table_contains(eng, mark);
+            g_free(mark);
+            if (pref) return 6;
+        }
+        return 4;
+    }
+    return 8;
+}
+
+static gint xl_tier_cmp(gconstpointer a, gconstpointer b, gpointer eng)
+{
+    int ta = xl_section_tier(a, eng), tb = xl_section_tier(b, eng);
+    if (ta != tb) return ta - tb;
+    return strcmp(a, b);
+}
+
+/* GAP-192 — context-bound rows whose bare-word English must never be
+ * indexed by text: Auto-Insert's matched-pair CHARACTERS ("Open"/"Close"
+ * → German "links"/"rechts"), delimiter chars, UDL comment/fold
+ * keywords. macOS v1.1.1 shipped "rechts" on every Close button when
+ * hash order let 6859 win; our sorted-overwrite build had the same
+ * class of arbitrary winner. If a panel ever wraps these strings, it
+ * must look the row up by id, not by English. */
+static gboolean xl_quarantined(const char *key)
+{
+    static const char *const q[] = {
+        "dlg:AutoCompletion:6858", "dlg:AutoCompletion:6859",
+        "dlg:Scintillas:6252",     "dlg:Scintillas:6255",
+        "dlg:Comment:23122",       "dlg:Comment:23123",
+        "dlg:Comment:23323",       "dlg:Comment:23325",
+    };
+    for (gsize i = 0; i < G_N_ELEMENTS(q); i++)
+        if (!strcmp(key, q[i])) return TRUE;
+    return FALSE;
+}
+
 void i18n_build_translation(const char *stem)
 {
     if (s_xlate) g_hash_table_destroy(s_xlate);
@@ -1116,18 +1200,32 @@ void i18n_build_translation(const char *stem)
          * Sorted keys everywhere: with colliding normalized English the
          * winner must never depend on hash order (the nondeterminism
          * macOS Phase 2 fixed). */
-        GList *keys = g_list_sort(g_hash_table_get_keys(eng),
-                                  (GCompareFunc)strcmp);
+        GList *keys = g_list_sort_with_data(g_hash_table_get_keys(eng),
+                                            xl_tier_cmp, eng);
 
-        /* Pass 1 — Menu / Dialog / TabBar entries (overwrite, sorted). */
+        /* Pass 1 — deterministic (GAP-192, macOS cfd2fbd #349).
+         * english.xml holds 160+ English strings claimed by more than
+         * one id ("Close" ×12: the menu command, several dialog buttons,
+         * and Auto-Insert's matched-pair setting whose German is
+         * "rechts"). The map is keyed by normalized English, so exactly
+         * one contender wins — the old sorted-OVERWRITE build crowned
+         * the alphabetically LAST key: deterministic but semantically
+         * arbitrary, silently re-rolled by any key-set change. Keys are
+         * now visited in (sectionTier, key) order with FIRST write
+         * winning, so the winner is stable AND sensible by construction;
+         * harvest sections still join in pass 3 (fill-gaps), and
+         * context-bound rows never enter at all (xl_quarantined). Ties
+         * within a tier break by key order — same-tier duplicates are
+         * synonyms of the same meaning, any is fine, stably. */
         for (GList *l = keys; l; l = l->next) {
             const char *key = l->data;
             if (key[0] == '_' && key[1] == '_') continue;   /* metadata */
             if (xl_is_harvest(key)) continue;               /* pass 3 */
+            if (xl_quarantined(key)) continue;              /* never by text */
             const char *eval = g_hash_table_lookup(eng, key);
             const char *tval = g_hash_table_lookup(tgt, key);
             if (!tval || !tval[0]) continue;
-            xl_insert(s_xlate, xl_normalize(eval), tval, TRUE);
+            xl_insert(s_xlate, xl_normalize(eval), tval, FALSE);
         }
 
         /* Pass 3 — reuse-harvest sections, fill-gaps only, in fixed
@@ -1205,6 +1303,20 @@ const char *i18n_translate(const char *english)
     if (!s_xlate || g_hash_table_size(s_xlate) == 0) return english;
     char *norm = xl_normalize(english);
     const char *t = g_hash_table_lookup(s_xlate, norm);
+    /* GAP-192 — ellipsis fallback (macOS cfd2fbd #349): "…"-suffixed
+     * titles retry dotless, bridging HIG wording to the Windows rows
+     * ("Find in Files…" → cmd 43013 "Find in Fi&les"). The translated
+     * value keeps whatever the translator wrote. xl_normalize already
+     * folded "..." to "…" (UTF-8 E2 80 A6, 3 bytes). */
+    if (!t) {
+        size_t n = strlen(norm);
+        if (n > 3 && memcmp(norm + n - 3, "\xe2\x80\xa6", 3) == 0) {
+            norm[n - 3] = '\0';
+            g_strchomp(norm);
+            if (strlen(norm) > 1)
+                t = g_hash_table_lookup(s_xlate, norm);
+        }
+    }
     g_free(norm);
     return t ? t : english;     /* translated value lives in s_xlate */
 }

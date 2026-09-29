@@ -1682,6 +1682,18 @@ The comments are here for explanation, it's not necessary to translate them.
 				<Item id="90455" name="Немагчыма перазагрузіць &quot;%@&quot;"/>
 				<Item id="90456" name="Не ўдалося прачытаць файл."/>
 				<Item id="90457" name="Выберыце, дзе будзе адлюстроўвацца кожная кнопка на панэлі інструментаў Liquid Glass: на капсуле групы (панэлі інструментаў), у дадатковым меню групы ▾ або схавана."/>
+				<Item id="90458" name="Ахвяруйце на падтрымку развіцця"/>
+				<Item id="90459" name="Усталюйце інструменты каманднага радка"/>
+				<Item id="90460" name="Паказаць цені за капсуламі панэлі інструментаў"/>
+				<Item id="90461" name="Ахвяраваць"/>
+				<Item id="90462" name="Наборы знакаў"/>
+				<Item id="90463" name="Мінімізаваць"/>
+				<Item id="90464" name="Схаваць Nextpad++"/>
+				<Item id="90465" name="Схаваць іншыя"/>
+				<Item id="90466" name="Паказаць усе"/>
+				<Item id="90467" name="Выйсці з Nextpad++"/>
+				<Item id="90468" name="Захаваць бягучы запісаны макрас…"/>
+				<Item id="90469" name="Абрэжце канчатковы прабел і захавайце"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

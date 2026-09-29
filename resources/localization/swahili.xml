@@ -1875,6 +1875,18 @@ Unaweza kuwezesha tena kidirisha hiki katika Mapendeleo baadaye."/>
 				<Item id="90455" name="Haikuweza kupakia upya &quot;%@&quot;"/>
 				<Item id="90456" name="Faili haikuweza kusomeka."/>
 				<Item id="90457" name="Chagua mahali ambapo kila kitufe kinatokea kwenye Liquid Glass upau wa vidhibiti: kwenye kapsuli ya kikundi (Upauzana), katika menyu ya ▾ ya kikundi, au Imefichwa."/>
+				<Item id="90458" name="Changia kwa Msaada wa Maendeleo"/>
+				<Item id="90459" name="Sakinisha Zana za Mstari wa Amri"/>
+				<Item id="90460" name="Onyesha vivuli nyuma ya vibonge vya upau wa vidhibiti"/>
+				<Item id="90461" name="Changia"/>
+				<Item id="90462" name="Seti za wahusika"/>
+				<Item id="90463" name="Punguza"/>
+				<Item id="90464" name="Ficha Nextpad++"/>
+				<Item id="90465" name="Ficha Wengine"/>
+				<Item id="90466" name="Onyesha Yote"/>
+				<Item id="90467" name="Acha Nextpad++"/>
+				<Item id="90468" name="Hifadhi Macro Iliyorekodiwa ya Sasa..."/>
+				<Item id="90469" name="Punguza Nafasi ya Kufuatilia na Uhifadhi"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

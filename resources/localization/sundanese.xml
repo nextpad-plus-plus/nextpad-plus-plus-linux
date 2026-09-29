@@ -1875,6 +1875,18 @@ Anjeun tiasa ngaktipkeun deui dialog ieu dina Preferences engké."/>
 				<Item id="90455" name="Teu tiasa ngamuat deui &quot;%@&quot;"/>
 				<Item id="90456" name="Berkas teu bisa dibaca."/>
 				<Item id="90457" name="Pilih dimana unggal tombol némbongan dina Liquid Glass toolbar: dina kapsul grup (Toolbar), dina menu ▾ overflow grup, atawa Hidden."/>
+				<Item id="90458" name="Sumbangan pikeun Ngarojong Pangwangunan"/>
+				<Item id="90459" name="Pasang Alat Jalur Komando"/>
+				<Item id="90460" name="Témbongkeun kalangkang tukangeun kapsul toolbar"/>
+				<Item id="90461" name="Nyumbangkeun"/>
+				<Item id="90462" name="Susunan karakter"/>
+				<Item id="90463" name="Ngaleutikan"/>
+				<Item id="90464" name="Sumputkeun Nextpad++"/>
+				<Item id="90465" name="Sumputkeun Batur"/>
+				<Item id="90466" name="Témbongkeun Sadaya"/>
+				<Item id="90467" name="Kaluar Nextpad++"/>
+				<Item id="90468" name="Simpen Makro Kacatet Ayeuna…"/>
+				<Item id="90469" name="Motong Trailing Spasi jeung Simpen"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1427,6 +1427,18 @@
 				<Item id="90455" name="&quot;%@&quot; पुन: लोड गर्न सकिएन"/>
 				<Item id="90456" name="फाइल पढ्न सकिएन।"/>
 				<Item id="90457" name="प्रत्येक बटन Liquid Glass उपकरणपट्टीमा देखा पर्ने ठाउँ छान्नुहोस्: समूह क्याप्सुलमा (उपकरणपट्टी), समूहको ▾ ओभरफ्लो मेनुमा, वा लुकेको।"/>
+				<Item id="90458" name="विकास समर्थन गर्न दान गर्नुहोस्"/>
+				<Item id="90459" name="कमाण्ड लाइन उपकरणहरू स्थापना गर्नुहोस्"/>
+				<Item id="90460" name="उपकरणपट्टी क्याप्सुल पछाडि छाया देखाउनुहोस्"/>
+				<Item id="90461" name="दान गर्नुहोस्"/>
+				<Item id="90462" name="क्यारेक्टर सेटहरू"/>
+				<Item id="90463" name="न्यूनतम गर्नुहोस्"/>
+				<Item id="90464" name="लुकाउनुहोस् Nextpad++"/>
+				<Item id="90465" name="अरूलाई लुकाउनुहोस्"/>
+				<Item id="90466" name="सबै देखाउनुहोस्"/>
+				<Item id="90467" name="छोड्नुहोस् Nextpad++"/>
+				<Item id="90468" name="हालको रेकर्ड गरिएको म्याक्रो बचत गर्नुहोस्..."/>
+				<Item id="90469" name="ट्रिम ट्रेलिङ स्पेस र बचत गर्नुहोस्"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->
@@ -1460,7 +1472,7 @@ ContextMenu.xML परिमार्जन गरेपछि प्रभा�
 			<SortingError title="क्रमबद्ध त्रुटि" message="रेखा $ INT_REPLACE $ को कारणले संख्यात्मक क्रमबद्ध गर्न असमर्थ।"/>
 			<ColumnModeTip title="स्तम्भ मोड सुझाव" message="कृपया स्तम्भ मोडमा स्विच गर्न &quot;ALT + माउस चयन &quot; वा &quot; Alt + Shift + एरो कुञ्जी &quot; प्रयोग गर्नुहोस्।"/>
 			<BufferInvalidWarning title="बचत असफल भयो" message="बचत गर्न सक्दैन: बफर अवैध छ।"/>
-			<DoCloseOrNot title="अवस्थित फाइल राख्नुहोस्" message="ऊ फाइल गर्दछ $ STR_REPLACE अब अवस्थित छैन।
+			<DoCloseOrNot title="अवस्थित फाइल राख्नुहोस्" message="ऊ फाइल गर्दछ $STR_REPLACE$ अब अवस्थित छैन।
 यस फाईललाई सम्पादकमा राख्नुहुन्छ?"/>
 			<DoDeleteOrNot title="फाइल हटाउनुहोस्" message="फाइल $ STR_REPLACE $;
 तपाईंको रीसायकल बिनमा सारिनेछ र यो कागजात बन्द d हुनेछ।
@@ -1638,7 +1650,7 @@ ContextMenu.xML परिमार्जन गरेपछि प्रभा�
 			<find-status-replaceinfiles-nb-replaced value="फाईलहरूमा बदल्नुहोस्: T_ INT_REPLACE। घटनाहरू प्रतिस्थापन गरियो"/>
 			<find-status-replaceinfiles-re-malformed value="खोल्नुहोस् सम्पादन फाइलमा बदल्नुहोस्: नियमित अभिव्यक्ति विकृत छ"/>
 			<find-status-replaceinOpenedfiles-1-replaced value="खोल्नुहोस् सम्पादन फाइलमा बदल्नुहोस्: १ घटना प्रतिस्थापन गरिएको थियो"/>
-			<find-status-replaceinOpenedfiles-nb-replaced value="खोल्नुहोस् सम्पादन फाइलहरूमा बदल्नुहोस्: $ INT_REPLACE। घटनाहरू प्रतिस्थापन गरियो"/>
+			<find-status-replaceinOpenedfiles-nb-replaced value="खोल्नुहोस् सम्पादन फाइलहरूमा बदल्नुहोस्: $INT_REPLACE$ घटनाहरू प्रतिस्थापन गरियो"/>
 			<find-status-mark-re-malformed value="मार्क: खोजी गर्न नियमित अभिव्यक्ति विकृत छ"/>
 			<find-status-invalid-re value="खोज्नुहोस्: अवैध नियमित अभिव्यक्ति"/>
 			<find-status-mark-1-match value="चिन्ह: १ खेल"/>

@@ -1381,6 +1381,18 @@
 				<Item id="90455" name="Ayikwazanga ukulayisha kabusha &quot;%@&quot;"/>
 				<Item id="90456" name="Ifayela alikwazanga ukufundwa."/>
 				<Item id="90457" name="Khetha lapho inkinobho ngayinye ivela khona Liquid Glass kubha yamathuluzi: ku-capsule yeqembu (Ibha yamathuluzi), kumenyu yokuchichima yeqembu ▾, noma Kufihliwe."/>
+				<Item id="90458" name="Nikela Ukusekela Intuthuko"/>
+				<Item id="90459" name="Faka Amathuluzi Womugqa Womyalo"/>
+				<Item id="90460" name="Bonisa izithunzi ngemuva kwamaphilisi ebha yamathuluzi"/>
+				<Item id="90461" name="Nikela"/>
+				<Item id="90462" name="Amasethi wezinhlamvu"/>
+				<Item id="90463" name="Nciphisa"/>
+				<Item id="90464" name="Fihla Nextpad++"/>
+				<Item id="90465" name="Fihla Abanye"/>
+				<Item id="90466" name="Bonisa Konke"/>
+				<Item id="90467" name="Yeka Nextpad++"/>
+				<Item id="90468" name="Londoloza Imakhro Yamanje Erekhodiwe..."/>
+				<Item id="90469" name="Sika Isikhala Sokulandela bese Ulondoloza"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

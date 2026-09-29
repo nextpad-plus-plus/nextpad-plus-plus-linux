@@ -1368,6 +1368,18 @@
 				<Item id="90455" name="Nepavyko iš naujo įkelti „%@“"/>
 				<Item id="90456" name="Failo nuskaityti nepavyko."/>
 				<Item id="90457" name="Pasirinkite, kur Liquid Glass įrankių juostoje bus rodomas kiekvienas mygtukas: grupės kapsulėje (įrankių juostoje), grupės ▾ perpildymo meniu arba Paslėptoje."/>
+				<Item id="90458" name="Aukokite plėtrai paremti"/>
+				<Item id="90459" name="Įdiekite komandų eilutės įrankius"/>
+				<Item id="90460" name="Rodyti šešėlius už įrankių juostos kapsulių"/>
+				<Item id="90461" name="Paaukoti"/>
+				<Item id="90462" name="Simbolių rinkiniai"/>
+				<Item id="90463" name="Sumažinti"/>
+				<Item id="90464" name="Slėpti Nextpad++"/>
+				<Item id="90465" name="Slėpti kitus"/>
+				<Item id="90466" name="Rodyti viską"/>
+				<Item id="90467" name="Išeiti iš Nextpad++"/>
+				<Item id="90468" name="Išsaugoti esamą įrašytą makrokomandą…"/>
+				<Item id="90469" name="Apkarpykite užpakalinę erdvę ir sutaupykite"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ saugo bylos vietą, jo neversti -->

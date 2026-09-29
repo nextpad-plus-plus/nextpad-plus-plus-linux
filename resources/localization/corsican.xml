@@ -1902,6 +1902,18 @@ Pudete attivà torna st’ozzione in u dialogu di e preferenze."/>
 				<Item id="90455" name="Ùn pudia micca ricaricà &quot;%@&quot;"/>
 				<Item id="90456" name="U schedariu ùn pudia esse leghje."/>
 				<Item id="90457" name="Sceglie induve ogni buttone apparisce in a barra di strumenti Liquid Glass: nantu à a capsula di u gruppu (Toolbar), in u menu di overflow ▾ di u gruppu, o Hidden."/>
+				<Item id="90458" name="Donate per sustene u sviluppu"/>
+				<Item id="90459" name="Installa Strumenti di Linea di Command"/>
+				<Item id="90460" name="Mostra l'ombra daretu à e capsule di a barra di strumenti"/>
+				<Item id="90461" name="Donate"/>
+				<Item id="90462" name="Set di caratteri"/>
+				<Item id="90463" name="Minimizà"/>
+				<Item id="90464" name="Nascondi Nextpad++"/>
+				<Item id="90465" name="Nascondi l'altri"/>
+				<Item id="90466" name="Mostra tuttu"/>
+				<Item id="90467" name="Esci da Nextpad++"/>
+				<Item id="90468" name="Salvà a macro registrata attuale..."/>
+				<Item id="90469" name="Tagliate u Spaziu Finale è Salvate"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

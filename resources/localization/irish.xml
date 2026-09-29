@@ -1498,6 +1498,18 @@ You can define several column markers by using white space to separate the diffe
 				<Item id="90455" name="Níorbh fhéidir &quot;%@&quot; a athlódáil"/>
 				<Item id="90456" name="Níorbh fhéidir an comhad a léamh."/>
 				<Item id="90457" name="Roghnaigh cá bhfuil gach cnaipe sa bharra uirlisí Liquid Glass: ar an capsule grúpa (Bar Uirlisí), i roghchlár ró-shreabhadh an ghrúpa ▾, nó Hidden."/>
+				<Item id="90458" name="Deonaigh chun Tacú le Forbairt"/>
+				<Item id="90459" name="Suiteáil Uirlisí Líne Ordú"/>
+				<Item id="90460" name="Taispeáin scáthanna taobh thiar de na capsúil barra uirlisí"/>
+				<Item id="90461" name="Síntiúis"/>
+				<Item id="90462" name="Leagann carachtar"/>
+				<Item id="90463" name="Íoslaghdaigh"/>
+				<Item id="90464" name="Folaigh Nextpad++"/>
+				<Item id="90465" name="Folaigh Daoine Eile"/>
+				<Item id="90466" name="Taispeáin Uile"/>
+				<Item id="90467" name="Scoir Nextpad++"/>
+				<Item id="90468" name="Sábháil an Macra Taifeadta Reatha…"/>
+				<Item id="90469" name="Spás Trailing Baile Átha Troim agus Sábháil"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

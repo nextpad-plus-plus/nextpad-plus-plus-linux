@@ -1467,6 +1467,18 @@ Siz bir necha marker ustunlarini probellar orqali belgilashingiz mumkin."/>
 				<Item id="90455" name="“%@” qayta yuklanmadi"/>
 				<Item id="90456" name="Faylni oʻqib boʻlmadi."/>
 				<Item id="90457" name="Har bir tugma Liquid Glass asboblar panelida qayerda paydo boʻlishini tanlang: guruh kapsulasida (Asboblar paneli), guruhning ▾ ortiqcha menyusida yoki Yashirin."/>
+				<Item id="90458" name="Rivojlanishni qo'llab-quvvatlash uchun xayriya qiling"/>
+				<Item id="90459" name="Buyruqlar qatori vositalarini o'rnating"/>
+				<Item id="90460" name="Asboblar paneli kapsulalari orqasidagi soyalarni ko'rsatish"/>
+				<Item id="90461" name="Xayriya qiling"/>
+				<Item id="90462" name="Belgilar to'plami"/>
+				<Item id="90463" name="Minimallashtirish"/>
+				<Item id="90464" name="Nextpad++ berkitish"/>
+				<Item id="90465" name="Boshqalarni yashirish"/>
+				<Item id="90466" name="Hammasini ko'rsatish"/>
+				<Item id="90467" name="Nextpad++ dan chiqish"/>
+				<Item id="90468" name="Joriy yozib olingan makroni saqlash…"/>
+				<Item id="90469" name="Bo'sh joyni qisqartiring va saqlang"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

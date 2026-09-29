@@ -1875,6 +1875,18 @@ Sampeyan bisa ngaktifake maneh dialog iki ing Preferensi mengko."/>
 				<Item id="90455" name="Ora bisa muat ulang &quot;%@&quot;"/>
 				<Item id="90456" name="File ora bisa diwaca."/>
 				<Item id="90457" name="Pilih ing ngendi saben tombol katon ing toolbar Liquid Glass: ing kapsul grup (Toolbar), ing menu ▾ overflow grup, utawa Didhelikake."/>
+				<Item id="90458" name="Sumbangan kanggo Dhukungan Pembangunan"/>
+				<Item id="90459" name="Instal Alat Command Line"/>
+				<Item id="90460" name="Tampilake bayangan ing mburi kapsul toolbar"/>
+				<Item id="90461" name="nyumbang"/>
+				<Item id="90462" name="Set karakter"/>
+				<Item id="90463" name="nyilikake"/>
+				<Item id="90464" name="Singidaken Nextpad++"/>
+				<Item id="90465" name="Singidaken Liyane"/>
+				<Item id="90466" name="Tampilake Kabeh"/>
+				<Item id="90467" name="Mungkasi Nextpad++"/>
+				<Item id="90468" name="Simpen Macro sing Direkam Saiki…"/>
+				<Item id="90469" name="Potong Spasi Trailing lan Simpen"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

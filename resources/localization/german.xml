@@ -1879,6 +1879,18 @@ Diese Wahl kann jederzeit in den Einstellungen angepasst werden."/>
 				<Item id="90455" name="„%@“ konnte nicht neu geladen werden"/>
 				<Item id="90456" name="Die Datei konnte nicht gelesen werden."/>
 				<Item id="90457" name="Wählen Sie aus, wo jede Schaltfläche in der Liquid Glass-Symbolleiste angezeigt wird: in der Gruppenkapsel (Symbolleiste), im ▾-Überlaufmenü der Gruppe oder ausgeblendet."/>
+				<Item id="90458" name="Spenden Sie, um die Entwicklung zu unterstützen"/>
+				<Item id="90459" name="Befehlszeilentools installieren"/>
+				<Item id="90460" name="Schatten hinter Symbolleistenkapseln anzeigen"/>
+				<Item id="90461" name="Spenden"/>
+				<Item id="90462" name="Zeichensätze"/>
+				<Item id="90463" name="Minimieren"/>
+				<Item id="90464" name="Nextpad++ ausblenden"/>
+				<Item id="90465" name="Andere ausblenden"/>
+				<Item id="90466" name="Alle einblenden"/>
+				<Item id="90467" name="Nextpad++ beenden"/>
+				<Item id="90468" name="Aktuelles aufgezeichnetes Makro speichern…"/>
+				<Item id="90469" name="Nachgestelltes Leerzeichen kürzen und speichern"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1684,6 +1684,18 @@ Updated to v8.6 fixed version
 				<Item id="90455" name="Ei voitu ladata uudelleen &quot;%@&quot;"/>
 				<Item id="90456" name="Tiedostoa ei voitu lukea."/>
 				<Item id="90457" name="Valitse, missä kukin painike näkyy Liquid Glass-työkalupalkissa: ryhmäkapselissa (työkalupalkissa), ryhmän ▾ ylivuotovalikossa tai Piilotettu."/>
+				<Item id="90458" name="Lahjoita kehityksen tukemiseen"/>
+				<Item id="90459" name="Asenna komentorivityökalut"/>
+				<Item id="90460" name="Näytä varjot työkalupalkin kapseleiden takana"/>
+				<Item id="90461" name="Lahjoita"/>
+				<Item id="90462" name="Hahmosarjat"/>
+				<Item id="90463" name="Minimoi"/>
+				<Item id="90464" name="Piilota Nextpad++"/>
+				<Item id="90465" name="Piilota Muut"/>
+				<Item id="90466" name="Näytä kaikki"/>
+				<Item id="90467" name="Lopeta Nextpad++"/>
+				<Item id="90468" name="Tallenna nykyinen tallennettu makro…"/>
+				<Item id="90469" name="Leikkaa perässä olevaa tilaa ja säästä"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

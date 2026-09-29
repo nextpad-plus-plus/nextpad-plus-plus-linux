@@ -1811,6 +1811,18 @@ Translation note:
 				<Item id="90455" name="&quot;%@&quot;을(를) 다시 로드할 수 없습니다."/>
 				<Item id="90456" name="파일을 읽을 수 없습니다."/>
 				<Item id="90457" name="Liquid Glass 툴바에서 각 버튼이 표시되는 위치를 선택합니다(그룹 캡슐(툴바), 그룹의 ▾ 더보기 메뉴 또는 숨김)."/>
+				<Item id="90458" name="개발 지원을 위해 기부"/>
+				<Item id="90459" name="명령줄 도구 설치"/>
+				<Item id="90460" name="도구 모음 캡슐 뒤에 그림자 표시"/>
+				<Item id="90461" name="기부"/>
+				<Item id="90462" name="문자 세트"/>
+				<Item id="90463" name="최소화"/>
+				<Item id="90464" name="Nextpad++ 숨기기"/>
+				<Item id="90465" name="다른 사람 숨기기"/>
+				<Item id="90466" name="모두 표시"/>
+				<Item id="90467" name="Nextpad++ 종료"/>
+				<Item id="90468" name="현재 기록된 매크로 저장…"/>
+				<Item id="90469" name="후행 공백을 잘라내고 저장"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

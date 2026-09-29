@@ -1393,6 +1393,18 @@ By Hiro5 <groccat at gmail>
 				<Item id="90455" name="No s'ha pogut tornar a carregar &quot;%@&quot;"/>
 				<Item id="90456" name="No s'ha pogut llegir el fitxer."/>
 				<Item id="90457" name="Trieu on apareix cada botó a la barra d'eines Liquid Glass: a la càpsula del grup (Barra d'eines), al menú de desbordament ▾ del grup o Ocult."/>
+				<Item id="90458" name="Donar per donar suport al desenvolupament"/>
+				<Item id="90459" name="Instal·leu les eines de línia d'ordres"/>
+				<Item id="90460" name="Mostra les ombres darrere de les càpsules de la barra d'eines"/>
+				<Item id="90461" name="Donar"/>
+				<Item id="90462" name="Conjunts de caràcters"/>
+				<Item id="90463" name="Minimitzar"/>
+				<Item id="90464" name="Amaga Nextpad++"/>
+				<Item id="90465" name="Amaga els altres"/>
+				<Item id="90466" name="Mostra-ho tot"/>
+				<Item id="90467" name="Surt de Nextpad++"/>
+				<Item id="90468" name="Desa la macro gravada actual..."/>
+				<Item id="90469" name="Retalla l'espai final i desa"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

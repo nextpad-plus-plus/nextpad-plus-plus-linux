@@ -1716,6 +1716,18 @@ Anda dapat mengaktifkan kembali dialog ini di Preferensi nanti."/>
 				<Item id="90455" name="Tidak dapat memuat ulang &quot;%@&quot;"/>
 				<Item id="90456" name="File tidak dapat dibaca."/>
 				<Item id="90457" name="Pilih di mana setiap tombol muncul di bilah alat Liquid Glass: di kapsul grup (Bilah Alat), di menu tambahan ▾ grup, atau Tersembunyi."/>
+				<Item id="90458" name="Donasi untuk Mendukung Pembangunan"/>
+				<Item id="90459" name="Instal Alat Baris Perintah"/>
+				<Item id="90460" name="Tampilkan bayangan di belakang kapsul toolbar"/>
+				<Item id="90461" name="Donasi"/>
+				<Item id="90462" name="Kumpulan karakter"/>
+				<Item id="90463" name="Minimalkan"/>
+				<Item id="90464" name="Sembunyikan Nextpad++"/>
+				<Item id="90465" name="Sembunyikan Lainnya"/>
+				<Item id="90466" name="Tampilkan Semua"/>
+				<Item id="90467" name="Keluar Nextpad++"/>
+				<Item id="90468" name="Simpan Makro yang Direkam Saat Ini…"/>
+				<Item id="90469" name="Pangkas Ruang Tambahan dan Simpan"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

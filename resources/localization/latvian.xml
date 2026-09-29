@@ -1268,6 +1268,18 @@
 				<Item id="90455" name="Nevarēja atkārtoti ielādēt &quot;%@&quot;"/>
 				<Item id="90456" name="Failu nevarēja nolasīt."/>
 				<Item id="90457" name="Izvēlieties, kur Liquid Glass rīkjoslā ir redzama katra poga: grupas kapsulā (rīkjoslā), grupas pārpildes izvēlnē ▾ vai paslēptā."/>
+				<Item id="90458" name="Ziedojiet attīstības atbalstam"/>
+				<Item id="90459" name="Instalējiet komandrindas rīkus"/>
+				<Item id="90460" name="Rādīt ēnas aiz rīkjoslas kapsulām"/>
+				<Item id="90461" name="Ziedot"/>
+				<Item id="90462" name="Rakstzīmju kopas"/>
+				<Item id="90463" name="Minimizēt"/>
+				<Item id="90464" name="Slēpt Nextpad++"/>
+				<Item id="90465" name="Paslēpt citus"/>
+				<Item id="90466" name="Rādīt visu"/>
+				<Item id="90467" name="Iziet no Nextpad++"/>
+				<Item id="90468" name="Saglabāt pašreizējo ierakstīto makro…"/>
+				<Item id="90469" name="Apgrieziet aizmugures vietu un ietaupiet"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

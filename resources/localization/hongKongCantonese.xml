@@ -1978,6 +1978,18 @@
 				<Item id="90455" name="無法重新載入“%@”"/>
 				<Item id="90456" name="無法讀取該檔案。"/>
 				<Item id="90457" name="選擇每個按鈕在 Liquid Glass 工具列中的顯示位置：在群組膠囊（工具列）上、在群組的 ▾ 溢位選單中或隱藏。"/>
+				<Item id="90458" name="捐贈支持發展"/>
+				<Item id="90459" name="安裝命令列工具"/>
+				<Item id="90460" name="顯示工具列膠囊後面的陰影"/>
+				<Item id="90461" name="捐贈"/>
+				<Item id="90462" name="字元集"/>
+				<Item id="90463" name="最小化"/>
+				<Item id="90464" name="隱藏Nextpad++"/>
+				<Item id="90465" name="隱藏其他人"/>
+				<Item id="90466" name="顯示全部"/>
+				<Item id="90467" name="退出Nextpad++"/>
+				<Item id="90468" name="儲存目前錄製的巨集..."/>
+				<Item id="90469" name="修剪尾隨空格並保存"/>
 			</MacStrings>
 		</Dialog>
 

@@ -1791,6 +1791,18 @@ To pogovorno okno lahko pozneje znova aktivirate v nastavitvah."/>
 				<Item id="90455" name="Ni bilo mogoče znova naložiti »%@«"/>
 				<Item id="90456" name="Datoteke ni bilo mogoče prebrati."/>
 				<Item id="90457" name="Izberite, kje v orodni vrstici Liquid Glass se pojavi posamezen gumb: v kapsuli skupine (Orodna vrstica), v prelivnem meniju ▾ skupine ali Skrito."/>
+				<Item id="90458" name="Donirajte za podporo razvoju"/>
+				<Item id="90459" name="Namestite orodja ukazne vrstice"/>
+				<Item id="90460" name="Pokaži sence za kapsulami orodne vrstice"/>
+				<Item id="90461" name="Donirajte"/>
+				<Item id="90462" name="Nizi znakov"/>
+				<Item id="90463" name="Zmanjšaj"/>
+				<Item id="90464" name="Skrij Nextpad++"/>
+				<Item id="90465" name="Skrij druge"/>
+				<Item id="90466" name="Prikaži vse"/>
+				<Item id="90467" name="Zapri Nextpad++"/>
+				<Item id="90468" name="Shrani trenutno posneti makro ..."/>
+				<Item id="90469" name="Odrežite zadnji prostor in shranite"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

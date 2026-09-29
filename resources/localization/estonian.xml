@@ -1328,6 +1328,18 @@ https://github.com/AndresTraks/
 				<Item id="90455" name="&quot;%@&quot; ei saanud uuesti laadida"/>
 				<Item id="90456" name="Faili ei saanud lugeda."/>
 				<Item id="90457" name="Valige, kus iga nuppu Liquid Glass tööriistaribal kuvatakse: rühma kapslil (tööriistaribal), grupi ▾ ülevoolumenüüs või Peidetud."/>
+				<Item id="90458" name="Anneta arengu toetamiseks"/>
+				<Item id="90459" name="Installige käsurea tööriistad"/>
+				<Item id="90460" name="Kuva tööriistariba kapslite taga olevad varjud"/>
+				<Item id="90461" name="Anneta"/>
+				<Item id="90462" name="Tähemärgikomplektid"/>
+				<Item id="90463" name="Minimeeri"/>
+				<Item id="90464" name="Peida Nextpad++"/>
+				<Item id="90465" name="Peida teised"/>
+				<Item id="90466" name="Kuva kõik"/>
+				<Item id="90467" name="Lõpeta Nextpad++"/>
+				<Item id="90468" name="Salvesta praegune salvestatud makro…"/>
+				<Item id="90469" name="Kärbi mahajäänud ruumi ja säästa"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

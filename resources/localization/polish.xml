@@ -1871,6 +1871,18 @@ W oknie ustawień możesz przywrócić to potwierdzenie w dowolnym momencie."/>
 				<Item id="90455" name="Nie można ponownie załadować „%@”"/>
 				<Item id="90456" name="Nie można odczytać pliku."/>
 				<Item id="90457" name="Wybierz miejsce wyświetlania każdego przycisku na pasku narzędzi Liquid Glass: w kapsule grupy (pasek narzędzi), w rozszerzonym menu grupy ▾ lub w ukryciu."/>
+				<Item id="90458" name="Przekaż darowiznę na wsparcie rozwoju"/>
+				<Item id="90459" name="Zainstaluj Narzędzia wiersza poleceń"/>
+				<Item id="90460" name="Pokaż cienie za kapsułami paska narzędzi"/>
+				<Item id="90461" name="Przekaż darowiznę"/>
+				<Item id="90462" name="Zestawy znaków"/>
+				<Item id="90463" name="Minimalizuj"/>
+				<Item id="90464" name="Ukryj Nextpad++"/>
+				<Item id="90465" name="Ukryj inne"/>
+				<Item id="90466" name="Pokaż wszystko"/>
+				<Item id="90467" name="Zakończ Nextpad++"/>
+				<Item id="90468" name="Zapisz aktualnie zarejestrowane makro…"/>
+				<Item id="90469" name="Przytnij spację końcową i zapisz"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

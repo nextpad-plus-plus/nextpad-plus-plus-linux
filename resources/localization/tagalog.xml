@@ -969,6 +969,18 @@
 				<Item id="90455" name="Hindi ma-reload ang &quot;%@&quot;"/>
 				<Item id="90456" name="Hindi mabasa ang file."/>
 				<Item id="90457" name="Piliin kung saan lalabas ang bawat button sa toolbar ng Liquid Glass: sa capsule ng grupo (Toolbar), sa ▾ overflow menu ng grupo, o Nakatago."/>
+				<Item id="90458" name="Mag-donate para Suportahan ang Pag-unlad"/>
+				<Item id="90459" name="I-install ang Command Line Tools"/>
+				<Item id="90460" name="Magpakita ng mga anino sa likod ng mga kapsula ng toolbar"/>
+				<Item id="90461" name="Mag-donate"/>
+				<Item id="90462" name="Mga set ng character"/>
+				<Item id="90463" name="I-minimize"/>
+				<Item id="90464" name="Itago ang Nextpad++"/>
+				<Item id="90465" name="Itago ang Iba"/>
+				<Item id="90466" name="Ipakita ang Lahat"/>
+				<Item id="90467" name="Umalis sa Nextpad++"/>
+				<Item id="90468" name="I-save ang Kasalukuyang Naka-record na Macro..."/>
+				<Item id="90469" name="I-trim ang Trailing Space at I-save"/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

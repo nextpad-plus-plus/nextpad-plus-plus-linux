@@ -1868,6 +1868,18 @@ Pode reactivalo en Preferencias se o desexa."/>
 				<Item id="90455" name="Non se puido cargar de novo &quot;%@&quot;"/>
 				<Item id="90456" name="Non se puido ler o ficheiro."/>
 				<Item id="90457" name="Escolla onde aparece cada botón na barra de ferramentas Liquid Glass: na cápsula do grupo (Barra de ferramentas), no menú de desbordamento ▾ do grupo ou Oculto."/>
+				<Item id="90458" name="Doa para apoiar o desenvolvemento"/>
+				<Item id="90459" name="Instalar ferramentas de liña de comandos"/>
+				<Item id="90460" name="Mostra sombras detrás das cápsulas da barra de ferramentas"/>
+				<Item id="90461" name="Doa"/>
+				<Item id="90462" name="Conxuntos de caracteres"/>
+				<Item id="90463" name="Minimizar"/>
+				<Item id="90464" name="Ocultar Nextpad++"/>
+				<Item id="90465" name="Ocultar Outros"/>
+				<Item id="90466" name="Mostrar todo"/>
+				<Item id="90467" name="Saír de Nextpad++"/>
+				<Item id="90468" name="Gardar a macro gravada actual..."/>
+				<Item id="90469" name="Recorta o espazo final e garda"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

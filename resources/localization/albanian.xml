@@ -1280,6 +1280,18 @@
 				<Item id="90455" name="&quot;%@&quot; nuk mund të ringarkohej"/>
 				<Item id="90456" name="Skedari nuk mund të lexohej."/>
 				<Item id="90457" name="Zgjidhni ku të shfaqet secili buton në shiritin e veglave Liquid Glass: në kapsulën e grupit (Toolbar), në menynë ▾ të tejmbushjes së grupit ose Fshehur."/>
+				<Item id="90458" name="Dhuroni për të mbështetur zhvillimin"/>
+				<Item id="90459" name="Instaloni mjetet e linjës së komandës"/>
+				<Item id="90460" name="Shfaq hijet pas kapsulave të shiritit të veglave"/>
+				<Item id="90461" name="Dhuroni"/>
+				<Item id="90462" name="Komplete karakteresh"/>
+				<Item id="90463" name="Minimizoje"/>
+				<Item id="90464" name="Fshih Nextpad++"/>
+				<Item id="90465" name="Fshih të tjerët"/>
+				<Item id="90466" name="Shfaq të gjitha"/>
+				<Item id="90467" name="Dil nga Nextpad++"/>
+				<Item id="90468" name="Ruaj makro aktuale të regjistruar…"/>
+				<Item id="90469" name="Shkurtoni hapësirën pasuese dhe ruajeni"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1868,6 +1868,18 @@ Pode reativar esta janela de diálogo nas preferências mais tarde."/>
 				<Item id="90455" name="Não foi possível recarregar &quot;%@&quot;"/>
 				<Item id="90456" name="O arquivo não pôde ser lido."/>
 				<Item id="90457" name="Escolha onde cada botão aparece na barra de ferramentas Liquid Glass: na cápsula do grupo (barra de ferramentas), no menu flutuante ▾ do grupo ou em Oculto."/>
+				<Item id="90458" name="Doe para apoiar o desenvolvimento"/>
+				<Item id="90459" name="Instale ferramentas de linha de comando"/>
+				<Item id="90460" name="Mostrar sombras atrás das cápsulas da barra de ferramentas"/>
+				<Item id="90461" name="Doe"/>
+				<Item id="90462" name="Conjuntos de caracteres"/>
+				<Item id="90463" name="Minimizar"/>
+				<Item id="90464" name="Ocultar Nextpad++"/>
+				<Item id="90465" name="Ocultar outros"/>
+				<Item id="90466" name="Mostrar tudo"/>
+				<Item id="90467" name="Sair de Nextpad++"/>
+				<Item id="90468" name="Salvar macro gravada atual…"/>
+				<Item id="90469" name="Corte o espaço à direita e economize"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

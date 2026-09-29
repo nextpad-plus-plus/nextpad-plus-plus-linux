@@ -1896,6 +1896,18 @@ Potvrzovací dialog můžete kdykoliv reaktivovat v &quot;Nastavení&quot;."/>
 				<Item id="90455" name="Nelze znovu načíst „%@“"/>
 				<Item id="90456" name="Soubor nelze přečíst."/>
 				<Item id="90457" name="Vyberte, kde se na panelu nástrojů Liquid Glass zobrazí jednotlivá tlačítka: v kapsli skupiny (panel nástrojů), v rozbalovací nabídce skupiny ▾ nebo Skrytě."/>
+				<Item id="90458" name="Přispějte na podporu rozvoje"/>
+				<Item id="90459" name="Nainstalujte nástroje příkazového řádku"/>
+				<Item id="90460" name="Zobrazit stíny za kapslemi panelu nástrojů"/>
+				<Item id="90461" name="Darovat"/>
+				<Item id="90462" name="Znakové sady"/>
+				<Item id="90463" name="Minimalizovat"/>
+				<Item id="90464" name="Skrýt Nextpad++"/>
+				<Item id="90465" name="Skrýt ostatní"/>
+				<Item id="90466" name="Zobrazit vše"/>
+				<Item id="90467" name="Ukončit Nextpad++"/>
+				<Item id="90468" name="Uložit aktuálně nahrané makro…"/>
+				<Item id="90469" name="Zkraťte koncový prostor a ušetřete"/>
 			</MacStrings>
 		</Dialog>
 

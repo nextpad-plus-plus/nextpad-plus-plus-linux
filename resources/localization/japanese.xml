@@ -1499,7 +1499,7 @@ Translation note:
 				<Item id="90034" name="単語全体"/>
 				<Item id="90035" name="単語全体"/>
 				<Item id="90036" name="ラップ"/>
-				<Item id="90037" name="キャラクター"/>
+				<Item id="90037" name="文字"/>
 				<Item id="90038" name="HTML 名"/>
 				<Item id="90039" name="HTML 10 進数"/>
 				<Item id="90040" name="HTML 16 進数"/>
@@ -1875,6 +1875,18 @@ Translation note:
 				<Item id="90455" name="「%@」をリロードできませんでした"/>
 				<Item id="90456" name="ファイルを読み取れませんでした。"/>
 				<Item id="90457" name="各ボタンを Liquid Glass ツールバーのどこに表示するかを選択します。グループ カプセル (ツールバー)、グループの ▾ オーバーフロー メニュー、または [非表示] です。"/>
+				<Item id="90458" name="開発をサポートするために寄付する"/>
+				<Item id="90459" name="コマンドラインツールをインストールする"/>
+				<Item id="90460" name="ツールバーカプセルの背後に影を表示する"/>
+				<Item id="90461" name="寄付する"/>
+				<Item id="90462" name="文字セット"/>
+				<Item id="90463" name="最小化する"/>
+				<Item id="90464" name="Nextpad++を非表示"/>
+				<Item id="90465" name="ほかを非表示"/>
+				<Item id="90466" name="すべてを表示"/>
+				<Item id="90467" name="Nextpad++を終了"/>
+				<Item id="90468" name="現在記録されているマクロを保存…"/>
+				<Item id="90469" name="末尾のスペースをトリミングして保存"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

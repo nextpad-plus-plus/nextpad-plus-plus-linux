@@ -1874,6 +1874,18 @@ U kunt dit dialoogvenster later terug inschakelen via voorkeuren."/>
 				<Item id="90455" name="Kan '%@' niet opnieuw laden"/>
 				<Item id="90456" name="Het bestand kon niet worden gelezen."/>
 				<Item id="90457" name="Kies waar elke knop verschijnt in de Liquid Glass-werkbalk: op de groepscapsule (Toolbar), in het ▾ overloopmenu van de groep, of Verborgen."/>
+				<Item id="90458" name="Doneer om ontwikkeling te ondersteunen"/>
+				<Item id="90459" name="Installeer opdrachtregelprogramma's"/>
+				<Item id="90460" name="Toon schaduwen achter werkbalkcapsules"/>
+				<Item id="90461" name="Doneer"/>
+				<Item id="90462" name="Tekensets"/>
+				<Item id="90463" name="Minimaliseer"/>
+				<Item id="90464" name="Verberg Nextpad++"/>
+				<Item id="90465" name="Verberg anderen"/>
+				<Item id="90466" name="Toon alles"/>
+				<Item id="90467" name="Sluit Nextpad++ af"/>
+				<Item id="90468" name="Huidige opgenomen macro opslaan…"/>
+				<Item id="90469" name="Trim de volgruimte en bespaar"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

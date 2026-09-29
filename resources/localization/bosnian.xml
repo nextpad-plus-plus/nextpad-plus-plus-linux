@@ -1024,6 +1024,18 @@
 				<Item id="90455" name="Nije moguće ponovo učitati &quot;%@&quot;"/>
 				<Item id="90456" name="Datoteka se nije mogla pročitati."/>
 				<Item id="90457" name="Odaberite gdje će se svako dugme pojaviti na Liquid Glass traci sa alatkama: na kapsuli grupe (Toolbar), u ▾ meniju za prelivanje grupe ili Skriveno."/>
+				<Item id="90458" name="Donirajte za podršku razvoju"/>
+				<Item id="90459" name="Instalirajte alate komandne linije"/>
+				<Item id="90460" name="Prikaži senke iza kapsula trake sa alatkama"/>
+				<Item id="90461" name="Donirajte"/>
+				<Item id="90462" name="Skupovi znakova"/>
+				<Item id="90463" name="Minimizirajte"/>
+				<Item id="90464" name="Sakrij Nextpad++"/>
+				<Item id="90465" name="Sakrij druge"/>
+				<Item id="90466" name="Prikaži sve"/>
+				<Item id="90467" name="Napusti Nextpad++"/>
+				<Item id="90468" name="Sačuvaj trenutno snimljeni makro…"/>
+				<Item id="90469" name="Skratite zadnji prostor i uštedite"/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

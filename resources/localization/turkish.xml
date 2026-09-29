@@ -1864,6 +1864,18 @@ Bu pencereyi Tercihler içinden tekrar aktif edebilirsiniz."/>
 				<Item id="90455" name="&quot;%@&quot; yeniden yüklenemedi"/>
 				<Item id="90456" name="Dosya okunamadı."/>
 				<Item id="90457" name="Her düğmenin Liquid Glass araç çubuğunda nerede görüneceğini seçin: grup kapsülünde (Araç Çubuğu), grubun ▾ taşma menüsünde veya Gizli."/>
+				<Item id="90458" name="Gelişimi Desteklemek İçin Bağış Yapın"/>
+				<Item id="90459" name="Komut Satırı Araçlarını Yükleme"/>
+				<Item id="90460" name="Araç çubuğu kapsüllerinin arkasındaki gölgeleri göster"/>
+				<Item id="90461" name="Bağış yap"/>
+				<Item id="90462" name="Karakter setleri"/>
+				<Item id="90463" name="Küçült"/>
+				<Item id="90464" name="Nextpad++'ı gizle"/>
+				<Item id="90465" name="Diğerlerini Gizle"/>
+				<Item id="90466" name="Tümünü Göster"/>
+				<Item id="90467" name="Nextpad++'dan çık"/>
+				<Item id="90468" name="Geçerli Kaydedilen Makroyu Kaydet…"/>
+				<Item id="90469" name="Sondaki Alanı Kırpın ve Tasarruf Edin"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1225,6 +1225,18 @@
 				<Item id="90455" name="No se pudo recargar &quot;%@&quot;"/>
 				<Item id="90456" name="No se pudo leer el archivo."/>
 				<Item id="90457" name="Elija dónde aparece cada botón en la barra de herramientas Liquid Glass: en la cápsula del grupo (barra de herramientas), en el menú adicional ▾ del grupo u oculto."/>
+				<Item id="90458" name="Donar para apoyar el desarrollo"/>
+				<Item id="90459" name="Instalar herramientas de línea de comando"/>
+				<Item id="90460" name="Mostrar sombras detrás de las cápsulas de la barra de herramientas"/>
+				<Item id="90461" name="Donar"/>
+				<Item id="90462" name="Conjuntos de caracteres"/>
+				<Item id="90463" name="minimizar"/>
+				<Item id="90464" name="Ocultar Nextpad++"/>
+				<Item id="90465" name="Ocultar otros"/>
+				<Item id="90466" name="Mostrar todo"/>
+				<Item id="90467" name="Salir Nextpad++"/>
+				<Item id="90468" name="Guardar la macro grabada actual…"/>
+				<Item id="90469" name="Recortar el espacio final y ahorrar"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>
