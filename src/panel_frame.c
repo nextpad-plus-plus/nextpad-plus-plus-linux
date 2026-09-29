@@ -626,16 +626,26 @@ static void install_panel_selection_css_once(void)
     if (done) return;
     done = TRUE;
     const char *css =
+        /* Neutral tint of the CURRENT text colour, so the one value
+         * adapts to the mode (was hardcoded #dcdcdc — light grey under
+         * dark mode's white text made selected rows unreadable, user
+         * report 2026-09-29): light mode ~#d9d9d9, dark mode ~#4c4c4c.
+         * The tint is SEMI-TRANSPARENT, so it must paint exactly once —
+         * the row carries it and the cell layer goes transparent
+         * (row+cell both tinted measured as a double-stacked ~#676767). */
         /* GtkListView / GtkColumnView */
         ".npp-panel-content listview > row:selected,"
-        ".npp-panel-content listview > row:selected cell,"
         /* GtkTreeView (gtk_tree_view_new_with_model). The selection
          * paints on the .view child node when a row is :selected. */
         ".npp-panel-content treeview.view:selected,"
         ".npp-panel-content treeview > cell:selected,"
         /* GtkListBox */
         ".npp-panel-content list > row:selected {"
-        "  background-color: #dcdcdc;"
+        "  background-color: alpha(currentColor, 0.15);"
+        "  color: inherit;"
+        "}"
+        ".npp-panel-content listview > row:selected cell {"
+        "  background-color: transparent;"
         "  color: inherit;"
         "}";
     GtkCssProvider *p = gtk_css_provider_new();

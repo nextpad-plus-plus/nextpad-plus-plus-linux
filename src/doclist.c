@@ -497,9 +497,15 @@ static void install_doclist_css_once(void)
         "columnview.doclist-cv > listview > row.doclist-color-3:not(:selected) { background-color: rgba(122,201,245,0.5); }"
         "columnview.doclist-cv > listview > row.doclist-color-4:not(:selected) { background-color: rgba(245,182,122,0.5); }"
         "columnview.doclist-cv > listview > row.doclist-color-5:not(:selected) { background-color: rgba(240,140,240,0.5); }"
-        "columnview.doclist-cv > listview > row:selected,"
+        /* Mode-adaptive neutral grey (see panel_frame.c — was #dcdcdc,
+         * unreadable under dark mode's white text). Semi-transparent, so
+         * it paints ONCE on the row; the cell layer stays transparent. */
+        "columnview.doclist-cv > listview > row:selected {"
+        "  background-color: alpha(currentColor, 0.15);"
+        "  color: inherit;"
+        "}"
         "columnview.doclist-cv > listview > row:selected cell {"
-        "  background-color: #dcdcdc;"
+        "  background-color: transparent;"
         "  color: inherit;"
         "}";
     GtkCssProvider *p = gtk_css_provider_new();
