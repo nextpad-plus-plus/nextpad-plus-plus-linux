@@ -284,6 +284,32 @@ static void theme_install_corner_css(void)
         GTK_STYLE_PROVIDER_PRIORITY_APPLICATION + 10);
 }
 
+/* Tooltips: GTK themes ship DARK tooltips in BOTH variants (Adwaita and
+ * Yaru alike), while macOS pairs the tooltip with the mode — light grey
+ * with near-black text in light mode (user request 2026-09-29, macOS
+ * screenshots). Dark mode keeps the theme's own dark tooltip untouched;
+ * light mode swaps in the macOS-like palette. Provider priority beats
+ * theme specificity (GTK sorts providers before selectors), so plain
+ * `tooltip` reliably overrides the theme's `tooltip.background`. */
+static GtkCssProvider *s_tooltip_css = NULL;
+
+static void theme_install_tooltip_css(gboolean dark)
+{
+    if (!s_tooltip_css) {
+        s_tooltip_css = gtk_css_provider_new();
+        gtk_style_context_add_provider_for_display(
+            gdk_display_get_default(), GTK_STYLE_PROVIDER(s_tooltip_css),
+            GTK_STYLE_PROVIDER_PRIORITY_APPLICATION + 10);
+    }
+    gtk_css_provider_load_from_data(s_tooltip_css,
+        dark ? "" :
+        "tooltip, tooltip.background {\n"
+        "  background-color: #ececec;\n"
+        "  color: rgba(0,0,0,0.92);\n"
+        "  border: 1px solid rgba(0,0,0,0.18);\n"
+        "}\n", -1);
+}
+
 void theme_apply(ThemeMode mode)
 {
     theme_install_corner_css();
@@ -296,6 +322,9 @@ void theme_apply(ThemeMode mode)
      *    headerbars, etc.) repaints into the right palette — including the
      *    light-variant gtk-theme-name swap when the desktop theme is dark. */
     theme_apply_gtk_settings(dark);
+
+    /* 2b) Mode-matched tooltip palette (macOS parity, 2026-09-29). */
+    theme_install_tooltip_css(dark);
 
     /* 3) Load matching Scintilla theme. */
     gboolean theme_loaded = load_theme_for_mode(dark);
