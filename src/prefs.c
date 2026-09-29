@@ -3287,6 +3287,14 @@ void prefs_dialog_show(GtkWidget *parent)
         GTK_DIALOG_DESTROY_WITH_PARENT,
         i18n_translate("_Close"), GTK_RESPONSE_CLOSE,
         NULL);
+    /* GH #11/#9 — the titlebar X sends close-request, whose GTK4 default
+     * DESTROYS the window; s_prefs_dlg then dangled and the next open
+     * presented freed memory (no-op with Gtk-CRITICALs, the Style
+     * Configurator when its allocation reused the slab, or a crash).
+     * hide-on-close makes X behave like the Close button — the dialog
+     * hides and the singleton stays valid (styleeditor.c precedent;
+     * same class as the plugin DIALOG RULE). */
+    gtk_window_set_hide_on_close(GTK_WINDOW(s_prefs_dlg), TRUE);
     gtk_window_set_default_size(GTK_WINDOW(s_prefs_dlg), 600, 500);
 
     /* Nudge the Close button 5px up and 10px left of its default
