@@ -321,6 +321,9 @@ static gboolean reload_doc_from_disk_with_enc(NppDoc *doc,
                                               char **err_msg)
 {
     if (err_msg) *err_msg = NULL;
+    doc->dirty_from_backup = FALSE;   /* GH #19 — buffer will match disk;
+                                       * the reload's savepoint then cleans
+                                       * the stale backup as before. */
     gchar  *contents = NULL;
     gsize   len      = 0;
     GError *err      = NULL;
@@ -2896,6 +2899,12 @@ static void on_sci_notify(GtkWidget *sci, SCNotification *n, gpointer data)
     unsigned int code = n->nmhdr.code;
 
     if (code == SCN_SAVEPOINTREACHED) {
+        /* GH #19 (macOS dfabea0) — a buffer restored/recovered from a
+         * backup has its save point at the BACKUP text, not any file:
+         * undoing back to the load point must not mark it clean, and
+         * must never delete the backup (the only copy of the text). */
+        if (doc->dirty_from_backup)
+            return;
         doc->modified = FALSE;
         backup_clean(doc);
         /* GAP-42: native change history converts modified→saved on the
@@ -4049,7 +4058,16 @@ static gboolean save_doc_to_path(NppDoc *doc, const char *path)
         }
         g_ptr_array_free(all, TRUE);
     }
+    doc->dirty_from_backup = FALSE;   /* GH #19 — this IS a real save */
     sci_msg(doc->sci, SCI_SETSAVEPOINT, 0, 0);
+    /* GH #19 (macOS dfabea0) — a recovered tab that just got a real home:
+     * drop the "(recovered)" dressing so the tab shows the saved name. */
+    if (doc->recovered_from_name) {
+        g_free(doc->recovered_from_name);
+        doc->recovered_from_name = NULL;
+        g_free(doc->custom_name);
+        doc->custom_name = NULL;
+    }
     /* GAP-93 — re-detect the language when the extension changed (Save
      * As with a new name; macOS EditorView.mm:984-994, same slot: after
      * the save-point, before NPPN_FILESAVED). Runs the exact open-time
@@ -4117,10 +4135,13 @@ static gboolean save_as_dialog_for(NppDoc *doc)
     } else {
         /* Untitled tab: default a sensible file name — the tab's "new N"
          * plus the language's primary extension, else .txt (macOS parity,
-         * commit a8dc095). */
+         * commit a8dc095). A tab recovered from a crash suggests the name
+         * it had before, not the "(recovered)" title (GH #19). */
         char *ext = doc->language && doc->language[0]
                         ? langsmgr_first_ext(doc->language) : NULL;
-        char *defname = g_strdup_printf("new %d.%s", doc->new_index,
+        char *defname = doc->recovered_from_name && doc->recovered_from_name[0]
+            ? g_strdup(doc->recovered_from_name)
+            : g_strdup_printf("new %d.%s", doc->new_index,
                                         ext ? ext : "txt");
         gtk_file_chooser_set_current_name(GTK_FILE_CHOOSER(dlg), defname);
         g_free(defname);
@@ -4297,6 +4318,7 @@ static gboolean close_sci_full(GtkWidget *sci, gboolean *dont_save_all)
     gtk_notebook_remove_page(nb, gtk_notebook_page_num(nb, sw));
     g_free(doc->filepath);
     g_free(doc->custom_name);
+    g_free(doc->recovered_from_name);
     g_free(doc->encoding);
     g_free(doc->language);
     g_free(doc->backup_filepath);
@@ -4878,6 +4900,11 @@ gboolean editor_close_all_but_pinned(void)
 
 void editor_close_all_quit(GApplication *app)
 {
+    /* GH #19 — the quit path owns the final session write; the periodic
+     * manifest sync must not race the teardown from the backup tick. */
+    extern void session_set_quitting(void);
+    session_set_quitting();
+
     GPtrArray *docs = editor_all_docs();
 
     /* GAP-132 — decide via the shared sessionPersistenceEnabled seam, not
@@ -4957,6 +4984,8 @@ void editor_close_all_quit(GApplication *app)
             filewatch_stop(doc);
             gtk_notebook_remove_page(nb, 0);
             g_free(doc->filepath);
+            g_free(doc->custom_name);
+            g_free(doc->recovered_from_name);
             g_free(doc->encoding);
             g_free(doc->language);
             g_free(doc->backup_filepath);

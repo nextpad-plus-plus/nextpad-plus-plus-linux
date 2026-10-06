@@ -2,6 +2,7 @@
 #define SESSION_H
 
 #include <glib.h>
+#include <time.h>
 
 /* Serialise all open (saved) tabs to the machine-local session.xml.
  * Call before closing tabs so positions are still readable. */
@@ -31,5 +32,24 @@ gboolean session_get_saved_geometry(int *width, int *height,
  * point the GTK toplevel is still alive and reports correct sizes. */
 void session_stash_geometry(int width, int height, int x, int y,
                             gboolean maximized);
+
+/* ── GH linux#19 (macOS dfabea0, #382) — crash recovery ────────────── */
+
+/* Keep session.xml current between quits: called from the backup tick,
+ * writes the session only when a fingerprint of the tabs changed since
+ * the last write, so a crash loses at most one tick instead of every
+ * tab opened since the last clean quit. No-op while quitting or when
+ * session persistence is off. */
+void session_manifest_sync(void);
+
+/* Quit is underway: the quit path owns the final save — the periodic
+ * sync must not race the teardown. */
+void session_set_quitting(void);
+
+/* After an unclean exit, reopen each backup in the backup dir that
+ * carries our name signature, was written at/after `since`, and that
+ * this process has not already restored, as a modified untitled
+ * "<name> (recovered)" tab. Returns the number of tabs opened. */
+int session_recover_orphans(time_t since);
 
 #endif /* SESSION_H */

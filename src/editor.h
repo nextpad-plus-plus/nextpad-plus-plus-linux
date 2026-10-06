@@ -26,6 +26,20 @@ typedef struct {
                                        * ~/.nextpad++/backup/ for crash
                                        * recovery — matches macOS
                                        * backupFilePath in session.plist. */
+    char         *recovered_from_name;/* GH #19 (macOS dfabea0) — for a tab
+                                       * recovered from an orphaned backup:
+                                       * the name it had before the crash.
+                                       * Save As suggests it instead of the
+                                       * "(recovered)" tab title. NULL
+                                       * otherwise; cleared on save. */
+    gboolean      dirty_from_backup;  /* GH #19 — buffer was loaded from a
+                                       * backup snapshot: the Scintilla save
+                                       * point is the backup text, NOT any
+                                       * file, so reaching it (undo back to
+                                       * the load point) must neither clear
+                                       * `modified` nor delete the backup —
+                                       * that file is the only copy. Cleared
+                                       * by a real save or a disk reload. */
     gboolean      modified;
     int           new_index;          /* "new N" label when filepath==NULL */
     gboolean      word_wrap;          /* per-tab word wrap state */

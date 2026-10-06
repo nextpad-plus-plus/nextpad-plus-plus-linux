@@ -26,4 +26,19 @@ void backup_quarantine_stale(void);
 int  backup_quarantine_stale_at(const char *backup_dir,
                                 GHashTable *active_paths, time_t now);
 
+/* GH linux#19 (macOS dfabea0, #382) — backup files this process has SEEN:
+ * restored or recovered at launch, or written by this run. The quarantine
+ * only ever touches seen files; an unseen backup is the only copy of its
+ * text (a crash left it behind before any manifest named it) and is left
+ * in place for the next launch's recovery scan. Paths are compared in
+ * canonical (symlink-resolved) form. */
+void     backup_note_known(const char *path);
+gboolean backup_is_known(const char *path);
+
+/* TRUE when `name` (a bare filename) carries this app's backup-name
+ * signature "<name>@yyyy-MM-dd_HHmmss[-N]". Recovery adopts only such
+ * files, so foreign files in a user-chosen backup dir are never adopted
+ * (and later deleted) as backups. */
+gboolean backup_name_has_signature(const char *name);
+
 #endif /* BACKUP_H */

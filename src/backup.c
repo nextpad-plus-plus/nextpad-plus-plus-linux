@@ -16,6 +16,7 @@
  * The timer runs on the GLib main loop; no threading needed.
  */
 #include "backup.h"
+#include "session.h"
 #include "paths.h"
 #include "gtk_compat.h"
 #include "branding.h"
@@ -23,10 +24,63 @@
 #include "sci_c.h"
 #include <string.h>
 #include <stdio.h>
+#include <stdlib.h>          /* realpath / free */
 #include <glib/gstdio.h>
 #include <time.h>
 
 static guint s_timer_id = 0;
+
+/* ------------------------------------------------------------------ */
+/* GH linux#19 (macOS dfabea0, #382) — the "seen backups" set           */
+/* ------------------------------------------------------------------ */
+
+/* Canonical form for set membership: session.xml can spell the backup
+ * directory differently from a later listing (home reached through a
+ * symlink). realpath() resolves symlinks when the file exists; fall
+ * back to a lexical canonicalization for a path that is already gone. */
+static gchar *backup_canonical(const char *path)
+{
+    char *rp = realpath(path, NULL);
+    if (rp) {
+        gchar *out = g_strdup(rp);
+        free(rp);
+        return out;
+    }
+    return g_canonicalize_filename(path, NULL);
+}
+
+static GHashTable *backup_known_set(void)
+{
+    static GHashTable *known;
+    if (!known)
+        known = g_hash_table_new_full(g_str_hash, g_str_equal, g_free, NULL);
+    return known;
+}
+
+void backup_note_known(const char *path)
+{
+    if (!path || !*path) return;
+    g_hash_table_add(backup_known_set(), backup_canonical(path));
+}
+
+gboolean backup_is_known(const char *path)
+{
+    if (!path || !*path) return FALSE;
+    gchar *c = backup_canonical(path);
+    gboolean known = g_hash_table_contains(backup_known_set(), c);
+    g_free(c);
+    return known;
+}
+
+gboolean backup_name_has_signature(const char *name)
+{
+    /* "<name>@yyyy-MM-dd_HHmmss[-N]" anchored at the end — matches the
+     * claim scheme in backup_claim_path() (and macOS ef67cac). */
+    static GRegex *rx;
+    if (!rx)
+        rx = g_regex_new("@\\d{4}-\\d{2}-\\d{2}_\\d{6}(-\\d+)?$", 0, 0, NULL);
+    return name && g_regex_match(rx, name, 0, NULL);
+}
 
 /* ------------------------------------------------------------------ */
 /* Path helper                                                         */
@@ -98,7 +152,9 @@ static void backup_write(NppDoc *doc)
     const char *path = backup_claim_path(doc);
 
     GError *err = NULL;
-    if (!g_file_set_contents(path, buf, len, &err)) {
+    if (g_file_set_contents(path, buf, len, &err)) {
+        backup_note_known(path);          /* written by this run (GH #19) */
+    } else {
         /* GAP-177 (macOS 865ba06 _claimBackupFor:) — the failure may be
          * local to the claimed NAME (a directory squatting it, a stale
          * unwritable file): release the claim, claim a fresh name and
@@ -113,6 +169,7 @@ static void backup_write(NppDoc *doc)
         doc->backup_filepath = NULL;
         const char *retry = backup_claim_path(doc);
         if (g_file_set_contents(retry, buf, len, &err)) {
+            backup_note_known(retry);
             g_free(previous);                 /* current text captured */
         } else {
             g_warning("backup: retry %s failed too: %s — %s", retry,
@@ -136,17 +193,22 @@ static void backup_write(NppDoc *doc)
 static gboolean backup_tick(gpointer data)
 {
     (void)data;
-    if (!g_prefs.backup_enabled) return G_SOURCE_CONTINUE;
-
-    /* All notebooks — a modified tab moved to a split view must be
-     * backed up too (same blind spot as macOS issue #162). */
-    GPtrArray *docs = editor_all_docs();
-    for (guint i = 0; i < docs->len; i++) {
-        NppDoc *doc = g_ptr_array_index(docs, i);
-        if (doc->modified)
-            backup_write(doc);
+    if (g_prefs.backup_enabled) {
+        /* All notebooks — a modified tab moved to a split view must be
+         * backed up too (same blind spot as macOS issue #162). */
+        GPtrArray *docs = editor_all_docs();
+        for (guint i = 0; i < docs->len; i++) {
+            NppDoc *doc = g_ptr_array_index(docs, i);
+            if (doc->modified)
+                backup_write(doc);
+        }
+        g_ptr_array_free(docs, TRUE);
     }
-    g_ptr_array_free(docs, TRUE);
+    /* GH #19 (macOS dfabea0) — keep session.xml current between quits,
+     * right after the content snapshots above, so a crash loses at most
+     * one tick. Runs even with backups disabled: the manifest also names
+     * the SAVED files that should reopen. Fingerprint-gated inside. */
+    session_manifest_sync();
     return G_SOURCE_CONTINUE;
 }
 
@@ -171,7 +233,9 @@ void backup_restart_timer(void)
         g_source_remove(s_timer_id);
         s_timer_id = 0;
     }
-    if (!g_prefs.backup_enabled) return;
+    /* GH #19 — the timer always runs: backup_tick gates the content
+     * snapshots on backup_enabled itself, and the session-manifest sync
+     * it also drives must keep running with backups off. */
     int interval = g_prefs.backup_interval_secs;
     if (interval < 1) interval = 60;
     s_timer_id = g_timeout_add_seconds((guint)interval, backup_tick, NULL);
@@ -388,6 +452,47 @@ void backup_quarantine_stale(void)
         g_hash_table_add(active, backup_legacy_flat_path(doc));
     }
     g_ptr_array_free(docs, TRUE);
+
+    /* GH linux#19 (macOS dfabea0, #382) — see-before-touch gate: only
+     * files this process restored, recovered or wrote are candidates. A
+     * backup in the directory that nobody in this process has seen was
+     * never shown to the user — typically a tab created after the last
+     * manifest write in a run that then crashed. Quarantining it would
+     * hide it from the next launch's unclean-exit recovery, so it is
+     * protected (added to the active set). Exception: an unseen file
+     * WITHOUT our name signature that is older than 30 days is left
+     * unprotected — crash-orphaned g_file_set_contents temp files and
+     * other ancient junk age into the quarantine instead of piling up
+     * forever (recovery would never adopt them anyway). */
+    {
+        const time_t now = time(NULL);
+        GDir *bd = g_dir_open(dir, 0, NULL);
+        if (bd) {
+            const char *name;
+            while ((name = g_dir_read_name(bd))) {
+                if (name[0] == '.') continue;
+                gchar *full = g_build_filename(dir, name, NULL);
+                if (!g_file_test(full, G_FILE_TEST_IS_DIR) &&
+                    !g_file_test(full, G_FILE_TEST_IS_SYMLINK) &&
+                    !backup_is_known(full) &&
+                    !g_hash_table_contains(active, full)) {
+                    gboolean protect = TRUE;
+                    if (!backup_name_has_signature(name)) {
+                        GStatBuf st;
+                        if (g_stat(full, &st) == 0 &&
+                            difftime(now, st.st_mtime) > 30.0 * 86400.0)
+                            protect = FALSE;
+                    }
+                    if (protect) {
+                        g_hash_table_add(active, full);
+                        full = NULL;          /* ownership moved */
+                    }
+                }
+                g_free(full);
+            }
+            g_dir_close(bd);
+        }
+    }
 
     int n = backup_quarantine_stale_at(dir, active, time(NULL));
     if (n > 0)

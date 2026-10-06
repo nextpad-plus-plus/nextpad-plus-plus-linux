@@ -15,6 +15,9 @@
 #include <gtk/gtk.h>
 #include "gtk_compat.h"
 #include <glib/gstdio.h>      /* GStatBuf, g_stat  — GAP-110 */
+#include <glib-unix.h>         /* g_unix_signal_add — GH #19 */
+#include <signal.h>
+#include <unistd.h>
 #include <sys/utsname.h>      /* uname             — GAP-110 */
 #include <sys/resource.h>     /* getrusage         — GAP-110 */
 #include <unistd.h>           /* getpid, sysconf   — GAP-110 */
@@ -681,10 +684,11 @@ static void action_quit(GSimpleAction *a, GVariant *p, gpointer ud) {
         gboolean maxim = gtk_window_is_maximized(GTK_WINDOW(g_window));
         session_stash_geometry(ww, wh, wx, wy, maxim);
     }
-    /* P3 — only persist the session when the pref allows it (GAP-132:
-     * one seam shared with the window-close route and editor.c). */
-    if (session_persistence_enabled())
-        session_save();
+    /* GH #19 — the session write happens ONCE, inside
+     * editor_close_all_quit, AFTER the quit snapshots (the old
+     * save-here-then-save-again ordering wrote a manifest that predated
+     * the snapshots and swept freshly claimed files; GAP-132 gating
+     * lives inside editor_close_all_quit / session_save). */
     /* GAP-82/83 — final width/float capture + freeze, so teardown
      * hide-signals can't clobber the saved panel state. */
     panelstate_freeze();
@@ -9737,13 +9741,9 @@ static gboolean on_window_delete(GtkWindow *w, gpointer ud)
         gboolean maxim = gtk_window_is_maximized(GTK_WINDOW(g_window));
         session_stash_geometry(ww, wh, wx, wy, maxim);
     }
-    /* Capture session before tabs start closing so paths + caret positions
-     * are still readable. session_save() silently skips Untitled docs.
-     * GAP-132 — gate on the pref exactly like action_quit: this route
-     * previously checked only -nosession, so closing via the WM ✕ with
-     * "Remember session" OFF overwrote the stored session.xml. */
-    if (session_persistence_enabled())
-        session_save();
+    /* GH #19 — no session_save here: editor_close_all_quit saves ONCE,
+     * after the quit snapshots (see action_quit). Geometry was stashed
+     * above, so the single save still records the frame. */
     /* GAP-82/83 — final width/float capture + freeze (this quit route
      * never ran prefs_save at all before; the freeze writes config). */
     panelstate_freeze();
@@ -10596,6 +10596,128 @@ static gboolean focus_editor_idle(gpointer d)
 static void cli_apply_window_flags(void);
 static gboolean cli_post_open_idle(gpointer d);
 
+/* ── GH linux#19 (macOS dfabea0, #382) — unclean-exit detection ──────────
+ * running.marker exists from launch until the clean-quit path removes it.
+ * Finding one at launch means the previous run crashed, was killed, or
+ * the machine restarted without the session manager reaching us — unless
+ * the pid it names is still a live instance of this binary (a second
+ * -multiInst process sharing the settings dir).
+ *
+ * Keys: launched (this run's start), pid, and recover_since while a
+ * recovery is pending. recover_since carries the EARLIEST unclean start
+ * forward until the recovery step has run, so a run that crashes during
+ * launch does not hide the earlier run's backups behind its own start. */
+
+static gboolean s_owns_run_marker;
+static time_t   s_launch_time;
+static time_t   s_unclean_since;     /* 0 = previous exit was clean */
+static gboolean s_recovery_ran;
+
+static gchar *run_marker_path(void)
+{
+    return npp_local_file("running.marker", NULL);
+}
+
+static void run_marker_write(time_t recover_since)
+{
+    gchar *path = run_marker_path();
+    gchar *body = g_strdup_printf("launched=%ld\npid=%d\nrecover_since=%ld\n",
+                                  (long)s_launch_time, (int)getpid(),
+                                  (long)recover_since);
+    g_file_set_contents(path, body, -1, NULL);
+    g_free(body);
+    g_free(path);
+}
+
+/* TRUE when `pid` is a live process running THIS executable (and is not
+ * the caller): a second -multiInst instance owns the marker. */
+static gboolean pid_is_other_live_instance(long pid)
+{
+    if (pid <= 0 || pid == (long)getpid()) return FALSE;
+    if (kill((pid_t)pid, 0) != 0) return FALSE;
+    gchar *self  = g_file_read_link("/proc/self/exe", NULL);
+    gchar *olink = g_strdup_printf("/proc/%ld/exe", pid);
+    gchar *other = g_file_read_link(olink, NULL);
+    gboolean same = self && other && strcmp(self, other) == 0;
+    g_free(self); g_free(olink); g_free(other);
+    return same;
+}
+
+/* Record this launch; remember the start of the earliest unclean run
+ * whose backups have not been recovered (0 after a clean exit, on first
+ * launch, or when another live instance owns the marker). */
+static void run_marker_launch(void)
+{
+    gchar *path = run_marker_path();
+    s_launch_time = time(NULL);
+    s_unclean_since = 0;
+
+    gchar *body = NULL;
+    if (g_file_get_contents(path, &body, NULL, NULL)) {
+        long launched = 0, pid = 0, since = 0;
+        gchar **lines = g_strsplit(body, "\n", -1);
+        for (int i = 0; lines[i]; i++) {
+            if      (sscanf(lines[i], "launched=%ld", &launched) == 1) {}
+            else if (sscanf(lines[i], "pid=%ld", &pid) == 1)           {}
+            else if (sscanf(lines[i], "recover_since=%ld", &since) == 1) {}
+        }
+        g_strfreev(lines);
+        g_free(body);
+        if (pid_is_other_live_instance(pid)) {
+            g_message("crash-recovery: another instance (pid %ld) owns the "
+                      "marker; skipping", pid);
+            g_free(path);
+            return;                       /* not ours — leave it alone */
+        }
+        s_unclean_since = since    > 0 ? (time_t)since
+                        : launched > 0 ? (time_t)launched
+                        : (time_t)1;      /* unparsable marker: recover all */
+    }
+    g_free(path);
+    s_owns_run_marker = TRUE;
+    run_marker_write(s_unclean_since);
+}
+
+/* Runs once, after whatever the launch opened (session, CLI files, or
+ * nothing): adopt the crashed run's orphaned backups as "(recovered)"
+ * tabs, then clear the pending-recovery note from the marker. */
+static void run_crash_recovery_once(void)
+{
+    if (s_recovery_ran) return;
+    s_recovery_ran = TRUE;
+    if (s_unclean_since > 0) {
+        int n = session_recover_orphans(s_unclean_since);
+        if (n > 0)
+            g_message("crash-recovery: reopened %d unsaved tab(s) from the "
+                      "previous run", n);
+    }
+    if (s_owns_run_marker)
+        run_marker_write(0);              /* recovery done */
+}
+
+/* Clean exit: a marker left behind is what flags a crash next launch. */
+static void run_marker_remove(GApplication *app, gpointer ud)
+{
+    (void)app; (void)ud;
+    if (!s_owns_run_marker) return;
+    gchar *path = run_marker_path();
+    g_remove(path);
+    g_free(path);
+}
+
+/* Logout / system restart / kill: the session manager SIGTERMs us and,
+ * without this, NOTHING ran — session.xml kept the previous quit's
+ * state, every unsaved note since became an orphan, and the next real
+ * quit quarantined the only copies (GH #19, the reporter's primary
+ * trigger). Route the signal through the normal quit path. */
+static gboolean on_unix_quit_signal(gpointer sig)
+{
+    g_message("received %s — saving session and quitting cleanly",
+              (const char *)sig);
+    action_quit(NULL, NULL, NULL);
+    return G_SOURCE_REMOVE;
+}
+
 static void on_activate(GtkApplication *app, gpointer ud)
 {
     if (g_getenv("NPP_CLI_DEBUG")) g_message("cli: on_activate");
@@ -10609,9 +10731,11 @@ static void on_activate(GtkApplication *app, gpointer ud)
         /* P3 — restore previous session only when the pref allows it.
          * session_restore() already silently skips missing files; the
          * keep_absent_session pref is honored inside session.c. */
+        run_marker_launch();                         /* GH #19 */
         if (session_persistence_enabled())
             session_restore();
         cli_apply_window_flags();                    /* GAP-109 */
+        run_crash_recovery_once();                   /* GH #19 */
     }
     gtk_window_present(GTK_WINDOW(g_window));
     main_menu_state_sync();   /* GAP-150 — initial checkmarks/enables */
@@ -10722,6 +10846,7 @@ static void on_open(GtkApplication *app, GFile **files, gint n_files,
          * `nextpad++ file` silently dropped the session. Not when the
          * argument itself names a session (-openSession) and never for a
          * forwarded open into an already-running instance. */
+        run_marker_launch();                         /* GH #19 */
         if (!g_cli_open_session && session_persistence_enabled())
             session_restore();
     }
@@ -10749,6 +10874,7 @@ static void on_open(GtkApplication *app, GFile **files, gint n_files,
     }
     /* G3.14: apply parsed CLI flags to whichever file is now active. */
     apply_cli_flags_to_current();
+    run_crash_recovery_once();                       /* GH #19 */
     gtk_window_present(GTK_WINDOW(g_window));
     g_idle_add(focus_editor_idle, NULL);
     g_idle_add(cli_post_open_idle, NULL);            /* GAP-109 */
@@ -10845,6 +10971,14 @@ int main(int argc, char **argv)
     g_signal_connect(g_app, "startup",  G_CALLBACK(on_startup),  NULL);
     g_signal_connect(g_app, "activate", G_CALLBACK(on_activate), NULL);
     g_signal_connect(g_app, "open",     G_CALLBACK(on_open),     NULL);
+    /* GH #19 — a clean exit removes running.marker; a crash leaves it. */
+    g_signal_connect(g_app, "shutdown", G_CALLBACK(run_marker_remove), NULL);
+    /* GH #19 — logout/system restart delivers SIGTERM (SIGHUP for a
+     * closing terminal): run the normal quit path so the session and
+     * snapshots are saved instead of dying like a crash. */
+    g_unix_signal_add(SIGTERM, on_unix_quit_signal, (gpointer)"SIGTERM");
+    g_unix_signal_add(SIGHUP,  on_unix_quit_signal, (gpointer)"SIGHUP");
+    g_unix_signal_add(SIGINT,  on_unix_quit_signal, (gpointer)"SIGINT");
     int status = g_application_run(G_APPLICATION(g_app), argc, argv);
     instrouter_stop();
     g_object_unref(g_app);

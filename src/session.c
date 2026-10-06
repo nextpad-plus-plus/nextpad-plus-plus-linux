@@ -40,8 +40,11 @@
 #include "sci_c.h"
 #include "prefs.h"
 #include "sci_messages.h"
+#include "i18n.h"
 #include <string.h>
 #include <stdlib.h>
+#include <glib/gstdio.h>
+#include <utime.h>
 #include <stdio.h>
 
 #ifndef SC_MARKNUM_BOOKMARK
@@ -179,6 +182,15 @@ void session_set_disabled(gboolean d) { s_session_disabled = d; }
  * NOT count (it read a different file than the one the guard protects). */
 static gboolean s_did_restore;
 
+/* GH linux#19 (macOS dfabea0) — crash-recovery state. */
+static gboolean s_wrote_tabs_this_run;  /* a tab-listing session.xml was
+                                         * written by THIS run: the GAP-132
+                                         * preserve guard must not bring the
+                                         * prior session back (closed files
+                                         * would resurrect). */
+static gboolean s_quitting;             /* quit owns the final save */
+static gchar   *s_last_fingerprint;     /* what the last periodic write saw */
+
 /* GAP-132 — macOS sessionPersistenceEnabled (MainWindowController.mm:11543):
  * remember-session pref ON and -nosession absent. The single seam for the
  * automatic exit-path decisions; keeps main.c's two quit routes and
@@ -188,9 +200,12 @@ gboolean session_persistence_enabled(void)
     return g_prefs.remember_session && !s_session_disabled;
 }
 
-void session_save(void)
+/* Core writer. Returns FALSE only when session.xml was attempted and
+ * could not be written (the periodic sync retries on the next tick);
+ * every deliberate early-out returns TRUE. */
+static gboolean session_save_core(void)
 {
-    if (s_session_disabled) return;
+    if (s_session_disabled) return TRUE;
     /* ALL docs — primary + both split notebooks. Tabs moved to a split
      * view were previously invisible to the session (macOS issue #162's
      * data loss; same bug existed here). Split docs restore flattened
@@ -222,9 +237,12 @@ void session_save(void)
      * Returning here also skips backup_quarantine_stale(): with zero
      * emitted docs the active set is empty, so the sweep would quarantine
      * EVERY snapshot the preserved session still references. */
-    if (emitted_total == 0 && !s_did_restore) {
+    /* GH linux#19: once THIS run has written a tab-listing session, the
+     * prior session.xml is gone — preserving would resurrect files the
+     * user has since closed, so an empty set is then written as well. */
+    if (emitted_total == 0 && !s_did_restore && !s_wrote_tabs_this_run) {
         g_ptr_array_free(docs, TRUE);
-        return;
+        return TRUE;
     }
 
     GString *xml = g_string_new(
@@ -274,6 +292,11 @@ void session_save(void)
             doc->custom_name ? doc->custom_name : "", -1);
         gchar *esc_backup= doc->backup_filepath
             ? g_markup_escape_text(doc->backup_filepath, -1) : g_strdup("");
+        gchar *esc_recov = g_markup_escape_text(
+            doc->recovered_from_name ? doc->recovered_from_name : "", -1);
+        /* Whatever the manifest references, this process has seen. */
+        if (doc->backup_filepath && doc->backup_filepath[0])
+            backup_note_known(doc->backup_filepath);
 
         g_string_append_printf(xml,
             "\t\t\t<File filename=\"%s\""
@@ -285,6 +308,7 @@ void session_save(void)
             " language=\"%s\""
             " userReadOnly=\"%s\""
             " customTabName=\"%s\""
+            " recoveredFromName=\"%s\""
             " tabColorId=\"%d\" pinned=\"%s\" RTL=\"%s\""
             " backupFilePath=\"%s\""
             " bookmarks=\"%s\""
@@ -298,6 +322,7 @@ void session_save(void)
             esc_lang,
             doc->user_readonly ? "yes" : "no",
             esc_custom,
+            esc_recov,
             doc->color_tag, doc->pinned ? "yes" : "no",
             editor_text_direction_rtl(doc->sci) ? "yes" : "no",
             esc_backup,
@@ -310,6 +335,7 @@ void session_save(void)
         g_free(esc_lang);
         g_free(esc_custom);
         g_free(esc_backup);
+        g_free(esc_recov);
     }
     g_ptr_array_free(docs, TRUE);
 
@@ -333,9 +359,11 @@ void session_save(void)
                   "skipping the backup quarantine", err->message);
         g_error_free(err);
         g_string_free(xml, TRUE);
-        return;
+        return FALSE;
     }
     g_string_free(xml, TRUE);
+    if (emitted_total > 0)
+        s_wrote_tabs_this_run = TRUE;
 
     /* GAP-116a (macOS 5e1c814) — quarantine backup files no longer
      * referenced by any open editor, NON-destructively: moved to
@@ -345,6 +373,60 @@ void session_save(void)
      * unreferenced the moment the doc's path changes) and, later, the
      * old-style names left behind by the GAP-116 backup renaming. */
     backup_quarantine_stale();
+    return TRUE;
+}
+
+void session_save(void)
+{
+    (void)session_save_core();
+}
+
+void session_set_quitting(void)
+{
+    s_quitting = TRUE;
+}
+
+/* The parts of every session tab that crash recovery depends on: which
+ * tabs exist and in what order, their file/backup paths, names, language
+ * and flags. Caret, scroll, folds and bookmarks are deliberately left
+ * out — they change constantly and are refreshed by the next write
+ * anyway (macOS _sessionManifestFingerprint). */
+static gchar *session_fingerprint(void)
+{
+    GString *fp = g_string_new(NULL);
+    GPtrArray *docs = editor_all_docs();
+    for (guint i = 0; i < docs->len; i++) {
+        NppDoc *d = g_ptr_array_index(docs, i);
+        g_string_append_printf(fp, "%p%s%s%s%s%s%d%d%d%d%d",
+            (void *)d,
+            d->filepath ? d->filepath : "",
+            d->backup_filepath ? d->backup_filepath : "",
+            d->custom_name ? d->custom_name : "",
+            d->recovered_from_name ? d->recovered_from_name : "",
+            d->language ? d->language : "",
+            d->modified, d->user_readonly, d->pinned,
+            d->color_tag, d->new_index);
+    }
+    g_ptr_array_free(docs, TRUE);
+    return g_string_free(fp, FALSE);
+}
+
+void session_manifest_sync(void)
+{
+    if (s_quitting || s_session_disabled) return;
+    if (!session_persistence_enabled()) return;
+    gchar *fp = session_fingerprint();
+    if (s_last_fingerprint && strcmp(fp, s_last_fingerprint) == 0) {
+        g_free(fp);
+        return;
+    }
+    g_free(fp);
+    if (!session_save_core())
+        return;                        /* not written — retry next tick */
+    /* The save itself can assign backup claims (a tab's first backup),
+     * so record the state it left behind, not the one that triggered. */
+    g_free(s_last_fingerprint);
+    s_last_fingerprint = session_fingerprint();
 }
 
 /* ------------------------------------------------------------------ */
@@ -355,6 +437,7 @@ typedef struct {
     char  filepath[1024];
     int   untitled_index; /* >0 → untitled tab restored from backup */
     char *custom_name;    /* GAP-33 — renamed untitled tab, or NULL */
+    char *recovered_from; /* GH #19 — original name of a recovered tab */
     long  first_line;
     long  xoffset;
     long  start_pos;
@@ -453,6 +536,7 @@ static void xml_start(GMarkupParseContext *ctx, const gchar *el,
         else if (!strcmp(k, "bookmarks"))        e->bookmarks = g_strdup(v);
         else if (!strcmp(k, "folds"))            e->folds = g_strdup(v);
         else if (!strcmp(k, "customTabName"))    e->custom_name = g_strdup(v);
+        else if (!strcmp(k, "recoveredFromName")) { if (*v) e->recovered_from = g_strdup(v); }
     }
     /* Named entries need a path; untitled entries need a backup file to
      * restore content from. */
@@ -558,6 +642,7 @@ void session_restore_from(const char *path)
                 !(e->custom_name && e->custom_name[0])) {
                 g_free(bp);
                 g_free(e->bookmarks); g_free(e->folds); g_free(e->custom_name);
+                g_free(e->recovered_from);
                 continue;
             }
             editor_new_doc();
@@ -568,6 +653,10 @@ void session_restore_from(const char *path)
                 if (e->custom_name && e->custom_name[0]) {
                     g_free(nd->custom_name);
                     nd->custom_name = g_strdup(e->custom_name);
+                }
+                if (e->recovered_from && e->recovered_from[0]) {
+                    g_free(nd->recovered_from_name);
+                    nd->recovered_from_name = g_strdup(e->recovered_from);
                 }
                 if (content) {
                     /* Length-aware insert (macOS parity): SETTEXT
@@ -599,10 +688,13 @@ void session_restore_from(const char *path)
                  * across sessions — the macOS backupFilePath contract)
                  * instead of claiming a fresh one and orphaning it. */
                 if (bp) {
+                    backup_note_known(bp);        /* restored by this run */
                     g_free(nd->backup_filepath);
                     nd->backup_filepath = bp;
                     bp = NULL;
                 }
+                nd->dirty_from_backup = TRUE;     /* GH #19 — savepoint is
+                                                   * the backup text */
                 backup_snapshot_now(nd);
             }
             g_free(bp);
@@ -610,6 +702,7 @@ void session_restore_from(const char *path)
         } else {
             if (!g_file_test(e->filepath, G_FILE_TEST_EXISTS)) {
                 g_free(e->bookmarks); g_free(e->folds); g_free(e->custom_name);
+                g_free(e->recovered_from);
                 continue;
             }
             /* Unsaved edits snapshot: the session recorded a backup for
@@ -630,6 +723,7 @@ void session_restore_from(const char *path)
                 g_free(bp);
                 g_free(backup_content);
                 g_free(e->bookmarks); g_free(e->folds); g_free(e->custom_name);
+                g_free(e->recovered_from);
                 continue;
             }
             /* Apply the newer backup content over the disk copy and
@@ -661,10 +755,12 @@ void session_restore_from(const char *path)
                      * the re-snapshot reuses the same backup file across
                      * sessions (macOS backupFilePath contract). */
                     if (bp) {
+                        backup_note_known(bp);    /* restored by this run */
                         g_free(bd->backup_filepath);
                         bd->backup_filepath = bp;
                         bp = NULL;
                     }
+                    bd->dirty_from_backup = TRUE; /* GH #19 */
                     backup_snapshot_now(bd);
                 }
                 g_free(backup_content);
@@ -723,6 +819,7 @@ void session_restore_from(const char *path)
             if (e->backup_filepath[0]) {
                 g_free(doc->backup_filepath);
                 doc->backup_filepath = g_strdup(e->backup_filepath);
+                backup_note_known(doc->backup_filepath);
             }
             /* Tab colour + pin state (macOS session.plist parity). */
             if (e->tab_color >= 1 && e->tab_color <= 5)
@@ -742,6 +839,8 @@ void session_restore_from(const char *path)
         restored++;
         g_free(e->bookmarks);
         g_free(e->folds);
+        g_free(e->custom_name);
+        g_free(e->recovered_from);
     }
 
     /* GH #7 — drop the untouched placeholder (see above). Guard that it
@@ -781,6 +880,160 @@ void session_restore_from(const char *path)
         s_did_restore = TRUE;
 
     g_free(st.entries);
+}
+
+/* ------------------------------------------------------------------ */
+/* GH linux#19 (macOS dfabea0, #382) — unclean-exit recovery            */
+/* ------------------------------------------------------------------ */
+
+/* The translated "(recovered)" tab-name format, as a printf format.
+ * Catalog id 90472 ships the macOS-style "%@ (recovered)"; convert the
+ * placeholder to %s and fall back hard if a catalog ever mangles it. */
+static gint npp_strpp_cmp(gconstpointer a, gconstpointer b)
+{
+    return g_strcmp0(*(const gchar *const *)a, *(const gchar *const *)b);
+}
+
+static gchar *recovered_name_format(void)
+{
+    const char *raw = i18n_translate("%@ (recovered)");
+    GString *out = g_string_new(NULL);
+    for (const char *p = raw; *p; p++) {
+        if (p[0] == '%' && p[1] == '@') { g_string_append(out, "%s"); p++; }
+        else if (p[0] == '%')           { g_string_append(out, "%%"); }
+        else                              g_string_append_c(out, *p);
+    }
+    if (!strstr(out->str, "%s")) {
+        g_string_free(out, TRUE);
+        return g_strdup("%s (recovered)");
+    }
+    return g_string_free(out, FALSE);
+}
+
+/* Open each backup in the backup dir written at/after `since` that this
+ * process has not already seen, as a modified untitled tab named
+ * "<original> (recovered)". Only files with our name signature are
+ * candidates: the backup dir can be user-chosen and hold foreign files,
+ * and adopting one would also DELETE it when the tab closes (macOS
+ * _recoverOrphanedBackupsModifiedSince:, including its PR-#383 hole fix).
+ * What session.xml merely NAMES does not count as seen — only what the
+ * restore actually adopted; an entry the restore skipped (its named file
+ * vanished, say) leaves a backup that is still someone's unsaved text. */
+int session_recover_orphans(time_t since)
+{
+    gchar *dir = npp_backup_dir();
+    GDir  *d   = g_dir_open(dir, 0, NULL);
+    if (!d) {
+        g_free(dir);
+        return 0;
+    }
+
+    /* Sorted scan for a deterministic tab order. */
+    GPtrArray *names = g_ptr_array_new_with_free_func(g_free);
+    const char *n;
+    while ((n = g_dir_read_name(d)))
+        g_ptr_array_add(names, g_strdup(n));
+    g_dir_close(d);
+    /* g_ptr_array_sort passes gchar** (sort_values needs GLib >= 2.76,
+     * above the Jammy build tier's 2.72). */
+    g_ptr_array_sort(names, (GCompareFunc)npp_strpp_cmp);
+
+    gchar *fmt = recovered_name_format();
+    /* The marker text ("<something> (recovered)" minus the name): strip
+     * it from the original so a tab recovered twice keeps ONE marker. */
+    gchar **halves = g_strsplit(fmt, "%s", 2);
+    const char *marker = (halves[0] && halves[1] && halves[1][0])
+                             ? halves[1] : " (recovered)";
+
+    int recovered = 0;
+    for (guint i = 0; i < names->len; i++) {
+        const char *name = g_ptr_array_index(names, i);
+        if (name[0] == '.') continue;                  /* .trash, dotfiles */
+        if (!backup_name_has_signature(name)) continue;
+        gchar *full = g_build_filename(dir, name, NULL);
+        GStatBuf st;
+        if (g_file_test(full, G_FILE_TEST_IS_SYMLINK) ||
+            g_lstat(full, &st) != 0 || !S_ISREG(st.st_mode) ||
+            st.st_mtime < since || backup_is_known(full)) {
+            g_free(full);
+            continue;
+        }
+        if (st.st_size == 0) {                         /* no text to lose */
+            backup_note_known(full);
+            g_free(full);
+            continue;
+        }
+        gchar *content = NULL;
+        gsize  len = 0;
+        if (!g_file_get_contents(full, &content, &len, NULL)) {
+            g_warning("recovery: could not read backup %s", full);
+            g_free(full);
+            continue;
+        }
+
+        /* "<original>@stamp[-N]" — the original name may contain '@',
+         * so split on the LAST one; then drop any existing marker. */
+        gchar *original;
+        {
+            const char *at = strrchr(name, '@');
+            original = (at && at > name) ? g_strndup(name, (gsize)(at - name))
+                                         : g_strdup(name);
+            if (marker[0]) {
+                gchar **parts = g_strsplit(original, marker, -1);
+                gchar *joined = g_strjoinv("", parts);
+                g_strfreev(parts);
+                g_free(original);
+                original = joined;
+            }
+            if (!original[0]) {
+                g_free(original);
+                original = g_strdup(name);
+            }
+        }
+
+        editor_new_doc();
+        NppDoc *nd = editor_current_doc();
+        if (!nd) {
+            g_free(original); g_free(content); g_free(full);
+            break;
+        }
+        /* Name it BEFORE the text lands so the modify-event label
+         * refresh already shows "<original> (recovered)". */
+        g_free(nd->custom_name);
+        nd->custom_name = g_strdup_printf(fmt, original);
+        g_free(nd->recovered_from_name);
+        nd->recovered_from_name = original;            /* ownership moved */
+
+        scintilla_send_message(SCINTILLA(nd->sci), SCI_CLEARALL, 0, 0);
+        scintilla_send_message(SCINTILLA(nd->sci), SCI_ADDTEXT,
+                               (uptr_t)len, (sptr_t)content);
+        scintilla_send_message(SCINTILLA(nd->sci), SCI_SETEOLMODE,
+            (uptr_t)editor_detect_eol(content, len), 0);
+        scintilla_send_message(SCINTILLA(nd->sci), SCI_GOTOPOS, 0, 0);
+        /* Same recipe as the session restore above: empty the undo
+         * history WITHOUT a new savepoint, so the buffer stays modified
+         * and no amount of undoing can ever "reach" a savepoint and
+         * trick the host into deleting the only copy. */
+        scintilla_send_message(SCINTILLA(nd->sci), SCI_EMPTYUNDOBUFFER, 0, 0);
+        changehistory_clear(nd->sci);
+
+        g_free(nd->backup_filepath);
+        nd->backup_filepath = g_strdup(full);          /* keep backing here */
+        nd->dirty_from_backup = TRUE;                  /* GH #19 */
+        backup_note_known(full);
+        g_utime(full, NULL);           /* still qualifies if THIS run crashes
+                                        * before its first tick */
+        g_message("recovery: reopened unsaved backup %s", full);
+        recovered++;
+        g_free(content);
+        g_free(full);
+    }
+
+    g_strfreev(halves);
+    g_free(fmt);
+    g_ptr_array_free(names, TRUE);
+    g_free(dir);
+    return recovered;
 }
 
 /* ------------------------------------------------------------------ */
