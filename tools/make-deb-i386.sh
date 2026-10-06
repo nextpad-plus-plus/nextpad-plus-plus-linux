@@ -56,6 +56,13 @@ rsync -a --delete \
       --exclude='*.o' --exclude='*.a' --exclude='*.so' \
       --exclude=parts/ --exclude=stage/ --exclude=prime/ \
       "$ROOT/" "$STAGE/"
+# The stage keeps its (correct-arch) scintilla objects for incremental
+# builds, but the CMake custom target SKIPS the scintilla make entirely
+# while bin/libscintilla.so exists — a stale .so shipped once when only
+# scintilla sources changed (GH linux#17 respin, 2026-10-06). Deleting
+# just the .so forces the make to RUN; it still recompiles only the
+# out-of-date objects, so incremental cost is preserved.
+rm -f "$STAGE/scintilla/bin/libscintilla.so"
 
 echo "── Building Nextpad++ $VER (i386, bookworm container)"
 podman run --rm --platform linux/386 -v "$STAGE":/src "$IMAGE" \
