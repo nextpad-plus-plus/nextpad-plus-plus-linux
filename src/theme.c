@@ -494,6 +494,20 @@ void theme_modern_reload(void)
         dark ? "#4a4a52" : "#ffffff",
         tab_active);
 
+    /* GH #16 — tighten the inter-ROW spacing for the WRAPPED Tahoe strip
+     * only. The 6px top margin that lifts a single-row tab off the chrome
+     * becomes a big gap once rows stack (row_spacing 2px + 6px = ~8px). Halve
+     * it to ~4px (2px here + the 2px flowbox row_spacing); a 2px active boost
+     * is kept. Strip-only + same-selector-later, so it overrides the shared
+     * rule above without touching the docked single-row tabs (which keep 6px). */
+    g_string_append(css,
+        ".npp-modern .npp-tabstrip flowboxchild.npp-strip-tab {\n"
+        "  margin-top: 2px;\n"
+        "}\n"
+        ".npp-modern .npp-tabstrip flowboxchild.npp-strip-tab.active-tab {\n"
+        "  margin-top: 0;\n"
+        "}\n");
+
     /* Side-panel title bars: +1px over Classic's 25px so the hairline
      * under the panel title aligns flawlessly with the Tahoe-inspired
      * tab strip's bottom edge (user-reported 1px seam mismatch). */
