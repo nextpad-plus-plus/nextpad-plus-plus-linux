@@ -6793,12 +6793,16 @@ static void install_tab_color_css(void) {
         /* GAP-32 — multi-row strip (flowbox) tabs: same stripe palette;
          * the .tab-color-N class lands on the flowboxchild (the parent
          * of the shared tab-box, mirroring the notebook `tab` node). */
-        ".npp-tabstrip { background: #d8d8d8; padding: 2px; }\n"
+        /* GH #16 — the wrapped strip must look IDENTICAL to the native
+         * notebook tabs in BOTH light and dark. Its background, border,
+         * radius, hover, active state and label colour are therefore driven
+         * by the SAME rules as the native tabs, emitted in the if(!dark)/else
+         * branches below via shared selector lists. Only the theme-independent
+         * geometry stays here. (The old hardcoded light backgrounds looked
+         * nothing like the real tabs and were white-on-white in dark mode.) */
+        ".npp-tabstrip { padding: 2px; }\n"
         ".npp-tabstrip flowboxchild.npp-strip-tab {\n"
-        "  background: #e3e3e3; border-radius: 4px 4px 0 0;\n"
         "  padding: 2px 6px; margin: 0; }\n"
-        ".npp-tabstrip flowboxchild.npp-strip-tab.active-tab {\n"
-        "  background: #fdfdfd; }\n"
         /* The close button must be de-themed here exactly as it is on the
          * notebook `tab` node below — without this the theme's 24px
          * button min-height drove the row and wrapped tabs rendered
@@ -6813,11 +6817,20 @@ static void install_tab_color_css(void) {
         ".npp-tabstrip flowboxchild.npp-strip-tab button:active {\n"
         "  background-color: transparent; background-image: none;\n"
         "  box-shadow: none; border: none; }\n"
-        ".npp-tabstrip flowboxchild.tab-color-1 { box-shadow: inset 0 3px 0 0 #FCE386; }\n"
-        ".npp-tabstrip flowboxchild.tab-color-2 { box-shadow: inset 0 3px 0 0 #A9F08C; }\n"
-        ".npp-tabstrip flowboxchild.tab-color-3 { box-shadow: inset 0 3px 0 0 #7AC9F5; }\n"
-        ".npp-tabstrip flowboxchild.tab-color-4 { box-shadow: inset 0 3px 0 0 #F5B67A; }\n"
-        ".npp-tabstrip flowboxchild.tab-color-5 { box-shadow: inset 0 3px 0 0 #F08CF0; }\n"
+        /* Colour stripe: present whether the tab is active or not, and it
+         * must out-specify the active-tab orange rule in the branches below
+         * (mirrors the native `tab.tab-color-N:checked`), so the extra
+         * .active-tab selector carries the same stripe for the active case. */
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-1,\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-1.active-tab { box-shadow: inset 0 3px 0 0 #FCE386; }\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-2,\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-2.active-tab { box-shadow: inset 0 3px 0 0 #A9F08C; }\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-3,\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-3.active-tab { box-shadow: inset 0 3px 0 0 #7AC9F5; }\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-4,\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-4.active-tab { box-shadow: inset 0 3px 0 0 #F5B67A; }\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-5,\n"
+        ".npp-tabstrip flowboxchild.npp-strip-tab.tab-color-5.active-tab { box-shadow: inset 0 3px 0 0 #F08CF0; }\n"
         "notebook.npp-editor-tabs > header > tabs > tab.tab-color-1,\n"
         "notebook.npp-editor-tabs > header > tabs > tab.tab-color-1:checked { box-shadow: inset 0 3px 0 0 #FCE386; }\n"
         "notebook.npp-editor-tabs > header > tabs > tab.tab-color-2,\n"
@@ -6945,19 +6958,29 @@ static void install_tab_color_css(void) {
             "notebook.npp-editor-tabs > stack {"
             "  border-top: 1px solid #cccccc;"
             "}\n"
-            /* Default tab text colour (lower specificity than tab-color-N). */
-            "notebook.npp-editor-tabs > header > tabs > tab label { color: #262626; }\n"
-            "notebook.npp-editor-tabs > header > tabs > tab {"
+            /* GH #16 — the wrapped-strip container matches the tab header. */
+            ".npp-tabstrip { background: #f0f0f0; }\n"
+            /* Default tab text colour (lower specificity than tab-color-N);
+             * GH #16 — shared with the wrapped-strip label. */
+            "notebook.npp-editor-tabs > header > tabs > tab label,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab label { color: #262626; }\n"
+            /* GH #16 — the strip tabs reuse the native tab look verbatim via
+             * these shared selector lists (inactive / hover / active), so a
+             * wrapped tab is pixel-for-colour identical to a docked one. */
+            "notebook.npp-editor-tabs > header > tabs > tab,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab {"
             "  background-image: linear-gradient(to bottom, #dbdbdb, #cccccc);"
             "  border: 1px solid #949494;"
             "  border-bottom: none;"
             "  border-top-left-radius: 3px;"
             "  border-top-right-radius: 3px;"
             "}\n"
-            "notebook.npp-editor-tabs > header > tabs > tab:hover {"
+            "notebook.npp-editor-tabs > header > tabs > tab:hover,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab:hover {"
             "  background-image: linear-gradient(to bottom, #e6e6e6, #dedede);"
             "}\n"
-            "notebook.npp-editor-tabs > header > tabs > tab:checked {"
+            "notebook.npp-editor-tabs > header > tabs > tab:checked,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab.active-tab {"
             "  background-image: none;"
             "  background-color: #ffffff;"
             "  box-shadow: inset 0 3px 0 0 #fda640;"
@@ -6978,18 +7001,25 @@ static void install_tab_color_css(void) {
             "notebook.npp-editor-tabs > stack {"
             "  border-top: 1px solid #454545;"
             "}\n"
-            "notebook.npp-editor-tabs > header > tabs > tab label { color: #d0d0d0; }\n"
-            "notebook.npp-editor-tabs > header > tabs > tab {"
+            /* GH #16 — wrapped-strip container matches the dark tab header. */
+            ".npp-tabstrip { background: #2d2d2d; }\n"
+            "notebook.npp-editor-tabs > header > tabs > tab label,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab label { color: #d0d0d0; }\n"
+            /* GH #16 — strip tabs reuse the native dark tab look verbatim. */
+            "notebook.npp-editor-tabs > header > tabs > tab,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab {"
             "  background-image: linear-gradient(to bottom, #3c3c3c, #333333);"
             "  border: 1px solid #1f1f1f;"
             "  border-bottom: none;"
             "  border-top-left-radius: 3px;"
             "  border-top-right-radius: 3px;"
             "}\n"
-            "notebook.npp-editor-tabs > header > tabs > tab:hover {"
+            "notebook.npp-editor-tabs > header > tabs > tab:hover,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab:hover {"
             "  background-image: linear-gradient(to bottom, #484848, #404040);"
             "}\n"
-            "notebook.npp-editor-tabs > header > tabs > tab:checked {"
+            "notebook.npp-editor-tabs > header > tabs > tab:checked,\n"
+            ".npp-tabstrip flowboxchild.npp-strip-tab.active-tab {"
             "  background-image: none;"
             "  background-color: #1e1e1e;"
             "  box-shadow: inset 0 3px 0 0 #fda640;"
