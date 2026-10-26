@@ -450,15 +450,24 @@ void theme_modern_reload(void)
 
     /* Flat tab strip: rounded-top tabs on the flat chrome, warm tint on
      * the active tab (screenshot's peach), hairline borders. */
+    /* GH #16 — the wrapped multi-row strip must look IDENTICAL to the docked
+     * Tahoe tabs (flat, 8px-rounded, warm-tint active, NO orange stripe), in
+     * both light and dark. install_tab_color_css() gives the strip the CLASSIC
+     * tab look via shared selectors; here each Tahoe tab rule ALSO lists the
+     * strip equivalents (this provider is APPLICATION+10, so it wins), making
+     * a wrapped Tahoe tab share the exact Tahoe styling. The strip container
+     * (.npp-tabstrip) also takes the Tahoe window background. */
     g_string_append_printf(css,
-        ".npp-modern notebook.npp-editor-tabs > header {\n"
+        ".npp-modern notebook.npp-editor-tabs > header,\n"
+        ".npp-modern .npp-tabstrip {\n"
         "  background: %s; border: none; box-shadow: none;\n"
         "}\n"
         /* Inactive tabs sit 3px lower than the active one — macOS
          * NppTabBar kActiveBoost = 3.0 (active tab is slightly taller).
          * Bottoms stay flush (margin-bottom 0); the boost comes off the
          * top edge, exactly like the macOS drawing. */
-        ".npp-modern notebook.npp-editor-tabs > header > tabs > tab {\n"
+        ".npp-modern notebook.npp-editor-tabs > header > tabs > tab,\n"
+        ".npp-modern .npp-tabstrip flowboxchild.npp-strip-tab {\n"
         "  background: %s;\n"
         "  background-image: none;\n"           /* kill Classic's gradient */
         "  border: 1px solid %s;\n"
@@ -467,13 +476,15 @@ void theme_modern_reload(void)
         "  margin: 6px 1px 0 1px;\n"
         "  padding: 1px 10px;\n"
         "}\n"
-        ".npp-modern notebook.npp-editor-tabs > header > tabs > tab:hover {\n"
+        ".npp-modern notebook.npp-editor-tabs > header > tabs > tab:hover,\n"
+        ".npp-modern .npp-tabstrip flowboxchild.npp-strip-tab:hover {\n"
         "  background-image: none;\n"
         "  background-color: alpha(%s, 0.75);\n"
         "}\n"
         /* Active tab: FULL warm tint, no stripe (the orange top line was
          * Classic's inset box-shadow leaking through), and 3px taller. */
-        ".npp-modern notebook.npp-editor-tabs > header > tabs > tab:checked {\n"
+        ".npp-modern notebook.npp-editor-tabs > header > tabs > tab:checked,\n"
+        ".npp-modern .npp-tabstrip flowboxchild.npp-strip-tab.active-tab {\n"
         "  background: %s;\n"
         "  background-image: none;\n"
         "  box-shadow: none;\n"
@@ -505,11 +516,14 @@ void theme_modern_reload(void)
     for (int i = 0; i < 5; i++) {
         g_string_append_printf(css,
             ".npp-modern notebook.npp-editor-tabs > header > tabs > tab.tab-color-%d,\n"
-            ".npp-modern notebook.npp-editor-tabs > header > tabs > tab.tab-color-%d:checked {\n"
+            ".npp-modern notebook.npp-editor-tabs > header > tabs > tab.tab-color-%d:checked,\n"
+            /* GH #16 — same full-tint on the wrapped strip's coloured tabs. */
+            ".npp-modern .npp-tabstrip flowboxchild.npp-strip-tab.tab-color-%d,\n"
+            ".npp-modern .npp-tabstrip flowboxchild.npp-strip-tab.tab-color-%d.active-tab {\n"
             "  box-shadow: none;\n"
             "  background: alpha(%s, %.2f);\n"
             "}\n",
-            i + 1, i + 1, kTabTint[i], tint_alpha);
+            i + 1, i + 1, i + 1, i + 1, kTabTint[i], tint_alpha);
     }
 
     gtk_css_provider_load_from_data(s_modern_css, css->str, -1);
