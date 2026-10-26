@@ -2020,8 +2020,28 @@ void main_smarthighlight_update(GtkWidget *sci)
     if (scintilla_send_message(s, SCI_LINEFROMPOSITION, sel_start, 0) !=
         scintilla_send_message(s, SCI_LINEFROMPOSITION, sel_end,   0)) return;
 
-    char *needle = g_malloc((gsize)sel_len + 1);
+    /* A column (rectangular) or multiple selection must NOT drive single-word
+     * highlighting (GH #26). For such a selection SCI_GETSELTEXT concatenates
+     * each row/range and appends an EOL separator after *every* row (including
+     * the last — see Editor::CopySelectionRange), so its byte length exceeds
+     * sel_end-sel_start; sizing the needle buffer from the span then overran
+     * the heap and aborted in g_free. Bail here as macOS does (it rejects any
+     * needle containing a newline). A one-row rectangle reports
+     * SCI_GETSELECTIONS==1, so the rectangle test is the one that catches it —
+     * the selection-count test alone would miss it. */
+    if (scintilla_send_message(s, SCI_SELECTIONISRECTANGLE, 0, 0) ||
+        scintilla_send_message(s, SCI_GETSELECTIONS, 0, 0) > 1) return;
+
+    /* Size the buffer by what SCI_GETSELTEXT will actually write, never by the
+     * selection span — they differ for anything but a plain stream selection. */
+    sptr_t needle_len = scintilla_send_message(s, SCI_GETSELTEXT, 0, 0);
+    if (needle_len < 2) return;
+    char *needle = g_malloc((gsize)needle_len + 1);
     scintilla_send_message(s, SCI_GETSELTEXT, 0, (sptr_t)needle);
+
+    /* Defence in depth (and exact macOS parity): never search for a needle
+     * that carries a line break. */
+    if (strpbrk(needle, "\r\n")) { g_free(needle); return; }
 
     /* Flags per prefs; both OFF = substring + case-insensitive (macOS
      * issue #64 — the four toggle states stay orthogonal to the labels).
@@ -2041,7 +2061,7 @@ void main_smarthighlight_update(GtkWidget *sci)
     while (cur < doc_len) {
         scintilla_send_message(s, SCI_SETTARGETRANGE, cur, doc_len);
         sptr_t hit = scintilla_send_message(s, SCI_SEARCHINTARGET,
-                                            (uptr_t)sel_len, (sptr_t)needle);
+                                            (uptr_t)needle_len, (sptr_t)needle);
         if (hit < 0) break;
         sptr_t end = scintilla_send_message(s, SCI_GETTARGETEND, 0, 0);
         if (end <= cur) break;               /* zero-width safety */
