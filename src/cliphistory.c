@@ -15,6 +15,17 @@ static GtkListBox  *s_listbox  = NULL;
 static GtkWidget   *s_window   = NULL;
 static GQueue      *s_history  = NULL;   /* GQueue of g_strdup'd strings */
 
+/* GH linux#25 — clipboard monitoring runs ONLY while the panel is mapped
+ * (macOS parity: ClipboardHistoryPanel start/stopMonitoring on open/close).
+ * The old always-on "changed" listener made an idle, backgrounded app read
+ * the clipboard on every system-wide copy; legacy-encoded X11 text then
+ * went through GdkX11TextListConverter on a GLib worker thread, which
+ * intermittently segfaults (symbolized core dump in
+ * docs/investigation_gh25_background_segv_clipboard.md). */
+static GdkClipboard *s_clipboard   = NULL;   /* clipboard we are connected to */
+static gulong        s_changed_id  = 0;      /* "changed" handler id, 0 = off */
+static GCancellable *s_read_cancel = NULL;   /* the one in-flight text read   */
+
 /* ------------------------------------------------------------------ */
 /* Paste into active editor                                            */
 /* ------------------------------------------------------------------ */
@@ -72,11 +83,9 @@ static void rebuild_listbox(void)
 /* ------------------------------------------------------------------ */
 /* Clipboard owner-change callback                                     */
 /* ------------------------------------------------------------------ */
-/* Async clipboard-text read completion. */
-static void on_clip_text_ready(GObject *src, GAsyncResult *res, gpointer d)
+/* Push `text` (ownership transferred) into the history with dedup + trim. */
+static void history_push(char *text)
 {
-    (void)d;
-    char *text = gdk_clipboard_read_text_finish(GDK_CLIPBOARD(src), res, NULL);
     if (!text || !*text) { g_free(text); return; }
 
     /* Skip if same as most recent */
@@ -94,11 +103,81 @@ static void on_clip_text_ready(GObject *src, GAsyncResult *res, gpointer d)
     rebuild_listbox();
 }
 
+/* Async clipboard-text read completion. */
+static void on_clip_text_ready(GObject *src, GAsyncResult *res, gpointer d)
+{
+    GCancellable *cancel = (GCancellable *)d;   /* ref held by this callback */
+    char *text = gdk_clipboard_read_text_finish(GDK_CLIPBOARD(src), res, NULL);
+    if (cancel == s_read_cancel) g_clear_object(&s_read_cancel);
+    g_object_unref(cancel);
+    history_push(text);                          /* takes ownership */
+}
+
 /* GdkClipboard "changed" — GTK4 clipboard reads are async. */
 static void on_clipboard_changed(GdkClipboard *cb, gpointer d)
 {
     (void)d;
-    gdk_clipboard_read_text_async(cb, NULL, on_clip_text_ready, NULL);
+
+    /* One read in flight at a time — apps often fire "changed" in bursts,
+     * and overlapping reads are part of the GH#25 crash window. */
+    if (s_read_cancel) {
+        g_cancellable_cancel(s_read_cancel);
+        g_clear_object(&s_read_cancel);
+    }
+    s_read_cancel = g_cancellable_new();
+
+    /* Note on the residual GH#25 window: when a LEGACY X11 owner (STRING/
+     * TEXT/COMPOUND_TEXT only) is read, GDK-X11 runs its text-list
+     * converter on a worker thread, which can race (the original crash).
+     * There is NO public-API way around it — both a gdk_content_formats
+     * pre-check and a mime-restricted gdk_clipboard_read_async were tried
+     * and verified useless against a legacy-only owner: GDK walks the full
+     * legacy target chain regardless. With monitoring now gated on the
+     * panel being mapped (above) that converter is reachable only while
+     * the user actively keeps Clipboard History open — same exposure
+     * semantics as macOS's open-panel polling; the race itself is an
+     * upstream GTK bug. */
+    gdk_clipboard_read_text_async(cb, s_read_cancel, on_clip_text_ready,
+                                  g_object_ref(s_read_cancel));
+}
+
+/* ------------------------------------------------------------------ */
+/* Monitor lifecycle — active only while the panel is mapped (GH #25)  */
+/* ------------------------------------------------------------------ */
+static void clip_monitor_start(void)
+{
+    if (s_changed_id || !s_window) return;
+    s_clipboard  = gtk_widget_get_clipboard(s_window);
+    s_changed_id = g_signal_connect(s_clipboard, "changed",
+                                    G_CALLBACK(on_clipboard_changed), NULL);
+    /* macOS catch-up parity: the first poll after startMonitoring records a
+     * clipboard that changed while the panel was closed — mirror that with
+     * one guarded read of the current content. */
+    on_clipboard_changed(s_clipboard, NULL);
+}
+
+static void clip_monitor_stop(void)
+{
+    if (s_changed_id && s_clipboard)
+        g_signal_handler_disconnect(s_clipboard, s_changed_id);
+    s_changed_id = 0;
+    s_clipboard  = NULL;
+    if (s_read_cancel) {
+        g_cancellable_cancel(s_read_cancel);
+        g_clear_object(&s_read_cancel);
+    }
+}
+
+static void on_panel_map(GtkWidget *w, gpointer d)
+{
+    (void)w; (void)d;
+    clip_monitor_start();
+}
+
+static void on_panel_unmap(GtkWidget *w, gpointer d)
+{
+    (void)w; (void)d;
+    clip_monitor_stop();
 }
 
 static gboolean on_clip_key(GtkEventControllerKey *c, guint keyval,
@@ -148,28 +227,10 @@ static void on_clear(GtkButton *b, gpointer d)
 /* Public API                                                          */
 /* ------------------------------------------------------------------ */
 
-static gboolean attach_clipboard_listener(gpointer ud)
-{
-    GtkWidget *win = (GtkWidget *)ud;
-    if (win && gtk_widget_get_realized(win)) {
-        GdkClipboard *cb = gtk_widget_get_clipboard(win);
-        g_signal_connect(cb, "changed",
-                         G_CALLBACK(on_clipboard_changed), NULL);
-    }
-    return G_SOURCE_REMOVE;
-}
-
 GtkWidget *cliphistory_init(GtkWidget *window)
 {
     s_window  = window;
     s_history = g_queue_new();
-
-    /* Defer clipboard listener until after the window is realized — on
-     * Wayland, querying the selection during startup races with the
-     * compositor and triggers a "selection buffer: Operation was
-     * cancelled" Gdk-WARNING. The idle hop lets the window finish realizing
-     * first. */
-    g_idle_add_full(G_PRIORITY_LOW, attach_clipboard_listener, window, NULL);
 
     /* Panel */
     GtkWidget *box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 0);
@@ -207,6 +268,15 @@ GtkWidget *cliphistory_init(GtkWidget *window)
 
     s_panel = box;
     gtk_widget_set_size_request(s_panel, -1, 120);
+
+    /* GH linux#25 + macOS parity: monitor the clipboard ONLY while the
+     * panel is actually on screen. map/unmap covers the View-menu toggle,
+     * the panel-frame close button, floating reparents and session restore
+     * uniformly. The window is realized by map time, so the old Wayland
+     * realize-race idle hop is no longer needed. */
+    g_signal_connect(s_panel, "map",   G_CALLBACK(on_panel_map),   NULL);
+    g_signal_connect(s_panel, "unmap", G_CALLBACK(on_panel_unmap), NULL);
+
     return s_panel;
 }
 
