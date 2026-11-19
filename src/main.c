@@ -10945,8 +10945,53 @@ static void router_open(GFile **files, int n_files, const char *token)
     on_open(g_app, files, n_files, "", NULL);
 }
 
+/* On virtio-gpu VMs (UTM/QEMU), WebKitGTK 2.52 cannot create the WebGL2
+ * context that WebKit-based panels need ("Failed to create a graphics
+ * context for WebGL using GBM") — the Beads plugin's 3D dependency graph
+ * dies with a stuck spinner — while llvmpipe works. WebKit pools web
+ * processes and plugins load after WebKit may already be initialized (the
+ * Markdown Panel plugin starts WebKit machinery at load), so a plugin-side
+ * override can be too late: the env must be in place before ANY WebKit
+ * init. Force software GL here, at process start, when EVERY render node
+ * is virtio (a machine with a real GPU is never touched) and the user
+ * hasn't chosen a GL stack. Opt-out: NPP_NO_GL_OVERRIDE=1. */
+static void force_software_gl_on_virtio_only_hosts(void)
+{
+    if (g_getenv("LIBGL_ALWAYS_SOFTWARE") || g_getenv("NPP_NO_GL_OVERRIDE") ||
+        g_getenv("NPPBEADS_NO_GL_OVERRIDE"))
+        return;
+    GDir *d = g_dir_open("/sys/class/drm", 0, NULL);
+    if (!d) return;
+    gboolean any = FALSE, all_virtio = TRUE;
+    const char *name;
+    while ((name = g_dir_read_name(d))) {
+        if (!g_str_has_prefix(name, "renderD")) continue;
+        any = TRUE;
+        gchar *p = g_strdup_printf("/sys/class/drm/%s/device/uevent", name);
+        gchar *txt = NULL;
+        if (g_file_get_contents(p, &txt, NULL, NULL)) {
+            if (!strstr(txt, "DRIVER=virtio")) all_virtio = FALSE;
+            g_free(txt);
+        } else {
+            all_virtio = FALSE;
+        }
+        g_free(p);
+    }
+    g_dir_close(d);
+    if (any && all_virtio) {
+        g_setenv("LIBGL_ALWAYS_SOFTWARE", "true", FALSE);
+        g_setenv("GALLIUM_DRIVER", "llvmpipe", FALSE);
+        g_message("virtio-gpu-only host: forcing software GL so WebKit "
+                  "panels get WebGL (NPP_NO_GL_OVERRIDE=1 to opt out)");
+    }
+}
+
 int main(int argc, char **argv)
 {
+    /* Must precede EVERY GTK/WebKit touch — web processes inherit the
+     * environment at spawn, and plugins can start WebKit at load time. */
+    force_software_gl_on_virtio_only_hosts();
+
     /* GAP-62 — flags must parse FIRST: -settingsDir redirects every path
      * below, -nosession/-noPlugin gate the loaders, --help exits. */
     g_cli_start_us = g_get_monotonic_time();   /* GAP-109 -loadingTime */
