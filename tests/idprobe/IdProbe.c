@@ -1,0 +1,213 @@
+/*
+ * IdProbe — npplnx-8pu.1 runtime-evaluation probe (grows into the .10 rig).
+ *
+ * Loads like any plugin (<plugins>/IdProbe/IdProbe.so), and ~1.5 s after
+ * NPPN_READY dumps the host's indicator/marker/allocator state to the file
+ * named by $IDPROBE_OUT (default /tmp/idprobe.out), one "key=value" per
+ * line. Two modes via $IDPROBE_MODE:
+ *   solo  (default) — host layout + allocator semantics + change-history
+ *                     markers + smart-highlight occupancy of indicator 8
+ *   fleet           — minimal non-destructive dump: next allocator grants,
+ *                     marker 25 symbol (AnalysePlugin), indicator survival
+ *                     across a DOOPEN buffer round-trip (CSVLint L5) using
+ *                     $IDPROBE_FILE2 as the second buffer
+ *
+ * Build: tests/idprobe/build.sh
+ */
+#include "plugin.h"
+#include "sci_c.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+#define EXPORT __attribute__((visibility("default")))
+
+__attribute__((constructor)) static void idprobe_mapped(void)
+{ fprintf(stderr, "idprobe: mapped\n"); }
+
+static NppData g_npp;
+static FuncItem g_items[1];
+static FILE *g_out;
+
+static void rep(const char *k, long v)        { fprintf(g_out, "%s=%ld\n", k, v); }
+
+/* NppData's sci handle is captured at setInfo, BEFORE the host's
+ * plugin_refresh_handles() — fetch the live view at probe time. */
+static GtkWidget *live_sci(void)
+{
+    int view = 0;
+    return (GtkWidget *)(intptr_t)
+        g_npp.hostMsg(NPPM_GETCURRENTSCINTILLA, 0, (long)(intptr_t)&view);
+}
+static sptr_t ssm(unsigned int m, uptr_t w, sptr_t l)
+{ return scintilla_send_message(SCINTILLA(live_sci()), m, w, l); }
+
+static void cmd_noop(void) {}
+
+static void dump_layout(void)
+{
+    char k[64];
+    for (int i = 0; i <= 31; i++) {
+        long st = (long)ssm(SCI_INDICGETSTYLE, (uptr_t)i, 0);
+        long fo = (long)ssm(SCI_INDICGETFORE,  (uptr_t)i, 0);
+        snprintf(k, sizeof(k), "indic.%d.style", i); rep(k, st);
+        snprintf(k, sizeof(k), "indic.%d.fore",  i); rep(k, fo);
+    }
+    for (int m = 15; m <= 31; m++) {
+        snprintf(k, sizeof(k), "marker.%d.symbol", m);
+        rep(k, (long)ssm(SCI_MARKERSYMBOLDEFINED, (uptr_t)m, 0));
+    }
+    rep("bookmarkid", g_npp.hostMsg(NPPM_GETBOOKMARKID, 0, 0));
+}
+
+static void probe_allocators(void)
+{
+    int base = -999; long rc;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEMARKER, 1, (long)(intptr_t)&base);
+    rep("alloc.marker1.rc", rc); rep("alloc.marker1.base", base);
+    rep("alloc.marker1.symbol", (long)ssm(SCI_MARKERSYMBOLDEFINED, (uptr_t)base, 0));
+
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 1, (long)(intptr_t)&base);
+    rep("alloc.ind1.rc", rc); rep("alloc.ind1.base", base);
+    rep("alloc.ind1.style", (long)ssm(SCI_INDICGETSTYLE, (uptr_t)base, 0));
+
+    /* Walk the pool: 10 more grants land inside host-owned ids? */
+    for (int i = 0; i < 10; i++) {
+        base = -999;
+        rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 1, (long)(intptr_t)&base);
+        char k[64]; snprintf(k, sizeof(k), "alloc.ind.walk%d", i);
+        rep(k, rc ? base : -1);
+    }
+
+    /* Validation semantics */
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 0, (long)(intptr_t)&base);
+    rep("alloc.ind.count0.rc", rc); rep("alloc.ind.count0.base", base);
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, (unsigned long)-3, (long)(intptr_t)&base);
+    rep("alloc.ind.countneg.rc", rc); rep("alloc.ind.countneg.base", base);
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 1, (long)(intptr_t)&base);
+    rep("alloc.ind.afterneg.base", base);   /* pointer moved BACK? */
+
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATECMDID, 100000, (long)(intptr_t)&base);
+    rep("alloc.cmd.100000.rc", rc); rep("alloc.cmd.100000.base", base);
+}
+
+static void probe_changehistory(void)
+{
+    /* Host grafts changehistory.c; enable + edit, then ask both masks. */
+    ssm(SCI_SETCHANGEHISTORY, 3 /* ENABLED|MARKERS */, 0);
+    ssm(SCI_APPENDTEXT, 5, (sptr_t)"edit\n");
+    rep("ch.markernext.mask01",   (long)ssm(SCI_MARKERNEXT, 0, 0x3));
+    rep("ch.markernext.mask2124", (long)ssm(SCI_MARKERNEXT, 0, 0xF << 21));
+    /* History markers are SYNTHESIZED: visible to MARKERGET, not
+     * MARKERNEXT (changehistory.c comment) — dump the real bits. */
+    rep("ch.markerget.line0", (long)ssm(SCI_MARKERGET, 0, 0));
+    rep("ch.markerget.line1", (long)ssm(SCI_MARKERGET, 1, 0));
+}
+
+static int g_phase = 0;
+static char g_first_path[2048];
+
+static gboolean probe_fleet_phase(gpointer u);
+
+static gboolean probe_main(gpointer u)
+{
+    (void)u;
+    const char *mode = getenv("IDPROBE_MODE");
+    const char *out  = getenv("IDPROBE_OUT");
+    g_out = fopen(out ? out : "/tmp/idprobe.out", "w");
+    if (!g_out) return G_SOURCE_REMOVE;
+
+    fprintf(g_out, "handle.setinfo=%p\n", (void*)g_npp.scintillaMainHandle);
+    fprintf(g_out, "handle.live=%p\n", (void*)live_sci());
+    fflush(g_out);
+
+    if (mode && !strcmp(mode, "fleet")) {
+        /* Non-destructive first: what does the NEXT grant look like with
+         * real plugins loaded before us? */
+        dump_layout();
+        int base = -999;
+        long rc = g_npp.hostMsg(NPPM_ALLOCATEMARKER, 1, (long)(intptr_t)&base);
+        rep("fleet.nextmarker.rc", rc); rep("fleet.nextmarker.base", base);
+        base = -999;
+        rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 1, (long)(intptr_t)&base);
+        rep("fleet.nextind.rc", rc); rep("fleet.nextind.base", base);
+
+        /* L5: fill mark-style/incr/findmark indicators, round-trip buffers */
+        g_npp.hostMsg(NPPM_GETFULLCURRENTPATH, sizeof(g_first_path),
+                      (long)(intptr_t)g_first_path);
+        ssm(SCI_SETINDICATORCURRENT, 22, 0);
+        ssm(SCI_INDICATORFILLRANGE, 0, 4);
+        ssm(SCI_SETINDICATORCURRENT, 28, 0);
+        ssm(SCI_INDICATORFILLRANGE, 0, 4);
+        ssm(SCI_SETINDICATORCURRENT, 31, 0);
+        ssm(SCI_INDICATORFILLRANGE, 0, 4);
+        rep("l5.before.ind22", (long)ssm(SCI_INDICATORVALUEAT, 22, 1));
+        rep("l5.before.ind28", (long)ssm(SCI_INDICATORVALUEAT, 28, 1));
+        rep("l5.before.ind31", (long)ssm(SCI_INDICATORVALUEAT, 31, 1));
+        const char *f2 = getenv("IDPROBE_FILE2");
+        if (f2) {
+            g_npp.hostMsg(NPPM_DOOPEN, 0, (long)(intptr_t)f2);
+            g_timeout_add(1200, probe_fleet_phase, NULL);
+            return G_SOURCE_REMOVE;   /* finish in phase 2 */
+        }
+        fclose(g_out); g_out = NULL;
+        return G_SOURCE_REMOVE;
+    }
+
+    /* solo mode */
+    dump_layout();
+    probe_allocators();
+    probe_changehistory();
+
+    /* L2: smart highlight occupies indicator 8 on selection */
+    ssm(SCI_SETTEXT, 0, (sptr_t)"word hello word tail\n");
+    ssm(SCI_SETSEL, 0, 4);              /* select first "word" */
+    g_timeout_add(1500, probe_fleet_phase, (gpointer)1);  /* reuse as phase 9 */
+    g_phase = 8;
+    return G_SOURCE_REMOVE;
+}
+
+static gboolean probe_fleet_phase(gpointer u)
+{
+    if (g_phase == 8 && u) {            /* solo finish: smart highlight */
+        rep("l2.smart.ind8.at.second.word",
+            (long)ssm(SCI_INDICATORVALUEAT, 8, 11));
+        fclose(g_out); g_out = NULL;
+        return G_SOURCE_REMOVE;
+    }
+    if (g_phase == 0) {                 /* fleet: back to first buffer */
+        g_phase = 1;
+        g_npp.hostMsg(NPPM_DOOPEN, 0, (long)(intptr_t)g_first_path);
+        g_timeout_add(1200, probe_fleet_phase, NULL);
+        return G_SOURCE_REMOVE;
+    }
+    rep("l5.after.ind22", (long)ssm(SCI_INDICATORVALUEAT, 22, 1));
+    rep("l5.after.ind28", (long)ssm(SCI_INDICATORVALUEAT, 28, 1));
+    rep("l5.after.ind31", (long)ssm(SCI_INDICATORVALUEAT, 31, 1));
+    fclose(g_out); g_out = NULL;
+    return G_SOURCE_REMOVE;
+}
+
+EXPORT void setInfo(NppData data) { g_npp = data; fprintf(stderr, "idprobe: setInfo\n"); }
+EXPORT const char *getName(void) { return "IdProbe"; }
+EXPORT FuncItem *getFuncsArray(int *n)
+{
+    strcpy(g_items[0].itemName, "IdProbe (noop)");
+    g_items[0].pFunc = cmd_noop; g_items[0].cmdID = 0; g_items[0].init2Check = 0;
+    *n = 1; return g_items;
+}
+EXPORT void beNotified(SCNotification *sn)
+{
+    if (sn && sn->nmhdr.code == NPPN_READY) {
+        fprintf(stderr, "idprobe: READY seen\n");
+        g_timeout_add(1500, probe_main, NULL);
+    }
+}
+EXPORT long messageProc(unsigned int m, unsigned long w, long l)
+{ (void)m; (void)w; (void)l; return 1; }
+EXPORT int isUnicode(void) { return 1; }
