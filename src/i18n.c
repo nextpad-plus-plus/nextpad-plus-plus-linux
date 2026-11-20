@@ -1215,7 +1215,12 @@ static gboolean xl_quarantined(const char *key)
 {
     static const char *const q[] = {
         "dlg:AutoCompletion:6858", "dlg:AutoCompletion:6859",
-        "dlg:Scintillas:6252",     "dlg:Scintillas:6255",
+        /* npplnx-5g7 follow-up — the delimiter CHARACTER rows live under
+         * <Preference><Delimiter> (fr "Début"/"Fin", de "Anfang"/"Ende");
+         * the old Scintillas keys matched nothing (that section's
+         * 6252/6255 are "Non-Printing Characters"/"Codepoint"). Latent
+         * only: the tier-0 cmd rows win "open"/"close" first anyway. */
+        "dlg:Delimiter:6252",      "dlg:Delimiter:6255",
         "dlg:Comment:23122",       "dlg:Comment:23123",
         "dlg:Comment:23323",       "dlg:Comment:23325",
         /* GAP-193 follow-up — per-dialog OK rows that Windows localizes
