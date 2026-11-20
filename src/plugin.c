@@ -55,8 +55,8 @@ typedef struct {
 #define CMD_ID_LIMIT        NPP_PLUGIN_CMDID_LIMIT
 #define ALLOC_CMD_BASE      NPP_PLUGIN_DYNCMDID_FIRST
 #define ALLOC_CMD_LIMIT     NPP_PLUGIN_DYNCMDID_LIMIT
-#define ALLOC_IND_LIMIT     NPP_PLUGIN_INDIC_LIMIT  /* pool 9..29       */
-#define ALLOC_MARKER_LIMIT  NPP_PLUGIN_MARKER_LIMIT /* pool 25..30, .13 */
+#define ALLOC_IND_LIMIT     NPP_PLUGIN_INDIC_LIMIT  /* pool 9..20       */
+#define ALLOC_MARKER_LIMIT  NPP_PLUGIN_MARKER_LIMIT /* pool 1..14       */
 
 static LoadedPlugin  s_plugins[MAX_PLUGINS];
 static int           s_n_plugins   = 0;
@@ -487,12 +487,11 @@ static int dock_side_hint_from_mask(unsigned int mask)
     return -1;
 }
 
-/* Indicator / marker slot allocators — start at the Scintilla-reserved-for-app
- * range and increment. INDIC_CONTAINER (8) is the lowest indicator slot
- * plugins may use; markers 25..31 are reserved for plugins per Scintilla
- * convention. */
+/* Indicator / marker slot allocators — Windows/macOS layout (8pu.12/.13):
+ * indicators 9..20 (links own 8 = INDIC_CONTAINER), markers 1..14. Ranges
+ * live in npp_scintilla_ids.h. */
 static int s_next_indicator = INDIC_CONTAINER + 1;  /* 9 onward */
-static int s_next_marker    = 25;
+static int s_next_marker    = NPP_PLUGIN_MARKER_FIRST;
 static int s_next_alloc_cmd = 11000;                /* well above CMD_ID_BASE */
 
 /* Canonical Windows NPP LangType values, ported from macOS
@@ -851,8 +850,8 @@ long plugin_host_message(unsigned int msg, unsigned long wParam, long lParam)
         if (count <= 0 || count > ALLOC_MARKER_LIMIT - s_next_marker) {
             *out = 0;
             g_warning("plugin: NPPM_ALLOCATEMARKER(%d) refused: range "
-                      "25-%d exhausted or invalid request",
-                      count, ALLOC_MARKER_LIMIT - 1);
+                      "%d-%d exhausted or invalid request",
+                      count, NPP_PLUGIN_MARKER_FIRST, ALLOC_MARKER_LIMIT - 1);
             return 0;
         }
         *out = s_next_marker;

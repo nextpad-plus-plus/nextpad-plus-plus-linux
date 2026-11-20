@@ -8,34 +8,33 @@
  * edit when the Windows/macOS layout lands; every consumer aliases its
  * local name to a registry name, so the moves become value edits here.
  *
- * Marker map (0-31, Scintilla MARKER_MAX = 31):
- *    0-1     unclaimed; ComparePlus hard-codes {0,1,5..18} by Windows
- *            convention (plugin markers move to 1-14 in .13)
- *    2-4     git gutter added / modified / deleted (margin 3 — its
- *            margin mask is the Phase-1 LAYOUT PROBE, decision D2:
- *            plugins detect old-vs-new layout via SCI_GETMARGINMASKN(3);
- *            do NOT touch the gutter setup ahead of the .13 move)
+ * Marker map (0-31, Scintilla MARKER_MAX = 31) — Windows/macOS layout
+ * (npplnx-8pu.13, macOS 29450d4):
+ *    0       unclaimed (ComparePlus's fallback block starts here)
+ *    1-14    plugins (NPPM_ALLOCATEMARKER), Windows MARKER_PLUGINS
+ *   15-17    git gutter added / modified / deleted (moved from 2/3/4 —
+ *            the margin-3 mask flip IS the plugin-visible layout probe,
+ *            decision D2; ComparePlus's 16th marker overlaps 15 only
+ *            while a compare is live, D4)
  *   18-19    hide-lines end / begin arrows (Windows MARK_HIDELINES*)
  *   20       bookmark (= NPPM_GETBOOKMARKID)
  *   21-24    Scintilla change history (SC_MARKNUM_HISTORY_*)
  *   25-31    Scintilla fold markers (SC_MARKNUM_FOLDER*)
- *   25..30   NPPM_ALLOCATEMARKER pool — KNOWN DEFECT, overlaps the fold
- *            markers (runtime-confirmed: AnalysePlugin redefines the
- *            fold-end symbol); moves to [1,15) in .13, lockstep with a
- *            ComparePlus release.
  *
- * Indicator map (0-43 today; INDICATOR_MAX becomes 63 with patch 0022):
+ * Indicator map (0-43 today; INDICATOR_MAX becomes 63 with patch 0022)
+ * — Windows/macOS layout (npplnx-8pu.12, macOS 73247f5):
  *    0-7     reserved for lexers (INDIC_CONTAINER = 8)
- *    8       smart highlight (moves to 29 in .12)
- *    9..29   NPPM_ALLOCATEINDICATOR pool — KNOWN DEFECT, spans the
- *            host-owned 19 and 21-25/28 below (shrinks to [9,21) in
- *            .12, + spare 27 + 44-63 in .15)
- *   19       clickable links (moves to 8 in .12, Windows URL_INDIC)
- *   21-25    mark styles 1-5, style 1 = 21 — REVERSED vs Windows/macOS
- *            (becomes styles 5-1 = 21..25 in .12)
- *   28       incremental search (Windows parity, stays)
- *   30       spell check (Windows/macOS slot, final — 8pu.4)
- *   31       Find "Mark" results (Windows parity, stays)
+ *    8       clickable links (Windows URL_INDIC; moved from 19)
+ *    9-20    plugins (NPPM_ALLOCATEINDICATOR), same as Windows
+ *            (+ spare 27 and 44-63 with the .15 span allocator)
+ *   21-25    mark styles 5-1: style 1 = 25 .. style 5 = 21 (Windows
+ *            SCE_UNIVERSAL_FOUND_STYLE_EXT1..5; was REVERSED on Linux)
+ *   26       reserved: git diff line highlight (macOS slot; Linux git
+ *            gutter is marker-only today)
+ *   28       incremental search (Windows parity, unchanged)
+ *   29       smart highlight (moved from 8)
+ *   30       spell check (8pu.4)
+ *   31       Find "Mark" results (Windows parity, unchanged)
  *   32-43    Scintilla IME + change-history indicators (do not touch)
  *
  * Plugin command IDs: FuncItem statics [10000,11000) assigned at load;
@@ -49,28 +48,29 @@
 #include "sci_messages.h"   /* SC_MARKNUM_*, INDIC_CONTAINER, INDICATOR_MAX */
 
 /* ── Host markers ─────────────────────────────────────────────────── */
-#define NPP_MARKER_GIT_ADDED        2
-#define NPP_MARKER_GIT_MODIFIED     3
-#define NPP_MARKER_GIT_DELETED      4
+#define NPP_MARKER_GIT_ADDED        15
+#define NPP_MARKER_GIT_MODIFIED     16
+#define NPP_MARKER_GIT_DELETED      17
 #define NPP_MARKER_HIDELINES_END    18
 #define NPP_MARKER_HIDELINES_BEGIN  19
 #define NPP_MARKER_BOOKMARK         20
 /* change history 21-24 and fold 25-31 are Scintilla's own SC_MARKNUM_* */
 
 /* ── Host indicators ──────────────────────────────────────────────── */
-#define NPP_INDIC_SMART_HIGHLIGHT   8
-#define NPP_INDIC_LINK              19
-#define NPP_INDIC_MARK_BASE         21   /* styles 1-5 = 21..25 */
+#define NPP_INDIC_SMART_HIGHLIGHT   29
+#define NPP_INDIC_LINK              8
 #define NPP_INDIC_MARK_COUNT        5
+/* Style k (0-based 0..4) -> indicator 25..21 (Windows EXT1..5 order). */
+#define NPP_INDIC_MARK_STYLE(k)     (25 - (k))
 #define NPP_INDIC_INC_SEARCH        28
 #define NPP_INDIC_SPELL             30
 #define NPP_INDIC_FIND_MARK         31
 
 /* ── Plugin ranges: [first, limit) ────────────────────────────────── */
-#define NPP_PLUGIN_MARKER_FIRST     25
-#define NPP_PLUGIN_MARKER_LIMIT     31
+#define NPP_PLUGIN_MARKER_FIRST     1
+#define NPP_PLUGIN_MARKER_LIMIT     15
 #define NPP_PLUGIN_INDIC_FIRST      (INDIC_CONTAINER + 1)   /* 9 */
-#define NPP_PLUGIN_INDIC_LIMIT      NPP_INDIC_SPELL         /* 30 */
+#define NPP_PLUGIN_INDIC_LIMIT      21   /* 9..20, Windows parity */
 
 /* ── Plugin command IDs ───────────────────────────────────────────── */
 #define NPP_PLUGIN_CMDID_FIRST          10000
@@ -90,29 +90,31 @@ _Static_assert(SC_MARKNUM_FOLDEREND == 25 && SC_MARKNUM_FOLDER == 30 &&
                "Scintilla fold markers moved");
 _Static_assert(INDIC_CONTAINER == 8, "INDIC_CONTAINER moved");
 
-/* Host markers stay clear of change-history (21-24); the plugin marker
- * pool overlapping fold 25-31 is the DOCUMENTED defect .13 removes —
- * asserted here so the fix must update this header. */
-_Static_assert(NPP_MARKER_BOOKMARK < 21 && NPP_MARKER_HIDELINES_BEGIN < 21 &&
-               NPP_MARKER_GIT_DELETED < 21,
+/* Final-layout invariants (macOS NppScintillaIDs.h equivalents). */
+_Static_assert(NPP_MARKER_GIT_ADDED    >= NPP_PLUGIN_MARKER_LIMIT &&
+               NPP_MARKER_GIT_DELETED  >= NPP_PLUGIN_MARKER_LIMIT &&
+               NPP_MARKER_HIDELINES_END >= NPP_PLUGIN_MARKER_LIMIT &&
+               NPP_MARKER_BOOKMARK     >= NPP_PLUGIN_MARKER_LIMIT,
+               "host marker inside the plugin marker range");
+_Static_assert(NPP_PLUGIN_MARKER_FIRST >= 1 &&
+               NPP_PLUGIN_MARKER_LIMIT <= SC_MARKNUM_HISTORY_REVERTED_TO_ORIGIN,
+               "plugin markers reach change-history/fold markers");
+_Static_assert(NPP_MARKER_BOOKMARK < SC_MARKNUM_HISTORY_REVERTED_TO_ORIGIN &&
+               NPP_MARKER_HIDELINES_BEGIN < SC_MARKNUM_HISTORY_REVERTED_TO_ORIGIN &&
+               NPP_MARKER_GIT_DELETED < SC_MARKNUM_HISTORY_REVERTED_TO_ORIGIN,
                "host marker collides with Scintilla change-history markers");
-_Static_assert(NPP_PLUGIN_MARKER_FIRST == SC_MARKNUM_FOLDEREND,
-               "update this assert (and the map above) with the .13 move");
-
-/* Indicators: smart highlight sits below the pool, spell/find-mark above
- * it; links and mark styles INSIDE the pool are the documented .12
- * defect. IME/history 32+ must stay out of reach of the pool. */
-_Static_assert(NPP_INDIC_SMART_HIGHLIGHT < NPP_PLUGIN_INDIC_FIRST,
-               "smart highlight fell into the plugin indicator pool");
-_Static_assert(NPP_INDIC_SPELL >= NPP_PLUGIN_INDIC_LIMIT &&
-               NPP_INDIC_FIND_MARK >= NPP_PLUGIN_INDIC_LIMIT,
-               "spell/find-mark fell into the plugin indicator pool");
-_Static_assert(NPP_PLUGIN_INDIC_LIMIT <= 32,
-               "plugin indicator pool reaches Scintilla IME/history indicators");
-_Static_assert(NPP_INDIC_MARK_BASE + NPP_INDIC_MARK_COUNT - 1 < 32 &&
-               NPP_INDIC_FIND_MARK < 32,
-               "host indicator reaches Scintilla IME/history indicators");
-
+_Static_assert(NPP_INDIC_LINK < NPP_PLUGIN_INDIC_FIRST,
+               "links indicator fell into the plugin pool");
+_Static_assert(NPP_INDIC_MARK_STYLE(NPP_INDIC_MARK_COUNT - 1) >= NPP_PLUGIN_INDIC_LIMIT &&
+               NPP_INDIC_INC_SEARCH  >= NPP_PLUGIN_INDIC_LIMIT &&
+               NPP_INDIC_SMART_HIGHLIGHT >= NPP_PLUGIN_INDIC_LIMIT &&
+               NPP_INDIC_SPELL       >= NPP_PLUGIN_INDIC_LIMIT &&
+               NPP_INDIC_FIND_MARK   >= NPP_PLUGIN_INDIC_LIMIT,
+               "host indicator inside the plugin indicator pool");
+_Static_assert(NPP_PLUGIN_INDIC_FIRST > INDIC_CONTAINER &&
+               NPP_PLUGIN_INDIC_LIMIT <= 32 &&
+               NPP_INDIC_MARK_STYLE(0) < 32 && NPP_INDIC_FIND_MARK < 32,
+               "indicator reaches lexer (0-8) or Scintilla IME/history (32+) slots");
 /* Command IDs: the static range must stop below the dynamic base. */
 _Static_assert(NPP_PLUGIN_CMDID_LIMIT <= NPP_PLUGIN_DYNCMDID_FIRST,
                "plugin cmdID ranges overlap");

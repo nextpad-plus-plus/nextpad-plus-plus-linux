@@ -6048,7 +6048,9 @@ static void action_bookmark_inverse(GSimpleAction *a, GVariant *p, gpointer u) {
  * occurrence of the current selection across the doc.
  * ────────────────────────────────────────────────────────────────────── */
 
-#define NPP_MARK_INDIC_BASE NPP_INDIC_MARK_BASE /* npp_scintilla_ids.h */
+/* npplnx-8pu.12 — style k (0..4) maps DESCENDING to 25..21 (Windows
+ * EXT1..5); the old ascending base-21 order was reversed vs Windows/macOS. */
+#define NPP_MARK_INDIC(k) NPP_INDIC_MARK_STYLE(k)
 /* Yellow, green, blue, red-orange, purple — match macOS palette. */
 static const int kMarkColours[5] = {
     0x00DFFF,  /* yellow (BGR) */
@@ -6062,7 +6064,7 @@ static void ensure_mark_indicators(GtkWidget *sci) {
     if (g_object_get_data(G_OBJECT(sci), "npp-mk-init")) return;
     ScintillaObject *s = SCINTILLA(sci);
     for (int k = 0; k < 5; k++) {
-        int ind = NPP_MARK_INDIC_BASE + k;
+        int ind = NPP_MARK_INDIC(k);
         scintilla_send_message(s, SCI_INDICSETSTYLE, ind, INDIC_ROUNDBOX);
         scintilla_send_message(s, SCI_INDICSETFORE,  ind, kMarkColours[k]);
         scintilla_send_message(s, SCI_INDICSETALPHA, ind, 100);
@@ -6083,7 +6085,7 @@ static void mark_all_with(int slot) {
     struct Sci_TextRangeFull tr = {{ss, se}, needle};
     scintilla_send_message(s, SCI_GETTEXTRANGEFULL, 0, (sptr_t)&tr);
 
-    int ind = NPP_MARK_INDIC_BASE + slot;
+    int ind = NPP_MARK_INDIC(slot);
     sptr_t doc_len = scintilla_send_message(s, SCI_GETLENGTH, 0, 0);
     scintilla_send_message(s, SCI_SETINDICATORCURRENT, ind, 0);
     scintilla_send_message(s, SCI_INDICATORCLEARRANGE, 0, doc_len);
@@ -6102,7 +6104,7 @@ static void mark_all_with(int slot) {
 static void clear_mark_slot(int slot) {
     GtkWidget *sci = current_sci(); if (!sci) return;
     ScintillaObject *s = SCINTILLA(sci);
-    int ind = NPP_MARK_INDIC_BASE + slot;
+    int ind = NPP_MARK_INDIC(slot);
     sptr_t doc_len = scintilla_send_message(s, SCI_GETLENGTH, 0, 0);
     scintilla_send_message(s, SCI_SETINDICATORCURRENT, ind, 0);
     scintilla_send_message(s, SCI_INDICATORCLEARRANGE, 0, doc_len);
@@ -6131,7 +6133,7 @@ static void style_one_with(int slot) {
     sptr_t ss = scintilla_send_message(s, SCI_GETSELECTIONSTART, 0, 0);
     sptr_t se = scintilla_send_message(s, SCI_GETSELECTIONEND,   0, 0);
     if (ss == se) return;
-    int ind = NPP_MARK_INDIC_BASE + slot;
+    int ind = NPP_MARK_INDIC(slot);
     scintilla_send_message(s, SCI_SETINDICATORCURRENT, ind, 0);
     scintilla_send_message(s, SCI_INDICATORFILLRANGE, ss, se - ss);
 }
@@ -6147,7 +6149,7 @@ STYLE_ONE(0) STYLE_ONE(1) STYLE_ONE(2) STYLE_ONE(3) STYLE_ONE(4)
 static void copy_styled_with(int slot) {
     GtkWidget *sci = current_sci(); if (!sci) return;
     ScintillaObject *s = SCINTILLA(sci);
-    int ind = NPP_MARK_INDIC_BASE + slot;
+    int ind = NPP_MARK_INDIC(slot);
     sptr_t doc_len = scintilla_send_message(s, SCI_GETLENGTH, 0, 0);
     GString *out = g_string_new(NULL);
     sptr_t pos = 0;
@@ -6180,7 +6182,7 @@ COPY_STYLED(0) COPY_STYLED(1) COPY_STYLED(2) COPY_STYLED(3) COPY_STYLED(4)
 static int any_mark_indicator_at(GtkWidget *sci, sptr_t pos) {
     ScintillaObject *s = SCINTILLA(sci);
     for (int k = 0; k < 5; k++) {
-        int ind = NPP_MARK_INDIC_BASE + k;
+        int ind = NPP_MARK_INDIC(k);
         if (scintilla_send_message(s, SCI_INDICATORVALUEAT, ind, pos))
             return ind;
     }

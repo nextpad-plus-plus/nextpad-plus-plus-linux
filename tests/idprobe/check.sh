@@ -23,22 +23,28 @@ case $SCEN in
 solo)
   "$here/run-idprobe.sh" solo "$OUT" "$APP" "$PROBE" || { echo "runner failed"; exit 1; }
   expect bookmarkid 20
-  # Allocators: first grants + Windows refusal semantics (8pu.7)
-  expect alloc.marker1.base 25        # pool still 25.. until the .13 move
-  expect alloc.marker1.symbol 13      # = fold-end BOXPLUSCONNECTED (the L1 defect)
+  # Allocators: first grants + Windows refusal semantics (8pu.7); pools
+  # are the Windows layout since 8pu.12/.13 (markers 1-14, indicators 9-20)
+  expect alloc.marker1.base 1
+  expect alloc.marker1.symbol 0       # plugin slot: no host symbol defined
   expect alloc.ind1.base 9
   expect alloc.ind1.style 0           # 8pu.6: first slot carries no stale styling
-  expect alloc.ind.walk9 19           # pool still spans host links until .12
+  expect alloc.ind.walk9 19           # pool 9..20: walk stays inside it
   expect alloc.ind.count0.rc 0
   expect alloc.ind.count0.base -999   # INDICATOR refusal leaves *lParam untouched
   expect alloc.ind.countneg.rc 0
   expect alloc.ind.afterneg.base 20   # no pool rewind after refused negative
   expect alloc.cmd.100000.rc 0
   expect alloc.cmd.100000.base 0      # CMDID refusal zeroes *lParam
-  # Host layout anchors
+  # Host layout anchors (Windows parity)
   expect indic.9.style 0              # 8pu.6
+  expect indic.8.fore 13395456        # links on 8 (0xCC6600 BGR), was 19
+  expect indic.29.style 7             # smart highlight ROUNDBOX on 29, was 8
   expect indic.30.style 1             # spell squiggle on its final slot (8pu.4)
-  expect l2.smart.ind8.at.second.word 1
+  expect marker.15.symbol 26          # git gutter SC_MARK_FULLRECT on 15, was 2
+  expect marker.25.symbol 13          # fold-end symbol intact on 25
+  expect l2.smart.ind8.at.second.word 0
+  expect l2.smart.ind29.at.second.word 1
   # Change history reality: synthesized marks invisible to MARKERNEXT
   expect ch.markernext.mask01 -1
   expect ch.markernext.mask2124 -1
@@ -62,15 +68,17 @@ fleet)
   IDPROBE_ARGS="$F1" "$here/run-idprobe.sh" fleet "$OUT" "$APP" "$PROBE" \
     || { echo "runner failed"; rm -f "$F1" "$F2"; exit 1; }
   rm -f "$F1" "$F2"
-  # L1: AnalysePlugin consumed marker 25 and redefined the fold-end
-  # symbol; L5: CSVLint wipes 22/28/31 on a buffer round-trip. These
-  # expectations FLIP when the layout moves + the Phase-1 plugin
-  # releases land — that flip is the point of the test.
-  expect fleet.nextmarker.base 26
+  # FLIPPED at 8pu.12/.13 + the Phase-1 adaptive releases: AnalysePlugin
+  # allocates inside 1-14 (fold margin intact), CSVLint 1.0.3 multiplexes
+  # on ONE allocated indicator and leaves host indicators alone across
+  # buffer round-trips. This flip is the point of the test.
+  expect fleet.nextmarker.base 2      # AnalysePlugin took 1; fold untouched
+  expect marker.25.symbol 13          # fold-end symbol NOT redefined any more
+  expect fleet.nextind.base 10        # CSVLint's mux slot took 9
   expect l5.before.ind22 1
-  expect l5.after.ind22 0
-  expect l5.after.ind28 0
-  expect l5.after.ind31 0
+  expect l5.after.ind22 1             # user marks SURVIVE the round-trip
+  expect l5.after.ind28 1
+  expect l5.after.ind31 1
   ;;
 *) echo "unknown scenario $SCEN"; exit 1 ;;
 esac

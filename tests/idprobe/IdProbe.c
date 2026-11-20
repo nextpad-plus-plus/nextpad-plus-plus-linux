@@ -220,6 +220,8 @@ static gboolean probe_fleet_phase(gpointer u)
     if (g_phase == 8 && u) {            /* solo finish: smart highlight */
         rep("l2.smart.ind8.at.second.word",
             (long)ssm(SCI_INDICATORVALUEAT, 8, 11));
+        rep("l2.smart.ind29.at.second.word",
+            (long)ssm(SCI_INDICATORVALUEAT, 29, 11));
         fclose(g_out); g_out = NULL;
         return G_SOURCE_REMOVE;
     }
