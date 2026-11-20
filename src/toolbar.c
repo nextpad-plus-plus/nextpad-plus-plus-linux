@@ -632,7 +632,7 @@ static void apply_toolbar_css(void)
     gboolean first = (prov == NULL);
     if (first) prov = gtk_css_provider_new();
     gboolean dark = is_dark_mode();
-    char buf[1536];
+    char buf[2048];
     /* Button minimums track the icon size so the pref actually changes
      * the toolbar's footprint (fixed 24px used to swallow every scale
      * below 100%). */
@@ -662,15 +662,36 @@ static void apply_toolbar_css(void)
         dark ? "#444444" : "#e1e1e1", px, px,
         /* Dark-mode button states: hover / toggled-on / pressed.
          * Ordered hover < checked < active so a pressed or toggled
-         * button out-paints the hover colour. */
-        dark ?
+         * button out-paints the hover colour.
+         * npplnx-y2m.12 (macOS b78e01b, issue #384) — the shipped dark
+         * fills (#1e1e1e/#141414) sat BELOW the bar colour, so state
+         * changes were invisible (runtime-measured: hover sank the
+         * button from the ~#494c4e bar). Classic dark now lifts with
+         * translucent white overlays (hover 12%%, pressed 20%%) and
+         * toggled-on tints with the theme accent (selection colour —
+         * every GTK theme defines it; resolves live on theme change)
+         * plus an inset accent ring (box-shadow: no layout shift).
+         * The Tahoe look keeps the shipped colours, as on macOS: the
+         * same button classes draw inside its capsules. */
+        !dark ? "" :
+        g_prefs.appearance_style == 1 ?
         ".npp-toolbar button:hover {"
         " background-image: none; background-color: #1e1e1e; }"
         ".npp-toolbar button:checked {"
         " background-image: none; background-color: #1e1e1e; }"
         ".npp-toolbar button:active {"
         " background-image: none; background-color: #141414; }"
-        : "");
+        :
+        ".npp-toolbar button:hover {"
+        " background-image: none;"
+        " background-color: rgba(255,255,255,0.12); }"
+        ".npp-toolbar button:checked {"
+        " background-image: none;"
+        " background-color: alpha(@theme_selected_bg_color,0.35);"
+        " box-shadow: inset 0 0 0 1px @theme_selected_bg_color; }"
+        ".npp-toolbar button:active {"
+        " background-image: none;"
+        " background-color: rgba(255,255,255,0.20); }");
     gtk_css_provider_load_from_data(prov, buf, -1);
     if (first)
         gtk_style_context_add_provider_for_display(
