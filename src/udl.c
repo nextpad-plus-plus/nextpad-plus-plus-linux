@@ -725,7 +725,8 @@ void udl_apply(GtkWidget *sci, int index)
         sci_msg(sci, SCI_STYLESETITALIC,    s, (st->font_style & 2) != 0);
         sci_msg(sci, SCI_STYLESETUNDERLINE, s, (st->font_style & 4) != 0);
         if (st->font_name[0])
-            sci_msg(sci, SCI_STYLESETFONT, s, (sptr_t)st->font_name);
+            sci_msg(sci, SCI_STYLESETFONT, s,
+                    (sptr_t)stylestore_resolve_font(st->font_name));
         if (st->font_size > 0)
             sci_msg(sci, SCI_STYLESETSIZE, s, st->font_size);
     }

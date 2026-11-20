@@ -15,6 +15,30 @@ PROBE=${4:-$root/tests/idprobe/IdProbe.so}
 TMPHOME=$(mktemp -d)
 mkdir -p "$TMPHOME/.local/share/nextpad++/plugins/IdProbe"
 cp "$PROBE" "$TMPHOME/.local/share/nextpad++/plugins/IdProbe/IdProbe.so"
+if [ "$MODE" = font ]; then
+  # npplnx-y2m.2 — a user theme naming an uninstalled face (Consolas), a
+  # deliberate proportional one (Sans) and an installed monospace; the
+  # config preset activates it.
+  mkdir -p "$TMPHOME/.local/share/nextpad++/themes"
+  cat > "$TMPHOME/.local/share/nextpad++/themes/FontProbe.xml" <<'EOF'
+<?xml version="1.0" encoding="UTF-8" ?>
+<NotepadPlus>
+    <GlobalStyles>
+        <WidgetStyle name="Default Style" styleID="32" fgColor="000000" bgColor="FFFFFF" fontName="Consolas" fontStyle="0" fontSize="14" />
+        <WidgetStyle name="Line number margin" styleID="33" fgColor="808080" bgColor="E4E4E4" fontName="Sans" fontStyle="0" fontSize="12" />
+        <WidgetStyle name="Brace highlight style" styleID="34" fgColor="FF8000" bgColor="FFFFFF" fontName="DejaVu Sans Mono" fontStyle="1" fontSize="13" />
+    </GlobalStyles>
+</NotepadPlus>
+EOF
+  cat > "$TMPHOME/.local/share/nextpad++/config.xml" <<'EOF'
+<?xml version="1.0" encoding="UTF-8" ?>
+<NotepadPlus>
+    <GUIConfigs>
+        <GUIConfig name="DarkMode" enable="no" darkModeAuto="no" theme="FontProbe" />
+    </GUIConfigs>
+</NotepadPlus>
+EOF
+fi
 if [ "${IDPROBE_EXTRA_PLUGINS:-}" ]; then
   for p in $IDPROBE_EXTRA_PLUGINS; do
     cp -r "/home/ubuntu/.local/share/nextpad++/plugins/$p" \

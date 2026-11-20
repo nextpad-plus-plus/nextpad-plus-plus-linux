@@ -4,13 +4,17 @@
  * Loads like any plugin (<plugins>/IdProbe/IdProbe.so), and ~1.5 s after
  * NPPN_READY dumps the host's indicator/marker/allocator state to the file
  * named by $IDPROBE_OUT (default /tmp/idprobe.out), one "key=value" per
- * line. Two modes via $IDPROBE_MODE:
+ * line. Modes via $IDPROBE_MODE:
  *   solo  (default) — host layout + allocator semantics + change-history
  *                     markers + smart-highlight occupancy of indicator 8
  *   fleet           — minimal non-destructive dump: next allocator grants,
  *                     marker 25 symbol (AnalysePlugin), indicator survival
  *                     across a DOOPEN buffer round-trip (CSVLint L5) using
  *                     $IDPROBE_FILE2 as the second buffer
+ *   font            — npplnx-y2m.2: SCI_STYLEGETFONT/-SIZE readback for the
+ *                     global styles; with the FontProbe test theme active,
+ *                     asserts uninstalled faces resolve to the model
+ *                     monospace at the SCI boundary and installed ones pass
  *
  * Build: tests/idprobe/build.sh
  */
@@ -30,6 +34,7 @@ static FuncItem g_items[1];
 static FILE *g_out;
 
 static void rep(const char *k, long v)        { fprintf(g_out, "%s=%ld\n", k, v); }
+static void reps(const char *k, const char *v){ fprintf(g_out, "%s=%s\n", k, v); }
 
 /* NppData's sci handle is captured at setInfo, BEFORE the host's
  * plugin_refresh_handles() — fetch the live view at probe time. */
@@ -187,6 +192,26 @@ static gboolean probe_main(gpointer u)
             g_npp.hostMsg(NPPM_DOOPEN, 0, (long)(intptr_t)f2);
             g_timeout_add(1200, probe_fleet_phase, NULL);
             return G_SOURCE_REMOVE;   /* finish in phase 2 */
+        }
+        fclose(g_out); g_out = NULL;
+        return G_SOURCE_REMOVE;
+    }
+
+    if (mode && !strcmp(mode, "font")) {
+        /* npplnx-y2m.2 — what font name did the host actually hand
+         * Scintilla for the global styles? (SCI_STYLEGETFONT echoes the
+         * SET value, so this catches the boundary substitution.) */
+        static const struct { const char *k; int sid; } st[] = {
+            { "default",    STYLE_DEFAULT },     /* theme: Consolas (uninstalled) */
+            { "linenumber", STYLE_LINENUMBER },  /* theme: Sans (deliberate)      */
+            { "bracelight", STYLE_BRACELIGHT },  /* theme: DejaVu Sans Mono       */
+        };
+        for (unsigned i = 0; i < sizeof(st)/sizeof(st[0]); i++) {
+            char buf[256] = "", k[64];
+            ssm(SCI_STYLEGETFONT, (uptr_t)st[i].sid, (sptr_t)buf);
+            snprintf(k, sizeof(k), "font.%s", st[i].k); reps(k, buf);
+            snprintf(k, sizeof(k), "size.%s", st[i].k);
+            rep(k, (long)ssm(SCI_STYLEGETSIZE, (uptr_t)st[i].sid, 0));
         }
         fclose(g_out); g_out = NULL;
         return G_SOURCE_REMOVE;

@@ -92,6 +92,18 @@ fleet)
   expect l5.after.ind28 1
   expect l5.after.ind31 1
   ;;
+font)
+  # npplnx-y2m.2 — stylestore_resolve_font at the SCI boundary (macOS
+  # 0f19c61 installedEditorFont). Needs the model face installed.
+  fc-list 2>/dev/null | grep -qi "DejaVu Sans Mono" || {
+    echo "SKIP: DejaVu Sans Mono not installed"; exit 77; }
+  "$here/run-idprobe.sh" font "$OUT" "$APP" "$PROBE" || { echo "runner failed"; exit 1; }
+  expect font.default "DejaVu Sans Mono"   # Consolas (uninstalled) resolved
+  expect size.default 14                   # explicit sizes respected
+  expect font.linenumber "Sans"            # deliberate proportional kept
+  expect size.linenumber 12
+  expect font.bracelight "DejaVu Sans Mono" # installed name passes through
+  ;;
 *) echo "unknown scenario $SCEN"; exit 1 ;;
 esac
 

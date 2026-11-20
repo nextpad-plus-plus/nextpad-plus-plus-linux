@@ -48,6 +48,14 @@ void stylestore_save_active(const char *theme_name);
 /* Path of the theme XML the store currently holds; "" means the composed
  * Default (stylers.model.xml + user stylers.xml overlay). npplnx-y2m.1. */
 const char *stylestore_active_theme_path(void);
+
+/* npplnx-y2m.2 — macOS 0f19c61 (installedEditorFont) parity.
+ * font_installed: case-insensitive Pango family check (TRUE for "").
+ * resolve_font: the name itself when installed, else the model-default
+ * monospace face; empty passes through. Applied at the SCI boundary —
+ * the store keeps the XML's own value. */
+gboolean    stylestore_font_installed(const char *name);
+const char *stylestore_resolve_font(const char *name);
 gboolean stylestore_get_global_entry(const char *name, NppStyleEntry *out);
 
 /* ------------------------------------------------------------------ */

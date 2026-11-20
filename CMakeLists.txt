@@ -369,7 +369,7 @@ if(NPP_BUILD_TUI)
     target_link_directories(IdProbe PRIVATE ${GTK4_LIBRARY_DIRS})
     set_target_properties(IdProbe PROPERTIES
                           BUILD_RPATH "${SCI_ROOT}/bin")
-    foreach(_scen solo ch fleet)
+    foreach(_scen solo ch fleet font)
         add_test(NAME app.idprobe.${_scen}
                  COMMAND ${CMAKE_SOURCE_DIR}/tests/idprobe/check.sh ${_scen}
                          $<TARGET_FILE:nextpad_pp> $<TARGET_FILE:IdProbe>)

@@ -169,6 +169,80 @@ static char *detect_monospace_font(int *size_out)
 }
 
 /* ------------------------------------------------------------------ */
+/* Installed-font check — npplnx-y2m.2 (macOS 0f19c61                 */
+/* installedEditorFont). Theme/stylers XMLs carry font family names,  */
+/* and Windows/macOS-sourced ones name fonts a stock Linux doesn't    */
+/* have — fontconfig then silently resolves Monaco, Menlo, Source     */
+/* Code Pro etc. to Noto Sans, a PROPORTIONAL face, and columns stop  */
+/* aligning. Unknown names fall back at the SCI boundary; the store   */
+/* keeps the XML's own value, exactly like macOS.                     */
+/* ------------------------------------------------------------------ */
+
+#ifndef NPP_TUI
+#include <pango/pangocairo.h>
+
+/* Cached case-insensitive set of installed family names. */
+static GHashTable *installed_font_set(void)
+{
+    static GHashTable *set = NULL;
+    if (set) return set;
+    set = g_hash_table_new_full(g_str_hash, g_str_equal, g_free, NULL);
+    PangoFontFamily **fams = NULL;
+    int n = 0;
+    pango_font_map_list_families(pango_cairo_font_map_get_default(),
+                                 &fams, &n);
+    for (int i = 0; i < n; i++)
+        g_hash_table_add(set,
+            g_utf8_strdown(pango_font_family_get_name(fams[i]), -1));
+    g_free(fams);
+    /* fontconfig generics always resolve sensibly — keep deliberate
+     * choices like "Sans" or "Serif" even if Pango lists no family of
+     * that exact name. */
+    static const char *generics[] = { "sans", "serif", "sans-serif",
+                                      "monospace", NULL };
+    for (int i = 0; generics[i]; i++)
+        if (!g_hash_table_contains(set, generics[i]))
+            g_hash_table_add(set, g_strdup(generics[i]));
+    return set;
+}
+#endif /* !NPP_TUI */
+
+gboolean stylestore_font_installed(const char *name)
+{
+#ifdef NPP_TUI
+    (void)name;
+    return TRUE;          /* curses: fonts are the terminal's business */
+#else
+    if (!name || !*name) return TRUE;
+    char *lower = g_utf8_strdown(name, -1);
+    gboolean ok = g_hash_table_contains(installed_font_set(), lower);
+    g_free(lower);
+    return ok;
+#endif
+}
+
+const char *stylestore_resolve_font(const char *name)
+{
+    /* Empty passes through: the store-level Default Style fallback
+     * already covers it (macOS: "the style store's Menlo/11 fallback"). */
+    if (!name || !*name) return name;
+    if (stylestore_font_installed(name)) return name;
+    /* Model-default face first (macOS falls back to Menlo, ITS model
+     * default; ours is DejaVu Sans Mono), then the desktop monospace. */
+    static char fallback[128] = "";
+    if (!fallback[0]) {
+        if (stylestore_font_installed("DejaVu Sans Mono")) {
+            g_strlcpy(fallback, "DejaVu Sans Mono", sizeof(fallback));
+        } else {
+            char *f = detect_monospace_font(NULL);
+            g_strlcpy(fallback, f, sizeof(fallback));
+            g_free(f);
+        }
+    }
+    return fallback;
+}
+
+/* ------------------------------------------------------------------ */
 /* GMarkupParser callbacks (SAX-style)                                */
 /* ------------------------------------------------------------------ */
 
@@ -546,7 +620,8 @@ static void apply_entry(GtkWidget *sci, int sid, const StyleEntry *e)
     if (eff.italic    >= 0) sci_msg(sci, SCI_STYLESETITALIC,    (uptr_t)sid, eff.italic);
     if (eff.underline >= 0) sci_msg(sci, SCI_STYLESETUNDERLINE, (uptr_t)sid, eff.underline);
     if (eff.font_name[0])
-        sci_msg(sci, SCI_STYLESETFONT, (uptr_t)sid, (sptr_t)eff.font_name);
+        sci_msg(sci, SCI_STYLESETFONT, (uptr_t)sid,
+                (sptr_t)stylestore_resolve_font(eff.font_name));
     if (eff.font_size > 0)
         sci_msg(sci, SCI_STYLESETSIZE, (uptr_t)sid, eff.font_size);
 }

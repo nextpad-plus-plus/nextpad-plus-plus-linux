@@ -554,14 +554,21 @@ static void on_response(GtkDialog *dialog, gint resp, gpointer data)
 static void seed_font_combos(SEState *s)
 {
     /* Font names — "(inherit)" first, matching macOS behaviour where an
-     * empty fontName means "use Default Style font". */
+     * empty fontName means "use Default Style font". Only faces that are
+     * actually installed are offered (npplnx-y2m.2); the entry still
+     * accepts any typed name, which then resolves through
+     * stylestore_resolve_font at apply time. */
     const char *names[] = {
-        "(inherit)", "Menlo", "Monaco", "Monospace", "DejaVu Sans Mono",
+        "Menlo", "Monaco", "Monospace", "DejaVu Sans Mono",
         "Liberation Mono", "Source Code Pro", "Ubuntu Mono", "Courier New",
         "Fira Code", "Sans", "Serif", NULL
     };
+    gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(s->font_name_combo),
+                                   "(inherit)");
     for (int i = 0; names[i]; i++)
-        gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(s->font_name_combo), names[i]);
+        if (stylestore_font_installed(names[i]))
+            gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(s->font_name_combo),
+                                           names[i]);
 
     /* Font sizes — "(inherit)" first, then 6..32. */
     gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(s->font_size_combo), "(inherit)");
