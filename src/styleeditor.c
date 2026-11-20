@@ -117,6 +117,12 @@ typedef struct {
     int sel_block;
     int sel_entry;
 
+    /* Theme row auto-selected when the dialog was (re)opened — Save only
+     * rewrites g_prefs.theme_preset when the user moved off it, so a
+     * "Default" preset shown as DarkModeDefault in dark mode stays
+     * "Default" (npplnx-y2m.1). */
+    int open_theme_idx;
+
     gboolean loading;
     gboolean changed;
 
@@ -370,7 +376,7 @@ static void populate_theme_combo(SEState *s)
     g_ptr_array_add(s->theme_paths, g_strdup(""));
 
     char bdir[512];
-    snprintf(bdir, sizeof(bdir), RESOURCES_DIR "/themes");
+    snprintf(bdir, sizeof(bdir), "%s/themes", npp_bundle_dir());
     GPtrArray *bundled = scan_themes(bdir);
     for (guint i = 0; i < bundled->len; i++) {
         const char *p = (const char *)g_ptr_array_index(bundled, i);
@@ -402,7 +408,20 @@ static void populate_theme_combo(SEState *s)
         g_ptr_array_unref(user);
     }
 
-    gtk_combo_box_set_active(GTK_COMBO_BOX(s->theme_combo), 0);
+    /* Select the theme the store ACTUALLY holds, not blindly "Default" —
+     * in dark mode the Default preset loads DarkModeDefault, and a Save
+     * from an index-0 combo wrote that dark store into stylers.xml
+     * (npplnx-y2m.1). "" = the composed Default -> row 0. */
+    int active = 0;
+    const char *loaded = stylestore_active_theme_path();
+    if (loaded && *loaded) {
+        for (guint i = 1; i < s->theme_paths->len; i++) {
+            const char *p = (const char *)g_ptr_array_index(s->theme_paths, i);
+            if (strcmp(p, loaded) == 0) { active = (int)i; break; }
+        }
+    }
+    gtk_combo_box_set_active(GTK_COMBO_BOX(s->theme_combo), active);
+    s->open_theme_idx = active;
 }
 
 /* ------------------------------------------------------------------ */
@@ -477,30 +496,35 @@ static void on_response(GtkDialog *dialog, gint resp, gpointer data)
     SEState *s = (SEState *)data;
 
     if (resp == GTK_RESPONSE_ACCEPT) {   /* Save and Close */
-        /* Persist the active theme name so it survives a restart — macOS
-         * stores kNSDefaultsThemeKey; we store g_prefs.theme_preset, which
-         * main.c re-loads on launch. "" path = the "Default" entry. */
+        /* Save into the file of the theme actually SHOWN, and touch
+         * g_prefs.theme_preset only when the user moved the combo in this
+         * session (npplnx-y2m.1). With the Default preset in dark mode the
+         * combo legitimately shows DarkModeDefault: its edits go to the
+         * user's themes/DarkModeDefault.xml while the preset stays
+         * "Default", so light sessions keep resolving to stylers.xml. */
         int ti = gtk_combo_box_get_active(GTK_COMBO_BOX(s->theme_combo));
         if (ti >= 0 && ti < (int)s->theme_paths->len) {
             const char *tp = g_ptr_array_index(s->theme_paths, (guint)ti);
+            char shown[sizeof(g_prefs.theme_preset)];
             if (!tp || !*tp) {
-                g_strlcpy(g_prefs.theme_preset, "Default",
-                          sizeof(g_prefs.theme_preset));
+                g_strlcpy(shown, "Default", sizeof(shown));
             } else {
                 char *base = g_path_get_basename(tp);
                 char *dot  = strrchr(base, '.');
                 if (dot) *dot = '\0';
-                g_strlcpy(g_prefs.theme_preset, base,
-                          sizeof(g_prefs.theme_preset));
+                g_strlcpy(shown, base, sizeof(shown));
                 g_free(base);
             }
+            if (ti != s->open_theme_idx) {
+                /* Explicit pick — persist it, like macOS kNSDefaultsThemeKey;
+                 * main.c re-loads g_prefs.theme_preset on launch. */
+                g_strlcpy(g_prefs.theme_preset, shown,
+                          sizeof(g_prefs.theme_preset));
+                s->open_theme_idx = ti;
+            }
+            stylestore_save_active(
+                strcmp(shown, "Default") == 0 ? NULL : shown);
         }
-        /* Save into the ACTIVE style file (macOS parity): edits on the
-         * Default theme go to stylers.xml; edits on a named theme go to
-         * the user's copy of that theme — never cross-pollute. */
-        stylestore_save_active(
-            strcmp(g_prefs.theme_preset, "Default") == 0
-                ? NULL : g_prefs.theme_preset);
         prefs_save();
         s->changed = FALSE;
         if (s->on_apply) s->on_apply();
@@ -553,7 +577,17 @@ void styleeditor_show(GtkWidget *parent, SEApplyFn on_apply)
 
     if (s_instance) {
         s_instance->on_apply = on_apply;
-        s_instance->changed  = FALSE;
+        /* Re-sync to the live store: the active theme (or appearance) may
+         * have changed since the dialog was hidden, and a stale combo
+         * selection would make Save target the wrong file (npplnx-y2m.1;
+         * macOS 3f03003 moves the same setup into _loadFromStore). */
+        s_instance->loading = TRUE;
+        populate_theme_combo(s_instance);
+        populate_lang_combo(s_instance);
+        populate_style_list(s_instance);
+        update_breadcrumb(s_instance);
+        s_instance->loading = FALSE;
+        s_instance->changed = FALSE;
         gtk_window_present(GTK_WINDOW(s_instance->dialog));
         return;
     }

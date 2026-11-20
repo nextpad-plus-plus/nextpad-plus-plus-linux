@@ -44,6 +44,10 @@ void stylestore_save_user(void);
 /* Save to the active style file: NULL/"Default" -> user stylers.xml,
  * else the user's themes/<name>.xml copy (macOS parity). */
 void stylestore_save_active(const char *theme_name);
+
+/* Path of the theme XML the store currently holds; "" means the composed
+ * Default (stylers.model.xml + user stylers.xml overlay). npplnx-y2m.1. */
+const char *stylestore_active_theme_path(void);
 gboolean stylestore_get_global_entry(const char *name, NppStyleEntry *out);
 
 /* ------------------------------------------------------------------ */

@@ -38,6 +38,12 @@ static int         s_block_count = 0;
 static int         s_block_cap   = 0;
 static gboolean    s_loaded      = FALSE;
 
+/* npplnx-y2m.1 — the XML file the store currently holds: "" for the
+ * composed Default (model + user stylers.xml), else the theme path given
+ * to stylestore_load_theme. The Style Configurator selects its theme row
+ * from this, so Save targets the file actually on screen. */
+static char        s_active_path[1024] = "";
+
 /* ------------------------------------------------------------------ */
 /* Color helpers — RRGGBB → Scintilla BGR (same as macOS sciColor())  */
 /* ------------------------------------------------------------------ */
@@ -352,6 +358,7 @@ void stylestore_init(const char *xml_path)
 
     parse_file(model_path);
     fix_default_font();
+    s_active_path[0] = '\0';
 
     /* Overlay user overrides from the user data dir's stylers.xml */
     {
@@ -360,6 +367,11 @@ void stylestore_init(const char *xml_path)
             parse_file(user_path);
         g_free(user_path);
     }
+}
+
+const char *stylestore_active_theme_path(void)
+{
+    return s_active_path;
 }
 
 void stylestore_load_theme(const char *path)
@@ -371,6 +383,7 @@ void stylestore_load_theme(const char *path)
         /* Load theme file as the sole source */
         parse_file(path);
         fix_default_font();
+        g_strlcpy(s_active_path, path, sizeof(s_active_path));
         s_loaded = TRUE;
     } else {
         /* "Default" = the user's stylers.xml when it exists, else the
@@ -390,6 +403,7 @@ void stylestore_load_theme(const char *path)
         }
         g_free(user_path);
         fix_default_font();
+        s_active_path[0] = '\0';
         s_loaded = TRUE;
     }
 }
