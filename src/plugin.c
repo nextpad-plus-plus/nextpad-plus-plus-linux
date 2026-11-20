@@ -48,6 +48,16 @@ typedef struct {
 
 #define MAX_PLUGINS   64
 #define CMD_ID_BASE   10000
+/* npplnx-8pu.7 — Windows/macOS allocator semantics with the LINUX bases
+ * kept (macros persist plugin cmdIDs in shortcuts.xml — never renumber).
+ * Static FuncItem ids stop below the dynamic base so the two ranges can
+ * never collide (macOS NppScintillaIDs.h static_assert, same shape). */
+#define CMD_ID_LIMIT        11000   /* static FuncItem ids: 10000-10999  */
+#define ALLOC_CMD_BASE      11000   /* NPPM_ALLOCATECMDID: 11000-12999   */
+#define ALLOC_CMD_LIMIT     13000
+#define ALLOC_IND_LIMIT     30      /* pool 9..29 — 30 is spell (8pu.4);
+                                       becomes 9-20/27/44-63 with .15 */
+#define ALLOC_MARKER_LIMIT  31      /* pool 25..30 until the .13 move    */
 
 static LoadedPlugin  s_plugins[MAX_PLUGINS];
 static int           s_n_plugins   = 0;
@@ -133,9 +143,22 @@ static void load_plugin(const char *sopath)
     /* GAP-157c — separators (pFunc == NULL) get NO cmdID, like macOS
      * (NppPluginManager.mm:486-489). Saved shortcuts are unaffected:
      * shortcuts.xml stores the FuncItem INDEX (internalID), not the
-     * runtime cmdID. */
-    for (int i = 0; i < p->n_funcs; i++)
-        p->funcs[i].cmdID = p->funcs[i].pFunc ? s_next_cmd_id++ : 0;
+     * runtime cmdID.
+     * npplnx-8pu.7 — the static range is CAPPED below the dynamic base
+     * (Windows/macOS behavior): once exhausted, remaining items keep
+     * cmdID 0 and get no menu entry, but the plugin stays loaded —
+     * setInfo already ran, it may own timers that would dangle. */
+    int dropped = 0;
+    for (int i = 0; i < p->n_funcs; i++) {
+        if (!p->funcs[i].pFunc) { p->funcs[i].cmdID = 0; continue; }
+        if (s_next_cmd_id < CMD_ID_LIMIT)
+            p->funcs[i].cmdID = s_next_cmd_id++;
+        else { p->funcs[i].cmdID = 0; dropped++; }
+    }
+    if (dropped > 0)
+        g_warning("plugin: %s: static command ids %d-%d exhausted; "
+                  "%d of its commands get no menu item (plugin stays loaded)",
+                  p->name, CMD_ID_BASE, CMD_ID_LIMIT - 1, dropped);
 
     /* GAP-157g — remember where the .so lives: toolbar-icon fallbacks
      * (toolbar.png / toolbar_dark.png) resolve against this. */
@@ -785,29 +808,58 @@ long plugin_host_message(unsigned int msg, unsigned long wParam, long lParam)
     }
 
     /* ── Resource allocators ─────────────────────────────────────────── */
+    /* npplnx-8pu.7 — Windows/macOS allocator semantics (macOS
+     * NppPluginManager.mm IDAllocator, PluginsManager.cpp:798-834):
+     * count <= 0, a null out-pointer and exhaustion are all REFUSED and
+     * logged (the old code let a negative count rewind the pool —
+     * runtime-confirmed double grants). On refusal CMDID and MARKER
+     * zero *lParam; INDICATOR leaves it untouched (Windows parity). */
     case NPPM_ALLOCATECMDID: {
-        /* wParam = number of IDs to allocate; lParam = int * to receive base */
+        int count = (int)wParam;
         int *out = (int *)(intptr_t)lParam;
         if (!out) return 0;
+        if (count <= 0 || count > ALLOC_CMD_LIMIT - s_next_alloc_cmd) {
+            *out = 0;
+            g_warning("plugin: NPPM_ALLOCATECMDID(%d) refused: range %d-%d "
+                      "exhausted or invalid request",
+                      count, ALLOC_CMD_BASE, ALLOC_CMD_LIMIT - 1);
+            return 0;
+        }
         *out = s_next_alloc_cmd;
-        s_next_alloc_cmd += (int)wParam;
+        s_next_alloc_cmd += count;
         return 1;
     }
     case NPPM_ALLOCATEINDICATOR: {
-        /* wParam = count; lParam = int * base */
+        int count = (int)wParam;
         int *out = (int *)(intptr_t)lParam;
         if (!out) return 0;
-        if (s_next_indicator + (int)wParam > 31) return 0; /* range exhausted */
+        if (count <= 0 || count > ALLOC_IND_LIMIT - s_next_indicator) {
+            g_warning("plugin: NPPM_ALLOCATEINDICATOR(%d) refused: range "
+                      "%d-%d exhausted or invalid request",
+                      count, INDIC_CONTAINER + 1, ALLOC_IND_LIMIT - 1);
+            return 0;
+        }
         *out = s_next_indicator;
-        s_next_indicator += (int)wParam;
+        s_next_indicator += count;
+        g_message("plugin: NPPM_ALLOCATEINDICATOR(%d) -> indicators %d-%d",
+                  count, *out, *out + count - 1);
         return 1;
     }
     case NPPM_ALLOCATEMARKER: {
+        int count = (int)wParam;
         int *out = (int *)(intptr_t)lParam;
         if (!out) return 0;
-        if (s_next_marker + (int)wParam > 31) return 0;
+        if (count <= 0 || count > ALLOC_MARKER_LIMIT - s_next_marker) {
+            *out = 0;
+            g_warning("plugin: NPPM_ALLOCATEMARKER(%d) refused: range "
+                      "25-%d exhausted or invalid request",
+                      count, ALLOC_MARKER_LIMIT - 1);
+            return 0;
+        }
         *out = s_next_marker;
-        s_next_marker += (int)wParam;
+        s_next_marker += count;
+        g_message("plugin: NPPM_ALLOCATEMARKER(%d) -> markers %d-%d",
+                  count, *out, *out + count - 1);
         return 1;
     }
     case NPPM_GETBOOKMARKID:
@@ -957,13 +1009,28 @@ long plugin_host_message(unsigned int msg, unsigned long wParam, long lParam)
              * re-resolve live on a theme flip. */
             const char *icon = (const char *)(intptr_t)lParam;
             const char *dir  = NULL;
-            for (int i = 0; i < s_n_plugins && !dir; i++)
+            gboolean    owned = FALSE;
+            /* npplnx-8pu.8 — cmdID 0 (dropped/separator items match it)
+             * and ids no FuncItem owns made DEAD buttons; refuse like
+             * macOS (returns 0). The owner scan below doubles as the
+             * validity check. */
+            if ((int)wParam == 0) {
+                g_warning("plugin: ADDTOOLBARICON refused for cmdID 0");
+                return 0;
+            }
+            for (int i = 0; i < s_n_plugins && !owned; i++)
                 for (int f = 0; f < s_plugins[i].n_funcs; f++)
                     if (s_plugins[i].funcs[f].pFunc &&
                         s_plugins[i].funcs[f].cmdID == (int)wParam) {
                         dir = s_plugins[i].dir;
+                        owned = TRUE;
                         break;
                     }
+            if (!owned) {
+                g_warning("plugin: ADDTOOLBARICON refused for unknown "
+                          "cmdID %d", (int)wParam);
+                return 0;
+            }
             extern void toolbar_add_plugin_button(const char *,
                                                   const char *, int,
                                                   const char *);

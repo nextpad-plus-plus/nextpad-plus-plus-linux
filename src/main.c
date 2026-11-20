@@ -8995,6 +8995,10 @@ static GMenuModel *build_menu_model(void)
                 }
                 continue;
             }
+            /* npplnx-8pu.8 — items whose static cmdID was dropped
+             * (range exhausted, cmdID 0) get no menu entry, like
+             * Windows/macOS; separators were skipped above. */
+            if (plugin_func_cmd_id(pi, fi) == 0) continue;
             GMenuItem *mi = g_menu_item_new(fname, NULL);
             /* GAP-88b — each plugin item gets its own boolean-stateful
              * action ("plugin-check-<cmdID>") so GTK renders a real
