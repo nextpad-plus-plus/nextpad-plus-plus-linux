@@ -1528,19 +1528,43 @@ static void cb_tabmenu_copy_path(GtkButton *m, gpointer d) {
     npp_clipboard_set_text(doc->filepath);
 }
 
+/* y2m.10 — the tab armed by a middle-button press; the release closes
+ * it only while the pointer is still over the same tab. */
+static GtkWidget *s_mclick_armed_sci = NULL;
+
+static void on_tab_button_released(GtkGestureClick *gesture, int n_press,
+                                   double x, double y, gpointer d)
+{
+    (void)n_press;
+    GtkWidget *sci = GTK_WIDGET(d);
+    guint button = gtk_gesture_single_get_current_button(GTK_GESTURE_SINGLE(gesture));
+    if (button != 2) return;
+    gboolean armed = (s_mclick_armed_sci == sci);
+    s_mclick_armed_sci = NULL;
+    if (!armed) return;
+    GtkWidget *box = gtk_event_controller_get_widget(GTK_EVENT_CONTROLLER(gesture));
+    if (x < 0 || y < 0 ||
+        x >= gtk_widget_get_width(box) || y >= gtk_widget_get_height(box))
+        return;                      /* dragged off — cancel */
+    editor_close_sci(sci);
+}
+
 static void on_tab_button_press(GtkGestureClick *gesture, int n_press,
                                 double x, double y, gpointer d)
 {
     GtkWidget *sci = GTK_WIDGET(d);
     guint button = gtk_gesture_single_get_current_button(GTK_GESTURE_SINGLE(gesture));
 
-    /* Middle-click closes this tab. GAP-103: close the exact widget, not
-     * sci_page_num()→editor_close_page(). The former is an index in the
-     * tab's OWN notebook while the latter resolves indices against the
-     * PRIMARY one, so in a split view middle-clicking a secondary tab
-     * closed whatever primary tab happened to share that index. */
+    /* Middle-click closes this tab — npplnx-y2m.10 (macOS d8c6e5d,
+     * upstream #352/PR #407): gated on the SAME pref as the
+     * double-click gesture, and armed on press / closed on RELEASE
+     * while the pointer is still over the tab, so dragging off
+     * cancels. (GAP-103 still applies: close the exact widget — in a
+     * split view an index against the primary notebook closes the
+     * wrong tab.) With the pref off, middle clicks pass through. */
     if (button == 2) {
-        editor_close_sci(sci);
+        if (g_prefs.double_click_tab_close)
+            s_mclick_armed_sci = sci;
         return;
     }
 
@@ -2079,6 +2103,7 @@ static GtkWidget *make_tab_label(NppDoc *doc, GtkWidget *sci)
         GtkGesture *gc = gtk_gesture_click_new();
         gtk_gesture_single_set_button(GTK_GESTURE_SINGLE(gc), 0); /* any button */
         g_signal_connect(gc, "pressed", G_CALLBACK(on_tab_button_press), sci);
+        g_signal_connect(gc, "released", G_CALLBACK(on_tab_button_released), sci);
         gtk_widget_add_controller(box, GTK_EVENT_CONTROLLER(gc));
     }
     /* GAP-194 — dynamic tab tooltip (full path / untitled info). */
@@ -4164,6 +4189,17 @@ static void editor_move_page(GtkWidget *sci, GtkNotebook *dst)
 /* Close one exact tab, in whichever notebook it lives. `dont_save_all`
  * is non-NULL only on close-multiple paths (threads the "Don't Save
  * All" batch decision through consecutive prompts). */
+/* y2m.9 — fired from close_sci_full when the last tab of the last pane
+ * closed with the pref on. */
+static gboolean exit_on_last_tab_idle(gpointer u)
+{
+    (void)u;
+    GApplication *app = g_application_get_default();
+    if (app)
+        g_action_group_activate_action(G_ACTION_GROUP(app), "quit", NULL);
+    return G_SOURCE_REMOVE;
+}
+
 static gboolean close_sci_full(GtkWidget *sci, gboolean *dont_save_all)
 {
     if (!sci) return FALSE;
@@ -4204,9 +4240,28 @@ static gboolean close_sci_full(GtkWidget *sci, gboolean *dont_save_all)
     else if (s_notebook_h && nbw == s_notebook_h &&
              gtk_notebook_get_n_pages(nb) == 0)
         editor_collapse_secondary(FALSE);
-    /* Keep at least one tab in the primary view. */
-    if (gtk_notebook_get_n_pages(GTK_NOTEBOOK(s_notebook)) == 0)
+    /* Keep at least one tab in the primary view — unless "Exit on close
+     * the last tab" is on and EVERY pane is empty (npplnx-y2m.9, macOS
+     * 5ac183f / upstream #369): then quit instead of respawning an
+     * untitled buffer. A populated split keeps the window alive (the
+     * primary falls back to a fresh tab, same as macOS's delegate
+     * fallback). The quit is deferred to idle and routed through the
+     * app "quit" action so the GH#19-hardened session/shutdown path
+     * (manifest sync, plugin SHUTDOWN, single-save) runs unchanged. */
+    if (gtk_notebook_get_n_pages(GTK_NOTEBOOK(s_notebook)) == 0) {
+        gboolean split_populated =
+            (s_notebook_v &&
+             gtk_notebook_get_n_pages(GTK_NOTEBOOK(s_notebook_v)) > 0) ||
+            (s_notebook_h &&
+             gtk_notebook_get_n_pages(GTK_NOTEBOOK(s_notebook_h)) > 0);
+        if (g_prefs.exit_on_close_last_tab && !split_populated) {
+            g_idle_add(exit_on_last_tab_idle, NULL);
+            update_window_title();
+            main_doclist_refresh();
+            return TRUE;
+        }
         editor_new_doc();
+    }
 
     update_window_title();
     main_doclist_refresh();

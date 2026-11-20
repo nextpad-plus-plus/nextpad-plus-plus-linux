@@ -239,6 +239,7 @@ typedef struct {
     /* ── Tab bar (under General) ────────────────────────────── */
     gboolean tab_close_button;        /* default TRUE */
     gboolean double_click_tab_close;  /* default FALSE */
+    gboolean exit_on_close_last_tab;  /* y2m.9 (macOS 5ac183f, #369); default FALSE */
 
     /* ── Backup ─────────────────────────────────────────────── */
     char     backup_custom_dir[1024]; /* "" = default <user>/backup

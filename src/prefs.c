@@ -207,6 +207,7 @@ NppPrefs g_prefs = {
     /* Tab bar */
     .tab_close_button        = TRUE,
     .double_click_tab_close  = FALSE,
+    .exit_on_close_last_tab  = FALSE,
     .tab_bar_wrap            = FALSE,
     .tab_max_label_width     = 200,
     .hide_tab_bar            = FALSE,
@@ -313,6 +314,7 @@ static void apply_attr(const char *group, const char *attr, const char *val)
     if (!strcmp(group, "TabBar")) {
         if      (!strcmp(attr, "closeButton"))        g_prefs.tab_close_button       = is_yes(val);
         else if (!strcmp(attr, "doubleClick2Close"))  g_prefs.double_click_tab_close = is_yes(val);
+        else if (!strcmp(attr, "exitOnCloseLastTab")) g_prefs.exit_on_close_last_tab = is_yes(val);
         else if (!strcmp(attr, "multiLine"))          g_prefs.tab_bar_wrap           = is_yes(val);
         else if (!strcmp(attr, "followZoom"))         g_prefs.tab_follow_zoom        = is_yes(val);
         else if (!strcmp(attr, "tabCompactLabelLen")) g_prefs.tab_max_label_width    = atoi(val);
@@ -828,9 +830,11 @@ void prefs_save(void)
     /* TabBar */
     g_string_append_printf(b,
         "        <GUIConfig name=\"TabBar\" closeButton=\"%s\" doubleClick2Close=\"%s\" "
+        "exitOnCloseLastTab=\"%s\" "
         "reduce=\"yes\" dragAndDrop=\"yes\" drawTopBar=\"yes\" drawInactiveTab=\"yes\" "
         "pinButton=\"yes\" multiLine=\"%s\" followZoom=\"%s\" tabCompactLabelLen=\"%d\" hide=\"%s\" />\n",
         b2yn(g_prefs.tab_close_button), b2yn(g_prefs.double_click_tab_close),
+        b2yn(g_prefs.exit_on_close_last_tab),
         b2yn(g_prefs.tab_bar_wrap), b2yn(g_prefs.tab_follow_zoom),
 g_prefs.tab_max_label_width,
         b2yn(g_prefs.hide_tab_bar));
@@ -1448,6 +1452,7 @@ CHK(lf_allow_bm,       large_file_allow_brace_match,  (void)0)
 CHK(lf_allow_url,      large_file_allow_url_click,    (void)0)
 CHK(tab_close_btn,     tab_close_button,           (void)0)
 CHK(tab_dclose,        double_click_tab_close,     (void)0)
+CHK(tab_last_exit,     exit_on_close_last_tab,     (void)0)
 CHK(tab_wrap,          tab_bar_wrap,               editor_tabstrip_sync())   /* GAP-32 */
 CHK(tab_follow_zoom,   tab_follow_zoom,            editor_refresh_all_tab_labels())   /* GAP-31 */
 CHK(hide_tab_bar,      hide_tab_bar,               editor_apply_prefs())
@@ -1853,6 +1858,8 @@ static GtkWidget *page_tab_bar(void)
     int r = 0;
     make_check(g, r++, "Show close button on tabs",      g_prefs.tab_close_button,      G_CALLBACK(on_tab_close_btn));
     make_check(g, r++, "Double-click to close tab",      g_prefs.double_click_tab_close, G_CALLBACK(on_tab_dclose));
+    /* y2m.9 — Windows IDC_CHECK_TAB_LAST_EXIT (row 6121), macOS 5ac183f. */
+    make_check(g, r++, "Exit on close the last tab",     g_prefs.exit_on_close_last_tab, G_CALLBACK(on_tab_last_exit));
     make_check(g, r++, "Wrap tabs to multiple lines",    g_prefs.tab_bar_wrap,          G_CALLBACK(on_tab_wrap));
     make_check(g, r++, "Tab size follows document zoom", g_prefs.tab_follow_zoom,       G_CALLBACK(on_tab_follow_zoom));
     make_check(g, r++, "Hide tab bar",                   g_prefs.hide_tab_bar,          G_CALLBACK(on_hide_tab_bar));
