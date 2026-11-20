@@ -595,9 +595,9 @@ static void on_copy_marked(GtkButton *b, gpointer u) {
     GString *copied = g_string_new(NULL);
     sptr_t pos = 0;
     while (pos < doc_len) {
-        sptr_t start = scintilla_send_message(s, SCI_INDICATORSTART, 31, pos);
-        sptr_t val   = scintilla_send_message(s, SCI_INDICATORVALUEAT, 31, start);
-        sptr_t end   = scintilla_send_message(s, SCI_INDICATOREND, 31, start);
+        sptr_t start = scintilla_send_message(s, SCI_INDICATORSTART, NPP_INDIC_FIND_MARK, pos);
+        sptr_t val   = scintilla_send_message(s, SCI_INDICATORVALUEAT, NPP_INDIC_FIND_MARK, start);
+        sptr_t end   = scintilla_send_message(s, SCI_INDICATOREND, NPP_INDIC_FIND_MARK, start);
         if (end <= start) break;
         if (val) {
             sptr_t len = end - start;

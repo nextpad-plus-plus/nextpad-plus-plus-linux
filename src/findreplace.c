@@ -905,7 +905,7 @@ int findreplace_replace_all(void) {
 }
 
 #ifndef NPP_FIND_MARK_INDICATOR
-#define NPP_FIND_MARK_INDICATOR 31
+#define NPP_FIND_MARK_INDICATOR NPP_INDIC_FIND_MARK /* npp_scintilla_ids.h */
 #endif
 
 int findreplace_mark_all(void) {

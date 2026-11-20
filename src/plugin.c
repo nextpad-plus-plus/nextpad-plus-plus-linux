@@ -52,12 +52,11 @@ typedef struct {
  * kept (macros persist plugin cmdIDs in shortcuts.xml — never renumber).
  * Static FuncItem ids stop below the dynamic base so the two ranges can
  * never collide (macOS NppScintillaIDs.h static_assert, same shape). */
-#define CMD_ID_LIMIT        11000   /* static FuncItem ids: 10000-10999  */
-#define ALLOC_CMD_BASE      11000   /* NPPM_ALLOCATECMDID: 11000-12999   */
-#define ALLOC_CMD_LIMIT     13000
-#define ALLOC_IND_LIMIT     30      /* pool 9..29 — 30 is spell (8pu.4);
-                                       becomes 9-20/27/44-63 with .15 */
-#define ALLOC_MARKER_LIMIT  31      /* pool 25..30 until the .13 move    */
+#define CMD_ID_LIMIT        NPP_PLUGIN_CMDID_LIMIT
+#define ALLOC_CMD_BASE      NPP_PLUGIN_DYNCMDID_FIRST
+#define ALLOC_CMD_LIMIT     NPP_PLUGIN_DYNCMDID_LIMIT
+#define ALLOC_IND_LIMIT     NPP_PLUGIN_INDIC_LIMIT  /* pool 9..29       */
+#define ALLOC_MARKER_LIMIT  NPP_PLUGIN_MARKER_LIMIT /* pool 25..30, .13 */
 
 static LoadedPlugin  s_plugins[MAX_PLUGINS];
 static int           s_n_plugins   = 0;

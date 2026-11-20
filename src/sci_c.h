@@ -60,16 +60,18 @@
 #define SCI_MARKERPREV           SCI_MARKERPREVIOUS
 #endif
 
+#include "npp_scintilla_ids.h"   /* npplnx-8pu.9 — central ID registry */
+
 /* Bookmark marker slot. */
 #ifndef SC_MARKNUM_BOOKMARK
 /* 24 belongs to native change history (SC_MARKNUM_HISTORY_REVERTED_TO_
  * MODIFIED) since GAP-42 — bookmarks on 24 rendered as the history
  * marker's dark-cyan FULLRECT. Modern N++ uses 20 for the same reason. */
-#define SC_MARKNUM_BOOKMARK      20
+#define SC_MARKNUM_BOOKMARK      NPP_MARKER_BOOKMARK
 /* GAP-155 — hide-lines boundary markers, same numbers as macOS
  * (EditorView.mm kHideLinesBeginMarker/kHideLinesEndMarker). */
-#define SC_MARKNUM_HIDELINES_BEGIN 19 /* green â¶ on line BEFORE hidden range */
-#define SC_MARKNUM_HIDELINES_END   18 /* green â on line AFTER hidden range */
+#define SC_MARKNUM_HIDELINES_BEGIN NPP_MARKER_HIDELINES_BEGIN /* green â¶ on line BEFORE hidden range */
+#define SC_MARKNUM_HIDELINES_END   NPP_MARKER_HIDELINES_END /* green â on line AFTER hidden range */
 #endif
 
 /* `Sci_TextRangeFull` is declared as `struct Sci_TextRangeFull` in

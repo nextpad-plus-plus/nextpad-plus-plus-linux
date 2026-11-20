@@ -1974,7 +1974,7 @@ static void action_select_in_brackets(GSimpleAction *a, GVariant *p, gpointer u)
  * Runs from editor.c's SCN_UPDATEUI (deferred to idle there — this
  * backend delivers UPDATEUI from inside Editor::Paint, and mutating
  * indicators mid-paint abandons the frame; the GAP-37 link lesson). */
-#define NPP_INDIC_SMARTHIGHLIGHT 8
+#define NPP_INDIC_SMARTHIGHLIGHT NPP_INDIC_SMART_HIGHLIGHT /* npp_scintilla_ids.h */
 
 gboolean main_large_file_allows(GtkWidget *sci, const char *feature);  /* below */
 
@@ -6048,7 +6048,7 @@ static void action_bookmark_inverse(GSimpleAction *a, GVariant *p, gpointer u) {
  * occurrence of the current selection across the doc.
  * ────────────────────────────────────────────────────────────────────── */
 
-#define NPP_MARK_INDIC_BASE 21
+#define NPP_MARK_INDIC_BASE NPP_INDIC_MARK_BASE /* npp_scintilla_ids.h */
 /* Yellow, green, blue, red-orange, purple — match macOS palette. */
 static const int kMarkColours[5] = {
     0x00DFFF,  /* yellow (BGR) */
@@ -6290,7 +6290,7 @@ static void action_find_volatile_prev(GSimpleAction *a, GVariant *p, gpointer u)
  * clears the highlights and dismisses.
  * ────────────────────────────────────────────────────────────────────── */
 
-#define ISEARCH_INDICATOR 28   /* macOS kIndicatorIncSearch */
+#define ISEARCH_INDICATOR NPP_INDIC_INC_SEARCH /* npp_scintilla_ids.h */
 
 static GtkWidget *g_isearch_revealer = NULL;
 static GtkWidget *g_isearch_entry    = NULL;

@@ -9,7 +9,7 @@
  * right-click suggestions — runtime-confirmed). NOTE: 30 sits inside the
  * CURRENT plugin-allocator pool (9..30); the pool shrinks to 9..20 with
  * the .12 layout move, and .7 caps it meanwhile. */
-#define SPELL_INDICATOR  30  /* Scintilla indicator slot used for misspellings */
+#define SPELL_INDICATOR  NPP_INDIC_SPELL  /* see npp_scintilla_ids.h */
 
 void     spell_init(GtkWidget *window);
 void     spell_on_sci_created(GtkWidget *sci);

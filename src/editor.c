@@ -766,7 +766,7 @@ static gboolean on_sci_colsel_key(GtkEventControllerKey *ctl, guint keyval,
 /* and scroll changes; a plain double-click on a marked range opens    */
 /* the URL. Style follows the Cloud-and-Link prefs.                    */
 /* ================================================================== */
-#define NPP_LINK_INDICATOR 19
+#define NPP_LINK_INDICATOR NPP_INDIC_LINK   /* npp_scintilla_ids.h */
 
 static void link_indicator_configure(GtkWidget *sci)
 {
