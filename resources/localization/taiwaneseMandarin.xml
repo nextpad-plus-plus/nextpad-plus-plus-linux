@@ -1808,6 +1808,150 @@
 				<Item id="90467" name="退出Nextpad++"/>
 				<Item id="90468" name="儲存目前錄製的巨集..."/>
 				<Item id="90469" name="修剪尾隨空格並保存"/>
+				<Item id="90470" name="所有插件按鈕都是隱藏的，因此插件膠囊不會顯示在工具列中。"/>
+				<Item id="90471" name="未載入"/>
+				<Item id="90472" name="%@（已恢復）"/>
+				<Item id="90473" name="設備同步"/>
+				<Item id="90474" name="繼續使用另一台裝置上開啟的選項卡。每個裝置將其會話發佈到同步資料夾；在您開啟此功能之前，不會共用任何內容。"/>
+				<Item id="90476" name="Nextpad++ iCloud 資料夾"/>
+				<Item id="90477" name="使用資料夾："/>
+				<Item id="90478" name="包含未修改的開啟文件"/>
+				<Item id="90479" name="該設備名稱："/>
+				<Item id="90480" name="在此同步區域中看到的設備："/>
+				<Item id="90481" name="忘記…"/>
+				<Item id="90482" name="您想忘記設備“%@”嗎？"/>
+				<Item id="90483" name="這將從同步區域中刪除其已發佈的會話和快照。該裝置上的檔案不受影響。"/>
+				<Item id="90484" name="忘記設備"/>
+				<Item id="90485" name="最後發佈時間：%@"/>
+				<Item id="90486" name="尚未發布任何內容。"/>
+				<Item id="90487" name="iCloud 不可用 - 請選擇一個資料夾。"/>
+				<Item id="90488" name="來自較新的 Nextpad++"/>
+				<Item id="90489" name="%ld 個標籤（%ld 已修改）"/>
+				<Item id="90490" name="同步區域：%@"/>
+				<Item id="90491" name="選擇其他裝置同步的資料夾"/>
+				<Item id="90492" name="還沒有其他設備。"/>
+				<Item id="90493" name="從 %@ 繼續（%ld 個選項卡，已修改 %ld 個）..."/>
+				<Item id="90494" name="複製快照以進行編輯"/>
+				<Item id="90495" name="該設備的會話不再可用。"/>
+				<Item id="90496" name="從“%@”繼續？"/>
+				<Item id="90497" name="%ld 直接開啟 · %ld 從快照只讀 · %ld 不可用"/>
+				<Item id="90498" name="此會話由較新的 Nextpad++ 發布 - 所有選項卡均從快照以唯讀方式開啟。"/>
+				<Item id="90499" name="%@ — 直接開啟本機文件"/>
+				<Item id="90500" name="%@ — 快照中的唯讀"/>
+				<Item id="90501" name="%@ — 僅在該裝置上"/>
+				<Item id="90502" name="繼續"/>
+				<Item id="90503" name="%@ — 來自%@"/>
+				<Item id="90504" name="已跳過 %ld 個選項卡 — 快照尚未完全同步。"/>
+				<Item id="90505" name="以唯讀方式開啟 — 已跳過"/>
+				<Item id="90506" name="不是 UTF-8 — 已跳過"/>
+				<Item id="90507" name="在您的裝置上共用“%@”？"/>
+				<Item id="90508" name="Nextpad++ 新增一個小的 .nextpad-root 標記文件，以便在同步該資料夾本身時，該資料夾的文件可以在您的其他裝置上就地開啟。您可以隨時刪除標記。"/>
+				<Item id="90509" name="添加標記"/>
+				<Item id="90510" name="不適用於此資料夾"/>
+				<Item id="90511" name="有較新的會話可用：%ld 個選項卡，已修改 %ld 個。"/>
+				<Item id="90512" name="繼續…"/>
+				<Item id="90513" name="%@－直接開啟本機文件，但本機文件不同"/>
+				<Item id="90514" name="在裝置 %@ 上編輯"/>
+				<Item id="90515" name="「%@」已在裝置 %@ %@ 上編輯。"/>
+				<Item id="90516" name="「%@」已在裝置 %@ 上編輯。"/>
+				<Item id="90517" name="此選項卡在此處是唯讀的，因此無法對其應用程式編輯。"/>
+				<Item id="90518" name="從那時起，此選項卡也發生了變化。應用程式會替換您的版本（撤銷會將其還原）。先比較再合併。"/>
+				<Item id="90519" name="比較版本..."/>
+				<Item id="90520" name="保留我的版本"/>
+				<Item id="90521" name="%@ — 在裝置 %@ 上編輯"/>
+				<Item id="90522" name="「%@」已在裝置 %@ 上編輯，但該選項卡未在此處開啟。"/>
+				<Item id="90523" name="打開文件並查看"/>
+				<Item id="90524" name="作為新選項卡打開"/>
+				<Item id="90525" name="放棄此編輯"/>
+				<Item id="90526" name="Review Edit to “%@” from %@…"/>
+				<Item id="90527" name="對您的標籤頁進行的 %ld 項未經審核的編輯也將被丟棄。"/>
+				<Item id="90528" name="另一台設備"/>
+				<Item id="90529" name="“%@”的版本有衝突"/>
+				<Item id="90530" name="「%@」有 %ld 個衝突版本"/>
+				<Item id="90531" name="另一台設備保存了不同的版本，而這台設備也發生了變化："/>
+				<Item id="90532" name="此選項卡還有未儲存的變更。"/>
+				<Item id="90533" name="使用 %@ 中的版本"/>
+				<Item id="90534" name="保留兩個版本"/>
+				<Item id="90535" name="無法解決衝突"/>
+				<Item id="90536" name="兩個版本均保留"/>
+				<Item id="90537" name="另一個版本則保存在該文件旁邊："/>
+				<Item id="90538" name="%@ — 可編輯的副本，編輯內容將會被傳回"/>
+				<Item id="90539" name="%@ — 從 %@ 開始，編輯內容被傳回"/>
+				<Item id="90540" name="無法將編輯內容傳送至裝置 %@"/>
+				<Item id="90541" name="此資料夾包含 Nextpad++ 本身的設定 - 選擇不同的同步資料夾。"/>
+				<Item id="90542" name="備份資料夾位於此同步區域內 - 將其中一個資料夾移至另一個位置。"/>
+				<Item id="90543" name="備份不能儲存在那裡"/>
+				<Item id="90544" name="該資料夾位於裝置同步區域的會話資料夾內，同步會話將在其中自動管理和清理 - 儲存在那裡的備份將被刪除。選擇不同的資料夾。"/>
+				<Item id="90545" name="%ld 直接開啟 · %ld 作為可編輯副本 · %ld 不可用"/>
+				<Item id="90546" name="%@ — 直接開啟本機檔案 · %@"/>
+				<Item id="90547" name="%@ — 直接開啟本機文件，但本機文件不同 · %@"/>
+				<Item id="90548" name="您對其標籤的 %ld 條未發送的編輯也將被丟棄。"/>
+				<Item id="90549" name="Find in Files cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90550" name="Find in Projects cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90551" name="正在取消搜尋..."/>
+				<Item id="90552" name="由於無法讀取文件而被跳過"/>
+				<Item id="90553" name="已跳過，因為無法在不遺失資料的情況下以檔案編碼 (%@) 儲存結果"/>
+				<Item id="90554" name="跳過，因為檔案沒有完全解碼，因此重寫它可能會更改其他位元組"/>
+				<Item id="90555" name="目前開啟的文檔"/>
+				<Item id="90556" name="修改"/>
+				<Item id="90557" name="已固定"/>
+				<Item id="90558" name="第 %ld 個選項卡（共 %ld 個）"/>
+				<Item id="90559" name="關閉選項卡"/>
+				<Item id="91002" name="打字時進行拼字檢查"/>
+				<Item id="91004" name="普通文字"/>
+				<Item id="91007" name="退格鍵可刪除一級縮排"/>
+				<Item id="91008" name="折疊樣式："/>
+				<Item id="91009" name="左內邊距（px）："/>
+				<Item id="91010" name="右內邊距 (px)："/>
+				<Item id="91013" name="標準圖示（與模式無關的經典集）"/>
+				<Item id="91014" name="將插件訊息路由到分割視圖編輯器"/>
+				<Item id="91017" name="禁止大文件警告對話框"/>
+				<Item id="91025" name="在整個文件中選擇"/>
+				<Item id="91028" name="額外的單字字元："/>
+				<Item id="91029" name="預設語言（空=無）："/>
+				<Item id="91032" name="使用預設備份資料夾。"/>
+				<Item id="91033" name="儲存或關閉檔案時，備份將被刪除。"/>
+				<Item id="91034" name="立即適用。已開啟的面板將保留其舊的標題列陰影，直到重新開啟。"/>
+				<Item id="91035" name="膠囊變更在重新啟動後生效；插件組立即更新。"/>
+				<Item id="91036" name="不是有效的擴展名 - 使用例如“.foo”"/>
+				<Item id="91037" name="已在擴展表中"/>
+				<Item id="91038" name="輸入搜尋詞並選擇目錄。"/>
+				<Item id="91040" name="使用目前檔案的目錄"/>
+				<Item id="91041" name="未找到匹配項。"/>
+				<Item id="91042" name="請選擇一個目錄。"/>
+				<Item id="91044" name="清晰的結果"/>
+				<Item id="91045" name="關閉過濾器"/>
+				<Item id="91055" name="運行巨集"/>
+				<Item id="91056" name="運行巨集..."/>
+				<Item id="91065" name="提交成功。"/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="（沒有 git 倉庫）"/>
+				<Item id="91069" name="刷新目錄"/>
+				<Item id="91070" name="全球風格"/>
+				<Item id="91071" name="關鍵："/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="瀏覽程序..."/>
+				<Item id="91077" name="插入變數 ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="分割視圖"/>
+				<Item id="91079" name="隱藏分割視圖"/>
+				<Item id="91080" name="分離"/>
+				<Item id="91081" name="對接回來"/>
+				<Item id="91082" name="按字母順序排序"/>
+				<Item id="91083" name="重新解析目前文檔"/>
+				<Item id="91084" name="顯示特定字元（空格、EOL、控制、Unicode）"/>
+				<Item id="91085" name="更多工具列項目"/>
+				<Item id="91087" name="標籤名稱："/>
+				<Item id="91088" name="strftime 格式（例如 %Y-%m-%d %H:%M）："/>
+				<Item id="91089" name="尋找代碼點在範圍內的任何字元："/>
+				<Item id="91090" name="分鐘："/>
+				<Item id="91091" name="最大："/>
+				<Item id="91092" name="瀏覽器指令（例如“brave”、“epiphany”或完整路徑）："/>
+				<Item id="91093" name="列印文字大小（磅，相對於編輯器）："/>
+				<Item id="91095" name="需要使用“curl”命令來檢查更新。"/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

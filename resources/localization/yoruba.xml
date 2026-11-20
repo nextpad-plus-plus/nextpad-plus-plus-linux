@@ -1887,6 +1887,150 @@ O le tun mu ibaraẹnisọrọ yii ṣiṣẹ ni Awọn ayanfẹ nigbamii."/>
 				<Item id="90467" name="Jade Nextpad++"/>
 				<Item id="90468" name="Fipamọ Makiro ti o gba silẹ lọwọlọwọ…"/>
 				<Item id="90469" name="Gee Trailing Space ati Fipamọ"/>
+				<Item id="90470" name="Gbogbo awọn bọtini itanna ti wa ni pamọ, nitorinaa capsule Plugins ko han ni ọpa irinṣẹ."/>
+				<Item id="90471" name="ko kojọpọ"/>
+				<Item id="90472" name="%@ (ti gba pada)"/>
+				<Item id="90473" name="Ẹrọ amuṣiṣẹpọ"/>
+				<Item id="90474" name="Tẹsiwaju ṣiṣẹ pẹlu awọn taabu ṣiṣi rẹ lori ẹrọ miiran. Ẹrọ kọọkan ṣe atẹjade igba rẹ si folda amuṣiṣẹpọ; ko si ohun ti o pin titi ti o fi tan eyi."/>
+				<Item id="90476" name="Nextpad++ iCloud folda"/>
+				<Item id="90477" name="Lo folda:"/>
+				<Item id="90478" name="Fi awọn faili ṣiṣi silẹ ti ko yipada"/>
+				<Item id="90479" name="Orukọ ẹrọ yii:"/>
+				<Item id="90480" name="Awọn ẹrọ ti a rii ni agbegbe amuṣiṣẹpọ yii:"/>
+				<Item id="90481" name="Gbagbe…"/>
+				<Item id="90482" name="Ṣe o fẹ gbagbe ẹrọ naa &quot;%@&quot;?"/>
+				<Item id="90483" name="Eyi yọkuro igba ti a tẹjade ati awọn aworan aworan lati agbegbe amuṣiṣẹpọ. Awọn faili lori ẹrọ yẹn ko kan."/>
+				<Item id="90484" name="Gbagbe ẹrọ"/>
+				<Item id="90485" name="Atẹjade kẹhin: %@"/>
+				<Item id="90486" name="Ko si nkan ti a tẹjade sibẹsibẹ."/>
+				<Item id="90487" name="iCloud ko si — yan folda dipo."/>
+				<Item id="90488" name="lati titun Nextpad++"/>
+				<Item id="90489" name="Awọn taabu %ld (%ld ti yipada)"/>
+				<Item id="90490" name="Agbegbe amuṣiṣẹpọ: %@"/>
+				<Item id="90491" name="Yan folda awọn ẹrọ miiran muṣiṣẹpọ pẹlu"/>
+				<Item id="90492" name="Ko si awọn ẹrọ miiran sibẹsibẹ."/>
+				<Item id="90493" name="Tẹsiwaju lati awọn taabu %@ (%ld, %ld ti ṣe atunṣe)…"/>
+				<Item id="90494" name="Aworan aworan pidánpidán fun Ṣatunkọ"/>
+				<Item id="90495" name="Akoko ẹrọ yẹn ko si mọ."/>
+				<Item id="90496" name="Tẹsiwaju lati &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld ṣii taara · %ld kika-nikan lati aworan · %ld ko si"/>
+				<Item id="90498" name="Igba yii jẹ atẹjade nipasẹ titun Nextpad++ - gbogbo awọn taabu ṣii kika-nikan lati awọn aworan aworan."/>
+				<Item id="90499" name="%@ — ṣi faili agbegbe taara"/>
+				<Item id="90500" name="%@ — kika-nikan lati aworan"/>
+				<Item id="90501" name="%@ — lori ẹrọ yẹn nikan"/>
+				<Item id="90502" name="Tesiwaju"/>
+				<Item id="90503" name="%@ — lati %@"/>
+				<Item id="90504" name="Awọn taabu %ld ti fo - aworan ko ti muṣiṣẹpọ ni kikun sibẹsibẹ."/>
+				<Item id="90505" name="ṣii bi kika-nikan - fo"/>
+				<Item id="90506" name="kii ṣe UTF-8 - fo"/>
+				<Item id="90507" name="Pin &quot;%@&quot; kọja awọn ẹrọ rẹ?"/>
+				<Item id="90508" name="Nextpad++ ṣe afikun faili asami .nextpad-root kekere kan ki awọn faili folda yii ṣii ni aye lori awọn ẹrọ miiran nigbati folda funrarẹ ba wa ni mimuuṣiṣẹpọ. O le pa asami rẹ rẹ nigbakugba."/>
+				<Item id="90509" name="Fi Asami sii"/>
+				<Item id="90510" name="Kii ṣe fun folda yii"/>
+				<Item id="90511" name="Igba tuntun kan wa: awọn taabu %ld, %ld ti ṣe atunṣe."/>
+				<Item id="90512" name="Tesiwaju…"/>
+				<Item id="90513" name="%@ — ṣii faili agbegbe taara, ṣugbọn faili agbegbe yato"/>
+				<Item id="90514" name="Ṣatunkọ lori ẹrọ %@"/>
+				<Item id="90515" name="&quot;%@&quot; ni a ṣe atunṣe lori ẹrọ %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; ni a ṣe atunṣe lori ẹrọ %@."/>
+				<Item id="90517" name="Taabu yii jẹ kika-nikan nibi, nitorinaa atunṣe ko le lo si rẹ."/>
+				<Item id="90518" name="Taabu yii tun ti yipada nibi lati igba naa. Waye rọpo ẹya rẹ (Yọ mu pada wa).Fiwera akọkọ lati dapọ."/>
+				<Item id="90519" name="Ṣe afiwe awọn ẹya…"/>
+				<Item id="90520" name="Jeki mi version"/>
+				<Item id="90521" name="%@ — satunkọ lori ẹrọ %@"/>
+				<Item id="90522" name="&quot;%@&quot; ni a ṣe atunṣe lori ẹrọ %@, ṣugbọn taabu yẹn ko ṣii nibi."/>
+				<Item id="90523" name="Ṣii Faili ati Atunwo"/>
+				<Item id="90524" name="Ṣii bi Taabu Tuntun"/>
+				<Item id="90525" name="Jabọ yi satunkọ"/>
+				<Item id="90526" name="Ṣe ayẹwo atunṣe si “%@” lati %@…"/>
+				<Item id="90527" name="Awọn atunṣe %ld ti ko ṣe atunyẹwo si awọn taabu rẹ yoo jẹ sọnu paapaa."/>
+				<Item id="90528" name="Ẹrọ miiran"/>
+				<Item id="90529" name="&quot;%@&quot; ni ẹya ti o fi ori gbarawọn"/>
+				<Item id="90530" name="&quot;%@&quot; ni %ld awọn ẹya ti o fi ori gbarawọn"/>
+				<Item id="90531" name="Ẹrọ miiran ti o fipamọ ẹya ti o yatọ nigba ti eyi tun yipada:"/>
+				<Item id="90532" name="Taabu yii tun ni awọn ayipada ti a ko fipamọ."/>
+				<Item id="90533" name="Lo ẹya lati %@"/>
+				<Item id="90534" name="Pa awọn ẹya mejeeji"/>
+				<Item id="90535" name="Ko le yanju ija naa"/>
+				<Item id="90536" name="Mejeeji awọn ẹya pa"/>
+				<Item id="90537" name="Ẹya miiran ti wa ni ipamọ lẹgbẹẹ faili yii bi:"/>
+				<Item id="90538" name="%@ — ẹda ti o le ṣatunkọ, awọn atunṣe jẹ fifiranṣẹ pada"/>
+				<Item id="90539" name="%@ — lati %@, awọn atunṣe jẹ fifiranṣẹ pada"/>
+				<Item id="90540" name="Ko le fi atunṣe ranṣẹ si ẹrọ %@"/>
+				<Item id="90541" name="folda yii ni awọn eto Nextpad++ funrarẹ ninu — yan folda amuṣiṣẹpọ ọtọtọ."/>
+				<Item id="90542" name="Awọn folda afẹyinti wa ni inu agbegbe amuṣiṣẹpọ yii - gbe ọkan ninu wọn lọ si ipo miiran."/>
+				<Item id="90543" name="Awọn afẹyinti ko le wa ni ipamọ nibẹ"/>
+				<Item id="90544" name="Fọọmu yẹn wa ninu folda awọn akoko agbegbe amuṣiṣẹpọ Ẹrọ, nibiti a ti ṣakoso awọn akoko imuṣiṣẹpọ ati ti sọ di mimọ laifọwọyi - awọn afẹyinti ti o fipamọ sibẹ yoo paarẹ. Yan folda ti o yatọ."/>
+				<Item id="90545" name="%ld ṣii taara · %ld bi awọn ẹda ti a le ṣatunkọ · %ld ko si"/>
+				<Item id="90546" name="%@ — ṣi faili agbegbe taara · %@"/>
+				<Item id="90547" name="%@ — ṣii faili agbegbe taara, ṣugbọn faili agbegbe yato si · %@"/>
+				<Item id="90548" name="Awọn atunṣe %ld ti a ko fi ranṣẹ si awọn taabu rẹ yoo jẹ sọnu paapaa."/>
+				<Item id="90549" name="Ti fagile wiwa ninu awọn faili: %ld(awọn) baramu ni %ld faili."/>
+				<Item id="90550" name="Ti fagile wiwa ninu awọn iṣẹ akanṣe: %ld(awọn) baramu ni %ld faili."/>
+				<Item id="90551" name="N fagile wiwa naa..."/>
+				<Item id="90552" name="fo nitori pe faili ko le ka"/>
+				<Item id="90553" name="fo nitori abajade ko le wa ni fipamọ ni fifi koodu faili (%@) laisi pipadanu data"/>
+				<Item id="90554" name="fo nitori faili naa ko ṣe iyipada ni mimọ, nitorinaa atunko o le yi awọn baiti miiran pada"/>
+				<Item id="90555" name="Awọn iwe aṣẹ ti o ṣii lọwọlọwọ"/>
+				<Item id="90556" name="Títúnṣe"/>
+				<Item id="90557" name="Pinni"/>
+				<Item id="90558" name="Taabu %ld ti %ld"/>
+				<Item id="90559" name="Pa taabu"/>
+				<Item id="91002" name="Ṣiṣayẹwo lọkọọkan lakoko titẹ"/>
+				<Item id="91004" name="Ọrọ deede"/>
+				<Item id="91007" name="Bọtini afẹyinti yọ ipele indent kan kuro"/>
+				<Item id="91008" name="Ara agbo:"/>
+				<Item id="91009" name="Padding osi (px):"/>
+				<Item id="91010" name="Padding ọtun (px):"/>
+				<Item id="91013" name="Awọn aami boṣewa (ipo-agnostic Ayebaye ṣeto)"/>
+				<Item id="91014" name="Awọn ifiranšẹ itanna ipa ọna lati pin awọn olootu wiwo"/>
+				<Item id="91017" name="Pa ajọṣọrọ ikilọ faili nla kuro"/>
+				<Item id="91025" name="Yan kọja gbogbo iwe"/>
+				<Item id="91028" name="Afikun ọrọ chars:"/>
+				<Item id="91029" name="Ede aipe (ofo = ko si):"/>
+				<Item id="91032" name="Lilo folda afẹyinti aiyipada."/>
+				<Item id="91033" name="Awọn afẹyinti yoo yọkuro nigbati faili ti wa ni fipamọ tabi tiipa."/>
+				<Item id="91034" name="Waye lẹsẹkẹsẹ.Awọn panẹli ti ṣii tẹlẹ tọju iboji akọle-ọti atijọ wọn titi ti yoo tun ṣii."/>
+				<Item id="91035" name="Awọn ayipada capsule waye lẹhin atunbẹrẹ;awọn Plugins ẹgbẹ imudojuiwọn lẹsẹkẹsẹ."/>
+				<Item id="91036" name="Ko wulo itẹsiwaju - lo fun apẹẹrẹ.&quot;.foo&quot;"/>
+				<Item id="91037" name="Tẹlẹ ninu tabili itẹsiwaju"/>
+				<Item id="91038" name="Tẹ ọrọ wiwa kan sii ki o yan itọsọna kan."/>
+				<Item id="91040" name="Lo itọsọna faili lọwọlọwọ"/>
+				<Item id="91041" name="Ko si awọn ere-kere ti a rii."/>
+				<Item id="91042" name="Jọwọ yan itọsọna kan."/>
+				<Item id="91044" name="Ko awọn esi"/>
+				<Item id="91045" name="Pa àlẹmọ"/>
+				<Item id="91055" name="Makiro nṣiṣẹ"/>
+				<Item id="91056" name="Nṣiṣẹ Makiro…"/>
+				<Item id="91065" name="Ifaramọ ṣe aṣeyọri."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ko si git repo)"/>
+				<Item id="91069" name="Sọ katalogi"/>
+				<Item id="91070" name="Agbaye Styles"/>
+				<Item id="91071" name="Bọtini:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Ṣawakiri fun eto…"/>
+				<Item id="91077" name="Fi oniyipada sii ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Pipin Wiwo"/>
+				<Item id="91079" name="Tọju wiwo pipin"/>
+				<Item id="91080" name="Ya kuro"/>
+				<Item id="91081" name="Dock pada"/>
+				<Item id="91082" name="To lẹsẹsẹ"/>
+				<Item id="91083" name="Ṣe atunṣe iwe lọwọlọwọ"/>
+				<Item id="91084" name="Ṣe afihan awọn ohun kikọ kan pato (Space, EOL, Iṣakoso, Unicode)"/>
+				<Item id="91085" name="Awọn ohun elo irinṣẹ diẹ sii"/>
+				<Item id="91087" name="Orukọ taabu:"/>
+				<Item id="91088" name="ọna kika strfime (fun apẹẹrẹ %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Wa eyikeyi ohun kikọ pẹlu codepoint ni ibiti:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="O pọju:"/>
+				<Item id="91092" name="Aṣẹ aṣawakiri (fun apẹẹrẹ “agboya”, “epiphany”, tabi ọna kikun):"/>
+				<Item id="91093" name="Iwọn ọrọ titẹjade (awọn aaye, ibatan si olootu):"/>
+				<Item id="91095" name="Aṣẹ 'curl' ni a nilo lati ṣayẹwo fun awọn imudojuiwọn."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

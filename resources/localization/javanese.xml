@@ -1887,6 +1887,150 @@ Sampeyan bisa ngaktifake maneh dialog iki ing Preferensi mengko."/>
 				<Item id="90467" name="Mungkasi Nextpad++"/>
 				<Item id="90468" name="Simpen Macro sing Direkam Saiki…"/>
 				<Item id="90469" name="Potong Spasi Trailing lan Simpen"/>
+				<Item id="90470" name="Kabeh tombol plugin didhelikake, mula kapsul Plugins ora ditampilake ing toolbar."/>
+				<Item id="90471" name="ora dimuat"/>
+				<Item id="90472" name="%@ (mbalekake)"/>
+				<Item id="90473" name="Sinkronisasi piranti"/>
+				<Item id="90474" name="Terusake nggarap tab sing mbukak ing piranti liyane. Saben piranti nerbitake sesi menyang folder sing diselarasake; ora ana sing dienggo bareng nganti sampeyan ngaktifake iki."/>
+				<Item id="90476" name="Nextpad++ iCloud folder"/>
+				<Item id="90477" name="Gunakake folder:"/>
+				<Item id="90478" name="Kalebu file mbukak sing ora diowahi"/>
+				<Item id="90479" name="Jeneng piranti iki:"/>
+				<Item id="90480" name="Piranti sing katon ing area sinkronisasi iki:"/>
+				<Item id="90481" name="Lali…"/>
+				<Item id="90482" name="Apa sampeyan pengin lali piranti &quot;%@&quot;?"/>
+				<Item id="90483" name="Iki mbusak sesi sing diterbitake lan jepretan saka area sinkronisasi. File ing piranti kasebut ora kena pengaruh."/>
+				<Item id="90484" name="Lali piranti"/>
+				<Item id="90485" name="Pungkasan diterbitake: %@"/>
+				<Item id="90486" name="Durung diterbitake."/>
+				<Item id="90487" name="iCloud ora kasedhiya — pilih folder."/>
+				<Item id="90488" name="saka Nextpad++ sing luwih anyar"/>
+				<Item id="90489" name="%ld tab (%ld diowahi)"/>
+				<Item id="90490" name="Area sinkronisasi: %@"/>
+				<Item id="90491" name="Pilih folder sing diselarasake karo piranti liyane"/>
+				<Item id="90492" name="Durung ana piranti liyane."/>
+				<Item id="90493" name="Terusake saka %@ (%ld tab, %ld diowahi)…"/>
+				<Item id="90494" name="Duplikat Snapshot kanggo Editing"/>
+				<Item id="90495" name="Sesi piranti kasebut ora kasedhiya maneh."/>
+				<Item id="90496" name="Terusake saka &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld langsung mbukak · %ld mung diwaca saka snapshot · %ld ora kasedhiya"/>
+				<Item id="90498" name="Sesi iki diterbitake dening Nextpad++ anyar — kabeh tab mbukak mung diwaca saka jepretan."/>
+				<Item id="90499" name="%@ — mbukak file lokal langsung"/>
+				<Item id="90500" name="%@ — mung diwaca saka snapshot"/>
+				<Item id="90501" name="%@ — mung ing piranti kasebut"/>
+				<Item id="90502" name="Terus"/>
+				<Item id="90503" name="%@ — saka %@"/>
+				<Item id="90504" name="%ld tab dilewati — snapshot durung disinkronake kanthi lengkap."/>
+				<Item id="90505" name="mbukak minangka mung diwaca - dilewati"/>
+				<Item id="90506" name="ora UTF-8 - dilewati"/>
+				<Item id="90507" name="Nuduhake &quot;%@&quot; ing piranti sampeyan?"/>
+				<Item id="90508" name="Nextpad++ nambahake file panandha .nextpad-root cilik supaya file folder iki mbukak ing piranti liyane nalika folder kasebut diselarasake. Sampeyan bisa mbusak panandha kapan wae."/>
+				<Item id="90509" name="Tambah Marker"/>
+				<Item id="90510" name="Ora kanggo Folder Iki"/>
+				<Item id="90511" name="Sesi anyar kasedhiya: %ld tab, %ld diowahi."/>
+				<Item id="90512" name="Terus…"/>
+				<Item id="90513" name="%@ — mbukak file lokal langsung, nanging file lokal beda"/>
+				<Item id="90514" name="Diowahi ing piranti %@"/>
+				<Item id="90515" name="&quot;%@&quot; diowahi ing piranti %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; diowahi ing piranti %@."/>
+				<Item id="90517" name="Tab iki mung diwaca ing kene, mula suntingan ora bisa ditrapake."/>
+				<Item id="90518" name="Tab iki uga wis diganti ing kene wiwit iku. Aplikasi ngganti versi sampeyan (Batalake bali).Bandhingake dhisik kanggo gabung."/>
+				<Item id="90519" name="Bandingake versi…"/>
+				<Item id="90520" name="Terus versiku"/>
+				<Item id="90521" name="%@ — diowahi ing piranti %@"/>
+				<Item id="90522" name="&quot;%@&quot; diowahi ing piranti %@, nanging tab kasebut ora mbukak ing kene."/>
+				<Item id="90523" name="Bukak File lan Review"/>
+				<Item id="90524" name="Bukak minangka Tab Anyar"/>
+				<Item id="90525" name="Buang suntingan iki"/>
+				<Item id="90526" name="Deleng suntingan menyang &quot;%@&quot; saka %@…"/>
+				<Item id="90527" name="%ld suntingan sing durung dideleng menyang tab sampeyan uga bakal dibuwang."/>
+				<Item id="90528" name="Piranti liyane"/>
+				<Item id="90529" name="&quot;%@&quot; duwe versi konflik"/>
+				<Item id="90530" name="&quot;%@&quot; duwe %ld versi sing bertentangan"/>
+				<Item id="90531" name="Piranti liyane nyimpen versi sing beda nalika iki uga diganti:"/>
+				<Item id="90532" name="Tab iki uga nduweni owah-owahan sing durung disimpen."/>
+				<Item id="90533" name="Gunakake versi saka %@"/>
+				<Item id="90534" name="Tansah versi loro"/>
+				<Item id="90535" name="Ora bisa ngrampungake konflik"/>
+				<Item id="90536" name="Loro-lorone versi disimpen"/>
+				<Item id="90537" name="Versi liyane disimpen ing jejere file iki minangka:"/>
+				<Item id="90538" name="%@ — salinan sing bisa diowahi, suntingan dikirim maneh"/>
+				<Item id="90539" name="%@ — saka %@, suntingan dikirim maneh"/>
+				<Item id="90540" name="Ora bisa ngirim suntingan menyang piranti %@"/>
+				<Item id="90541" name="Folder iki ngemot setelan Nextpad++ dhewe — pilih folder sinkronisasi sing beda."/>
+				<Item id="90542" name="Folder serep ana ing area sinkronisasi iki - pindhah siji menyang lokasi liyane."/>
+				<Item id="90543" name="Serep ora bisa disimpen ing kono"/>
+				<Item id="90544" name="Folder kasebut ana ing folder sesi area Device Sync, ing ngendi sesi sing diselarasake diatur lan diresiki kanthi otomatis - serep sing disimpen ing kono bakal dibusak. Pilih folder sing beda."/>
+				<Item id="90545" name="%ld mbukak langsung · %ld minangka salinan sing bisa diowahi · %ld ora kasedhiya"/>
+				<Item id="90546" name="%@ — mbukak berkas lokal langsung · %@"/>
+				<Item id="90547" name="%@ — mbukak file lokal langsung, nanging file lokal beda · %@"/>
+				<Item id="90548" name="%ld Suntingan sampeyan sing ora dikirim menyang tab bakal dibuwang uga."/>
+				<Item id="90549" name="Panelusuran ing berkas dibatalake: %ld cocog ing %ld berkas."/>
+				<Item id="90550" name="Panelusuran ing proyek dibatalake: %ld cocog ing %ld berkas."/>
+				<Item id="90551" name="Batal telusuran..."/>
+				<Item id="90552" name="dilewati amarga file ora bisa diwaca"/>
+				<Item id="90553" name="dilewati amarga asil ora bisa disimpen ing enkoding file (%@) tanpa mundhut data"/>
+				<Item id="90554" name="Mlayu amarga file ora decode kanthi resik, mula nulis ulang bisa ngganti bait liyane"/>
+				<Item id="90555" name="Dokumen sing saiki mbukak"/>
+				<Item id="90556" name="Diowahi"/>
+				<Item id="90557" name="Dipasang"/>
+				<Item id="90558" name="Tab %ld saka %ld"/>
+				<Item id="90559" name="Nutup tab"/>
+				<Item id="91002" name="Priksa ejaan nalika ngetik"/>
+				<Item id="91004" name="Teks normal"/>
+				<Item id="91007" name="Tombol backspace mbusak siji level indent"/>
+				<Item id="91008" name="Gaya lipat:"/>
+				<Item id="91009" name="Padding kiwa (px):"/>
+				<Item id="91010" name="Padding tengen (px):"/>
+				<Item id="91013" name="Ikon standar (set klasik mode-agnostik)"/>
+				<Item id="91014" name="Rute pesen plugin kanggo pamisah tampilan editors"/>
+				<Item id="91017" name="Numpes dialog bebaya file gedhe"/>
+				<Item id="91025" name="Pilih kabeh dokumen"/>
+				<Item id="91028" name="Aksara swara tambahan:"/>
+				<Item id="91029" name="Basa standar (kosong = ora ana):"/>
+				<Item id="91032" name="Nggunakake folder serep standar."/>
+				<Item id="91033" name="Serep dibusak nalika file disimpen utawa ditutup."/>
+				<Item id="91034" name="Langsung ditrapake.Panel-panel sing wis mbukak, tetepake teduh bar judhul sing lawas nganti dibukak maneh."/>
+				<Item id="91035" name="Owah-owahan kapsul ditrapake sawise miwiti maneh;grup Plugins nganyari langsung."/>
+				<Item id="91036" name="Ora extension bener - nggunakake contone.&quot;.foo&quot;"/>
+				<Item id="91037" name="Wis ing meja extension"/>
+				<Item id="91038" name="Ketik istilah telusuran lan pilih direktori."/>
+				<Item id="91040" name="Gunakake direktori file saiki"/>
+				<Item id="91041" name="Ora ketemu sing cocog."/>
+				<Item id="91042" name="Mangga pilih direktori."/>
+				<Item id="91044" name="Hasil sing cetha"/>
+				<Item id="91045" name="Tutup saringan"/>
+				<Item id="91055" name="Mlaku Macro"/>
+				<Item id="91056" name="Macro mlaku…"/>
+				<Item id="91065" name="Komit sukses."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ora git repo)"/>
+				<Item id="91069" name="Refresh katalog"/>
+				<Item id="91070" name="Gaya Global"/>
+				<Item id="91071" name="Kunci:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Telusuri program…"/>
+				<Item id="91077" name="Sisipake variabel ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Tampilan Split"/>
+				<Item id="91079" name="Singidaken tampilan pamisah"/>
+				<Item id="91080" name="Copot"/>
+				<Item id="91081" name="Dock bali"/>
+				<Item id="91082" name="Urut miturut abjad"/>
+				<Item id="91083" name="Reparse dokumen saiki"/>
+				<Item id="91084" name="Tampilake karakter tartamtu (Spasi, EOL, Kontrol, Unicode)"/>
+				<Item id="91085" name="Item toolbar liyane"/>
+				<Item id="91087" name="Jeneng tab:"/>
+				<Item id="91088" name="format strftime (contone %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Temokake karakter apa wae kanthi codepoint ing sawetara:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maks:"/>
+				<Item id="91092" name="Printah browser (contone &quot;wani&quot;, &quot;epiphany&quot;, utawa path lengkap):"/>
+				<Item id="91093" name="Ukuran teks cetak (titik, relatif marang editor):"/>
+				<Item id="91095" name="Printah 'curl' dibutuhake kanggo mriksa nganyari."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

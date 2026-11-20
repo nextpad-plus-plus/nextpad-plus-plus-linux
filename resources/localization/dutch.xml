@@ -1886,6 +1886,150 @@ U kunt dit dialoogvenster later terug inschakelen via voorkeuren."/>
 				<Item id="90467" name="Sluit Nextpad++ af"/>
 				<Item id="90468" name="Huidige opgenomen macro opslaan…"/>
 				<Item id="90469" name="Trim de volgruimte en bespaar"/>
+				<Item id="90470" name="Alle plug-inknoppen zijn verborgen, dus de plug-inscapsule wordt niet weergegeven in de werkbalk."/>
+				<Item id="90471" name="niet geladen"/>
+				<Item id="90472" name="%@ (hersteld)"/>
+				<Item id="90473" name="Apparaatsynchronisatie"/>
+				<Item id="90474" name="Ga door met werken met uw geopende tabbladen op een ander apparaat. Elk apparaat publiceert zijn sessie naar een gesynchroniseerde map; er wordt niets gedeeld totdat u dit inschakelt."/>
+				<Item id="90476" name="map Nextpad++ iCloud"/>
+				<Item id="90477" name="Gebruik map:"/>
+				<Item id="90478" name="Inclusief ongewijzigde geopende bestanden"/>
+				<Item id="90479" name="Deze apparaatnaam:"/>
+				<Item id="90480" name="Apparaten gezien in dit synchronisatiegebied:"/>
+				<Item id="90481" name="Vergeet…"/>
+				<Item id="90482" name="Wilt u het apparaat ‘%@’ vergeten?"/>
+				<Item id="90483" name="Hierdoor worden de gepubliceerde sessie en momentopnamen uit het synchronisatiegebied verwijderd. Bestanden op dat apparaat worden niet beïnvloed."/>
+				<Item id="90484" name="Apparaat vergeten"/>
+				<Item id="90485" name="Laatst gepubliceerd: %@"/>
+				<Item id="90486" name="Nog niets gepubliceerd."/>
+				<Item id="90487" name="iCloud is niet beschikbaar. Kies in plaats daarvan een map."/>
+				<Item id="90488" name="van een nieuwere Nextpad++"/>
+				<Item id="90489" name="%ld tabbladen (%ld aangepast)"/>
+				<Item id="90490" name="Synchronisatiegebied: %@"/>
+				<Item id="90491" name="Selecteer de map waarmee andere apparaten synchroniseren"/>
+				<Item id="90492" name="Nog geen andere apparaten."/>
+				<Item id="90493" name="Doorgaan vanaf %@ (%ld tabbladen, %ld aangepast)…"/>
+				<Item id="90494" name="Dubbele momentopname voor bewerking"/>
+				<Item id="90495" name="De sessie van dat apparaat is niet langer beschikbaar."/>
+				<Item id="90496" name="Doorgaan vanaf ‘%@’?"/>
+				<Item id="90497" name="%ld direct geopend · %ld alleen-lezen vanaf momentopname · %ld niet beschikbaar"/>
+				<Item id="90498" name="Deze sessie is gepubliceerd door een nieuwere Nextpad++: alle tabbladen worden alleen-lezen geopend vanuit momentopnamen."/>
+				<Item id="90499" name="%@ — opent het lokale bestand rechtstreeks"/>
+				<Item id="90500" name="%@ — alleen-lezen vanaf momentopname"/>
+				<Item id="90501" name="%@ — alleen op dat apparaat"/>
+				<Item id="90502" name="Ga door"/>
+				<Item id="90503" name="%@ — vanaf %@"/>
+				<Item id="90504" name="%ld tabblad(en) overgeslagen: momentopname nog niet volledig gesynchroniseerd."/>
+				<Item id="90505" name="openen als alleen-lezen - overgeslagen"/>
+				<Item id="90506" name="niet UTF-8 — overgeslagen"/>
+				<Item id="90507" name="'%@' delen op al uw apparaten?"/>
+				<Item id="90508" name="Nextpad++ voegt een klein .nextpad-root-markeringsbestand toe, zodat de bestanden van deze map op hun plaats op uw andere apparaten worden geopend wanneer de map zelf wordt gesynchroniseerd. U kunt de markering op elk gewenst moment verwijderen."/>
+				<Item id="90509" name="Voeg markering toe"/>
+				<Item id="90510" name="Niet voor deze map"/>
+				<Item id="90511" name="Er is een nieuwere sessie beschikbaar: %ld tabbladen, %ld aangepast."/>
+				<Item id="90512" name="Ga door…"/>
+				<Item id="90513" name="%@ — opent het lokale bestand rechtstreeks, maar het lokale bestand verschilt"/>
+				<Item id="90514" name="Bewerkt op het apparaat %@"/>
+				<Item id="90515" name="‘%@’ is bewerkt op het apparaat %@ %@."/>
+				<Item id="90516" name="‘%@’ is bewerkt op het apparaat %@."/>
+				<Item id="90517" name="Dit tabblad is hier alleen-lezen, dus de bewerking kan er niet op worden toegepast."/>
+				<Item id="90518" name="Dit tabblad is sindsdien ook hier gewijzigd. Toepassen vervangt uw versie (Ongedaan maken brengt deze terug).Vergelijk eerst om samen te voegen."/>
+				<Item id="90519" name="Vergelijk versies…"/>
+				<Item id="90520" name="Bewaar mijn versie"/>
+				<Item id="90521" name="%@ — bewerkt op het apparaat %@"/>
+				<Item id="90522" name="'%@' is bewerkt op apparaat %@, maar dat tabblad is hier niet geopend."/>
+				<Item id="90523" name="Bestand openen en bekijken"/>
+				<Item id="90524" name="Openen als nieuw tabblad"/>
+				<Item id="90525" name="Deze bewerking negeren"/>
+				<Item id="90526" name="Controleer de bewerking van ‘%@’ van %@…"/>
+				<Item id="90527" name="De %ld niet-beoordeelde bewerking(en) van uw tabbladen worden ook verwijderd."/>
+				<Item id="90528" name="Een ander apparaat"/>
+				<Item id="90529" name="‘%@’ heeft een conflicterende versie"/>
+				<Item id="90530" name="‘%@’ heeft %ld conflicterende versies"/>
+				<Item id="90531" name="Een ander apparaat heeft een andere versie opgeslagen, terwijl deze ook veranderde:"/>
+				<Item id="90532" name="Dit tabblad bevat ook niet-opgeslagen wijzigingen."/>
+				<Item id="90533" name="Gebruik de versie van %@"/>
+				<Item id="90534" name="Bewaar beide versies"/>
+				<Item id="90535" name="Kon het conflict niet oplossen"/>
+				<Item id="90536" name="Beide versies bewaard"/>
+				<Item id="90537" name="De andere versie is naast dit bestand opgeslagen als:"/>
+				<Item id="90538" name="%@ — bewerkbare kopie, bewerkingen worden teruggestuurd"/>
+				<Item id="90539" name="%@ — vanaf %@ worden bewerkingen teruggestuurd"/>
+				<Item id="90540" name="Kan de bewerking niet naar het apparaat %@ verzenden"/>
+				<Item id="90541" name="Deze map bevat de instellingen van Nextpad++ zelf. Kies een andere synchronisatiemap."/>
+				<Item id="90542" name="De back-upmap bevindt zich in dit synchronisatiegebied. Verplaats een ervan naar een andere locatie."/>
+				<Item id="90543" name="Back-ups kunnen daar niet worden opgeslagen"/>
+				<Item id="90544" name="Die map bevindt zich in de sessiemap van het Device Sync-gebied, waar gesynchroniseerde sessies automatisch worden beheerd en opgeschoond. Back-ups die daar zijn opgeslagen, worden verwijderd. Kies een andere map."/>
+				<Item id="90545" name="%ld direct geopend · %ld als bewerkbare kopieën · %ld niet beschikbaar"/>
+				<Item id="90546" name="%@ — opent het lokale bestand rechtstreeks · %@"/>
+				<Item id="90547" name="%@ — opent het lokale bestand rechtstreeks, maar het lokale bestand verschilt · %@"/>
+				<Item id="90548" name="Uw %ld niet-verzonden bewerking(en) van de tabbladen worden ook verwijderd."/>
+				<Item id="90549" name="Het zoeken in bestanden is geannuleerd: %ld match(es) in %ld bestand(en)."/>
+				<Item id="90550" name="Het zoeken in projecten is geannuleerd: %ld match(es) in %ld bestand(en)."/>
+				<Item id="90551" name="De zoekopdracht annuleren..."/>
+				<Item id="90552" name="overgeslagen omdat het bestand niet kon worden gelezen"/>
+				<Item id="90553" name="overgeslagen omdat het resultaat niet kan worden opgeslagen in de codering van het bestand (%@) zonder gegevensverlies"/>
+				<Item id="90554" name="overgeslagen omdat het bestand niet netjes werd gedecodeerd, dus herschrijven ervan zou andere bytes kunnen veranderen"/>
+				<Item id="90555" name="Documenten die momenteel geopend zijn"/>
+				<Item id="90556" name="Gewijzigd"/>
+				<Item id="90557" name="Vastgezet"/>
+				<Item id="90558" name="Tabblad %ld van %ld"/>
+				<Item id="90559" name="Tabblad sluiten"/>
+				<Item id="91002" name="Spellingcontrole tijdens het typen"/>
+				<Item id="91004" name="Normale tekst"/>
+				<Item id="91007" name="De Backspace-toets verwijdert één streepjesniveau"/>
+				<Item id="91008" name="Vouwstijl:"/>
+				<Item id="91009" name="Opvulling links (px):"/>
+				<Item id="91010" name="Opvulling rechts (px):"/>
+				<Item id="91013" name="Standaardpictogrammen (modus-agnostische klassieke set)"/>
+				<Item id="91014" name="Stuur plug-inberichten door naar editors voor gesplitste weergaven"/>
+				<Item id="91017" name="Onderdruk het waarschuwingsvenster voor grote bestanden"/>
+				<Item id="91025" name="Selecteer over het hele document"/>
+				<Item id="91028" name="Extra woordtekens:"/>
+				<Item id="91029" name="Standaardtaal (leeg = geen):"/>
+				<Item id="91032" name="De standaard back-upmap gebruiken."/>
+				<Item id="91033" name="Back-ups worden verwijderd wanneer het bestand wordt opgeslagen of gesloten."/>
+				<Item id="91034" name="Is onmiddellijk van toepassing.Panelen die al open zijn, behouden hun oude titelbalkschaduw totdat ze weer worden geopend."/>
+				<Item id="91035" name="Capsulewijzigingen zijn van toepassing na opnieuw opstarten;de groep Plug-ins wordt onmiddellijk bijgewerkt."/>
+				<Item id="91036" name="Geen geldige extensie — gebruik b.v.&quot;.foo&quot;"/>
+				<Item id="91037" name="Staat al in de aanschuiftafel"/>
+				<Item id="91038" name="Voer een zoekterm in en kies een directory."/>
+				<Item id="91040" name="Gebruik de directory van het huidige bestand"/>
+				<Item id="91041" name="Geen overeenkomsten gevonden."/>
+				<Item id="91042" name="Selecteer een map."/>
+				<Item id="91044" name="Duidelijke resultaten"/>
+				<Item id="91045" name="Sluit filter"/>
+				<Item id="91055" name="Macro uitvoeren"/>
+				<Item id="91056" name="Macro uitvoeren…"/>
+				<Item id="91065" name="Toewijding is gelukt."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(geen git-repository)"/>
+				<Item id="91069" name="Catalogus vernieuwen"/>
+				<Item id="91070" name="Mondiale stijlen"/>
+				<Item id="91071" name="Sleutel:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Blader naar programma…"/>
+				<Item id="91077" name="Variabele invoegen ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Gesplitste weergave"/>
+				<Item id="91079" name="Gesplitste weergave verbergen"/>
+				<Item id="91080" name="Losmaken"/>
+				<Item id="91081" name="Dock terug"/>
+				<Item id="91082" name="Alfabetisch sorteren"/>
+				<Item id="91083" name="Repareer het huidige document"/>
+				<Item id="91084" name="Specifieke tekens weergeven (spatie, EOL, besturingselement, Unicode)"/>
+				<Item id="91085" name="Meer werkbalkitems"/>
+				<Item id="91087" name="Tabnaam:"/>
+				<Item id="91088" name="strftime-indeling (bijvoorbeeld %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Zoek een teken met een codepunt binnen bereik:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maximaal:"/>
+				<Item id="91092" name="Browseropdracht (bijvoorbeeld &quot;dapper&quot;, &quot;openbaring&quot; of een volledig pad):"/>
+				<Item id="91093" name="Tekstgrootte afdrukken (punten, relatief ten opzichte van de editor):"/>
+				<Item id="91095" name="Het commando 'curl' is vereist om te controleren op updates."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

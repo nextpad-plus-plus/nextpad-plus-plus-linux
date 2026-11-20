@@ -1294,6 +1294,150 @@
 				<Item id="90467" name="Forlasu Nextpad++"/>
 				<Item id="90468" name="Konservi Nunan Registritan Makroon..."/>
 				<Item id="90469" name="Eltondu la Postan Spacon kaj Konservu"/>
+				<Item id="90470" name="Ĉiuj aldonaĵbutonoj estas kaŝitaj, do la kapsulo de Kromaĵoj ne estas montrata en la ilobreto."/>
+				<Item id="90471" name="ne ŝarĝita"/>
+				<Item id="90472" name="%@ (rekuperita)"/>
+				<Item id="90473" name="Aparato Sync"/>
+				<Item id="90474" name="Daŭre laboru per viaj malfermitaj langetoj sur alia aparato. Ĉiu aparato publikigas sian sesion al sinkronigita dosierujo; nenio estas dividita ĝis vi ŝaltas ĉi tion."/>
+				<Item id="90476" name="Nextpad++ iCloud dosierujo"/>
+				<Item id="90477" name="Uzu dosierujon:"/>
+				<Item id="90478" name="Inkluzivi nemodifitajn malfermitajn dosierojn"/>
+				<Item id="90479" name="Ĉi tiu aparato nomo:"/>
+				<Item id="90480" name="Aparatoj viditaj en ĉi tiu sinkroniga areo:"/>
+				<Item id="90481" name="Forgesu…"/>
+				<Item id="90482" name="Ĉu vi volas forgesi la aparaton “%@”?"/>
+				<Item id="90483" name="Ĉi tio forigas ĝian publikigitan sesion kaj momentfotojn de la sinkroniga areo. Dosieroj sur tiu aparato ne estas tuŝitaj."/>
+				<Item id="90484" name="Forgesu aparaton"/>
+				<Item id="90485" name="Laste eldonita: %@"/>
+				<Item id="90486" name="Nenio ankoraŭ publikigita."/>
+				<Item id="90487" name="iCloud estas nedisponebla — elektu dosierujon anstataŭe."/>
+				<Item id="90488" name="de pli nova Nextpad++"/>
+				<Item id="90489" name="%ld langetoj (%ld modifitaj)"/>
+				<Item id="90490" name="Sinkroniga areo: %@"/>
+				<Item id="90491" name="Elektu la dosierujon kun kiu aliaj aparatoj sinkronigas"/>
+				<Item id="90492" name="Ankoraŭ neniuj aliaj aparatoj."/>
+				<Item id="90493" name="Daŭrigu de %@ (%ld langetoj, %ld modifitaj)..."/>
+				<Item id="90494" name="Duobligi Momentfoton por Redaktado"/>
+				<Item id="90495" name="La sesio de tiu aparato ne plu disponeblas."/>
+				<Item id="90496" name="Ĉu daŭrigi de “%@”?"/>
+				<Item id="90497" name="%ld malfermiĝas rekte · %ld nurlegebla de momentfoto · %ld nedisponebla"/>
+				<Item id="90498" name="Ĉi tiu sesio estis publikigita de pli nova Nextpad++ — ĉiuj langetoj malfermiĝas nurlegeblaj de momentfotoj."/>
+				<Item id="90499" name="%@ — malfermas rekte la lokan dosieron"/>
+				<Item id="90500" name="%@ — nurlegebla de momentfoto"/>
+				<Item id="90501" name="%@ — nur sur tiu aparato"/>
+				<Item id="90502" name="Daŭrigu"/>
+				<Item id="90503" name="%@ — de %@"/>
+				<Item id="90504" name="%ld langeto(j) preterlasitaj — momentfoto ankoraŭ ne plene sinkronigita."/>
+				<Item id="90505" name="malfermita kiel nurlegebla — preterlasita"/>
+				<Item id="90506" name="ne UTF-8 — saltita"/>
+				<Item id="90507" name="Ĉu dividi &quot;%@&quot; tra viaj aparatoj?"/>
+				<Item id="90508" name="Nextpad++ aldonas malgrandan markilon .nextpad-root tiel ke la dosieroj de ĉi tiu dosierujo malfermiĝas sur viaj aliaj aparatoj kiam la dosierujo mem estas sinkronigita. Vi povas forigi la markilon iam ajn."/>
+				<Item id="90509" name="Aldonu Markilon"/>
+				<Item id="90510" name="Ne por Ĉi tiu Dosierujo"/>
+				<Item id="90511" name="Pli nova sesio disponeblas: %ld langetoj, %ld modifitaj."/>
+				<Item id="90512" name="Daŭrigu…"/>
+				<Item id="90513" name="%@ — malfermas la lokan dosieron rekte, sed la loka dosiero malsamas"/>
+				<Item id="90514" name="Redaktita sur la aparato %@"/>
+				<Item id="90515" name="“%@” estis redaktita sur la aparato %@ %@."/>
+				<Item id="90516" name="“%@” estis redaktita sur la aparato %@."/>
+				<Item id="90517" name="Ĉi tiu langeto estas nurlegebla ĉi tie, do la redakto ne povas esti aplikata al ĝi."/>
+				<Item id="90518" name="Ĉi tiu langeto ankaŭ ŝanĝiĝis ĉi tie ekde tiam. Apliki anstataŭigas vian version (Malfari revenas ĝin).Komparu unue por kunfandi."/>
+				<Item id="90519" name="Komparu versiojn..."/>
+				<Item id="90520" name="Konservu mian version"/>
+				<Item id="90521" name="%@ — redaktita sur la aparato %@"/>
+				<Item id="90522" name="“%@” estis redaktita sur la aparato %@, sed tiu langeto ne estas malfermita ĉi tie."/>
+				<Item id="90523" name="Malfermu Dosieron kaj Revizion"/>
+				<Item id="90524" name="Malfermu kiel Nova langeto"/>
+				<Item id="90525" name="Forĵetu ĉi tiun redakton"/>
+				<Item id="90526" name="Revizu la redakton al &quot;%@&quot; de %@..."/>
+				<Item id="90527" name="Ĝiaj %ld nereviziitaj redaktoj de viaj langetoj ankaŭ estos forĵetitaj."/>
+				<Item id="90528" name="Alia aparato"/>
+				<Item id="90529" name="“%@” havas konfliktan version"/>
+				<Item id="90530" name="“%@” havas %ld konfliktajn versiojn"/>
+				<Item id="90531" name="Alia aparato konservis malsaman version dum ĉi tiu ankaŭ ŝanĝiĝis:"/>
+				<Item id="90532" name="Ĉi tiu langeto ankaŭ havas nekonservitajn ŝanĝojn."/>
+				<Item id="90533" name="Uzu la version de %@"/>
+				<Item id="90534" name="Konservu ambaŭ versiojn"/>
+				<Item id="90535" name="Ne eblis solvi la konflikton"/>
+				<Item id="90536" name="Ambaŭ versioj konservis"/>
+				<Item id="90537" name="La alia versio estis konservita apud ĉi tiu dosiero kiel:"/>
+				<Item id="90538" name="%@ — redaktebla kopio, redaktoj estas resenditaj"/>
+				<Item id="90539" name="%@ — de %@, redaktoj estas resenditaj"/>
+				<Item id="90540" name="Ne eblis sendi la redakton al la aparato %@"/>
+				<Item id="90541" name="Ĉi tiu dosierujo enhavas la agordojn de Nextpad++ mem — elektu alian sinkronigan dosierujon."/>
+				<Item id="90542" name="La rezerva dosierujo estas en ĉi tiu sinkroniga areo — movu unu el ili al alia loko."/>
+				<Item id="90543" name="Sekurkopioj ne povas esti konservitaj tie"/>
+				<Item id="90544" name="Tiu dosierujo estas en la dosierujo de la sesioj de la areo de Sinkronigado de Aparato, kie sinkronigitaj sesioj estas administritaj kaj purigitaj aŭtomate - sekurkopioj tie konservitaj estus forigitaj. Elektu alian dosierujon."/>
+				<Item id="90545" name="%ld malfermiĝas rekte · %ld kiel redakteblaj kopioj · %ld nedisponebla"/>
+				<Item id="90546" name="%@ — malfermas rekte la lokan dosieron · %@"/>
+				<Item id="90547" name="%@ — malfermas la lokan dosieron rekte, sed la loka dosiero malsamas · %@"/>
+				<Item id="90548" name="Viaj %ld nesenditaj redaktoj al ĝiaj langetoj ankaŭ estos forĵetitaj."/>
+				<Item id="90549" name="La serĉo en dosieroj estis nuligita: %ld kongruo(j) en %ld dosiero(j)."/>
+				<Item id="90550" name="La serĉo en projektoj estis nuligita: %ld kongruo(j) en %ld dosiero(j)."/>
+				<Item id="90551" name="Nuligante la serĉon..."/>
+				<Item id="90552" name="preterpasis ĉar la dosiero ne estis legita"/>
+				<Item id="90553" name="preterpasita ĉar la rezulto ne povas esti konservita en la kodigo de la dosiero (%@) sen datumperdo"/>
+				<Item id="90554" name="preterpasis ĉar la dosiero ne malkodis pure, do reverki ĝin povus ŝanĝi aliajn bajtojn"/>
+				<Item id="90555" name="Dokumentoj kiuj estas nuntempe malfermitaj"/>
+				<Item id="90556" name="Modifita"/>
+				<Item id="90557" name="Alpinglita"/>
+				<Item id="90558" name="Langeto %ld de %ld"/>
+				<Item id="90559" name="Fermu langeton"/>
+				<Item id="91002" name="Literuma kontrolo dum tajpado"/>
+				<Item id="91004" name="Normala teksto"/>
+				<Item id="91007" name="Retroklavo forigas unu indentnivelon"/>
+				<Item id="91008" name="Faldstilo:"/>
+				<Item id="91009" name="Remburaĵo maldekstre (px):"/>
+				<Item id="91010" name="Remburaĵo dekstre (px):"/>
+				<Item id="91013" name="Normaj ikonoj (klasika aro sen reĝimo)"/>
+				<Item id="91014" name="Itineru krommesaĝojn por dividi rigardajn redaktilojn"/>
+				<Item id="91017" name="Subpremi dialogon pri averto de granda dosiero"/>
+				<Item id="91025" name="Elektu tra la tuta dokumento"/>
+				<Item id="91028" name="Kromaj vortsignoj:"/>
+				<Item id="91029" name="Defaŭlta lingvo (malplena = neniu):"/>
+				<Item id="91032" name="Uzante la defaŭltan rezervan dosierujon."/>
+				<Item id="91033" name="Sekurkopioj estas forigitaj kiam la dosiero estas konservita aŭ fermita."/>
+				<Item id="91034" name="Aplikas tuj.Paneloj jam malfermitaj konservas sian malnovan titolbaran ombron ĝis remalfermitaj."/>
+				<Item id="91035" name="Kapsuloŝanĝoj validas post rekomenco;la grupo de Kromaĵoj tuj ĝisdatiĝas."/>
+				<Item id="91036" name="Ne valida etendo — uzu ekz.&quot;.foo&quot;"/>
+				<Item id="91037" name="Jam en la etenda tabelo"/>
+				<Item id="91038" name="Enigu serĉan terminon kaj elektu dosierujon."/>
+				<Item id="91040" name="Uzu la dosierujon de aktuala dosiero"/>
+				<Item id="91041" name="Neniuj kongruoj trovitaj."/>
+				<Item id="91042" name="Bonvolu elekti dosierujon."/>
+				<Item id="91044" name="Klaraj Rezultoj"/>
+				<Item id="91045" name="Fermu filtrilon"/>
+				<Item id="91055" name="Kuranta Makroo"/>
+				<Item id="91056" name="Rulante makroo..."/>
+				<Item id="91065" name="Commit sukcesis."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(neniu git repo)"/>
+				<Item id="91069" name="Refreŝigi katalogon"/>
+				<Item id="91070" name="Tutmondaj Stiloj"/>
+				<Item id="91071" name="Ŝlosilo:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Serĉu programon..."/>
+				<Item id="91077" name="Enigu variablon ($(FULL_CURRENT_PATH), $(CURRENT_WORD), ...)"/>
+				<Item id="91078" name="Dividita Vido"/>
+				<Item id="91079" name="Kaŝi dividitan vidon"/>
+				<Item id="91080" name="Forigu"/>
+				<Item id="91081" name="Doku reen"/>
+				<Item id="91082" name="Ordigi alfabete"/>
+				<Item id="91083" name="Riparu nunan dokumenton"/>
+				<Item id="91084" name="Montri specifajn signojn (Spaco, EOL, Kontrolo, Unikodo)"/>
+				<Item id="91085" name="Pli da ilobretoj"/>
+				<Item id="91087" name="Nomo de langeto:"/>
+				<Item id="91088" name="strftime formato (ekz. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Trovu ajnan signon kun kodpunkto en intervalo:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maksimumo:"/>
+				<Item id="91092" name="Retumila komando (ekz. &quot;kuraĝa&quot;, &quot;epifanio&quot;, aŭ plena vojo):"/>
+				<Item id="91093" name="Presi tekstograndecon (punktoj, rilate al la redaktilo):"/>
+				<Item id="91095" name="La komando 'curl' estas bezonata por kontroli ĝisdatigojn."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

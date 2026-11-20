@@ -1882,6 +1882,150 @@ Ebben az esetben a „Gépház” párbeszédpanel „Egyéb” szakasza alatt k
 				<Item id="90467" name="Kilépés a következőből: Nextpad++"/>
 				<Item id="90468" name="Aktuális rögzített makró mentése…"/>
 				<Item id="90469" name="Vágja le a követő helyet, és takarítson meg"/>
+				<Item id="90470" name="Minden beépülő modul el van rejtve, így a Plugins kapszula nem jelenik meg az eszköztáron."/>
+				<Item id="90471" name="nincs betöltve"/>
+				<Item id="90472" name="%@ (helyreállítva)"/>
+				<Item id="90473" name="Eszköz szinkronizálás"/>
+				<Item id="90474" name="Folytassa a munkát a megnyitott lapokkal egy másik eszközön. Minden eszköz közzéteszi a munkamenetét egy szinkronizált mappában; semmi sincs megosztva, amíg be nem kapcsolja."/>
+				<Item id="90476" name="Nextpad++ iCloud mappa"/>
+				<Item id="90477" name="Mappa használata:"/>
+				<Item id="90478" name="Módosítatlan megnyitott fájlok szerepeltetése"/>
+				<Item id="90479" name="Az eszköz neve:"/>
+				<Item id="90480" name="Ezen a szinkronizálási területen látható eszközök:"/>
+				<Item id="90481" name="Felejtsd el…"/>
+				<Item id="90482" name="El szeretné felejteni a(z) „%@” eszközt?"/>
+				<Item id="90483" name="Ezzel eltávolítja a közzétett munkamenetet és a pillanatképeket a szinkronizálási területről. Az eszközön lévő fájlokat ez nem érinti."/>
+				<Item id="90484" name="Felejtsd el a készüléket"/>
+				<Item id="90485" name="Utolsó közzététel: %@"/>
+				<Item id="90486" name="Még semmi sem jelent meg."/>
+				<Item id="90487" name="A(z) iCloud nem érhető el – válasszon inkább egy mappát."/>
+				<Item id="90488" name="egy újabbtól: Nextpad++"/>
+				<Item id="90489" name="%ld lap (%ld módosítva)"/>
+				<Item id="90490" name="Szinkronizálási terület: %@"/>
+				<Item id="90491" name="Válassza ki azt a mappát, amellyel a többi eszköz szinkronizál"/>
+				<Item id="90492" name="Más készülék még nincs."/>
+				<Item id="90493" name="Folytatás innen: %@ (%ld lap, %ld módosítva)…"/>
+				<Item id="90494" name="Duplikált pillanatkép szerkesztéshez"/>
+				<Item id="90495" name="Az eszköz munkamenete már nem érhető el."/>
+				<Item id="90496" name="Folytatja innen: „%@”?"/>
+				<Item id="90497" name="%ld közvetlen megnyitás · %ld csak olvasható a pillanatképből · %ld nem érhető el"/>
+				<Item id="90498" name="Ezt a munkamenetet egy újabb Nextpad++ tette közzé – minden lap csak olvasható, pillanatképekből."/>
+				<Item id="90499" name="%@ – közvetlenül megnyitja a helyi fájlt"/>
+				<Item id="90500" name="%@ – csak olvasható pillanatképből"/>
+				<Item id="90501" name="%@ – csak azon az eszközön"/>
+				<Item id="90502" name="Folytatás"/>
+				<Item id="90503" name="%@ – innen: %@"/>
+				<Item id="90504" name="%ld lap kihagyva – a pillanatkép még nincs teljesen szinkronizálva."/>
+				<Item id="90505" name="csak olvashatóként nyitva – kihagyva"/>
+				<Item id="90506" name="nem UTF-8 – kihagyva"/>
+				<Item id="90507" name="Megosztja a(z) „%@” elemet minden eszközén?"/>
+				<Item id="90508" name="A Nextpad++ hozzáad egy kis .nextpad-root jelölőfájlt, így a mappa fájljai a helyükön nyílnak meg a többi eszközön, amikor maga a mappa szinkronizálva van. A jelölőt bármikor törölheti."/>
+				<Item id="90509" name="Marker hozzáadása"/>
+				<Item id="90510" name="Nem ehhez a mappához"/>
+				<Item id="90511" name="Újabb munkamenet érhető el: %ld lap, %ld módosítva."/>
+				<Item id="90512" name="Folytatás…"/>
+				<Item id="90513" name="%@ – közvetlenül megnyitja a helyi fájlt, de a helyi fájl eltér"/>
+				<Item id="90514" name="Szerkesztve a(z) %@ eszközön"/>
+				<Item id="90515" name="A(z) „%@” szerkesztve a(z) %@ %@ eszközön."/>
+				<Item id="90516" name="A(z) „%@” szerkesztve a(z) %@ eszközön."/>
+				<Item id="90517" name="Ez a lap csak olvasható, ezért a szerkesztés nem alkalmazható rá."/>
+				<Item id="90518" name="Azóta ez a lap itt is megváltozott. Az Alkalmaz lecseréli az Ön verzióját (A visszavonás visszaállítja).Hasonlítsa össze először."/>
+				<Item id="90519" name="Verziók összehasonlítása…"/>
+				<Item id="90520" name="Tartsa meg az én verziómat"/>
+				<Item id="90521" name="%@ – szerkesztve a(z) %@ eszközön"/>
+				<Item id="90522" name="A(z) „%@” szerkesztve lett a(z) %@ eszközön, de ez a lap itt nincs megnyitva."/>
+				<Item id="90523" name="Nyissa meg a Fájl és az áttekintés"/>
+				<Item id="90524" name="Megnyitás új lapként"/>
+				<Item id="90525" name="A szerkesztés elvetése"/>
+				<Item id="90526" name="Tekintse át a(z) „%@” szerkesztését a következőtől: %@…"/>
+				<Item id="90527" name="A lapjainak %ld felül nem vizsgált szerkesztése is el lesz vetve."/>
+				<Item id="90528" name="Egy másik készülék"/>
+				<Item id="90529" name="A(z) „%@” verziója ütközik"/>
+				<Item id="90530" name="A(z) „%@” %ld ütköző verzióval rendelkezik"/>
+				<Item id="90531" name="Egy másik eszköz egy másik verziót mentett, miközben ez is megváltozott:"/>
+				<Item id="90532" name="Ezen a lapon is vannak nem mentett módosítások."/>
+				<Item id="90533" name="Használja a következő verziót: %@"/>
+				<Item id="90534" name="Tartsa meg mindkét verziót"/>
+				<Item id="90535" name="Nem sikerült megoldani a konfliktust"/>
+				<Item id="90536" name="Mindkét verzió megmaradt"/>
+				<Item id="90537" name="A másik verzió a fájl mellé mentve a következőképpen:"/>
+				<Item id="90538" name="%@ – szerkeszthető másolat, a szerkesztések visszaküldésre kerülnek"/>
+				<Item id="90539" name="%@ – a következőtől: %@, a szerkesztések visszaküldésre kerülnek"/>
+				<Item id="90540" name="Nem sikerült elküldeni a szerkesztést a(z) %@ eszközre"/>
+				<Item id="90541" name="Ez a mappa a(z) Nextpad++ beállításait tartalmazza – válasszon másik szinkronizálási mappát."/>
+				<Item id="90542" name="A biztonsági mentési mappa ezen a szinkronizálási területen belül található – vigye át az egyiket egy másik helyre."/>
+				<Item id="90543" name="Ott nem lehet biztonsági másolatot tárolni"/>
+				<Item id="90544" name="Ez a mappa az Eszközszinkronizálási terület munkamenetek mappájában található, ahol a szinkronizált munkamenetek kezelése és tisztítása automatikusan történik – az ott tárolt biztonsági másolatok törlődnek. Válasszon másik mappát."/>
+				<Item id="90545" name="%ld közvetlen megnyitás · %ld szerkeszthető másolatként · %ld nem érhető el"/>
+				<Item id="90546" name="%@ – közvetlenül megnyitja a helyi fájlt · %@"/>
+				<Item id="90547" name="%@ – közvetlenül megnyitja a helyi fájlt, de a helyi fájl különbözik · %@"/>
+				<Item id="90548" name="A lapjainak %ld el nem küldött szerkesztése is el lesz vetve."/>
+				<Item id="90549" name="A keresést a fájlokban megszakították: %ld találat %ld fájlban."/>
+				<Item id="90550" name="A keresést a projektekben törölték: %ld találat %ld fájlban."/>
+				<Item id="90551" name="A keresés megszakítása..."/>
+				<Item id="90552" name="kihagyva, mert a fájl nem olvasható"/>
+				<Item id="90553" name="kimaradt, mert az eredmény nem menthető el a fájl kódolásával (%@) adatvesztés nélkül"/>
+				<Item id="90554" name="kimaradt, mert a fájl nem dekódolt tisztán, így az újraírással más bájtok is megváltozhatnak"/>
+				<Item id="90555" name="Jelenleg nyitva lévő dokumentumok"/>
+				<Item id="90556" name="Módosítva"/>
+				<Item id="90557" name="Rögzítve"/>
+				<Item id="90558" name="Tab %ld of %ld"/>
+				<Item id="90559" name="Lap bezárása"/>
+				<Item id="91002" name="Helyesírás-ellenőrzés gépelés közben"/>
+				<Item id="91004" name="Normál szöveg"/>
+				<Item id="91007" name="A Backspace billentyű egy behúzási szintet eltávolít"/>
+				<Item id="91008" name="Hajtási stílus:"/>
+				<Item id="91009" name="Kitöltés balra (px):"/>
+				<Item id="91010" name="Kitöltés jobbra (px):"/>
+				<Item id="91013" name="Normál ikonok (mód-agnosztikus klasszikus készlet)"/>
+				<Item id="91014" name="A beépülő modulok üzeneteinek irányítása az osztott nézetszerkesztőkbe"/>
+				<Item id="91017" name="A nagy fájlokra vonatkozó figyelmeztető párbeszédpanel letiltása"/>
+				<Item id="91025" name="Válassza ki a teljes dokumentumot"/>
+				<Item id="91028" name="További szókarakterek:"/>
+				<Item id="91029" name="Alapértelmezett nyelv (üres = nincs):"/>
+				<Item id="91032" name="Az alapértelmezett biztonsági mentési mappa használata."/>
+				<Item id="91033" name="A biztonsági másolatok a fájl mentésekor vagy bezárásakor törlődnek."/>
+				<Item id="91034" name="Azonnal érvényes.A már megnyitott panelek megőrzik régi címsor-árnyékukat az újranyitásig."/>
+				<Item id="91035" name="A kapszula módosításai az újraindítás után érvényesek;a Plugins csoport azonnal frissül."/>
+				<Item id="91036" name="Nem érvényes kiterjesztés – használjon pl.&quot;.foo&quot;"/>
+				<Item id="91037" name="Már a bővítési táblázatban"/>
+				<Item id="91038" name="Írjon be egy keresési kifejezést, és válasszon egy könyvtárat."/>
+				<Item id="91040" name="Az aktuális fájl könyvtárának használata"/>
+				<Item id="91041" name="Nincs találat."/>
+				<Item id="91042" name="Kérjük, válasszon egy könyvtárat."/>
+				<Item id="91044" name="Eredmények törlése"/>
+				<Item id="91045" name="Zárja be a szűrőt"/>
+				<Item id="91055" name="Makró futtatása"/>
+				<Item id="91056" name="Makró futtatása…"/>
+				<Item id="91065" name="A commit sikerült."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(nincs git repo)"/>
+				<Item id="91069" name="Katalógus frissítése"/>
+				<Item id="91070" name="Globális stílusok"/>
+				<Item id="91071" name="Kulcs:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Böngésszen a programok között…"/>
+				<Item id="91077" name="Változó beszúrása ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Osztott nézet"/>
+				<Item id="91079" name="Osztott nézet elrejtése"/>
+				<Item id="91080" name="Leválasztás"/>
+				<Item id="91081" name="Dokk vissza"/>
+				<Item id="91082" name="Rendezés ábécé szerint"/>
+				<Item id="91083" name="Az aktuális dokumentum újraértelmezése"/>
+				<Item id="91084" name="Adott karakterek megjelenítése (szóköz, EOL, Control, Unicode)"/>
+				<Item id="91085" name="További eszköztárelemek"/>
+				<Item id="91087" name="Lap neve:"/>
+				<Item id="91088" name="strftime formátum (pl. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Keressen meg egy olyan karaktert, amelynek kódpontja a tartományon belül van:"/>
+				<Item id="91090" name="Min.:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Böngészőparancs (pl. &quot;bátor&quot;, &quot;epiphany&quot; vagy egy teljes elérési út):"/>
+				<Item id="91093" name="Nyomtatási szöveg mérete (pontok, a szerkesztőhöz viszonyítva):"/>
+				<Item id="91095" name="A „curl” parancs szükséges a frissítések kereséséhez."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

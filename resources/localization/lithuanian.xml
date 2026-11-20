@@ -1380,6 +1380,150 @@
 				<Item id="90467" name="Išeiti iš Nextpad++"/>
 				<Item id="90468" name="Išsaugoti esamą įrašytą makrokomandą…"/>
 				<Item id="90469" name="Apkarpykite užpakalinę erdvę ir sutaupykite"/>
+				<Item id="90470" name="Visi papildinių mygtukai yra paslėpti, todėl įrankių juostoje nerodoma įskiepių kapsulė."/>
+				<Item id="90471" name="nepakrautas"/>
+				<Item id="90472" name="%@ (atkurta)"/>
+				<Item id="90473" name="Įrenginio sinchronizavimas"/>
+				<Item id="90474" name="Tęskite darbą su atidarytais skirtukais kitame įrenginyje. Kiekvienas įrenginys paskelbia savo seansą sinchronizuotame aplanke; nieko nebendrinama, kol neįjungsite."/>
+				<Item id="90476" name="Nextpad++ iCloud aplankas"/>
+				<Item id="90477" name="Naudoti aplanką:"/>
+				<Item id="90478" name="Įtraukite nepakeistus atidarytus failus"/>
+				<Item id="90479" name="Šio įrenginio pavadinimas:"/>
+				<Item id="90480" name="Šioje sinchronizavimo srityje matomi įrenginiai:"/>
+				<Item id="90481" name="Pamiršk…"/>
+				<Item id="90482" name="Ar norite pamiršti įrenginį „%@“?"/>
+				<Item id="90483" name="Tai pašalins paskelbtą seansą ir momentines nuotraukas iš sinchronizavimo srities. Šiame įrenginyje esantys failai neturi įtakos."/>
+				<Item id="90484" name="Pamirškite įrenginį"/>
+				<Item id="90485" name="Paskutinį kartą paskelbta: %@"/>
+				<Item id="90486" name="Dar nieko nepaskelbta."/>
+				<Item id="90487" name="iCloud nepasiekiamas – vietoj to pasirinkite aplanką."/>
+				<Item id="90488" name="iš naujesnės Nextpad++"/>
+				<Item id="90489" name="%ld skirtukai (%ld pakeista)"/>
+				<Item id="90490" name="Sinchronizavimo sritis: %@"/>
+				<Item id="90491" name="Pasirinkite aplanką, su kuriuo sinchronizuojami kiti įrenginiai"/>
+				<Item id="90492" name="Kitų įrenginių dar nėra."/>
+				<Item id="90493" name="Tęsti nuo %@ (%ld skirtukų, %ld pakeista)…"/>
+				<Item id="90494" name="Pasikartojanti momentinė nuotrauka, skirta redaguoti"/>
+				<Item id="90495" name="To įrenginio sesija nebepasiekiama."/>
+				<Item id="90496" name="Tęsti nuo „%@“?"/>
+				<Item id="90497" name="%ld atidaryti tiesiogiai · %ld tik skaitoma iš momentinės nuotraukos · %ld nepasiekiama"/>
+				<Item id="90498" name="Šią sesiją paskelbė naujesnė Nextpad++ – visi skirtukai atidaromi tik skaityti iš momentinių nuotraukų."/>
+				<Item id="90499" name="%@ – tiesiogiai atidaro vietinį failą"/>
+				<Item id="90500" name="%@ – tik skaitoma iš momentinės nuotraukos"/>
+				<Item id="90501" name="%@ – tik tame įrenginyje"/>
+				<Item id="90502" name="Tęsti"/>
+				<Item id="90503" name="%@ – nuo %@"/>
+				<Item id="90504" name="%ld skirtukas (-ai) praleistas – momentinė nuotrauka dar ne visiškai sinchronizuota."/>
+				<Item id="90505" name="atidaryti kaip tik skaitoma – praleista"/>
+				<Item id="90506" name="ne UTF-8 – praleista"/>
+				<Item id="90507" name="Bendrinti „%@“ visuose įrenginiuose?"/>
+				<Item id="90508" name="Nextpad++ prideda nedidelį .nextpad-root žymeklio failą, kad šio aplanko failai būtų atidaromi kituose įrenginiuose, kai sinchronizuojamas pats aplankas. Galite bet kada ištrinti žymeklį."/>
+				<Item id="90509" name="Pridėti žymeklį"/>
+				<Item id="90510" name="Ne šiam aplankui"/>
+				<Item id="90511" name="Yra naujesnė sesija: %ld skirtukai, %ld pakeista."/>
+				<Item id="90512" name="Tęsti…"/>
+				<Item id="90513" name="%@ – tiesiogiai atidaro vietinį failą, tačiau vietinis failas skiriasi"/>
+				<Item id="90514" name="Redaguota įrenginyje %@"/>
+				<Item id="90515" name="„%@“ buvo redaguotas įrenginyje %@ %@."/>
+				<Item id="90516" name="„%@“ buvo redaguotas įrenginyje %@."/>
+				<Item id="90517" name="Šis skirtukas čia yra tik skaitomas, todėl jo redaguoti negalima."/>
+				<Item id="90518" name="Nuo tada šis skirtukas čia taip pat pasikeitė. Taikyti pakeičia jūsų versiją (anuliuojant ją grąžinama).Pirmiausia palyginkite, kad sujungtumėte."/>
+				<Item id="90519" name="Palyginti versijas…"/>
+				<Item id="90520" name="Palik mano versiją"/>
+				<Item id="90521" name="%@ – redaguota įrenginyje %@"/>
+				<Item id="90522" name="„%@“ buvo redaguotas įrenginyje %@, bet tas skirtukas čia neatidaromas."/>
+				<Item id="90523" name="Atidarykite failą ir peržiūrą"/>
+				<Item id="90524" name="Atidaryti kaip naują skirtuką"/>
+				<Item id="90525" name="Atmesti šį redagavimą"/>
+				<Item id="90526" name="Peržiūrėkite „%@“ redagavimą iš %@…"/>
+				<Item id="90527" name="Taip pat bus atmesti %ld neperžiūrėti jūsų skirtukų pakeitimai."/>
+				<Item id="90528" name="Kitas prietaisas"/>
+				<Item id="90529" name="„%@“ versija nesuderinama"/>
+				<Item id="90530" name="„%@“ turi %ld nesuderinamų versijų"/>
+				<Item id="90531" name="Kitas įrenginys išsaugojo kitą versiją, o šis taip pat pasikeitė:"/>
+				<Item id="90532" name="Šiame skirtuke taip pat yra neišsaugotų pakeitimų."/>
+				<Item id="90533" name="Naudokite versiją iš %@"/>
+				<Item id="90534" name="Išsaugokite abi versijas"/>
+				<Item id="90535" name="Nepavyko išspręsti konflikto"/>
+				<Item id="90536" name="Abi versijos išlaikytos"/>
+				<Item id="90537" name="Kita versija buvo išsaugota šalia šio failo kaip:"/>
+				<Item id="90538" name="%@ – redaguojama kopija, pakeitimai siunčiami atgal"/>
+				<Item id="90539" name="%@ – nuo %@, pakeitimai siunčiami atgal"/>
+				<Item id="90540" name="Nepavyko išsiųsti redagavimo į įrenginį %@"/>
+				<Item id="90541" name="Šiame aplanke yra paties Nextpad++ nustatymai – pasirinkite kitą sinchronizavimo aplanką."/>
+				<Item id="90542" name="Atsarginės kopijos aplankas yra šioje sinchronizavimo srityje – perkelkite vieną iš jų į kitą vietą."/>
+				<Item id="90543" name="Atsarginių kopijų ten saugoti negalima"/>
+				<Item id="90544" name="Šis aplankas yra įrenginio sinchronizavimo srities seansų aplanke, kuriame sinchronizuojami seansai tvarkomi ir valomi automatiškai – ten saugomos atsarginės kopijos bus ištrintos. Pasirinkite kitą aplanką."/>
+				<Item id="90545" name="%ld atidaryti tiesiogiai · %ld kaip redaguojamos kopijos · %ld nepasiekiama"/>
+				<Item id="90546" name="%@ – tiesiogiai atidaro vietinį failą · %@"/>
+				<Item id="90547" name="%@ – tiesiogiai atidaro vietinį failą, tačiau vietinis failas skiriasi · %@"/>
+				<Item id="90548" name="Taip pat bus atmesti %ld neišsiųsta (-i) skirtukų pakeitimai."/>
+				<Item id="90549" name="Failų paieška buvo atšaukta: %ld atitikmuo (-os) %ld faile (-uose)."/>
+				<Item id="90550" name="Paieška projektuose buvo atšaukta: %ld atitiktys %ld faile (-uose)."/>
+				<Item id="90551" name="Atšaukiama paieška..."/>
+				<Item id="90552" name="praleistas, nes nepavyko nuskaityti failo"/>
+				<Item id="90553" name="praleistas, nes rezultato negalima išsaugoti failo koduotėje (%@) neprarandant duomenų"/>
+				<Item id="90554" name="praleistas, nes failas nebuvo iššifruotas švariai, todėl jį perrašius gali pasikeisti kiti baitai"/>
+				<Item id="90555" name="Šiuo metu atidaryti dokumentai"/>
+				<Item id="90556" name="Modifikuota"/>
+				<Item id="90557" name="Prisegta"/>
+				<Item id="90558" name="%ld skirtukas iš %ld"/>
+				<Item id="90559" name="Uždaryti skirtuką"/>
+				<Item id="91002" name="Rašybos tikrinimas spausdinant"/>
+				<Item id="91004" name="Normalus tekstas"/>
+				<Item id="91007" name="Backspace klavišas pašalina vieną įtraukos lygį"/>
+				<Item id="91008" name="Sulankstymo stilius:"/>
+				<Item id="91009" name="Užpildymas kairėje (px):"/>
+				<Item id="91010" name="Dešinysis užpildymas (px):"/>
+				<Item id="91013" name="Standartinės piktogramos (režimo agnostinis klasikinis rinkinys)"/>
+				<Item id="91014" name="Nukreipkite papildinio pranešimus į padalinto rodinio redaktorius"/>
+				<Item id="91017" name="Neleiskite didelio failo įspėjimo dialogo lango"/>
+				<Item id="91025" name="Pasirinkite visame dokumente"/>
+				<Item id="91028" name="Papildomi žodžių ženklai:"/>
+				<Item id="91029" name="Numatytoji kalba (tuščia = nėra):"/>
+				<Item id="91032" name="Naudojant numatytąjį atsarginės kopijos aplanką."/>
+				<Item id="91033" name="Atsarginės kopijos pašalinamos, kai failas išsaugomas arba uždaromas."/>
+				<Item id="91034" name="Taikoma nedelsiant.Jau atidarytos plokštės išlaiko savo seną pavadinimo juostos atspalvį, kol bus atidarytos iš naujo."/>
+				<Item id="91035" name="Kapsulės pakeitimai taikomi paleidus iš naujo;Papildinių grupė atnaujinama nedelsiant."/>
+				<Item id="91036" name="Netinkamas plėtinys – naudokite pvz.&quot;.foo&quot;"/>
+				<Item id="91037" name="Jau pratęsimo lentelėje"/>
+				<Item id="91038" name="Įveskite paieškos terminą ir pasirinkite katalogą."/>
+				<Item id="91040" name="Naudokite esamo failo katalogą"/>
+				<Item id="91041" name="Atitikčių nerasta."/>
+				<Item id="91042" name="Pasirinkite katalogą."/>
+				<Item id="91044" name="Išvalyti rezultatus"/>
+				<Item id="91045" name="Uždarykite filtrą"/>
+				<Item id="91055" name="Veikia makrokomandas"/>
+				<Item id="91056" name="Vykdoma makrokomanda…"/>
+				<Item id="91065" name="Įsipareigojimas pavyko."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(be git repo)"/>
+				<Item id="91069" name="Atnaujinti katalogą"/>
+				<Item id="91070" name="Pasauliniai stiliai"/>
+				<Item id="91071" name="Raktas:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Naršykite programą…"/>
+				<Item id="91077" name="Įterpti kintamąjį ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Padalintas vaizdas"/>
+				<Item id="91079" name="Slėpti padalintą vaizdą"/>
+				<Item id="91080" name="Atsieti"/>
+				<Item id="91081" name="Pritvirtinkite atgal"/>
+				<Item id="91082" name="Rūšiuoti abėcėlės tvarka"/>
+				<Item id="91083" name="Pakartoti esamą dokumentą"/>
+				<Item id="91084" name="Rodyti konkrečius simbolius (tarpas, EOL, valdymas, unikodas)"/>
+				<Item id="91085" name="Daugiau įrankių juostos elementų"/>
+				<Item id="91087" name="Skirtuko pavadinimas:"/>
+				<Item id="91088" name="strftime formatas (pvz., %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Raskite bet kurį simbolį, kurio kodo taškas yra diapazone:"/>
+				<Item id="91090" name="Min.:"/>
+				<Item id="91091" name="Maks.:"/>
+				<Item id="91092" name="Naršyklės komanda (pvz., „drąsus“, „epifanija“ arba visas kelias):"/>
+				<Item id="91093" name="Spausdinimo teksto dydis (taškais, palyginti su redaktoriumi):"/>
+				<Item id="91095" name="Norint patikrinti, ar nėra naujinimų, reikalinga komanda „curl“."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ saugo bylos vietą, jo neversti -->

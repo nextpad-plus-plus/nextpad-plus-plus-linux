@@ -972,7 +972,7 @@ static GtkWidget *build_fif_tab(FW *w) {
     npp_box_pack(GTK_BOX(dirrow), w->fif_dir, TRUE, 0);
     GtkWidget *dir_btn = gtk_button_new_with_label("…");
     GtkWidget *current_btn = gtk_button_new_with_label("<<");
-    gtk_widget_set_tooltip_text(dir_btn,     i18n_translate("Choose directory…"));
+    gtk_widget_set_tooltip_text(dir_btn,     i18n_translate("Browse…"));
     gtk_widget_set_tooltip_text(current_btn, i18n_translate("Use current file's directory"));
     g_signal_connect(dir_btn, "clicked",
                      G_CALLBACK(on_fif_choose_dir), NULL);

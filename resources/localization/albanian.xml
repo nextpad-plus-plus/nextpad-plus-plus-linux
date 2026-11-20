@@ -1292,6 +1292,150 @@
 				<Item id="90467" name="Dil nga Nextpad++"/>
 				<Item id="90468" name="Ruaj makro aktuale të regjistruar…"/>
 				<Item id="90469" name="Shkurtoni hapësirën pasuese dhe ruajeni"/>
+				<Item id="90470" name="Të gjithë butonat e shtojcave janë të fshehura, kështu që kapsula Plugins nuk shfaqet në shiritin e veglave."/>
+				<Item id="90471" name="jo i ngarkuar"/>
+				<Item id="90472" name="%@ (i rikuperuar)"/>
+				<Item id="90473" name="Sinkronizimi i pajisjes"/>
+				<Item id="90474" name="Vazhdoni të punoni me skedat tuaja të hapura në një pajisje tjetër. Çdo pajisje publikon sesionin e saj në një dosje të sinkronizuar; asgjë nuk ndahet derisa ta aktivizoni këtë."/>
+				<Item id="90476" name="Dosja Nextpad++ iCloud"/>
+				<Item id="90477" name="Përdorni dosjen:"/>
+				<Item id="90478" name="Përfshi skedarë të hapur të pandryshuar"/>
+				<Item id="90479" name="Emri i kësaj pajisjeje:"/>
+				<Item id="90480" name="Pajisjet që shihen në këtë zonë sinkronizimi:"/>
+				<Item id="90481" name="Harro…"/>
+				<Item id="90482" name="Dëshiron të harrosh pajisjen &quot;%@&quot;?"/>
+				<Item id="90483" name="Kjo heq sesionin e tij të publikuar dhe fotografitë nga zona e sinkronizimit. Skedarët në atë pajisje nuk preken."/>
+				<Item id="90484" name="Harrojeni pajisjen"/>
+				<Item id="90485" name="Publikimi i fundit: %@"/>
+				<Item id="90486" name="Asgjë e publikuar ende."/>
+				<Item id="90487" name="iCloud nuk disponohet — zgjidhni një dosje në vend të saj."/>
+				<Item id="90488" name="nga një Nextpad++ më i ri"/>
+				<Item id="90489" name="%ld skeda (%ld modifikuar)"/>
+				<Item id="90490" name="Zona e sinkronizimit: %@"/>
+				<Item id="90491" name="Zgjidhni dosjen me të cilën sinkronizohen pajisjet e tjera"/>
+				<Item id="90492" name="Ende nuk ka pajisje të tjera."/>
+				<Item id="90493" name="Vazhdo nga %@ (%ld skeda, %ld modifikuar)…"/>
+				<Item id="90494" name="Foto e dyfishtë për modifikim"/>
+				<Item id="90495" name="Sesioni i asaj pajisjeje nuk ofrohet më."/>
+				<Item id="90496" name="Të vazhdohet nga &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld hapet drejtpërdrejt · %ld vetëm për lexim nga fotografia · %ld e padisponueshme"/>
+				<Item id="90498" name="Ky sesion u publikua nga një Nextpad++ më i ri — të gjitha skedat hapen vetëm për lexim nga fotografitë e çastit."/>
+				<Item id="90499" name="%@ — hap direkt skedarin lokal"/>
+				<Item id="90500" name="%@ — vetëm për lexim nga fotografia"/>
+				<Item id="90501" name="%@ — vetëm në atë pajisje"/>
+				<Item id="90502" name="Vazhdoni"/>
+				<Item id="90503" name="%@ — nga %@"/>
+				<Item id="90504" name="%ld skeda(s) u anashkaluan — fotografia e çastit nuk është sinkronizuar ende plotësisht."/>
+				<Item id="90505" name="i hapur si vetëm për lexim - i anashkaluar"/>
+				<Item id="90506" name="jo UTF-8 — u anashkalua"/>
+				<Item id="90507" name="Të shpërndahet &quot;%@&quot; në pajisjet tuaja?"/>
+				<Item id="90508" name="Nextpad++ shton një skedar të vogël shënues .nextpad-root në mënyrë që skedarët e kësaj dosjeje të hapen në vend në pajisjet tuaja të tjera kur vetë dosja sinkronizohet. Mund ta fshini shënuesin në çdo kohë."/>
+				<Item id="90509" name="Shto shënues"/>
+				<Item id="90510" name="Jo për këtë dosje"/>
+				<Item id="90511" name="Ofrohet një sesion më i ri: %ld skeda, %ld të modifikuara."/>
+				<Item id="90512" name="Vazhdo…"/>
+				<Item id="90513" name="%@ — hap direkt skedarin lokal, por skedari lokal ndryshon"/>
+				<Item id="90514" name="Redaktuar në pajisjen %@"/>
+				<Item id="90515" name="&quot;%@&quot; u modifikua në pajisjen %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; u modifikua në pajisjen %@."/>
+				<Item id="90517" name="Kjo skedë është vetëm për lexim këtu, kështu që modifikimi nuk mund të zbatohet për të."/>
+				<Item id="90518" name="Kjo skedë gjithashtu ka ndryshuar këtu që atëherë. Aplikoni zëvendëson versionin tuaj (Undo e kthen atë).Krahasoni së pari për t'u bashkuar."/>
+				<Item id="90519" name="Krahasoni versionet…"/>
+				<Item id="90520" name="Mbaje versionin tim"/>
+				<Item id="90521" name="%@ — redaktuar në pajisjen %@"/>
+				<Item id="90522" name="&quot;%@&quot; është redaktuar në pajisjen %@, por ajo skedë nuk është e hapur këtu."/>
+				<Item id="90523" name="Hapni skedarin dhe rishikoni"/>
+				<Item id="90524" name="Hape si skedë e re"/>
+				<Item id="90525" name="Hidhe këtë modifikim"/>
+				<Item id="90526" name="Rishiko modifikimin e &quot;%@&quot; nga %@…"/>
+				<Item id="90527" name="%ld modifikimet e tij të pashqyrtuara në skedat tuaja do të hidhen gjithashtu."/>
+				<Item id="90528" name="Një pajisje tjetër"/>
+				<Item id="90529" name="&quot;%@&quot; ka një version konfliktual"/>
+				<Item id="90530" name="&quot;%@&quot; ka %ld versione kontradiktore"/>
+				<Item id="90531" name="Një pajisje tjetër ruajti një version tjetër ndërsa ky ndryshoi gjithashtu:"/>
+				<Item id="90532" name="Kjo skedë ka gjithashtu ndryshime të paruajtura."/>
+				<Item id="90533" name="Përdor versionin nga %@"/>
+				<Item id="90534" name="Mbani të dy versionet"/>
+				<Item id="90535" name="Nuk mund ta zgjidhte konfliktin"/>
+				<Item id="90536" name="Të dy versionet e ruajtura"/>
+				<Item id="90537" name="Versioni tjetër u ruajt pranë këtij skedari si:"/>
+				<Item id="90538" name="%@ — kopje e modifikueshme, modifikimet kthehen"/>
+				<Item id="90539" name="%@ — nga %@, modifikimet kthehen"/>
+				<Item id="90540" name="modifikimi nuk mund të dërgohej te pajisja %@"/>
+				<Item id="90541" name="Kjo dosje përmban cilësimet e vetë Nextpad++ — zgjidhni një dosje tjetër sinkronizimi."/>
+				<Item id="90542" name="Dosja rezervë është brenda kësaj zone sinkronizimi — zhvendoseni njërën prej tyre në një vend tjetër."/>
+				<Item id="90543" name="Rezervimet nuk mund të ruhen atje"/>
+				<Item id="90544" name="Kjo dosje është brenda dosjes së sesioneve të zonës së sinkronizimit të pajisjes, ku seancat e sinkronizuara menaxhohen dhe pastrohen automatikisht - kopjet rezervë të ruajtura atje do të fshihen. Zgjidhni një dosje tjetër."/>
+				<Item id="90545" name="%ld hapet drejtpërdrejt · %ld si kopje të modifikueshme · %ld e padisponueshme"/>
+				<Item id="90546" name="%@ — hap direkt skedarin lokal · %@"/>
+				<Item id="90547" name="%@ — hap direkt skedarin lokal, por skedari lokal ndryshon · %@"/>
+				<Item id="90548" name="%ld modifikimet tuaja të padërguara në skedat e tij do të hidhen gjithashtu."/>
+				<Item id="90549" name="Kërkimi në skedarë u anulua: %ld përputhje(et) në %ld skedar(a)."/>
+				<Item id="90550" name="Kërkimi në projekte u anulua: %ld përputhje(et) në %ld skedar(a)."/>
+				<Item id="90551" name="Po anulon kërkimin..."/>
+				<Item id="90552" name="u anashkalua sepse skedari nuk mund të lexohej"/>
+				<Item id="90553" name="u anashkalua sepse rezultati nuk mund të ruhet në kodimin e skedarit (%@) pa humbje të të dhënave"/>
+				<Item id="90554" name="u anashkalua sepse skedari nuk u deshifrua pastër, kështu që rishkrimi i tij mund të ndryshojë bajt të tjerë"/>
+				<Item id="90555" name="Dokumentet që janë aktualisht të hapura"/>
+				<Item id="90556" name="I modifikuar"/>
+				<Item id="90557" name="E ngulitur"/>
+				<Item id="90558" name="Skeda %ld nga %ld"/>
+				<Item id="90559" name="Mbyll skedën"/>
+				<Item id="91002" name="Kontrolli drejtshkrimor gjatë shkrimit"/>
+				<Item id="91004" name="Tekst normal"/>
+				<Item id="91007" name="Tasti Backspace heq një nivel të dhëmbëzimit"/>
+				<Item id="91008" name="Stili i palosjes:"/>
+				<Item id="91009" name="Mbushja majtas (px):"/>
+				<Item id="91010" name="Mbushja djathtas (px):"/>
+				<Item id="91013" name="Ikonat standarde (mode-agnostik grup klasik)"/>
+				<Item id="91014" name="Drejtoni mesazhet e shtojcave për të ndarë redaktuesit e pamjes"/>
+				<Item id="91017" name="Mbyll dialogun paralajmërues të skedarëve të mëdhenj"/>
+				<Item id="91025" name="Zgjidhni në të gjithë dokumentin"/>
+				<Item id="91028" name="Shenjat shtesë të fjalëve:"/>
+				<Item id="91029" name="Gjuha e parazgjedhur (bosh = asnjë):"/>
+				<Item id="91032" name="Duke përdorur dosjen rezervë të paracaktuar."/>
+				<Item id="91033" name="Rezervimet hiqen kur skedari ruhet ose mbyllet."/>
+				<Item id="91034" name="Zbatohet menjëherë.Panelet tashmë të hapura mbajnë hijen e tyre të vjetër të shiritit të titullit derisa të rihapen."/>
+				<Item id="91035" name="Ndryshimet e kapsulës zbatohen pas rinisjes;grupi Plugins përditësohet menjëherë."/>
+				<Item id="91036" name="Nuk është një shtesë e vlefshme - përdorni p.sh.&quot;.foo&quot;"/>
+				<Item id="91037" name="Tashmë në tabelën e zgjerimit"/>
+				<Item id="91038" name="Futni një term kërkimi dhe zgjidhni një drejtori."/>
+				<Item id="91040" name="Përdorni direktorinë e skedarit aktual"/>
+				<Item id="91041" name="Nuk u gjet asnjë përputhje."/>
+				<Item id="91042" name="Ju lutemi zgjidhni një drejtori."/>
+				<Item id="91044" name="Rezultatet e qarta"/>
+				<Item id="91045" name="Mbyll filtrin"/>
+				<Item id="91055" name="Makro ekzekutimi"/>
+				<Item id="91056" name="Po ekzekuton makro…"/>
+				<Item id="91065" name="Angazhimi pati sukses."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(pa repo git)"/>
+				<Item id="91069" name="Rifresko katalogun"/>
+				<Item id="91070" name="Stilet globale"/>
+				<Item id="91071" name="Çelësi:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Shfletoni për programin…"/>
+				<Item id="91077" name="Fut ndryshoren ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Pamje e ndarë"/>
+				<Item id="91079" name="Fshih pamjen e ndarë"/>
+				<Item id="91080" name="Shkëputeni"/>
+				<Item id="91081" name="Dokuohu prapa"/>
+				<Item id="91082" name="Rendit sipas alfabetit"/>
+				<Item id="91083" name="Riparo dokumentin aktual"/>
+				<Item id="91084" name="Shfaq karaktere specifike (Hapësirë, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Më shumë artikuj të shiritit të veglave"/>
+				<Item id="91087" name="Emri i skedës:"/>
+				<Item id="91088" name="Formati strftime (p.sh. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Gjeni çdo karakter me pikë kodi në interval:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maksimumi:"/>
+				<Item id="91092" name="Komanda e shfletuesit (p.sh. &quot;trim&quot;, &quot;epiphany&quot; ose një shteg i plotë):"/>
+				<Item id="91093" name="Madhësia e tekstit të printuar (pikat, në lidhje me redaktuesin):"/>
+				<Item id="91095" name="Komanda 'curl' kërkohet për të kontrolluar për përditësime."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

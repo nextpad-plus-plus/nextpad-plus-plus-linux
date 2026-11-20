@@ -1887,6 +1887,150 @@ Anjeun tiasa ngaktipkeun deui dialog ieu dina Preferences engké."/>
 				<Item id="90467" name="Kaluar Nextpad++"/>
 				<Item id="90468" name="Simpen Makro Kacatet Ayeuna…"/>
 				<Item id="90469" name="Motong Trailing Spasi jeung Simpen"/>
+				<Item id="90470" name="Sadaya tombol plugin disumputkeun, ku kituna kapsul Plugins teu ditémbongkeun dina toolbar."/>
+				<Item id="90471" name="teu dimuat"/>
+				<Item id="90472" name="%@ (cageur)"/>
+				<Item id="90473" name="Singkronkeun alat"/>
+				<Item id="90474" name="Teraskeun damel sareng tab anjeun anu kabuka dina alat anu sanés. Unggal alat publishes sési na ka folder nyingkronkeun; teu aya anu dibagikeun dugi ka hurungkeun ieu."/>
+				<Item id="90476" name="Nextpad++ iCloud polder"/>
+				<Item id="90477" name="Paké folder:"/>
+				<Item id="90478" name="Kalebet file kabuka anu henteu dirobih"/>
+				<Item id="90479" name="Ngaran alat ieu:"/>
+				<Item id="90480" name="Alat anu ditingali di daérah singkronisasi ieu:"/>
+				<Item id="90481" name="Poho…"/>
+				<Item id="90482" name="Naha anjeun hoyong mopohokeun alat &quot;%@&quot;?"/>
+				<Item id="90483" name="Ieu ngahapus sési anu diterbitkeun sareng jepretan tina daérah singkronisasi. File dina alat éta henteu kapangaruhan."/>
+				<Item id="90484" name="Poho alat"/>
+				<Item id="90485" name="Panungtungan diterbitkeun: %@"/>
+				<Item id="90486" name="Euweuh nu diterbitkeun acan."/>
+				<Item id="90487" name="iCloud teu sadia — pilih polder."/>
+				<Item id="90488" name="ti Nextpad++ nu leuwih anyar"/>
+				<Item id="90489" name="%ld tab (%ld dirobah)"/>
+				<Item id="90490" name="Wewengkon singkronisasi: %@"/>
+				<Item id="90491" name="Pilih polder anu disingkronkeun ku alat anu sanés"/>
+				<Item id="90492" name="Henteu aya alat anu sanés."/>
+				<Item id="90493" name="Teruskeun tina %@ (%ld tab, %ld dirobah)…"/>
+				<Item id="90494" name="Duplikat Snapshot pikeun Edit"/>
+				<Item id="90495" name="Sesi alat éta teu aya deui."/>
+				<Item id="90496" name="Teruskeun tina &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld muka langsung · %ld baca wungkul tina snapshot · %ld teu sadia"/>
+				<Item id="90498" name="Sesi ieu dipedalkeun ku Nextpad++ anu langkung énggal — sadaya tab dibuka ngan ukur dibaca tina jepretan."/>
+				<Item id="90499" name="%@ — muka koropak lokal sacara langsung"/>
+				<Item id="90500" name="%@ — baca wungkul tina snapshot"/>
+				<Item id="90501" name="%@ — ngan dina alat éta"/>
+				<Item id="90502" name="Teraskeun"/>
+				<Item id="90503" name="%@ - ti %@"/>
+				<Item id="90504" name="%ld tab (s) dilewatan — jepretan can disingkronkeun sapinuhna."/>
+				<Item id="90505" name="kabuka salaku dibaca wungkul - skipped"/>
+				<Item id="90506" name="teu UTF-8 - dilewatan"/>
+				<Item id="90507" name="Bagikeun &quot;%@&quot; ka sadaya alat anjeun?"/>
+				<Item id="90508" name="Nextpad++ nambihan file spidol .nextpad-root leutik supados file folder ieu kabuka dina tempatna dina alat anjeun anu sanés nalika folder éta disingkronkeun. Anjeun tiasa ngahapus pananda iraha waé."/>
+				<Item id="90509" name="Tambahkeun Marker"/>
+				<Item id="90510" name="Henteu pikeun Polder Ieu"/>
+				<Item id="90511" name="Sési nu leuwih anyar sadia: %ld tab, %ld dirobah."/>
+				<Item id="90512" name="Teraskeun…"/>
+				<Item id="90513" name="%@ — muka file lokal langsung, tapi file lokal béda"/>
+				<Item id="90514" name="Diédit dina alat %@"/>
+				<Item id="90515" name="&quot;%@&quot; diédit dina alat %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; diédit dina alat %@."/>
+				<Item id="90517" name="Tab ieu ngan ukur dibaca di dieu, janten éditan teu tiasa diterapkeun kana éta."/>
+				<Item id="90518" name="Tab ieu ogé parantos robih di dieu ti saprak éta. Larapkeun ngagantikeun versi anjeun (Batalkeun mawa deui).Bandingkeun heula ngahiji."/>
+				<Item id="90519" name="Bandingkeun versi…"/>
+				<Item id="90520" name="Tetep versi abdi"/>
+				<Item id="90521" name="%@ — diédit dina alat %@"/>
+				<Item id="90522" name="&quot;%@&quot; diédit dina alat %@, tapi tab éta henteu dibuka di dieu."/>
+				<Item id="90523" name="Buka File sareng Tinjauan"/>
+				<Item id="90524" name="Buka salaku Tab Anyar"/>
+				<Item id="90525" name="Piceun éditan ieu"/>
+				<Item id="90526" name="Tinjau éditan &quot;%@&quot; ti %@…"/>
+				<Item id="90527" name="%ld éditan anu teu acan ditinjau kana tab anjeun ogé bakal dipiceun."/>
+				<Item id="90528" name="alat sejen"/>
+				<Item id="90529" name="&quot;%@&quot; gaduh versi anu bertentangan"/>
+				<Item id="90530" name="&quot;%@&quot; gaduh %ld versi anu bertentangan"/>
+				<Item id="90531" name="Alat anu sanés nyimpen vérsi anu béda samentawis anu ieu ogé robih:"/>
+				<Item id="90532" name="Tab ieu ogé ngagaduhan parobihan anu teu disimpen."/>
+				<Item id="90533" name="Anggo vérsi ti %@"/>
+				<Item id="90534" name="Tetep duanana versi"/>
+				<Item id="90535" name="Teu bisa ngaréngsékeun konflik"/>
+				<Item id="90536" name="Duanana versi diteundeun"/>
+				<Item id="90537" name="Versi séjén disimpen di gigireun file ieu salaku:"/>
+				<Item id="90538" name="%@ — salinan édit, éditan dikirim deui"/>
+				<Item id="90539" name="%@ — ti %@, éditan dikirim deui"/>
+				<Item id="90540" name="Teu bisa ngirim éditan ka alat %@"/>
+				<Item id="90541" name="Polder ieu ngandung setelan tina Nextpad++ sorangan — pilih polder singkronisasi anu béda."/>
+				<Item id="90542" name="Polder cadangan aya di jero daérah singkronisasi ieu - pindahkeun salah sahijina ka lokasi anu sanés."/>
+				<Item id="90543" name="Cadangan teu tiasa disimpen di dinya"/>
+				<Item id="90544" name="Polder éta aya di jero folder sési daérah Device Sync, dimana sési anu disingkronkeun diurus sareng dibersihkeun sacara otomatis - cadangan anu disimpen di dinya bakal dipupus. Pilih polder anu béda."/>
+				<Item id="90545" name="%ld langsung buka · %ld salaku salinan nu bisa diédit · %ld teu sadia"/>
+				<Item id="90546" name="%@ — muka koropak lokal langsung · %@"/>
+				<Item id="90547" name="%@ — muka file lokal sacara langsung, tapi file lokal béda · %@"/>
+				<Item id="90548" name="%ld éditan anjeun anu henteu dikirim ka tabna ogé bakal dipiceun."/>
+				<Item id="90549" name="Pilarian dina file dibatalkeun: %ld cocog dina %ld file."/>
+				<Item id="90550" name="Pilarian dina proyék dibatalkeun: %ld patandingan dina %ld file."/>
+				<Item id="90551" name="Ngabolaykeun panéangan..."/>
+				<Item id="90552" name="skipped sabab file teu bisa dibaca"/>
+				<Item id="90553" name="dilewatan sabab hasilna teu bisa disimpen dina encoding file urang (%@) tanpa leungitna data"/>
+				<Item id="90554" name="skipped sabab file teu decode bersih, jadi nulis balik eta bisa ngarobah bait séjén"/>
+				<Item id="90555" name="Dokumén anu ayeuna dibuka"/>
+				<Item id="90556" name="Dirobih"/>
+				<Item id="90557" name="disematkeun"/>
+				<Item id="90558" name="Tab %ld tina %ld"/>
+				<Item id="90559" name="Tutup tab"/>
+				<Item id="91002" name="Cék éjahan bari ngetik"/>
+				<Item id="91004" name="téks biasa"/>
+				<Item id="91007" name="Tombol backspace ngaleungitkeun hiji tingkat indent"/>
+				<Item id="91008" name="Gaya lipatan:"/>
+				<Item id="91009" name="Padding kénca (px):"/>
+				<Item id="91010" name="Padding katuhu (px):"/>
+				<Item id="91013" name="Ikon standar (set klasik mode-agnostik)"/>
+				<Item id="91014" name="Rute pesen plugin pikeun pamisah view éditor"/>
+				<Item id="91017" name="Pencét dialog peringatan file ageung"/>
+				<Item id="91025" name="Pilih sakuliah sakabéh dokumén"/>
+				<Item id="91028" name="Aksara kecap tambahan:"/>
+				<Item id="91029" name="Basa standar (kosong = euweuh):"/>
+				<Item id="91032" name="Ngagunakeun polder cadangan standar."/>
+				<Item id="91033" name="Cadangan dihapus nalika file disimpen atanapi ditutup."/>
+				<Item id="91034" name="Larapkeun langsung.Panel anu parantos kabuka tetep naungan bar judul anu lami dugi ka dibuka deui."/>
+				<Item id="91035" name="Parobahan kapsul dilarapkeun saatos balikan deui;grup plugins ngamutahirkeun geuwat."/>
+				<Item id="91036" name="Teu extension valid - pamakéan e.g.&quot;.foo&quot;"/>
+				<Item id="91037" name="Geus aya dina méja extension"/>
+				<Item id="91038" name="Lebetkeun istilah milarian sareng pilih diréktori."/>
+				<Item id="91040" name="Paké diréktori file ayeuna"/>
+				<Item id="91041" name="Taya patandingan kapanggih."/>
+				<Item id="91042" name="Mangga pilih hiji diréktori."/>
+				<Item id="91044" name="Hapus Hasilna"/>
+				<Item id="91045" name="Tutup saringan"/>
+				<Item id="91055" name="Ngajalankeun Macro"/>
+				<Item id="91056" name="Ngajalankeun makro…"/>
+				<Item id="91065" name="Komitmen suksés."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(henteu git repo)"/>
+				<Item id="91069" name="Refresh katalog"/>
+				<Item id="91070" name="Gaya Global"/>
+				<Item id="91071" name="konci:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Kotektak pikeun program…"/>
+				<Item id="91077" name="Lebetkeun variabel ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Pamisah Témbongkeun"/>
+				<Item id="91079" name="Sumputkeun pintonan pamisah"/>
+				<Item id="91080" name="Leupaskeun"/>
+				<Item id="91081" name="Dok deui"/>
+				<Item id="91082" name="Susun abjad"/>
+				<Item id="91083" name="Reparse dokumén ayeuna"/>
+				<Item id="91084" name="Tampilkeun karakter khusus (Spasi, EOL, Kontrol, Unicode)"/>
+				<Item id="91085" name="Item tulbar langkung seueur"/>
+				<Item id="91087" name="Ngaran tab:"/>
+				<Item id="91088" name="format strftime (misalna %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Milarian karakter naon waé anu gaduh codepoint dina rentang:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Paréntah browser (misalna &quot;wani&quot;, &quot;epiphany&quot;, atanapi jalur lengkep):"/>
+				<Item id="91093" name="Ukuran téks citak (titik, relatif ka editor):"/>
+				<Item id="91095" name="Paréntah 'curl' diperyogikeun pikeun mariksa apdet."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

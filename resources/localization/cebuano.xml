@@ -1887,6 +1887,150 @@ Mahimo nimong i-aktibo pag-usab kini nga dialog sa Mga Kagustuhan sa ulahi."/>
 				<Item id="90467" name="Hunong Nextpad++"/>
 				<Item id="90468" name="I-save ang Karon nga Narekord nga Macro…"/>
 				<Item id="90469" name="Guntinga ang Trailing Space ug I-save"/>
+				<Item id="90470" name="Ang tanan nga mga buton sa plugin gitago, mao nga ang kapsula sa Plugins wala gipakita sa toolbar."/>
+				<Item id="90471" name="wala gikarga"/>
+				<Item id="90472" name="%@ (nabawi)"/>
+				<Item id="90473" name="Pag-sync sa Device"/>
+				<Item id="90474" name="Padayon sa pagtrabaho uban sa imong bukas nga mga tab sa laing device. Ang matag device nagpatik sa sesyon niini ngadto sa usa ka naka-sync nga folder; walay gipaambit hangtod nga imong ma-on kini."/>
+				<Item id="90476" name="Nextpad++ iCloud folder"/>
+				<Item id="90477" name="Gamita ang folder:"/>
+				<Item id="90478" name="Ilakip ang wala giusab nga bukas nga mga file"/>
+				<Item id="90479" name="Kini nga ngalan sa device:"/>
+				<Item id="90480" name="Mga device nga makita niining sync area:"/>
+				<Item id="90481" name="Kalimti…"/>
+				<Item id="90482" name="Gusto ba nimong kalimtan ang device nga “%@”?"/>
+				<Item id="90483" name="Gikuha niini ang gipatik nga sesyon ug mga snapshot gikan sa lugar sa pag-sync. Ang mga file sa kana nga aparato dili maapektuhan."/>
+				<Item id="90484" name="Kalimti ang device"/>
+				<Item id="90485" name="Katapusan nga gimantala: %@"/>
+				<Item id="90486" name="Wala pa gimantala."/>
+				<Item id="90487" name="iCloud dili magamit — pagpili hinuon og folder."/>
+				<Item id="90488" name="gikan sa mas bag-o nga Nextpad++"/>
+				<Item id="90489" name="%ld mga tab (%ld giusab)"/>
+				<Item id="90490" name="Pag-sync nga dapit: %@"/>
+				<Item id="90491" name="Pilia ang folder nga gi-sync sa ubang mga aparato"/>
+				<Item id="90492" name="Wala pa’y ubang mga aparato."/>
+				<Item id="90493" name="Pagpadayon gikan sa %@ (%ld tab, %ld giusab)…"/>
+				<Item id="90494" name="Duplicate nga Snapshot para sa Pag-edit"/>
+				<Item id="90495" name="Dili na magamit ang sesyon sa kana nga aparato."/>
+				<Item id="90496" name="Pagpadayon gikan sa “%@”?"/>
+				<Item id="90497" name="%ld direkta nga abli · %ld read-only gikan sa snapshot · %ld dili magamit"/>
+				<Item id="90498" name="Kini nga sesyon gimantala sa usa ka mas bag-o nga Nextpad++ — tanang tab nga bukas read-only gikan sa mga snapshot."/>
+				<Item id="90499" name="%@ — direkta nga nagbukas sa lokal nga payl"/>
+				<Item id="90500" name="%@ — read-only gikan sa snapshot"/>
+				<Item id="90501" name="%@ — sa kana nga aparato lang"/>
+				<Item id="90502" name="Padayon"/>
+				<Item id="90503" name="%@ — gikan sa %@"/>
+				<Item id="90504" name="%ld (mga) tab nga gilaktawan — snapshot wala pa hingpit nga na-sync."/>
+				<Item id="90505" name="abli isip read-only — gilaktawan"/>
+				<Item id="90506" name="dili UTF-8 — gilaktawan"/>
+				<Item id="90507" name="Ipakigbahin ang “%@” sa imong mga device?"/>
+				<Item id="90508" name="Nextpad++ midugang og gamay nga .nextpad-root marker file aron kining mga file sa folder maabli diha sa imong ubang mga device kung ang folder mismo ma-sync. Mahimo nimong papason ang marker bisan unsang orasa."/>
+				<Item id="90509" name="Idugang ang Marker"/>
+				<Item id="90510" name="Dili para Niini nga Folder"/>
+				<Item id="90511" name="Adunay mas bag-ong sesyon: %ld tab, %ld giusab."/>
+				<Item id="90512" name="Padayon…"/>
+				<Item id="90513" name="%@ — direkta nga nagbukas sa lokal nga payl, pero lahi ang lokal nga payl"/>
+				<Item id="90514" name="Gi-edit sa device %@"/>
+				<Item id="90515" name="Ang “%@” gi-edit sa device %@ %@."/>
+				<Item id="90516" name="Ang “%@” gi-edit sa device %@."/>
+				<Item id="90517" name="Kini nga tab kay read-only dinhi, busa ang pag-edit dili magamit niini."/>
+				<Item id="90518" name="Kini nga tab nausab usab dinhi sukad niadto. Ang pag-apply mopuli sa imong bersyon (Ibalik kini sa Undo).Itandi una sa paghiusa."/>
+				<Item id="90519" name="Itandi ang mga bersyon…"/>
+				<Item id="90520" name="Hupti ang akong bersyon"/>
+				<Item id="90521" name="%@ — gi-edit sa device %@"/>
+				<Item id="90522" name="Ang “%@” gi-edit sa device %@, apan kana nga tab dili bukas dinhi."/>
+				<Item id="90523" name="Ablihi ang File ug Review"/>
+				<Item id="90524" name="Ablihi ingon Bag-ong Tab"/>
+				<Item id="90525" name="Isalikway kini nga pag-edit"/>
+				<Item id="90526" name="Ribyuha ang pag-edit sa “%@” gikan sa %@…"/>
+				<Item id="90527" name="Ang %ld (mga) wala masusi nga pag-edit sa imong mga tab isalikway usab."/>
+				<Item id="90528" name="Laing device"/>
+				<Item id="90529" name="Ang “%@” adunay nagkasumpaki nga bersyon"/>
+				<Item id="90530" name="Ang “%@” adunay %ld nagkasumpaki nga bersyon"/>
+				<Item id="90531" name="Ang laing device nagtipig ug laing bersyon samtang kini usab nausab:"/>
+				<Item id="90532" name="Kini nga tab adunay usab wala ma-save nga mga pagbag-o."/>
+				<Item id="90533" name="Gamita ang bersyon gikan sa %@"/>
+				<Item id="90534" name="Hupti ang duha ka bersyon"/>
+				<Item id="90535" name="Dili masulbad ang panagbangi"/>
+				<Item id="90536" name="Ang duha ka bersyon gitipigan"/>
+				<Item id="90537" name="Ang laing bersyon gitipigan sunod niini nga payl isip:"/>
+				<Item id="90538" name="%@ — ma-edit nga kopya, ang mga pag-usab gipadala balik"/>
+				<Item id="90539" name="%@ — gikan sa %@, ang mga pag-usab gipadala balik"/>
+				<Item id="90540" name="Dili mapadala ang pag-edit sa device %@"/>
+				<Item id="90541" name="Kini nga folder naglangkob sa mga setting sa Nextpad++ mismo — pagpili og lain nga sync folder."/>
+				<Item id="90542" name="Ang backup nga folder anaa sa sulod niini nga sync area - ibalhin ang usa niini ngadto sa laing lokasyon."/>
+				<Item id="90543" name="Ang mga backup dili matipigan didto"/>
+				<Item id="90544" name="Kana nga folder naa sa sulod sa folder sa mga sesyon sa lugar sa Device Sync, diin ang mga na-sync nga sesyon gidumala ug awtomatiko nga gilimpyohan - ang mga backup nga gitipigan didto mapapas. Pagpili og laing folder."/>
+				<Item id="90545" name="%ld direkta nga abli · %ld isip mausab nga mga kopya · %ld dili magamit"/>
+				<Item id="90546" name="%@ — moabli sa lokal nga payl direkta · %@"/>
+				<Item id="90547" name="%@ — moabli sa lokal nga payl direkta, apan ang lokal nga payl lahi · %@"/>
+				<Item id="90548" name="Ang imong %ld (mga) wala mapadala nga pag-usab sa mga tab niini isalikway usab."/>
+				<Item id="90549" name="Ang pagpangita sa mga payl gikansela: %ld (mga) tugma sa %ld (mga) payl."/>
+				<Item id="90550" name="Ang pagpangita sa mga proyekto gikansela: %ld (mga) tugma sa %ld (mga) payl."/>
+				<Item id="90551" name="Gikanselar ang pagpangita..."/>
+				<Item id="90552" name="gilaktawan tungod kay ang file dili mabasa"/>
+				<Item id="90553" name="gilaktawan tungod kay ang resulta dili matipigan sa pag-encode sa payl (%@) nga walay pagkawala sa datos"/>
+				<Item id="90554" name="nilaktaw tungod kay ang file wala ma-decode nga limpyo, mao nga ang pagsulat pag-usab kini mahimong makausab sa ubang mga byte"/>
+				<Item id="90555" name="Mga dokumento nga bukas karon"/>
+				<Item id="90556" name="Giusab"/>
+				<Item id="90557" name="Gi-pin"/>
+				<Item id="90558" name="Tab %ld sa %ld"/>
+				<Item id="90559" name="Isira ang tab"/>
+				<Item id="91002" name="Pagsusi sa spell samtang nag-type"/>
+				<Item id="91004" name="Normal nga teksto"/>
+				<Item id="91007" name="Ang yawe sa backspace nagtangtang sa usa ka lebel sa indent"/>
+				<Item id="91008" name="Estilo sa pilo:"/>
+				<Item id="91009" name="Padding sa wala (px):"/>
+				<Item id="91010" name="Padding sa tuo (px):"/>
+				<Item id="91013" name="Mga standard nga icon (mode-agnostic classic set)"/>
+				<Item id="91014" name="I-ruta ang mga mensahe sa plugin aron mabahin ang mga editor sa pagtan-aw"/>
+				<Item id="91017" name="Pugngi ang dako nga file nga pasidaan nga dialog"/>
+				<Item id="91025" name="Pagpili sa tibuok nga dokumento"/>
+				<Item id="91028" name="Dugang nga mga karakter sa pulong:"/>
+				<Item id="91029" name="Default nga pinulongan (walay sulod = wala):"/>
+				<Item id="91032" name="Gamit ang default backup folder."/>
+				<Item id="91033" name="Gikuha ang mga backup kung ang file gitipigan o gisira."/>
+				<Item id="91034" name="Magamit dayon.Ang mga panel nga bukas na magtipig sa ilang daan nga title-bar shade hangtod maablihan pag-usab."/>
+				<Item id="91035" name="Ang mga pagbag-o sa kapsula magamit pagkahuman sa pagsugod;ang grupo sa Plugins nag-update dayon."/>
+				<Item id="91036" name="Dili balido nga extension — gamita e.g.&quot;.foo&quot;"/>
+				<Item id="91037" name="Naa na sa extension table"/>
+				<Item id="91038" name="Pagsulod og termino sa pagpangita ug pagpili og direktoryo."/>
+				<Item id="91040" name="Gamita ang direktoryo sa kasamtangan nga file"/>
+				<Item id="91041" name="Walay nakit-an nga mga posporo."/>
+				<Item id="91042" name="Palihug pagpili og direktoryo."/>
+				<Item id="91044" name="Tin-aw nga mga Resulta"/>
+				<Item id="91045" name="Isira ang filter"/>
+				<Item id="91055" name="Nagdagan nga Macro"/>
+				<Item id="91056" name="Nagdagan nga macro…"/>
+				<Item id="91065" name="Nagmalampuson ang pasalig."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(walay git repo)"/>
+				<Item id="91069" name="I-refresh ang katalogo"/>
+				<Item id="91070" name="Global nga mga Estilo"/>
+				<Item id="91071" name="yawe:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Pag-browse alang sa programa…"/>
+				<Item id="91077" name="Isulod ang variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Tagoa ang split view"/>
+				<Item id="91080" name="Ibulag"/>
+				<Item id="91081" name="Dock balik"/>
+				<Item id="91082" name="Pagsunud sa alpabeto"/>
+				<Item id="91083" name="Ibalik ang kasamtangan nga dokumento"/>
+				<Item id="91084" name="Ipakita ang piho nga mga karakter (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Dugang nga mga butang sa toolbar"/>
+				<Item id="91087" name="Ngalan sa tab:"/>
+				<Item id="91088" name="strftime nga pormat (pananglitan %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Pangitaa ang bisan unsang karakter nga adunay codepoint sa range:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Ang sugo sa browser (pananglitan &quot;maisog&quot;, &quot;epiphany&quot;, o usa ka bug-os nga agianan):"/>
+				<Item id="91093" name="I-print ang gidak-on sa teksto (mga punto, may kalabotan sa editor):"/>
+				<Item id="91095" name="Ang 'curl' nga sugo gikinahanglan aron masusi ang mga update."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -930,6 +930,150 @@
 				<Item id="90467" name="Gitt op Nextpad++"/>
 				<Item id="90468" name="Aktuell opgeholl Macro späicheren ..."/>
 				<Item id="90469" name="Trim Trailing Space a späicheren"/>
+				<Item id="90470" name="All Plugin Knäppercher sinn verstoppt, sou datt d'Plugins Kapsel net an der Toolbar ugewise gëtt."/>
+				<Item id="90471" name="net gelueden"/>
+				<Item id="90472" name="%@ (erholl)"/>
+				<Item id="90473" name="Device Sync"/>
+				<Item id="90474" name="Fuert weider mat Ären oppene Tabs op engem aneren Apparat ze schaffen. All Apparat publizéiert seng Sessioun an engem synchroniséierten Dossier; näischt gëtt gedeelt bis Dir dëst ausschalt."/>
+				<Item id="90476" name="Nextpad++ iCloud Dossier"/>
+				<Item id="90477" name="Benotzt Dossier:"/>
+				<Item id="90478" name="Ëmfaasst onverännert oppene Dateien"/>
+				<Item id="90479" name="Dësen Apparat Numm:"/>
+				<Item id="90480" name="Apparater déi an dësem Synchroniséierungsberäich gesi ginn:"/>
+				<Item id="90481" name="Vergiess…"/>
+				<Item id="90482" name="Wëllt Dir den Apparat &quot;%@&quot; vergiessen?"/>
+				<Item id="90483" name="Dëst läscht seng publizéiert Sessioun a Schnappschëss aus dem Synchroniséierungsberäich. Dateien op deem Apparat sinn net betraff."/>
+				<Item id="90484" name="Vergiessen Apparat"/>
+				<Item id="90485" name="Lescht publizéiert: %@"/>
+				<Item id="90486" name="Nach näischt publizéiert."/>
+				<Item id="90487" name="iCloud ass net verfügbar - wielt amplaz en Dossier."/>
+				<Item id="90488" name="vun engem méi neien Nextpad++"/>
+				<Item id="90489" name="%ld Tabs (%ld geännert)"/>
+				<Item id="90490" name="Synchroniséiert Beräich: %@"/>
+				<Item id="90491" name="Wielt den Dossier mat aneren Apparater synchroniséiert"/>
+				<Item id="90492" name="Keng aner Apparater nach."/>
+				<Item id="90493" name="Fuert weider vun %@ (%ld Tabs, %ld geännert)..."/>
+				<Item id="90494" name="Duplizéiert Snapshot fir z'änneren"/>
+				<Item id="90495" name="D'Sessioun vun deem Apparat ass net méi verfügbar."/>
+				<Item id="90496" name="Fuert weider vun &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld direkt opmaachen · %ld nëmmen aus Snapshot liesen · %ld net verfügbar"/>
+				<Item id="90498" name="Dës Sessioun gouf vun engem méi neien Nextpad++ publizéiert - all Tabs sinn nëmme liest vu Schnappschëss."/>
+				<Item id="90499" name="%@ - mécht déi lokal Datei direkt op"/>
+				<Item id="90500" name="%@ - nëmme liesen aus Snapshot"/>
+				<Item id="90501" name="%@ - nëmmen op deem Apparat"/>
+				<Item id="90502" name="Fuert weider"/>
+				<Item id="90503" name="%@ - vun %@"/>
+				<Item id="90504" name="%ld Tab(en) iwwersprongen - Snapshot nach net voll synchroniséiert."/>
+				<Item id="90505" name="oppen als nëmme liesen - iwwersprangen"/>
+				<Item id="90506" name="net UTF-8 - iwwersprongen"/>
+				<Item id="90507" name="Deelen &quot;%@&quot; iwwer Ären Apparater?"/>
+				<Item id="90508" name="Nextpad++ füügt eng kleng .nextpad-root Markéierdatei derbäi, sou datt d'Dateien vun dësem Dossier op Ären aneren Apparater opmaachen wann den Dossier selwer synchroniséiert ass. Dir kënnt de Marker zu all Moment läschen."/>
+				<Item id="90509" name="Markéierer addéieren"/>
+				<Item id="90510" name="Net fir dësen Dossier"/>
+				<Item id="90511" name="Eng méi nei Sessioun ass verfügbar: %ld Tabs, %ld geännert."/>
+				<Item id="90512" name="Fuert weider…"/>
+				<Item id="90513" name="%@ - mécht déi lokal Datei direkt op, awer déi lokal Datei ënnerscheet sech"/>
+				<Item id="90514" name="Geännert um Apparat %@"/>
+				<Item id="90515" name="&quot;%@&quot; gouf um Apparat %@ %@ geännert."/>
+				<Item id="90516" name="&quot;%@&quot; gouf um Apparat %@ geännert."/>
+				<Item id="90517" name="Dësen Tab ass nëmme liesen hei, sou datt d'Ännerung net op se applizéiert ka ginn."/>
+				<Item id="90518" name="Dës Tab ass och zënterhier geännert. Apply ersetzt Är Versioun (Undo bréngt se zréck).Vergläicht éischt fir ze fusionéieren."/>
+				<Item id="90519" name="Vergläichen Versiounen ..."/>
+				<Item id="90520" name="Halt meng Versioun"/>
+				<Item id="90521" name="%@ — um Apparat geännert %@"/>
+				<Item id="90522" name="&quot;%@&quot; gouf um Apparat %@ geännert, awer deen Tab ass hei net op."/>
+				<Item id="90523" name="Open Datei an iwwerpréiwen"/>
+				<Item id="90524" name="Open als New Tab"/>
+				<Item id="90525" name="Wegwerfen dës Ännerung"/>
+				<Item id="90526" name="Iwwerpréift d'Ännerung op &quot;%@&quot; vum %@..."/>
+				<Item id="90527" name="Seng %ld net iwwerpréiften Ännerung(en) op Är Tabs ginn och verworf."/>
+				<Item id="90528" name="En aneren Apparat"/>
+				<Item id="90529" name="&quot;%@&quot; huet eng konfliktend Versioun"/>
+				<Item id="90530" name="&quot;%@&quot; huet %ld konfliktende Versiounen"/>
+				<Item id="90531" name="En aneren Apparat huet eng aner Versioun gespäichert wärend dësen och geännert huet:"/>
+				<Item id="90532" name="Dës Tab huet och net gespäichert Ännerungen."/>
+				<Item id="90533" name="Benotzt d'Versioun vum %@"/>
+				<Item id="90534" name="Halt béid Versiounen"/>
+				<Item id="90535" name="Konnt de Konflikt net léisen"/>
+				<Item id="90536" name="Béid Versioune behalen"/>
+				<Item id="90537" name="Déi aner Versioun gouf nieft dësem Fichier gespäichert als:"/>
+				<Item id="90538" name="%@ - editable Kopie, Ännerunge ginn zréckgeschéckt"/>
+				<Item id="90539" name="%@ - vum %@, Ännerunge ginn zréckgeschéckt"/>
+				<Item id="90540" name="Konnt d'Ännerung net op den Apparat schécken %@"/>
+				<Item id="90541" name="Dësen Dossier enthält d'Astellunge vu Nextpad++ selwer - wielt en anere Synchroniséierungsdossier."/>
+				<Item id="90542" name="De Backup-Ordner ass an dësem Synchroniséierungsberäich - réckelt ee vun hinnen op eng aner Plaz."/>
+				<Item id="90543" name="Backups kënnen net do gespäichert ginn"/>
+				<Item id="90544" name="Deen Dossier ass am Device Sync Beräich Sessiounen Dossier, wou synchroniséiert Sessiounen automatesch geréiert a gebotzt ginn - Backups, déi do gespäichert ginn, gi geläscht. Wielt en aneren Dossier."/>
+				<Item id="90545" name="%ld direkt opmaachen · %ld als editable Exemplare · %ld net verfügbar"/>
+				<Item id="90546" name="%@ — mécht déi lokal Datei direkt op · %@"/>
+				<Item id="90547" name="%@ - mécht de lokalen Fichier direkt op, awer de lokalen Fichier ënnerscheet sech · %@"/>
+				<Item id="90548" name="Är %ld net geschéckt Ännerung(en) op seng Tabs ginn och verworf."/>
+				<Item id="90549" name="D'Sich an de Dateien gouf annuléiert: %ld Match(en) an %ld Datei(en)."/>
+				<Item id="90550" name="D'Sich a Projete gouf annuléiert: %ld Match(en) an %ld Datei(en)."/>
+				<Item id="90551" name="D'Sich annuléieren ..."/>
+				<Item id="90552" name="sprangen well de Fichier net gelies ka ginn"/>
+				<Item id="90553" name="iwwersprangen well d'Resultat net an der Kodéierung vum Fichier (%@) ouni Dateverloscht gespäichert ka ginn"/>
+				<Item id="90554" name="iwwersprangen well d'Datei net propper decodéiert huet, sou datt et ëmschreiwe kéint aner Bytes änneren"/>
+				<Item id="90555" name="Dokumenter déi am Moment op sinn"/>
+				<Item id="90556" name="Geännert"/>
+				<Item id="90557" name="Befestegt"/>
+				<Item id="90558" name="Tab %ld vun %ld"/>
+				<Item id="90559" name="Zoumaachen Tab"/>
+				<Item id="91002" name="Rechtschreifkontrolle beim Tippen"/>
+				<Item id="91004" name="Normal Text"/>
+				<Item id="91007" name="Backspace Schlëssel läscht een Indentniveau"/>
+				<Item id="91008" name="Klappstil:"/>
+				<Item id="91009" name="Padding lénks (px):"/>
+				<Item id="91010" name="Padding riets (px):"/>
+				<Item id="91013" name="Standard Ikonen (Modus-agnostesch klassesch Set)"/>
+				<Item id="91014" name="Route Plugin Messagen fir Split View Redaktoren"/>
+				<Item id="91017" name="Ënnerdréckt grouss-Datei Warnung Dialog"/>
+				<Item id="91025" name="Wielt am ganze Dokument"/>
+				<Item id="91028" name="Extra Wuert Chars:"/>
+				<Item id="91029" name="Standardsprooch (eidel = keng):"/>
+				<Item id="91032" name="Benotzt de Standard Backup-Ordner."/>
+				<Item id="91033" name="Backups ginn geläscht wann d'Datei gespäichert oder zou ass."/>
+				<Item id="91034" name="Gëllt direkt.Paneele scho oppen halen hiren alen Titelbar Schied bis nei opgemaach."/>
+				<Item id="91035" name="Kapsel Ännerungen gëllen nom Restart;d'Plugins Grupp aktualiséiert direkt."/>
+				<Item id="91036" name="Net eng valabel Extensioun - benotzt z.B.&quot;.foo&quot;"/>
+				<Item id="91037" name="Schon am Verlängerungstabell"/>
+				<Item id="91038" name="Gitt e Sichbegrëff a wielt e Verzeichnis."/>
+				<Item id="91040" name="Benotzt den aktuellen Dossier vum Fichier"/>
+				<Item id="91041" name="Keng Mätscher fonnt."/>
+				<Item id="91042" name="Wielt w.e.g. e Verzeichnis."/>
+				<Item id="91044" name="Kloer Resultater"/>
+				<Item id="91045" name="Filter zoumaachen"/>
+				<Item id="91055" name="Lafen Macro"/>
+				<Item id="91056" name="Lafen Macro…"/>
+				<Item id="91065" name="Engagement gelongen."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(kee git repo)"/>
+				<Item id="91069" name="Katalog opfrëschen"/>
+				<Item id="91070" name="Global Styles"/>
+				<Item id="91071" name="Schlëssel:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Sicht fir de Programm ..."/>
+				<Item id="91077" name="Variabel setzen ($(FULL_CURRENT_PATH), $(CURRENT_WORD), ...)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Split Vue verstoppen"/>
+				<Item id="91080" name="Ofschléissen"/>
+				<Item id="91081" name="Dock zréck"/>
+				<Item id="91082" name="Alphabetesch sortéieren"/>
+				<Item id="91083" name="Aktuell Dokument reparéieren"/>
+				<Item id="91084" name="Spezifesch Charaktere weisen (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Méi Toolbar Elementer"/>
+				<Item id="91087" name="Tab Numm:"/>
+				<Item id="91088" name="strftime Format (z.B. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Fannt all Charakter mat Codepoint am Beräich:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Browser Kommando (zB &quot;brave&quot;, &quot;Epiphany&quot; oder e komplette Wee):"/>
+				<Item id="91093" name="Dréckt Textgréisst (Punkten, relativ zum Editor):"/>
+				<Item id="91095" name="De Kommando 'curl' ass erfuerderlech fir no Updates ze kontrolléieren."/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

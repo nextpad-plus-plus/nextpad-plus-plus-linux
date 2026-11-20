@@ -988,6 +988,150 @@
 				<Item id="90467" name="Nextpad++ dan chiqish"/>
 				<Item id="90468" name="Joriy yozib olingan makroni saqlash…"/>
 				<Item id="90469" name="Bo'sh joyni qisqartiring va saqlang"/>
+				<Item id="90470" name="Barcha plagin tugmalari yashirin, shuning uchun plaginlar kapsulasi asboblar panelida ko'rsatilmaydi."/>
+				<Item id="90471" name="yuklanmagan"/>
+				<Item id="90472" name="%@ (tiklangan)"/>
+				<Item id="90473" name="Qurilmani sinxronlash"/>
+				<Item id="90474" name="Boshqa qurilmada ochiq varaqlar bilan ishlashda davom eting. Har bir qurilma o'z sessiyasini sinxronlangan jildda nashr etadi; buni yoqmaguningizcha hech narsa ulashilmaydi."/>
+				<Item id="90476" name="Nextpad++ iCloud jild"/>
+				<Item id="90477" name="Jilddan foydalaning:"/>
+				<Item id="90478" name="O'zgartirilmagan ochiq fayllarni qo'shing"/>
+				<Item id="90479" name="Ushbu qurilma nomi:"/>
+				<Item id="90480" name="Ushbu sinxronlash sohasida ko'rilgan qurilmalar:"/>
+				<Item id="90481" name="Unut..."/>
+				<Item id="90482" name="“%@” qurilmasini unutmoqchimisiz?"/>
+				<Item id="90483" name="Bu uning chop etilgan sessiyasi va oniy tasvirlarni sinxronlash maydonidan olib tashlaydi. Ushbu qurilmadagi fayllarga ta'sir qilmaydi."/>
+				<Item id="90484" name="Qurilmani unuting"/>
+				<Item id="90485" name="Oxirgi nashr: %@"/>
+				<Item id="90486" name="Hozircha hech narsa chop etilmagan."/>
+				<Item id="90487" name="iCloud mavjud emas — oʻrniga jildni tanlang."/>
+				<Item id="90488" name="yangiroq Nextpad++ dan"/>
+				<Item id="90489" name="%ld ta varaq (%ld ta o‘zgartirilgan)"/>
+				<Item id="90490" name="Sinxronlash maydoni: %@"/>
+				<Item id="90491" name="Boshqa qurilmalar sinxronlanadigan jildni tanlang"/>
+				<Item id="90492" name="Boshqa qurilmalar hali yo'q."/>
+				<Item id="90493" name="%@ (%ld ta varaq, %ld ta o‘zgartirilgan) dan davom eting…"/>
+				<Item id="90494" name="Tahrirlash uchun dublikat surat"/>
+				<Item id="90495" name="Bu qurilma seansi endi mavjud emas."/>
+				<Item id="90496" name="“%@” dan davom ettirilsinmi?"/>
+				<Item id="90497" name="%ld toʻgʻridan-toʻgʻri ochish · %ld suratdan faqat oʻqish uchun · %ld mavjud emas"/>
+				<Item id="90498" name="Bu seans yangiroq Nextpad++ tomonidan chop etilgan — barcha varaqlar snapshotlardan faqat o‘qish uchun ochiq."/>
+				<Item id="90499" name="%@ — mahalliy faylni bevosita ochadi"/>
+				<Item id="90500" name="%@ — snapshotdan faqat oʻqish uchun"/>
+				<Item id="90501" name="%@ — faqat shu qurilmada"/>
+				<Item id="90502" name="Davom eting"/>
+				<Item id="90503" name="%@ — %@ dan"/>
+				<Item id="90504" name="%ld tab(lar) oʻtkazib yuborildi — surat hali toʻliq sinxronlanmagan."/>
+				<Item id="90505" name="faqat o'qish uchun ochiq - o'tkazib yuborilgan"/>
+				<Item id="90506" name="UTF-8 emas — oʻtkazib yuborilgan"/>
+				<Item id="90507" name="“%@” barcha qurilmalaringizga ulashilsinmi?"/>
+				<Item id="90508" name="Nextpad++ kichik .nextpad-root marker faylini qoʻshadi, shuning uchun jildning oʻzi sinxronlanganda bu jildning fayllari boshqa qurilmalaringizda ochiladi. Istalgan vaqtda markerni o'chirishingiz mumkin."/>
+				<Item id="90509" name="Marker qo'shing"/>
+				<Item id="90510" name="Bu jild uchun emas"/>
+				<Item id="90511" name="Yangiroq seans mavjud: %ld ta varaq, %ld ta oʻzgartirilgan."/>
+				<Item id="90512" name="Davom etish…"/>
+				<Item id="90513" name="%@ — mahalliy faylni bevosita ochadi, lekin mahalliy fayl farq qiladi"/>
+				<Item id="90514" name="%@ qurilmasida tahrirlangan"/>
+				<Item id="90515" name="“%@” %@ %@ qurilmasida tahrirlangan."/>
+				<Item id="90516" name="“%@” %@ qurilmasida tahrirlangan."/>
+				<Item id="90517" name="Bu varaq faqat o‘qish uchun mo‘ljallangan, shuning uchun tahrirni unga qo‘llab bo‘lmaydi."/>
+				<Item id="90518" name="O'shandan beri bu yorliq ham o'zgargan. Ilova sizning versiyangizni almashtiradi (Bekor qilish uni qaytarib beradi).Birlashtirish uchun avval solishtiring."/>
+				<Item id="90519" name="Versiyalarni solishtirish…"/>
+				<Item id="90520" name="Mening versiyamni saqlang"/>
+				<Item id="90521" name="%@ — %@ qurilmasida tahrirlangan"/>
+				<Item id="90522" name="“%@” %@ qurilmasida tahrirlangan, lekin bu varaq bu yerda ochiq emas."/>
+				<Item id="90523" name="Fayl va ko'rib chiqishni oching"/>
+				<Item id="90524" name="Yangi varaq sifatida oching"/>
+				<Item id="90525" name="Ushbu tahrirni bekor qiling"/>
+				<Item id="90526" name="“%@” ga oʻzgartirishni koʻrib chiqing: %@…"/>
+				<Item id="90527" name="Uning varaqlaringizga koʻrib chiqilmagan %ld ta tahriri ham olib tashlanadi."/>
+				<Item id="90528" name="Boshqa qurilma"/>
+				<Item id="90529" name="“%@” nomli versiya ziddiyatli"/>
+				<Item id="90530" name="“%@”da %ld ta qarama-qarshi versiya mavjud"/>
+				<Item id="90531" name="Boshqa qurilma boshqa versiyani saqladi, u ham o'zgardi:"/>
+				<Item id="90532" name="Bu varaqda saqlanmagan oʻzgarishlar ham mavjud."/>
+				<Item id="90533" name="%@ versiyasidan foydalaning"/>
+				<Item id="90534" name="Ikkala versiyani ham saqlang"/>
+				<Item id="90535" name="Mojaroni hal qilib bo'lmadi"/>
+				<Item id="90536" name="Ikkala versiya ham saqlanib qolgan"/>
+				<Item id="90537" name="Boshqa versiya ushbu fayl yonida quyidagi tarzda saqlangan:"/>
+				<Item id="90538" name="%@ — tahrirlanadigan nusxa, tahrirlar qaytarib yuboriladi"/>
+				<Item id="90539" name="%@ — %@ dan, tahrirlar qaytarib yuboriladi"/>
+				<Item id="90540" name="Tahrirni %@ qurilmasiga yuborib bo‘lmadi"/>
+				<Item id="90541" name="Bu jildda Nextpad++ sozlamalari mavjud — boshqa sinxronlash jildni tanlang."/>
+				<Item id="90542" name="Zaxira papkasi ushbu sinxronizatsiya maydoni ichida - ulardan birini boshqa joyga ko'chiring."/>
+				<Item id="90543" name="Zaxira nusxalarini u yerda saqlab bo‘lmaydi"/>
+				<Item id="90544" name="Ushbu jild Device Sync hududining seanslar jildida joylashgan bo'lib, u erda sinxronlangan seanslar avtomatik ravishda boshqariladi va tozalanadi - u erda saqlangan zaxira nusxalari o'chiriladi. Boshqa jildni tanlang."/>
+				<Item id="90545" name="%ld toʻgʻridan-toʻgʻri ochish · %ld tahrirlanadigan nusxalar sifatida · %ld mavjud emas"/>
+				<Item id="90546" name="%@ — mahalliy faylni bevosita ochadi · %@"/>
+				<Item id="90547" name="%@ — mahalliy faylni bevosita ochadi, lekin mahalliy fayl farq qiladi · %@"/>
+				<Item id="90548" name="Uning varaqlariga yuborilmagan %ld tahrir(lar)ingiz ham olib tashlanadi."/>
+				<Item id="90549" name="Find in Files cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90550" name="Find in Projects cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90551" name="Qidiruv bekor qilinmoqda..."/>
+				<Item id="90552" name="oʻtkazib yuborildi, chunki faylni oʻqib boʻlmadi"/>
+				<Item id="90553" name="oʻtkazib yuborildi, chunki natija maʼlumotlarni yoʻqotmasdan fayl kodlashiga (%@) saqlanishi mumkin emas"/>
+				<Item id="90554" name="o'tkazib yuborildi, chunki fayl aniq dekodlanmagan, shuning uchun uni qayta yozish boshqa baytlarni o'zgartirishi mumkin"/>
+				<Item id="90555" name="Hozirda ochiq bo'lgan hujjatlar"/>
+				<Item id="90556" name="Oʻzgartirilgan"/>
+				<Item id="90557" name="Qadalgan"/>
+				<Item id="90558" name="%ld/%ld-tab"/>
+				<Item id="90559" name="Tabni yoping"/>
+				<Item id="91002" name="Yozish paytida imlo tekshiruvi"/>
+				<Item id="91004" name="Oddiy matn"/>
+				<Item id="91007" name="Backspace tugmasi bitta chekinish darajasini olib tashlaydi"/>
+				<Item id="91008" name="Katlama uslubi:"/>
+				<Item id="91009" name="Chapga toʻldirish (px):"/>
+				<Item id="91010" name="O'ngga to'ldirish (px):"/>
+				<Item id="91013" name="Standart piktogramma (mode-agnostik klassik to'plam)"/>
+				<Item id="91014" name="Plagin xabarlarini boʻlingan koʻrinish muharrirlariga yoʻnaltiring"/>
+				<Item id="91017" name="Katta faylni ogohlantirish dialogini bostirish"/>
+				<Item id="91025" name="Butun hujjat bo'ylab tanlang"/>
+				<Item id="91028" name="Qo'shimcha so'z belgilari:"/>
+				<Item id="91029" name="Standart til (bo'sh = yo'q):"/>
+				<Item id="91032" name="Standart zaxira papkasidan foydalanish."/>
+				<Item id="91033" name="Fayl saqlangan yoki yopilganda zaxira nusxalari o'chiriladi."/>
+				<Item id="91034" name="Darhol amal qiladi.Allaqachon ochiq boʻlgan panellar qayta ochilgunga qadar eski sarlavha satri soyasini saqlab qoladi."/>
+				<Item id="91035" name="Kapsül o'zgarishlari qayta ishga tushirilgandan keyin qo'llaniladi;Plaginlar guruhi darhol yangilanadi."/>
+				<Item id="91036" name="Kengaytma yaroqsiz — masalan, foydalaning.&quot;.foo&quot;"/>
+				<Item id="91037" name="Allaqachon kengaytmalar jadvalida"/>
+				<Item id="91038" name="Qidiruv so'zini kiriting va katalogni tanlang."/>
+				<Item id="91040" name="Joriy fayl katalogidan foydalaning"/>
+				<Item id="91041" name="Hech qanday moslik topilmadi."/>
+				<Item id="91042" name="Iltimos, katalogni tanlang."/>
+				<Item id="91044" name="Natijalarni tozalash"/>
+				<Item id="91045" name="Filtrni yoping"/>
+				<Item id="91055" name="Makroni ishga tushirish"/>
+				<Item id="91056" name="Makro ishga tushirilmoqda…"/>
+				<Item id="91065" name="Majburiyat muvaffaqiyatli bo'ldi."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(git repo yo'q)"/>
+				<Item id="91069" name="Katalogni yangilash"/>
+				<Item id="91070" name="Global uslublar"/>
+				<Item id="91071" name="Kalit:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Dasturni koʻrib chiqish…"/>
+				<Item id="91077" name="Oʻzgaruvchini kiriting ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Ajratilgan ko‘rinishni yashirish"/>
+				<Item id="91080" name="Ajratish"/>
+				<Item id="91081" name="Orqaga o'rnating"/>
+				<Item id="91082" name="Alifbo tartibida tartiblang"/>
+				<Item id="91083" name="Joriy hujjatni qayta ko'rib chiqing"/>
+				<Item id="91084" name="Muayyan belgilarni ko'rsatish (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Boshqa asboblar paneli elementlari"/>
+				<Item id="91087" name="Tab nomi:"/>
+				<Item id="91088" name="strftime formati (masalan, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Kod nuqtasi bo'lgan har qanday belgini diapazonda toping:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maks:"/>
+				<Item id="91092" name="Brauzer buyrug'i (masalan, &quot;jasur&quot;, &quot;epiphany&quot; yoki to'liq yo'l):"/>
+				<Item id="91093" name="Matn hajmini chop etish (muharrirga nisbatan nuqtalar):"/>
+				<Item id="91095" name="Yangilanishlarni tekshirish uchun &quot;curl&quot; buyrug'i talab qilinadi."/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

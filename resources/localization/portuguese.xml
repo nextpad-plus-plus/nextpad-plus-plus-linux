@@ -1880,6 +1880,150 @@ Pode reativar esta janela de diálogo nas preferências mais tarde."/>
 				<Item id="90467" name="Sair de Nextpad++"/>
 				<Item id="90468" name="Salvar macro gravada atual…"/>
 				<Item id="90469" name="Corte o espaço à direita e economize"/>
+				<Item id="90470" name="Todos os botões do plugin estão ocultos, portanto a cápsula Plugins não é mostrada na barra de ferramentas."/>
+				<Item id="90471" name="não carregado"/>
+				<Item id="90472" name="%@ (recuperado)"/>
+				<Item id="90473" name="Sincronização de dispositivos"/>
+				<Item id="90474" name="Continue trabalhando com suas guias abertas em outro dispositivo. Cada dispositivo publica sua sessão em uma pasta sincronizada; nada é compartilhado até que você ative isso."/>
+				<Item id="90476" name="pasta Nextpad++ iCloud"/>
+				<Item id="90477" name="Usar pasta:"/>
+				<Item id="90478" name="Incluir arquivos abertos não modificados"/>
+				<Item id="90479" name="Este nome de dispositivo:"/>
+				<Item id="90480" name="Dispositivos vistos nesta área de sincronização:"/>
+				<Item id="90481" name="Esqueça…"/>
+				<Item id="90482" name="Quer esquecer o dispositivo “%@”?"/>
+				<Item id="90483" name="Isso remove a sessão publicada e os instantâneos da área de sincronização. Os arquivos nesse dispositivo não são afetados."/>
+				<Item id="90484" name="Esqueça o dispositivo"/>
+				<Item id="90485" name="Última publicação: %@"/>
+				<Item id="90486" name="Nada publicado ainda."/>
+				<Item id="90487" name="iCloud não está disponível. Escolha uma pasta."/>
+				<Item id="90488" name="de um Nextpad++ mais recente"/>
+				<Item id="90489" name="%ld guias (%ld modificadas)"/>
+				<Item id="90490" name="Área de sincronização: %@"/>
+				<Item id="90491" name="Selecione a pasta com a qual outros dispositivos serão sincronizados"/>
+				<Item id="90492" name="Nenhum outro dispositivo ainda."/>
+				<Item id="90493" name="Continue a partir de %@ (%ld guias, %ld modificadas)…"/>
+				<Item id="90494" name="Instantâneo duplicado para edição"/>
+				<Item id="90495" name="A sessão desse dispositivo não está mais disponível."/>
+				<Item id="90496" name="Continuar de “%@”?"/>
+				<Item id="90497" name="%ld abrir diretamente · %ld somente leitura do instantâneo · %ld indisponível"/>
+				<Item id="90498" name="Esta sessão foi publicada por um Nextpad++ mais recente: todas as guias abrem somente leitura em snapshots."/>
+				<Item id="90499" name="%@ — abre o arquivo local diretamente"/>
+				<Item id="90500" name="%@ — somente leitura do instantâneo"/>
+				<Item id="90501" name="%@ — somente nesse dispositivo"/>
+				<Item id="90502" name="Continuar"/>
+				<Item id="90503" name="%@ — de %@"/>
+				<Item id="90504" name="%ld guias ignoradas: instantâneo ainda não totalmente sincronizado."/>
+				<Item id="90505" name="aberto como somente leitura – ignorado"/>
+				<Item id="90506" name="não UTF-8 — ignorado"/>
+				<Item id="90507" name="Compartilhar “%@” em seus dispositivos?"/>
+				<Item id="90508" name="Nextpad++ adiciona um pequeno arquivo marcador .nextpad-root para que os arquivos desta pasta sejam abertos em seus outros dispositivos quando a própria pasta for sincronizada. Você pode excluir o marcador a qualquer momento."/>
+				<Item id="90509" name="Adicionar marcador"/>
+				<Item id="90510" name="Não para esta pasta"/>
+				<Item id="90511" name="Uma sessão mais recente está disponível: %ld guias, %ld modificadas."/>
+				<Item id="90512" name="Continuar…"/>
+				<Item id="90513" name="%@ — abre o arquivo local diretamente, mas o arquivo local é diferente"/>
+				<Item id="90514" name="Editado no dispositivo %@"/>
+				<Item id="90515" name="“%@” foi editado no dispositivo %@ %@."/>
+				<Item id="90516" name="“%@” foi editado no dispositivo %@."/>
+				<Item id="90517" name="Esta guia é somente leitura aqui, portanto a edição não pode ser aplicada a ela."/>
+				<Item id="90518" name="Esta guia também mudou aqui desde então. Aplicar substitui sua versão (Desfazer a traz de volta).Compare primeiro para mesclar."/>
+				<Item id="90519" name="Comparar versões…"/>
+				<Item id="90520" name="Mantenha minha versão"/>
+				<Item id="90521" name="%@ — editado no dispositivo %@"/>
+				<Item id="90522" name="“%@” foi editado no dispositivo %@, mas essa guia não está aberta aqui."/>
+				<Item id="90523" name="Abra o arquivo e revise"/>
+				<Item id="90524" name="Abrir como nova guia"/>
+				<Item id="90525" name="Descartar esta edição"/>
+				<Item id="90526" name="Revise a edição de “%@” de %@…"/>
+				<Item id="90527" name="Suas %ld edições não revisadas em suas guias também serão descartadas."/>
+				<Item id="90528" name="Outro dispositivo"/>
+				<Item id="90529" name="“%@” tem uma versão conflitante"/>
+				<Item id="90530" name="“%@” tem %ld versões conflitantes"/>
+				<Item id="90531" name="Outro dispositivo salvou uma versão diferente enquanto esta também mudou:"/>
+				<Item id="90532" name="Esta guia também contém alterações não salvas."/>
+				<Item id="90533" name="Use a versão de %@"/>
+				<Item id="90534" name="Mantenha as duas versões"/>
+				<Item id="90535" name="Não foi possível resolver o conflito"/>
+				<Item id="90536" name="Ambas as versões mantiveram"/>
+				<Item id="90537" name="A outra versão foi salva ao lado deste arquivo como:"/>
+				<Item id="90538" name="%@ — cópia editável, as edições são devolvidas"/>
+				<Item id="90539" name="%@ — de %@, as edições são devolvidas"/>
+				<Item id="90540" name="Não foi possível enviar a edição para o dispositivo %@"/>
+				<Item id="90541" name="Esta pasta contém as configurações do próprio Nextpad++. Escolha uma pasta de sincronização diferente."/>
+				<Item id="90542" name="A pasta de backup está dentro desta área de sincronização – mova uma delas para outro local."/>
+				<Item id="90543" name="Os backups não podem ser armazenados lá"/>
+				<Item id="90544" name="Essa pasta está dentro da pasta de sessões da área Device Sync, onde as sessões sincronizadas são gerenciadas e limpas automaticamente – os backups armazenados lá seriam excluídos. Escolha uma pasta diferente."/>
+				<Item id="90545" name="%ld abrir diretamente · %ld como cópias editáveis · %ld indisponível"/>
+				<Item id="90546" name="%@ — abre o arquivo local diretamente · %@"/>
+				<Item id="90547" name="%@ — abre o arquivo local diretamente, mas o arquivo local é diferente · %@"/>
+				<Item id="90548" name="Suas %ld edições não enviadas nas guias também serão descartadas."/>
+				<Item id="90549" name="A busca nos arquivos foi cancelada: %ld correspondência(s) em %ld arquivo(s)."/>
+				<Item id="90550" name="A busca em projetos foi cancelada: %ld correspondência(s) em %ld arquivo(s)."/>
+				<Item id="90551" name="Cancelando a pesquisa..."/>
+				<Item id="90552" name="ignorado porque o arquivo não pôde ser lido"/>
+				<Item id="90553" name="ignorado porque o resultado não pode ser salvo na codificação do arquivo (%@) sem perda de dados"/>
+				<Item id="90554" name="ignorado porque o arquivo não foi decodificado corretamente, então reescrevê-lo pode alterar outros bytes"/>
+				<Item id="90555" name="Documentos que estão atualmente abertos"/>
+				<Item id="90556" name="Modificado"/>
+				<Item id="90557" name="Fixado"/>
+				<Item id="90558" name="Guia %ld de %ld"/>
+				<Item id="90559" name="Fechar guia"/>
+				<Item id="91002" name="Correção ortográfica durante a digitação"/>
+				<Item id="91004" name="Texto normal"/>
+				<Item id="91007" name="A tecla Backspace remove um nível de recuo"/>
+				<Item id="91008" name="Estilo de dobra:"/>
+				<Item id="91009" name="Preenchimento à esquerda (px):"/>
+				<Item id="91010" name="Preenchimento à direita (px):"/>
+				<Item id="91013" name="Ícones padrão (conjunto clássico independente de modo)"/>
+				<Item id="91014" name="Encaminhar mensagens do plugin para editores de visualização dividida"/>
+				<Item id="91017" name="Suprimir caixa de diálogo de aviso de arquivo grande"/>
+				<Item id="91025" name="Selecione em todo o documento"/>
+				<Item id="91028" name="Caracteres de palavras extras:"/>
+				<Item id="91029" name="Idioma padrão (vazio = nenhum):"/>
+				<Item id="91032" name="Usando a pasta de backup padrão."/>
+				<Item id="91033" name="Os backups são removidos quando o arquivo é salvo ou fechado."/>
+				<Item id="91034" name="Aplica-se imediatamente.Os painéis já abertos mantêm a antiga sombra da barra de título até serem reabertos."/>
+				<Item id="91035" name="As alterações da cápsula se aplicam após a reinicialização;o grupo Plugins é atualizado imediatamente."/>
+				<Item id="91036" name="Não é uma extensão válida - use, por exemplo.&quot;.foo&quot;"/>
+				<Item id="91037" name="Já na tabela de extensão"/>
+				<Item id="91038" name="Insira um termo de pesquisa e escolha um diretório."/>
+				<Item id="91040" name="Use o diretório do arquivo atual"/>
+				<Item id="91041" name="Nenhuma correspondência encontrada."/>
+				<Item id="91042" name="Selecione um diretório."/>
+				<Item id="91044" name="Resultados claros"/>
+				<Item id="91045" name="Fechar filtro"/>
+				<Item id="91055" name="Executando macro"/>
+				<Item id="91056" name="Executando macro…"/>
+				<Item id="91065" name="A confirmação foi bem-sucedida."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(sem repositório git)"/>
+				<Item id="91069" name="Atualizar catálogo"/>
+				<Item id="91070" name="Estilos Globais"/>
+				<Item id="91071" name="Chave:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Procure o programa…"/>
+				<Item id="91077" name="Inserir variável ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Visualização dividida"/>
+				<Item id="91079" name="Ocultar visualização dividida"/>
+				<Item id="91080" name="Desanexar"/>
+				<Item id="91081" name="Encaixar de volta"/>
+				<Item id="91082" name="Classificar em ordem alfabética"/>
+				<Item id="91083" name="Analisar novamente o documento atual"/>
+				<Item id="91084" name="Mostrar caracteres específicos (Espaço, EOL, Controle, Unicode)"/>
+				<Item id="91085" name="Mais itens da barra de ferramentas"/>
+				<Item id="91087" name="Nome da guia:"/>
+				<Item id="91088" name="formato strftime (por exemplo, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Encontre qualquer personagem com codepoint no intervalo:"/>
+				<Item id="91090" name="Mínimo:"/>
+				<Item id="91091" name="Máx.:"/>
+				<Item id="91092" name="Comando do navegador (por exemplo, &quot;bravo&quot;, &quot;epifania&quot; ou caminho completo):"/>
+				<Item id="91093" name="Imprimir tamanho do texto (pontos, em relação ao editor):"/>
+				<Item id="91095" name="O comando 'curl' é necessário para verificar atualizações."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

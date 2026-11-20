@@ -1277,6 +1277,13 @@ void i18n_build_translation(const char *stem)
          * Seeded before pass 1, so first-write-wins keeps them. */
         static const struct { const char *norm; const char *xml; } kPinned[] = {
             { "ok", "dlg:ShortcutMapperSubDialg:1" },
+            /* npplnx-5g7 — "Default" must mean the generic adjective
+             * (6248, <Scintillas2>), not the 6154 family whose
+             * normalized English also folds to "default" but whose
+             * translations carry "(mono-instance)" ("Par défaut
+             * (instance unique)"): the Indent-Settings "[%s]" row and
+             * the font-quality combo both read this key. */
+            { "default", "dlg:Scintillas2:6248" },
         };
         for (gsize pi = 0; pi < G_N_ELEMENTS(kPinned); pi++) {
             const char *tval = g_hash_table_lookup(tgt, kPinned[pi].xml);

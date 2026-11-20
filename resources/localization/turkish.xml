@@ -1876,6 +1876,150 @@ Bu pencereyi Tercihler içinden tekrar aktif edebilirsiniz."/>
 				<Item id="90467" name="Nextpad++'dan çık"/>
 				<Item id="90468" name="Geçerli Kaydedilen Makroyu Kaydet…"/>
 				<Item id="90469" name="Sondaki Alanı Kırpın ve Tasarruf Edin"/>
+				<Item id="90470" name="Tüm eklenti düğmeleri gizli olduğundan Eklentiler kapsülü araç çubuğunda gösterilmez."/>
+				<Item id="90471" name="yüklenmedi"/>
+				<Item id="90472" name="%@ (kurtarıldı)"/>
+				<Item id="90473" name="Cihaz Senkronizasyonu"/>
+				<Item id="90474" name="Başka bir cihazda açık sekmelerinizle çalışmaya devam edin. Her cihaz, oturumunu senkronize edilmiş bir klasörde yayınlar; siz bunu açana kadar hiçbir şey paylaşılmaz."/>
+				<Item id="90476" name="Nextpad++ iCloud klasörü"/>
+				<Item id="90477" name="Klasörü kullan:"/>
+				<Item id="90478" name="Değiştirilmemiş açık dosyaları dahil et"/>
+				<Item id="90479" name="Bu cihazın adı:"/>
+				<Item id="90480" name="Bu senkronizasyon alanında görülen cihazlar:"/>
+				<Item id="90481" name="Unut…"/>
+				<Item id="90482" name="“%@” cihazını unutmak istiyor musunuz?"/>
+				<Item id="90483" name="Bu, yayınlanan oturumunu ve anlık görüntülerini senkronizasyon alanından kaldırır. Söz konusu cihazdaki dosyalar etkilenmez."/>
+				<Item id="90484" name="Cihazı unut"/>
+				<Item id="90485" name="Son yayınlanma tarihi: %@"/>
+				<Item id="90486" name="Henüz yayınlanmış bir şey yok."/>
+				<Item id="90487" name="iCloud kullanılamıyor; onun yerine bir klasör seçin."/>
+				<Item id="90488" name="daha yeni bir Nextpad++'dan"/>
+				<Item id="90489" name="%ld sekme (%ld değiştirildi)"/>
+				<Item id="90490" name="Senkronizasyon alanı: %@"/>
+				<Item id="90491" name="Diğer cihazların senkronize edildiği klasörü seçin"/>
+				<Item id="90492" name="Henüz başka cihaz yok."/>
+				<Item id="90493" name="%@'dan devam et (%ld sekme, %ld değiştirildi)…"/>
+				<Item id="90494" name="Düzenleme için Anlık Görüntüyü Kopyala"/>
+				<Item id="90495" name="Bu cihazın oturumu artık kullanılamıyor."/>
+				<Item id="90496" name="“%@”dan devam edilsin mi?"/>
+				<Item id="90497" name="%ld doğrudan aç · %ld anlık görüntüden salt okunur · %ld kullanılamıyor"/>
+				<Item id="90498" name="Bu oturum daha yeni bir Nextpad++ tarafından yayınlandı; tüm sekmeler anlık görüntülerden salt okunur olarak açılıyor."/>
+				<Item id="90499" name="%@ — yerel dosyayı doğrudan açar"/>
+				<Item id="90500" name="%@ — anlık görüntüden salt okunur"/>
+				<Item id="90501" name="%@ — yalnızca söz konusu cihazda"/>
+				<Item id="90502" name="Devam et"/>
+				<Item id="90503" name="%@ — %@'dan itibaren"/>
+				<Item id="90504" name="%ld sekme atlandı; anlık görüntü henüz tam olarak senkronize edilmedi."/>
+				<Item id="90505" name="salt okunur olarak aç — atlandı"/>
+				<Item id="90506" name="UTF-8 değil — atlandı"/>
+				<Item id="90507" name="“%@” cihazlarınız arasında paylaşılsın mı?"/>
+				<Item id="90508" name="Nextpad++, küçük bir .nextpad-root işaretleyici dosyası ekler, böylece bu klasörün dosyaları, klasörün kendisi senkronize edildiğinde diğer cihazlarınızda yerinde açılır. İşaretçiyi istediğiniz zaman silebilirsiniz."/>
+				<Item id="90509" name="İşaretçi Ekle"/>
+				<Item id="90510" name="Bu Klasör İçin Değil"/>
+				<Item id="90511" name="Daha yeni bir oturum mevcut: %ld sekme, %ld değiştirildi."/>
+				<Item id="90512" name="Devam et…"/>
+				<Item id="90513" name="%@ — yerel dosyayı doğrudan açar ancak yerel dosya farklıdır"/>
+				<Item id="90514" name="%@ cihazında düzenlendi"/>
+				<Item id="90515" name="“%@”, %@ %@ cihazında düzenlendi."/>
+				<Item id="90516" name="“%@”, %@ cihazında düzenlendi."/>
+				<Item id="90517" name="Bu sekme burada salt okunur olduğundan düzenleme ona uygulanamaz."/>
+				<Item id="90518" name="Bu sekme o zamandan beri burada da değişti. Uygula sürümünüzün yerini alır (Geri Al onu geri getirir).Birleştirmek için önce karşılaştırın."/>
+				<Item id="90519" name="Sürümleri karşılaştırın…"/>
+				<Item id="90520" name="Benim versiyonumu sakla"/>
+				<Item id="90521" name="%@ — %@ cihazında düzenlendi"/>
+				<Item id="90522" name="“%@”, %@ cihazında düzenlendi ancak bu sekme burada açık değil."/>
+				<Item id="90523" name="Dosyayı Aç ve İncele"/>
+				<Item id="90524" name="Yeni Sekme Olarak Aç"/>
+				<Item id="90525" name="Bu düzenlemeyi sil"/>
+				<Item id="90526" name="“%@” düzenlemesini incele (%@ kaynağından)…"/>
+				<Item id="90527" name="Sekmelerinizde yapılan %ld incelenmemiş düzenleme de silinecek."/>
+				<Item id="90528" name="Başka bir cihaz"/>
+				<Item id="90529" name="“%@” çakışan bir sürüme sahip"/>
+				<Item id="90530" name="“%@” %ld çakışan sürüme sahip"/>
+				<Item id="90531" name="Başka bir cihaz farklı bir sürümü kaydederken bu da değişti:"/>
+				<Item id="90532" name="Bu sekmede kaydedilmemiş değişiklikler de var."/>
+				<Item id="90533" name="%@ sürümünü kullanın"/>
+				<Item id="90534" name="Her iki sürümü de koru"/>
+				<Item id="90535" name="Çatışmayı çözemedim"/>
+				<Item id="90536" name="Her iki versiyon da tutuldu"/>
+				<Item id="90537" name="Diğer sürüm bu dosyanın yanına şu şekilde kaydedildi:"/>
+				<Item id="90538" name="%@ — düzenlenebilir kopya, düzenlemeler geri gönderilir"/>
+				<Item id="90539" name="%@ — %@ tarihinden itibaren düzenlemeler geri gönderilir"/>
+				<Item id="90540" name="Düzenleme %@ cihazına gönderilemedi"/>
+				<Item id="90541" name="Bu klasör, Nextpad++ uygulamasının ayarlarını içerir; farklı bir senkronizasyon klasörü seçin."/>
+				<Item id="90542" name="Yedekleme klasörü bu senkronizasyon alanının içindedir; bunlardan birini başka bir konuma taşıyın."/>
+				<Item id="90543" name="Yedeklemeler burada saklanamaz"/>
+				<Item id="90544" name="Bu klasör, senkronize edilen oturumların otomatik olarak yönetildiği ve temizlendiği Cihaz Senkronizasyonu alanının oturumlar klasörünün içindedir; burada depolanan yedeklemeler silinir. Farklı bir klasör seçin."/>
+				<Item id="90545" name="%ld doğrudan aç · %ld düzenlenebilir kopya olarak · %ld mevcut değil"/>
+				<Item id="90546" name="%@ — yerel dosyayı doğrudan açar · %@"/>
+				<Item id="90547" name="%@ — yerel dosyayı doğrudan açar, ancak yerel dosya farklıdır · %@"/>
+				<Item id="90548" name="Sekmelerindeki %ld gönderilmemiş düzenlemeniz de silinecek."/>
+				<Item id="90549" name="Dosyalarda arama iptal edildi: %ld eşleşme, %ld dosya."/>
+				<Item id="90550" name="Projelerde arama iptal edildi: %ld eşleşme, %ld dosya."/>
+				<Item id="90551" name="Arama iptal ediliyor..."/>
+				<Item id="90552" name="dosya okunamadığı için atlandı"/>
+				<Item id="90553" name="sonuç, veri kaybı olmadan dosyanın kodlamasına (%@) kaydedilemeyeceği için atlandı"/>
+				<Item id="90554" name="dosyanın kodu temiz bir şekilde çözülemediği için atlandı, dolayısıyla yeniden yazmak diğer baytları değiştirebilir"/>
+				<Item id="90555" name="Şu anda açık olan belgeler"/>
+				<Item id="90556" name="Değiştirildi"/>
+				<Item id="90557" name="Sabitlendi"/>
+				<Item id="90558" name="Sekme %ld / %ld"/>
+				<Item id="90559" name="Sekmeyi kapat"/>
+				<Item id="91002" name="Yazarken yazım denetimi"/>
+				<Item id="91004" name="Normal metin"/>
+				<Item id="91007" name="Geri silme tuşu bir girinti düzeyini kaldırır"/>
+				<Item id="91008" name="Katlama stili:"/>
+				<Item id="91009" name="Sol dolgu (px):"/>
+				<Item id="91010" name="Sağa dolgu (px):"/>
+				<Item id="91013" name="Standart simgeler (moddan bağımsız klasik set)"/>
+				<Item id="91014" name="Eklenti mesajlarını bölünmüş görünüm düzenleyicilerine yönlendirin"/>
+				<Item id="91017" name="Büyük dosya uyarı iletişim kutusunu gizle"/>
+				<Item id="91025" name="Belgenin tamamını seç"/>
+				<Item id="91028" name="Ekstra kelime karakterleri:"/>
+				<Item id="91029" name="Varsayılan dil (boş = yok):"/>
+				<Item id="91032" name="Varsayılan yedekleme klasörünü kullanma."/>
+				<Item id="91033" name="Dosya kaydedildiğinde veya kapatıldığında yedeklemeler kaldırılır."/>
+				<Item id="91034" name="Hemen uygulanır.Zaten açık olan paneller, yeniden açılıncaya kadar eski başlık çubuğu gölgesini korur."/>
+				<Item id="91035" name="Kapsül değişiklikleri yeniden başlatmanın ardından geçerli olur;Eklentiler grubu hemen güncellenir."/>
+				<Item id="91036" name="Geçerli bir uzantı değil — ör.&quot;.foo&quot;"/>
+				<Item id="91037" name="Zaten uzatma tablosunda"/>
+				<Item id="91038" name="Bir arama terimi girin ve bir dizin seçin."/>
+				<Item id="91040" name="Geçerli dosyanın dizinini kullan"/>
+				<Item id="91041" name="Eşleşme bulunamadı."/>
+				<Item id="91042" name="Lütfen bir dizin seçin."/>
+				<Item id="91044" name="Sonuçları Temizle"/>
+				<Item id="91045" name="Filtreyi kapat"/>
+				<Item id="91055" name="Makro Çalıştırma"/>
+				<Item id="91056" name="Makro çalıştırılıyor…"/>
+				<Item id="91065" name="Taahhüt başarılı oldu."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(git deposu yok)"/>
+				<Item id="91069" name="Kataloğu yenile"/>
+				<Item id="91070" name="Küresel Stiller"/>
+				<Item id="91071" name="Anahtar:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Programa göz atın…"/>
+				<Item id="91077" name="Değişken ekle ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Bölünmüş Görünüm"/>
+				<Item id="91079" name="Bölünmüş görünümü gizle"/>
+				<Item id="91080" name="Ayır"/>
+				<Item id="91081" name="Geriye kenetle"/>
+				<Item id="91082" name="Alfabetik olarak sırala"/>
+				<Item id="91083" name="Geçerli belgeyi yeniden incele"/>
+				<Item id="91084" name="Belirli karakterleri göster (Boşluk, EOL, Kontrol, Unicode)"/>
+				<Item id="91085" name="Daha fazla araç çubuğu öğesi"/>
+				<Item id="91087" name="Sekme adı:"/>
+				<Item id="91088" name="strftime formatı (örneğin %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Aralıkta kod noktası olan herhangi bir karakteri bulun:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maksimum:"/>
+				<Item id="91092" name="Tarayıcı komutu (ör. &quot;cesur&quot;, &quot;aydınlanma&quot; veya tam yol):"/>
+				<Item id="91093" name="Metin boyutunu yazdır (düzenleyiciye göre noktalar):"/>
+				<Item id="91095" name="Güncellemeleri kontrol etmek için 'curl' komutu gereklidir."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

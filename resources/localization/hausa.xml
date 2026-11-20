@@ -1887,6 +1887,150 @@ Kuna iya sake kunna wannan maganganun a cikin Zaɓuɓɓuka daga baya."/>
 				<Item id="90467" name="Bar Nextpad++"/>
 				<Item id="90468" name="Ajiye Macro Rikodi na Yanzu…"/>
 				<Item id="90469" name="Gyara Sararin Biyu da Ajiye"/>
+				<Item id="90470" name="Duk maɓallan plugin ɗin suna ɓoye, don haka ba a nuna capsule na Plugins a cikin kayan aiki."/>
+				<Item id="90471" name="ba a ɗora ba"/>
+				<Item id="90472" name="%@ (an warke)"/>
+				<Item id="90473" name="Daidaita Na'ura"/>
+				<Item id="90474" name="Ci gaba da aiki tare da buɗaɗɗen shafuka akan wata na'ura. Kowace na'ura tana buga zamanta zuwa babban fayil ɗin da aka daidaita; babu abin da za a raba har sai kun kunna wannan."/>
+				<Item id="90476" name="Nextpad++ iCloud babban fayil"/>
+				<Item id="90477" name="Yi amfani da babban fayil:"/>
+				<Item id="90478" name="Haɗa buɗe fayilolin da ba a gyara su ba"/>
+				<Item id="90479" name="Sunan na'urar:"/>
+				<Item id="90480" name="Ana ganin na'urori a wannan yanki na daidaitawa:"/>
+				<Item id="90481" name="Manta…"/>
+				<Item id="90482" name="Kuna so ku manta da na'urar &quot;%@&quot;?"/>
+				<Item id="90483" name="Wannan yana cire zaman da aka buga da hotuna daga wurin daidaitawa. Fayiloli akan waccan na'urar ba su da tasiri."/>
+				<Item id="90484" name="Manta na'urar"/>
+				<Item id="90485" name="Ƙarshe da aka buga: %@"/>
+				<Item id="90486" name="Babu wani abu da aka buga tukuna."/>
+				<Item id="90487" name="Babu iCloud - zaɓi babban fayil maimakon."/>
+				<Item id="90488" name="daga sabon Nextpad++"/>
+				<Item id="90489" name="Shafukan %ld (%ld an gyara su)"/>
+				<Item id="90490" name="Wurin daidaitawa: %@"/>
+				<Item id="90491" name="Zaɓi babban fayil ɗin da wasu na'urori suke aiki tare da"/>
+				<Item id="90492" name="Babu sauran na'urori tukuna."/>
+				<Item id="90493" name="Ci gaba daga %@ (%ld shafuka, %ld an gyara)…"/>
+				<Item id="90494" name="Kwafi Hoton don Gyarawa"/>
+				<Item id="90495" name="Babu zaman waccan na'urar."/>
+				<Item id="90496" name="Ci gaba daga &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld buɗe kai tsaye · %ld karanta-kawai daga hoto · %ld babu"/>
+				<Item id="90498" name="Wani sabon Nextpad++ ne ya buga wannan zaman - duk shafukan da aka buɗe kawai daga hotunan hoto."/>
+				<Item id="90499" name="%@ - yana buɗe fayil ɗin gida kai tsaye"/>
+				<Item id="90500" name="%@ - karanta-kawai daga hoton hoto"/>
+				<Item id="90501" name="%@ - akan waccan na'urar kawai"/>
+				<Item id="90502" name="Ci gaba"/>
+				<Item id="90503" name="%@ - daga %@"/>
+				<Item id="90504" name="Shafukan %ld sun tsallake - hoton ba a daidaita shi sosai ba tukuna."/>
+				<Item id="90505" name="bude kamar yadda ake karantawa kawai - an tsallake"/>
+				<Item id="90506" name="ba UTF-8 - tsallakewa"/>
+				<Item id="90507" name="Raba &quot;%@&quot; a fadin na'urorin ku?"/>
+				<Item id="90508" name="Nextpad++ yana ƙara ƙaramin fayil ɗin alama .nextpad-root don haka fayilolin wannan babban fayil suna buɗe a wuri akan sauran na'urorinku lokacin da babban fayil ɗin ya daidaita. Kuna iya share alamar a kowane lokaci."/>
+				<Item id="90509" name="Ƙara Alama"/>
+				<Item id="90510" name="Ba don Wannan Jaka ba"/>
+				<Item id="90511" name="Akwai sabon zama: %ld shafuka, %ld an gyara."/>
+				<Item id="90512" name="Ci gaba…"/>
+				<Item id="90513" name="%@ — yana buɗe fayil ɗin gida kai tsaye, amma fayil ɗin gida ya bambanta"/>
+				<Item id="90514" name="An gyara akan na'urar %@"/>
+				<Item id="90515" name="&quot;%@&quot; an gyara akan na'urar %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; an gyara akan na'urar %@."/>
+				<Item id="90517" name="Wannan shafin ana karantawa kawai a nan, don haka ba za a iya yin amfani da gyara a kansa ba."/>
+				<Item id="90518" name="Wannan shafin kuma ya canza a nan tun lokacin. Aiwatar yana maye gurbin sigar ku (Undo yana dawo da shi).Kwatanta farko don haɗawa."/>
+				<Item id="90519" name="Kwatanta nau'ikan…"/>
+				<Item id="90520" name="Rike sigar tawa"/>
+				<Item id="90521" name="%@ - an gyara akan na'urar %@"/>
+				<Item id="90522" name="An gyara &quot;%@&quot; akan na'urar %@, amma ba'a buɗe wannan shafin a nan."/>
+				<Item id="90523" name="Buɗe Fayil da Bita"/>
+				<Item id="90524" name="Buɗe azaman Sabon Tab"/>
+				<Item id="90525" name="Yi watsi da wannan gyara"/>
+				<Item id="90526" name="Yi nazarin gyara zuwa &quot;%@&quot; daga %@…"/>
+				<Item id="90527" name="Za a kuma watsar da gyare-gyaren %ld da ba a bita ba a shafukan ku."/>
+				<Item id="90528" name="Wata na'urar"/>
+				<Item id="90529" name="&quot;%@&quot; yana da siga mai cin karo da juna"/>
+				<Item id="90530" name="“%@” has %ld conflicting versions"/>
+				<Item id="90531" name="Wata na'urar ta ajiye wani nau'i na daban yayin da wannan kuma ta canza:"/>
+				<Item id="90532" name="Wannan shafin kuma yana da sauye-sauye marasa ajiyewa."/>
+				<Item id="90533" name="Yi amfani da sigar daga %@"/>
+				<Item id="90534" name="Ajiye iri biyu"/>
+				<Item id="90535" name="An kasa warware rikicin"/>
+				<Item id="90536" name="Dukansu iri sun kiyaye"/>
+				<Item id="90537" name="An ajiye ɗayan sigar kusa da wannan fayil kamar:"/>
+				<Item id="90538" name="%@ - kwafin da za a iya gyarawa, ana mayar da gyara"/>
+				<Item id="90539" name="%@ - daga %@, ana mayar da gyara"/>
+				<Item id="90540" name="An kasa aika gyara zuwa na'urar %@"/>
+				<Item id="90541" name="Wannan babban fayil ɗin ya ƙunshi saitunan Nextpad++ kanta - zaɓi babban fayil ɗin daidaitawa daban."/>
+				<Item id="90542" name="Babban fayil ɗin ajiyar yana cikin wannan yanki na daidaitawa - matsar da ɗayansu zuwa wani wuri."/>
+				<Item id="90543" name="Ba za a iya adana bayanan ajiya a wurin ba"/>
+				<Item id="90544" name="Wannan babban fayil ɗin yana cikin babban fayil ɗin zama na yankin Sync na Na'ura, inda ake sarrafa lokutan daidaitawa kuma ana tsaftace su ta atomatik - za a share abubuwan da aka adana a wurin. Zaɓi babban fayil daban."/>
+				<Item id="90545" name="%ld buɗe kai tsaye · %ld azaman kwafin da za'a iya gyarawa · %ld babu"/>
+				<Item id="90546" name="%@ - yana buɗe fayil ɗin gida kai tsaye · %@"/>
+				<Item id="90547" name="%@ — yana buɗe fayil ɗin gida kai tsaye, amma fayil ɗin gida ya bambanta · %@"/>
+				<Item id="90548" name="Za a kuma watsar da gyaran (s) ɗinku na %ld da ba a aika zuwa shafukan sa ba."/>
+				<Item id="90549" name="An soke binciken a cikin fayiloli: %ld (waɗanda) a cikin fayil(s) %ld"/>
+				<Item id="90550" name="An soke binciken a cikin ayyukan: %ld (wasu) a cikin fayil(s) %ld"/>
+				<Item id="90551" name="Soke binciken..."/>
+				<Item id="90552" name="tsallake saboda ba a iya karanta fayil ɗin"/>
+				<Item id="90553" name="tsallake saboda ba za a iya adana sakamakon a cikin rufaffen fayil ɗin (%@) ba tare da asarar bayanai ba"/>
+				<Item id="90554" name="tsallakewa saboda fayil ɗin bai ɓata lambar da tsabta ba, don haka sake rubutawa zai iya canza wasu bytes"/>
+				<Item id="90555" name="Takardun da ke buɗe a halin yanzu"/>
+				<Item id="90556" name="Gyara"/>
+				<Item id="90557" name="Pinned"/>
+				<Item id="90558" name="Tab %ld na %ld"/>
+				<Item id="90559" name="Rufe shafin"/>
+				<Item id="91002" name="Takaddun rubutu yayin bugawa"/>
+				<Item id="91004" name="Rubutun al'ada"/>
+				<Item id="91007" name="Maɓallin sararin baya yana cire matakin mai shiga guda ɗaya"/>
+				<Item id="91008" name="Salon ninka:"/>
+				<Item id="91009" name="Makullin hagu (px):"/>
+				<Item id="91010" name="Dama (px):"/>
+				<Item id="91013" name="Madaidaitan gumaka (yanayin-agnostic na al'ada)"/>
+				<Item id="91014" name="Hanyar saƙon plugin ɗin don raba ra'ayi masu gyara"/>
+				<Item id="91017" name="Mashe manyan maganganun faɗakarwa"/>
+				<Item id="91025" name="Zaɓi a cikin dukan daftarin aiki"/>
+				<Item id="91028" name="Karin kalmomi:"/>
+				<Item id="91029" name="Tsohuwar harshe (ba komai):"/>
+				<Item id="91032" name="Amfani da tsoho madadin babban fayil."/>
+				<Item id="91033" name="Ana cire wariyar ajiya lokacin da aka ajiye ko rufe fayil ɗin."/>
+				<Item id="91034" name="Aiwatar nan da nan.An riga an buɗe faifai suna adana tsohuwar inuwar mashaya suna har sai an sake buɗewa."/>
+				<Item id="91035" name="Canje-canjen capsule yana amfani da su bayan sake farawa;kungiyar Plugins na sabunta kai tsaye."/>
+				<Item id="91036" name="Ba ingantaccen tsawo ba - amfani da misali.&quot;.foo&quot;"/>
+				<Item id="91037" name="Tuni a cikin tebur mai tsawo"/>
+				<Item id="91038" name="Shigar da kalmar bincike kuma zaɓi kundin adireshi."/>
+				<Item id="91040" name="Yi amfani da kundin adireshin fayil na yanzu"/>
+				<Item id="91041" name="Ba a sami ashana ba."/>
+				<Item id="91042" name="Da fatan za a zaɓi kundin adireshi."/>
+				<Item id="91044" name="Share Sakamako"/>
+				<Item id="91045" name="Rufe tace"/>
+				<Item id="91055" name="Gudun Macro"/>
+				<Item id="91056" name="Macro mai gudana…"/>
+				<Item id="91065" name="Alƙawarin ya yi nasara."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(babu git repo)"/>
+				<Item id="91069" name="Sake sabunta kasida"/>
+				<Item id="91070" name="Salon Duniya"/>
+				<Item id="91071" name="Maɓalli:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Bincika don shirin…"/>
+				<Item id="91077" name="Saka m ($(FULL_CURRENT_PATH), $(CURRENT_WORD), ...)"/>
+				<Item id="91078" name="Raba Duban"/>
+				<Item id="91079" name="Ɓoye hangen nesa"/>
+				<Item id="91080" name="Ware"/>
+				<Item id="91081" name="Dock baya"/>
+				<Item id="91082" name="Tsara ta haruffa"/>
+				<Item id="91083" name="Gyara daftarin aiki na yanzu"/>
+				<Item id="91084" name="Nuna takamaiman haruffa (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Ƙarin abubuwan kayan aiki"/>
+				<Item id="91087" name="Sunan shafin:"/>
+				<Item id="91088" name="strftime (misali %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Nemo kowane hali mai lamba a cikin kewayo:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Umarnin mai lilo (misali &quot;jarumi&quot;, &quot;epiphany&quot;, ko cikakkiyar hanya):"/>
+				<Item id="91093" name="Buga girman rubutu (maki, dangane da editan):"/>
+				<Item id="91095" name="Ana buƙatar umarnin 'curl' don bincika sabuntawa."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

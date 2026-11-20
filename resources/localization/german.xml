@@ -1891,6 +1891,150 @@ Diese Wahl kann jederzeit in den Einstellungen angepasst werden."/>
 				<Item id="90467" name="Nextpad++ beenden"/>
 				<Item id="90468" name="Aktuelles aufgezeichnetes Makro speichern…"/>
 				<Item id="90469" name="Nachgestelltes Leerzeichen kürzen und speichern"/>
+				<Item id="90470" name="Alle Plugin-Schaltflächen sind ausgeblendet, sodass die Plugins-Kapsel nicht in der Symbolleiste angezeigt wird."/>
+				<Item id="90471" name="nicht geladen"/>
+				<Item id="90472" name="%@ (wiederhergestellt)"/>
+				<Item id="90473" name="Gerätesynchronisierung"/>
+				<Item id="90474" name="Arbeiten Sie mit Ihren geöffneten Tabs auf einem anderen Gerät weiter. Jedes Gerät veröffentlicht seine Sitzung in einem synchronisierten Ordner; es wird nichts geteilt, bis Sie dies aktivieren."/>
+				<Item id="90476" name="Nextpad++-iCloud-Ordner"/>
+				<Item id="90477" name="Ordner verwenden:"/>
+				<Item id="90478" name="Unveränderte geöffnete Dateien einbeziehen"/>
+				<Item id="90479" name="Dieser Gerätename:"/>
+				<Item id="90480" name="In diesem Synchronisierungsbereich angezeigte Geräte:"/>
+				<Item id="90481" name="Vergessen…"/>
+				<Item id="90482" name="Möchten Sie das Gerät „%@“ vergessen?"/>
+				<Item id="90483" name="Dadurch werden die veröffentlichten Sitzungen und Snapshots aus dem Synchronisierungsbereich entfernt. Dateien auf diesem Gerät sind nicht betroffen."/>
+				<Item id="90484" name="Gerät vergessen"/>
+				<Item id="90485" name="Zuletzt veröffentlicht: %@"/>
+				<Item id="90486" name="Noch nichts veröffentlicht."/>
+				<Item id="90487" name="iCloud ist nicht verfügbar. Wählen Sie stattdessen einen Ordner aus."/>
+				<Item id="90488" name="von einem neueren Nextpad++"/>
+				<Item id="90489" name="%ld Tabs (%ld geändert)"/>
+				<Item id="90490" name="Synchronisierungsbereich: %@"/>
+				<Item id="90491" name="Wählen Sie den Ordner aus, mit dem andere Geräte synchronisiert werden"/>
+				<Item id="90492" name="Noch keine anderen Geräte."/>
+				<Item id="90493" name="Weiter ab %@ (%ld Tabs, %ld geändert)…"/>
+				<Item id="90494" name="Snapshot zum Bearbeiten duplizieren"/>
+				<Item id="90495" name="Die Sitzung dieses Geräts ist nicht mehr verfügbar."/>
+				<Item id="90496" name="Ab „%@“ fortfahren?"/>
+				<Item id="90497" name="%ld direkt geöffnet · %ld schreibgeschützt aus Snapshot · %ld nicht verfügbar"/>
+				<Item id="90498" name="Diese Sitzung wurde von einem neueren Nextpad++ veröffentlicht – alle Tabs sind aus Snapshots schreibgeschützt geöffnet."/>
+				<Item id="90499" name="%@ – öffnet die lokale Datei direkt"/>
+				<Item id="90500" name="%@ – schreibgeschützt vom Snapshot"/>
+				<Item id="90501" name="%@ – nur auf diesem Gerät"/>
+				<Item id="90502" name="Weiter"/>
+				<Item id="90503" name="%@ – von %@"/>
+				<Item id="90504" name="%ld Tab(s) übersprungen – Snapshot noch nicht vollständig synchronisiert."/>
+				<Item id="90505" name="schreibgeschützt öffnen – übersprungen"/>
+				<Item id="90506" name="nicht UTF-8 – übersprungen"/>
+				<Item id="90507" name="„%@“ auf Ihren Geräten teilen?"/>
+				<Item id="90508" name="Nextpad++ fügt eine kleine .nextpad-root-Markierungsdatei hinzu, sodass die Dateien dieses Ordners an Ort und Stelle auf Ihren anderen Geräten geöffnet werden, wenn der Ordner selbst synchronisiert wird. Sie können die Markierung jederzeit löschen."/>
+				<Item id="90509" name="Markierung hinzufügen"/>
+				<Item id="90510" name="Nicht für diesen Ordner"/>
+				<Item id="90511" name="Eine neuere Sitzung ist verfügbar: %ld Tabs, %ld geändert."/>
+				<Item id="90512" name="Weiter…"/>
+				<Item id="90513" name="%@ – öffnet die lokale Datei direkt, aber die lokale Datei unterscheidet sich"/>
+				<Item id="90514" name="Bearbeitet auf dem Gerät %@"/>
+				<Item id="90515" name="„%@“ wurde auf dem Gerät %@ %@ bearbeitet."/>
+				<Item id="90516" name="„%@“ wurde auf dem Gerät %@ bearbeitet."/>
+				<Item id="90517" name="Dieser Tab ist hier schreibgeschützt, daher kann die Bearbeitung nicht darauf angewendet werden."/>
+				<Item id="90518" name="Dieser Tab wurde seitdem auch hier geändert. „Übernehmen“ ersetzt Ihre Version (Rückgängig stellt sie wieder her). Vergleichen Sie zuerst, um zusammenzuführen."/>
+				<Item id="90519" name="Versionen vergleichen…"/>
+				<Item id="90520" name="Meine Version behalten"/>
+				<Item id="90521" name="%@ – bearbeitet auf dem Gerät %@"/>
+				<Item id="90522" name="„%@“ wurde auf dem Gerät %@ bearbeitet, aber dieser Tab ist hier nicht geöffnet."/>
+				<Item id="90523" name="Datei öffnen und überprüfen"/>
+				<Item id="90524" name="Als neuen Tab öffnen"/>
+				<Item id="90525" name="Diese Bearbeitung verwerfen"/>
+				<Item id="90526" name="Änderung an „%@“ von %@ prüfen…"/>
+				<Item id="90527" name="Die %ld ungeprüften Änderungen an Ihren Tabs werden ebenfalls verworfen."/>
+				<Item id="90528" name="Ein anderes Gerät"/>
+				<Item id="90529" name="„%@“ hat eine widersprüchliche Version"/>
+				<Item id="90530" name="„%@“ hat %ld widersprüchliche Versionen"/>
+				<Item id="90531" name="Ein anderes Gerät hat eine andere Version gespeichert, während sich auch dieses geändert hat:"/>
+				<Item id="90532" name="Dieser Tab enthält auch nicht gespeicherte Änderungen."/>
+				<Item id="90533" name="Version von %@ verwenden"/>
+				<Item id="90534" name="Beide Versionen behalten"/>
+				<Item id="90535" name="Der Konflikt konnte nicht gelöst werden"/>
+				<Item id="90536" name="Beide Versionen wurden behalten"/>
+				<Item id="90537" name="Die andere Version wurde neben dieser Datei gespeichert als:"/>
+				<Item id="90538" name="%@ – bearbeitbare Kopie, Änderungen werden zurückgesendet"/>
+				<Item id="90539" name="%@ – von %@, Änderungen werden zurückgesendet"/>
+				<Item id="90540" name="Die Bearbeitung konnte nicht an das Gerät %@ gesendet werden"/>
+				<Item id="90541" name="Dieser Ordner enthält die Einstellungen von Nextpad++ selbst – wählen Sie einen anderen Synchronisierungsordner."/>
+				<Item id="90542" name="Der Sicherungsordner befindet sich in diesem Synchronisierungsbereich. Verschieben Sie einen davon an einen anderen Speicherort."/>
+				<Item id="90543" name="Backups können dort nicht gespeichert werden"/>
+				<Item id="90544" name="Dieser Ordner befindet sich im Sitzungsordner des Gerätesynchronisierungsbereichs, in dem synchronisierte Sitzungen automatisch verwaltet und bereinigt werden – dort gespeicherte Backups würden gelöscht. Wählen Sie einen anderen Ordner."/>
+				<Item id="90545" name="%ld direkt geöffnet · %ld als bearbeitbare Kopien · %ld nicht verfügbar"/>
+				<Item id="90546" name="%@ – öffnet die lokale Datei direkt · %@"/>
+				<Item id="90547" name="%@ – öffnet die lokale Datei direkt, aber die lokale Datei unterscheidet sich · %@"/>
+				<Item id="90548" name="Ihre %ld nicht gesendeten Änderungen an den Tabs werden ebenfalls verworfen."/>
+				<Item id="90549" name="Die Suche in Dateien wurde abgebrochen: %ld Treffer in %ld Datei(en)."/>
+				<Item id="90550" name="Die Suche in Projekten wurde abgebrochen: %ld Treffer in %ld Datei(en)."/>
+				<Item id="90551" name="Suche wird abgebrochen..."/>
+				<Item id="90552" name="übersprungen, da die Datei nicht gelesen werden konnte"/>
+				<Item id="90553" name="übersprungen, da das Ergebnis nicht ohne Datenverlust in der Codierung der Datei (%@) gespeichert werden kann"/>
+				<Item id="90554" name="übersprungen, da die Datei nicht sauber dekodiert wurde, so dass beim erneuten Schreiben andere Bytes verändert werden könnten"/>
+				<Item id="90555" name="Geöffnete Dokumente"/>
+				<Item id="90556" name="Geändert"/>
+				<Item id="90557" name="Angepinnt"/>
+				<Item id="90558" name="Tab %ld von %ld"/>
+				<Item id="90559" name="Tab schließen"/>
+				<Item id="91002" name="Rechtschreibprüfung beim Tippen"/>
+				<Item id="91004" name="Normaler Text"/>
+				<Item id="91007" name="Die Rücktaste entfernt eine Einrückungsebene"/>
+				<Item id="91008" name="Faltstil:"/>
+				<Item id="91009" name="Polsterung links (px):"/>
+				<Item id="91010" name="Polsterung rechts (px):"/>
+				<Item id="91013" name="Standardsymbole (modusunabhängiger klassischer Satz)"/>
+				<Item id="91014" name="Leiten Sie Plugin-Nachrichten an Split-View-Editoren weiter"/>
+				<Item id="91017" name="Warndialog bei großen Dateien unterdrücken"/>
+				<Item id="91025" name="Wählen Sie im gesamten Dokument aus"/>
+				<Item id="91028" name="Zusätzliche Wortzeichen:"/>
+				<Item id="91029" name="Standardsprache (leer = keine):"/>
+				<Item id="91032" name="Verwendung des Standard-Sicherungsordners."/>
+				<Item id="91033" name="Sicherungen werden entfernt, wenn die Datei gespeichert oder geschlossen wird."/>
+				<Item id="91034" name="Gilt sofort.Bereits geöffnete Panels behalten ihre alte Titelleistenfarbe, bis sie erneut geöffnet werden."/>
+				<Item id="91035" name="Kapseländerungen werden nach dem Neustart wirksam;Die Plugins-Gruppe wird sofort aktualisiert."/>
+				<Item id="91036" name="Keine gültige Erweiterung – verwenden Sie z. B.„.foo“"/>
+				<Item id="91037" name="Bereits im Anschiebetisch"/>
+				<Item id="91038" name="Geben Sie einen Suchbegriff ein und wählen Sie ein Verzeichnis aus."/>
+				<Item id="91040" name="Verwenden Sie das Verzeichnis der aktuellen Datei"/>
+				<Item id="91041" name="Keine Übereinstimmungen gefunden."/>
+				<Item id="91042" name="Bitte wählen Sie ein Verzeichnis aus."/>
+				<Item id="91044" name="Klare Ergebnisse"/>
+				<Item id="91045" name="Filter schließen"/>
+				<Item id="91055" name="Makro ausführen"/>
+				<Item id="91056" name="Makro ausführen…"/>
+				<Item id="91065" name="Commit erfolgreich."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(kein Git-Repo)"/>
+				<Item id="91069" name="Katalog aktualisieren"/>
+				<Item id="91070" name="Globale Stile"/>
+				<Item id="91071" name="Schlüssel:"/>
+				<Item id="91072" name="Strg"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Nach Programm suchen…"/>
+				<Item id="91077" name="Variable einfügen ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Geteilte Ansicht"/>
+				<Item id="91079" name="Geteilte Ansicht ausblenden"/>
+				<Item id="91080" name="Abtrennen"/>
+				<Item id="91081" name="Zurück andocken"/>
+				<Item id="91082" name="Alphabetisch sortieren"/>
+				<Item id="91083" name="Aktuelles Dokument erneut analysieren"/>
+				<Item id="91084" name="Bestimmte Zeichen anzeigen (Leerzeichen, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Weitere Symbolleistenelemente"/>
+				<Item id="91087" name="Tab-Name:"/>
+				<Item id="91088" name="strftime-Format (z. B. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Finden Sie ein beliebiges Zeichen mit einem Codepunkt im Bereich:"/>
+				<Item id="91090" name="Min.:"/>
+				<Item id="91091" name="Maximal:"/>
+				<Item id="91092" name="Browserbefehl (z. B. „brave“, „epiphany“ oder ein vollständiger Pfad):"/>
+				<Item id="91093" name="Textgröße drucken (Punkte, relativ zum Editor):"/>
+				<Item id="91095" name="Der Befehl „curl“ ist erforderlich, um nach Updates zu suchen."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

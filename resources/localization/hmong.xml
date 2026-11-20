@@ -1887,6 +1887,150 @@ Koj tuaj yeem rov qhib qhov kev sib tham no hauv Preferences tom qab."/>
 				<Item id="90467" name="Tawm ntawm Nextpad++"/>
 				<Item id="90468" name="Txuag Tam sim no kaw Macro…"/>
 				<Item id="90469" name="Trim Trailing Space thiab Txuag"/>
+				<Item id="90470" name="Tag nrho cov nyees khawm plugin tau muab zais, yog li Plugins capsule tsis pom nyob rau hauv toolbar."/>
+				<Item id="90471" name="tsis loaded"/>
+				<Item id="90472" name="%@ (rov qab)"/>
+				<Item id="90473" name="Ntaus Sync"/>
+				<Item id="90474" name="Txuas ntxiv ua haujlwm nrog koj cov tabs qhib ntawm lwm lub cuab yeej. Txhua lub cuab yeej luam tawm nws qhov kev sib kho mus rau ib daim nplaub tshev synced; tsis muaj ib yam dab tsi tau muab qhia kom txog thaum koj qhib qhov no."/>
+				<Item id="90476" name="Nextpad++ iCloud folder"/>
+				<Item id="90477" name="Siv folder:"/>
+				<Item id="90478" name="suav nrog cov ntaub ntawv qhib tsis tau hloov kho"/>
+				<Item id="90479" name="Lub npe ntaus ntawv no:"/>
+				<Item id="90480" name="Devices pom nyob rau hauv no sync cheeb tsam:"/>
+				<Item id="90481" name="Tsis nco qab…"/>
+				<Item id="90482" name="Koj puas xav hnov qab lub cuab yeej “%@”?"/>
+				<Item id="90483" name="Qhov no tshem tawm nws qhov kev tshaj tawm kev sib tham thiab snapshots los ntawm thaj chaw sync. Cov ntaub ntawv ntawm lub cuab yeej ntawd tsis cuam tshuam."/>
+				<Item id="90484" name="Tsis nco qab ntaus ntawv"/>
+				<Item id="90485" name="Tshaj tawm kawg: %@"/>
+				<Item id="90486" name="Tsis muaj dab tsi luam tawm."/>
+				<Item id="90487" name="iCloud tsis muaj - xaiv ib lub nplaub tshev hloov."/>
+				<Item id="90488" name="los ntawm qhov tshiab dua Nextpad++"/>
+				<Item id="90489" name="%ld tab (%ld hloov kho)"/>
+				<Item id="90490" name="Sync cheeb tsam: %@"/>
+				<Item id="90491" name="Xaiv lub nplaub tshev lwm yam khoom siv sync nrog"/>
+				<Item id="90492" name="Tseem tsis tau muaj lwm yam khoom siv."/>
+				<Item id="90493" name="Txuas ntxiv los ntawm %@ (%ld tabs, %ld hloov kho)…"/>
+				<Item id="90494" name="Duplicate Snapshot rau Editing"/>
+				<Item id="90495" name="Qhov kev sib kho ntawm lub cuab yeej ntawd tsis muaj lawm."/>
+				<Item id="90496" name="Txuas ntxiv los ntawm “%@”?"/>
+				<Item id="90497" name="%ld qhib ncaj qha · %ld nyeem nkaus xwb los ntawm snapshot · %ld tsis muaj"/>
+				<Item id="90498" name="Qhov kev sib tham no tau tshaj tawm los ntawm tus tshiab Nextpad++ — tag nrho cov tab qhib nyeem nkaus xwb los ntawm snapshots."/>
+				<Item id="90499" name="%@ — qhib cov ntaub ntawv hauv zos ncaj qha"/>
+				<Item id="90500" name="%@ — nyeem nkaus xwb los ntawm snapshot"/>
+				<Item id="90501" name="%@ — tsuas yog ntawm lub cuab yeej ntawd"/>
+				<Item id="90502" name="Txuas ntxiv"/>
+				<Item id="90503" name="%@ — los ntawm %@"/>
+				<Item id="90504" name="%ld tab(s) hla - snapshot tsis tau synced tag nrho."/>
+				<Item id="90505" name="qhib li nyeem nkaus xwb — hla"/>
+				<Item id="90506" name="tsis yog UTF-8 — hla"/>
+				<Item id="90507" name="Qhia “%@” hla koj cov khoom siv?"/>
+				<Item id="90508" name="Nextpad++ ntxiv cov ntaub ntawv me me .nextpad-root kom lub nplaub tshev cov ntaub ntawv qhib rau hauv qhov chaw ntawm koj lwm yam khoom siv thaum lub nplaub tshev nws tus kheej synced. Koj tuaj yeem rho tawm tus cim txhua lub sijhawm."/>
+				<Item id="90509" name="Ntxiv Marker"/>
+				<Item id="90510" name="Tsis yog rau Daim Folder no"/>
+				<Item id="90511" name="Kev sib kho tshiab yog muaj: %ld tabs, %ld hloov."/>
+				<Item id="90512" name="Txuas ntxiv…"/>
+				<Item id="90513" name="%@ — qhib cov ntaub ntawv hauv zos ncaj qha, tab sis cov ntaub ntawv hauv zos txawv"/>
+				<Item id="90514" name="Hloov kho ntawm lub cuab yeej %@"/>
+				<Item id="90515" name="“%@” raug kho ntawm lub cuab yeej %@ %@."/>
+				<Item id="90516" name="“%@” raug kho ntawm lub cuab yeej %@."/>
+				<Item id="90517" name="Lub tab no tsuas yog nyeem ntawm no xwb, yog li kev hloov kho tsis tuaj yeem siv rau nws."/>
+				<Item id="90518" name="Lub tab no kuj tau hloov ntawm no txij thaum ntawd los. Thov hloov koj lub version (Undo coj nws rov qab).Muab piv ua ntej los ua ke."/>
+				<Item id="90519" name="Sib piv versions…"/>
+				<Item id="90520" name="Khaws kuv version"/>
+				<Item id="90521" name="%@ — kho ntawm lub cuab yeej %@"/>
+				<Item id="90522" name="“%@” tau hloov kho ntawm lub cuab yeej %@, tab sis lub tab ntawd tsis qhib ntawm no."/>
+				<Item id="90523" name="Qhib cov ntaub ntawv thiab tshuaj xyuas"/>
+				<Item id="90524" name="Qhib li New Tab"/>
+				<Item id="90525" name="Pov tseg qhov kev hloov kho no"/>
+				<Item id="90526" name="Txheeb xyuas qhov hloov kho rau “%@” los ntawm %@…"/>
+				<Item id="90527" name="Nws %ld kho tsis tau tshuaj xyuas rau koj cov tab yuav raug muab pov tseg thiab."/>
+				<Item id="90528" name="Lwm yam khoom siv"/>
+				<Item id="90529" name="“%@” muaj qhov tsis sib haum xeeb"/>
+				<Item id="90530" name="“%@” muaj %ld qhov tsis sib haum xeeb"/>
+				<Item id="90531" name="Lwm lub cuab yeej txuag tau ib qho txawv version thaum qhov no hloov ib yam nkaus:"/>
+				<Item id="90532" name="Lub tab no tseem muaj cov kev hloov pauv uas tsis tau khaws tseg."/>
+				<Item id="90533" name="Siv lub version ntawm %@"/>
+				<Item id="90534" name="Khaws ob qho tib si"/>
+				<Item id="90535" name="daws tsis tau qhov teeb meem"/>
+				<Item id="90536" name="Ob lub versions khaws cia"/>
+				<Item id="90537" name="Lwm version tau txais kev cawmdim ntawm ib sab ntawm cov ntaub ntawv no xws li:"/>
+				<Item id="90538" name="%@ — editable copy, edits xa rov qab"/>
+				<Item id="90539" name="%@ — los ntawm %@, kev hloov kho raug xa rov qab"/>
+				<Item id="90540" name="Tsis tuaj yeem xa qhov hloov mus rau lub cuab yeej %@"/>
+				<Item id="90541" name="Cov ntawv tais ceev tseg no muaj cov chaw ntawm Nextpad++ nws tus kheej — xaiv ib qho sib txawv sync folder."/>
+				<Item id="90542" name="Cov ntaub ntawv thaub qab yog nyob rau hauv qhov chaw synchronization - txav ib qho ntawm lawv mus rau lwm qhov chaw."/>
+				<Item id="90543" name="Cov thaub qab tsis tuaj yeem khaws cia rau ntawd"/>
+				<Item id="90544" name="Lub nplaub tshev ntawd yog nyob rau hauv Device Sync cheeb tsam cov ntu ntu ntu, qhov twg synced zaug raug tswj thiab ntxuav tau txiav - cov ntaub ntawv khaws cia yuav raug tshem tawm. Xaiv ib lub nplaub tshev sib txawv."/>
+				<Item id="90545" name="%ld qhib ncaj qha · %ld raws li cov ntaub ntawv kho tau · %ld tsis muaj"/>
+				<Item id="90546" name="%@ — qhib cov ntaub ntawv hauv zos ncaj qha · %@"/>
+				<Item id="90547" name="%@ — qhib cov ntaub ntawv hauv zos ncaj qha, tab sis cov ntaub ntawv hauv zos txawv · %@"/>
+				<Item id="90548" name="Koj li %ld hloov tsis tau xa mus rau nws cov tab yuav raug muab pov tseg ib yam nkaus."/>
+				<Item id="90549" name="Kev tshawb nrhiav hauv cov ntaub ntawv raug muab tso tseg: %ld match(es) hauv %ld cov ntaub ntawv (s)."/>
+				<Item id="90550" name="Kev tshawb nrhiav hauv tej haujlwm raug muab tso tseg: %ld match(es) hauv %ld cov ntaub ntawv."/>
+				<Item id="90551" name="Tso tseg qhov kev tshawb nrhiav..."/>
+				<Item id="90552" name="hla vim cov ntaub ntawv tsis tuaj yeem nyeem tau"/>
+				<Item id="90553" name="hla vim qhov tshwm sim tsis tuaj yeem khaws cia hauv cov ntaub ntawv encoding (%@) yam tsis muaj cov ntaub ntawv poob"/>
+				<Item id="90554" name="hla vim tias cov ntaub ntawv tsis tau txiav txim siab huv, yog li rov sau dua nws tuaj yeem hloov lwm cov bytes"/>
+				<Item id="90555" name="Cov ntaub ntawv uas tam sim no qhib"/>
+				<Item id="90556" name="Hloov kho"/>
+				<Item id="90557" name="Pinned"/>
+				<Item id="90558" name="Tab %ld ntawm %ld"/>
+				<Item id="90559" name="Kaw tab"/>
+				<Item id="91002" name="Spell check thaum ntaus ntawv"/>
+				<Item id="91004" name="Ib txwm ntawv"/>
+				<Item id="91007" name="Backspace key tshem tawm ib theem indent"/>
+				<Item id="91008" name="Fold style:"/>
+				<Item id="91009" name="Padding sab laug (px):"/>
+				<Item id="91010" name="Padding txoj cai (px):"/>
+				<Item id="91013" name="Standard icons (hom-agnostic classic teeb)"/>
+				<Item id="91014" name="Route plugin lus rau phua saib editors"/>
+				<Item id="91017" name="Ncua qhov loj-cov ntaub ntawv ceeb toom dialog"/>
+				<Item id="91025" name="Xaiv tag nrho cov ntaub ntawv"/>
+				<Item id="91028" name="Ntxiv chars:"/>
+				<Item id="91029" name="Default lus (empty = tsis muaj):"/>
+				<Item id="91032" name="Siv lub default backup folder."/>
+				<Item id="91033" name="Cov thaub qab raug tshem tawm thaum cov ntaub ntawv khaws tseg lossis kaw."/>
+				<Item id="91034" name="Siv tam sim ntawd.Cov vaj huam sib luag twb qhib khaws lawv cov npe qub-bar ntxoov ntxoo kom txog thaum rov qhib dua."/>
+				<Item id="91035" name="Kev hloov tshuaj ntsiav siv tom qab rov pib dua;Pab pawg Plugins hloov kho tam sim ntawd."/>
+				<Item id="91036" name="Tsis siv tau txuas ntxiv - siv piv txwv li.&quot;.foo&quot;"/>
+				<Item id="91037" name="Twb tau nyob rau hauv lub rooj txuas ntxiv"/>
+				<Item id="91038" name="Sau ib lo lus tshawb nrhiav thiab xaiv cov npe."/>
+				<Item id="91040" name="Siv cov ntaub ntawv tam sim no cov npe"/>
+				<Item id="91041" name="Tsis pom qhov sib tw."/>
+				<Item id="91042" name="Thov xaiv ib daim ntawv teev npe."/>
+				<Item id="91044" name="Cov txiaj ntsig ntshiab"/>
+				<Item id="91045" name="Kaw lim"/>
+				<Item id="91055" name="Khiav Macro"/>
+				<Item id="91056" name="khiav macro…"/>
+				<Item id="91065" name="Kev cog lus ua tiav."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(tsis muaj git repo)"/>
+				<Item id="91069" name="Refresh catalog"/>
+				<Item id="91070" name="Ntiaj teb no Styles"/>
+				<Item id="91071" name="Ntsiab:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Tshawb nrhiav qhov program…"/>
+				<Item id="91077" name="Ntxig qhov sib txawv ($(FULL_CURRENT_PATH), $(CURRENT_WORD), ...)"/>
+				<Item id="91078" name="Split Saib"/>
+				<Item id="91079" name="Nkaum cais saib"/>
+				<Item id="91080" name="Tshem tawm"/>
+				<Item id="91081" name="Dock rov qab"/>
+				<Item id="91082" name="Cais cov tsiaj ntawv"/>
+				<Item id="91083" name="Rov kho cov ntaub ntawv tam sim no"/>
+				<Item id="91084" name="Qhia cov cim tshwj xeeb (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Ntau cov khoom siv toolbar"/>
+				<Item id="91087" name="Tab npe:"/>
+				<Item id="91088" name="strftime format (piv txwv li %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Nrhiav ib tus cim nrog codepoint nyob rau hauv ntau yam:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Browser hais kom ua (piv txwv li &quot;siab tawv&quot;, &quot;epiphany&quot;, lossis tag nrho txoj hauv kev):"/>
+				<Item id="91093" name="Sau ntawv loj (cov ntsiab lus, txheeb ze rau tus editor):"/>
+				<Item id="91095" name="Cov lus txib 'curl' yuav tsum tau kuaj xyuas qhov hloov tshiab."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1883,6 +1883,150 @@ W oknie ustawień możesz przywrócić to potwierdzenie w dowolnym momencie."/>
 				<Item id="90467" name="Zakończ Nextpad++"/>
 				<Item id="90468" name="Zapisz aktualnie zarejestrowane makro…"/>
 				<Item id="90469" name="Przytnij spację końcową i zapisz"/>
+				<Item id="90470" name="Wszystkie przyciski wtyczek są ukryte, więc kapsuła Wtyczki nie jest wyświetlana na pasku narzędzi."/>
+				<Item id="90471" name="nie załadowano"/>
+				<Item id="90472" name="%@ (odzyskany)"/>
+				<Item id="90473" name="Synchronizacja urządzenia"/>
+				<Item id="90474" name="Kontynuuj pracę z otwartymi kartami na innym urządzeniu. Każde urządzenie publikuje swoją sesję w zsynchronizowanym folderze; nic nie jest udostępniane, dopóki nie włączysz tej opcji."/>
+				<Item id="90476" name="folderze Nextpad++ iCloud"/>
+				<Item id="90477" name="Użyj folderu:"/>
+				<Item id="90478" name="Dołącz niezmodyfikowane otwarte pliki"/>
+				<Item id="90479" name="Nazwa tego urządzenia:"/>
+				<Item id="90480" name="Urządzenia widoczne w tym obszarze synchronizacji:"/>
+				<Item id="90481" name="Zapomnij…"/>
+				<Item id="90482" name="Czy chcesz zapomnieć urządzenie „%@”?"/>
+				<Item id="90483" name="Spowoduje to usunięcie opublikowanej sesji i migawek z obszaru synchronizacji. Nie ma to wpływu na pliki na tym urządzeniu."/>
+				<Item id="90484" name="Zapomnij o urządzeniu"/>
+				<Item id="90485" name="Ostatnia publikacja: %@"/>
+				<Item id="90486" name="Jeszcze nic nie zostało opublikowane."/>
+				<Item id="90487" name="iCloud jest niedostępny — zamiast tego wybierz folder."/>
+				<Item id="90488" name="z nowszego Nextpad++"/>
+				<Item id="90489" name="Karty %ld (zmodyfikowano: %ld)"/>
+				<Item id="90490" name="Obszar synchronizacji: %@"/>
+				<Item id="90491" name="Wybierz folder, z którym synchronizują się inne urządzenia"/>
+				<Item id="90492" name="Nie ma jeszcze innych urządzeń."/>
+				<Item id="90493" name="Kontynuuj od %@ (%ld kart, %ld zmodyfikowano)…"/>
+				<Item id="90494" name="Duplikat migawki do edycji"/>
+				<Item id="90495" name="Sesja tego urządzenia nie jest już dostępna."/>
+				<Item id="90496" name="Kontynuować od „%@”?"/>
+				<Item id="90497" name="%ld otwórz bezpośrednio · %ld tylko do odczytu z migawki · %ld niedostępne"/>
+				<Item id="90498" name="Ta sesja została opublikowana przez nowszą wersję Nextpad++ — wszystkie karty otwierają się w trybie tylko do odczytu ze zrzutów ekranu."/>
+				<Item id="90499" name="%@ — bezpośrednio otwiera plik lokalny"/>
+				<Item id="90500" name="%@ — tylko do odczytu z migawki"/>
+				<Item id="90501" name="%@ — tylko na tym urządzeniu"/>
+				<Item id="90502" name="Kontynuuj"/>
+				<Item id="90503" name="%@ — od %@"/>
+				<Item id="90504" name="Pominięto karty (%ld) — migawka nie jest jeszcze w pełni zsynchronizowana."/>
+				<Item id="90505" name="otwórz jako tylko do odczytu — pominięte"/>
+				<Item id="90506" name="nie UTF-8 — pominięte"/>
+				<Item id="90507" name="Udostępnić „%@” na swoich urządzeniach?"/>
+				<Item id="90508" name="Nextpad++ dodaje mały plik znacznika .nextpad-root, dzięki czemu pliki tego folderu otwierają się na innych urządzeniach, gdy sam folder jest synchronizowany. Znacznik możesz w każdej chwili usunąć."/>
+				<Item id="90509" name="Dodaj znacznik"/>
+				<Item id="90510" name="Nie dla tego folderu"/>
+				<Item id="90511" name="Dostępna jest nowsza sesja: karty %ld, zmodyfikowano %ld."/>
+				<Item id="90512" name="Kontynuuj…"/>
+				<Item id="90513" name="%@ — otwiera bezpośrednio plik lokalny, ale plik lokalny jest inny"/>
+				<Item id="90514" name="Edytowano na urządzeniu %@"/>
+				<Item id="90515" name="„%@” zostało edytowane na urządzeniu %@ %@."/>
+				<Item id="90516" name="„%@” zostało edytowane na urządzeniu %@."/>
+				<Item id="90517" name="Ta karta jest tutaj tylko do odczytu, więc nie można zastosować do niej zmiany."/>
+				<Item id="90518" name="Od tego czasu ta zakładka również uległa zmianie. Zastosuj zastępuje twoją wersję (Cofnij przywraca ją).Najpierw porównaj, aby połączyć."/>
+				<Item id="90519" name="Porównaj wersje…"/>
+				<Item id="90520" name="Zachowaj moją wersję"/>
+				<Item id="90521" name="%@ — edytowano na urządzeniu %@"/>
+				<Item id="90522" name="„%@” zostało edytowane na urządzeniu %@, ale ta karta nie jest tutaj otwarta."/>
+				<Item id="90523" name="Otwórz plik i przejrzyj"/>
+				<Item id="90524" name="Otwórz jako nową kartę"/>
+				<Item id="90525" name="Odrzuć tę zmianę"/>
+				<Item id="90526" name="Przejrzyj zmianę w „%@” z: %@…"/>
+				<Item id="90527" name="Niesprawdzone zmiany na Twoich kartach (%ld) również zostaną odrzucone."/>
+				<Item id="90528" name="Kolejne urządzenie"/>
+				<Item id="90529" name="„%@” ma sprzeczną wersję"/>
+				<Item id="90530" name="„%@” ma %ld sprzeczne wersje"/>
+				<Item id="90531" name="Inne urządzenie zapisało inną wersję, a to również się zmieniło:"/>
+				<Item id="90532" name="Na tej karcie znajdują się również niezapisane zmiany."/>
+				<Item id="90533" name="Użyj wersji z %@"/>
+				<Item id="90534" name="Zachowaj obie wersje"/>
+				<Item id="90535" name="Nie udało się rozwiązać konfliktu"/>
+				<Item id="90536" name="Obie wersje zachowane"/>
+				<Item id="90537" name="Druga wersja została zapisana obok tego pliku jako:"/>
+				<Item id="90538" name="%@ — kopia do edycji, zmiany są odsyłane"/>
+				<Item id="90539" name="%@ — od %@ zmiany są odsyłane"/>
+				<Item id="90540" name="Nie można wysłać zmiany na urządzenie %@"/>
+				<Item id="90541" name="Ten folder zawiera ustawienia samego programu Nextpad++ — wybierz inny folder synchronizacji."/>
+				<Item id="90542" name="Folder kopii zapasowej znajduje się w tym obszarze synchronizacji — przenieś jeden z nich do innej lokalizacji."/>
+				<Item id="90543" name="Nie można tam przechowywać kopii zapasowych"/>
+				<Item id="90544" name="Folder ten znajduje się w folderze sesji w obszarze Synchronizacja urządzenia, gdzie synchronizowane sesje są zarządzane i automatycznie czyszczone — przechowywane tam kopie zapasowe zostaną usunięte. Wybierz inny folder."/>
+				<Item id="90545" name="%ld otwórz bezpośrednio · %ld jako kopie do edycji · %ld niedostępne"/>
+				<Item id="90546" name="%@ — bezpośrednio otwiera plik lokalny · %@"/>
+				<Item id="90547" name="%@ — otwiera bezpośrednio plik lokalny, ale plik lokalny jest inny · %@"/>
+				<Item id="90548" name="Twoje niewysłane zmiany na kartach (%ld) również zostaną odrzucone."/>
+				<Item id="90549" name="Wyszukiwanie w plikach zostało anulowane: %ld dopasowań w %ld plikach."/>
+				<Item id="90550" name="Wyszukiwanie w projektach zostało anulowane: %ld dopasowań w %ld plikach."/>
+				<Item id="90551" name="Anulowanie wyszukiwania..."/>
+				<Item id="90552" name="pominięty, ponieważ nie można było odczytać pliku"/>
+				<Item id="90553" name="pominięty, ponieważ wyniku nie można zapisać w kodowaniu pliku (%@) bez utraty danych"/>
+				<Item id="90554" name="pominięty, ponieważ plik nie został zdekodowany czysto, więc przepisanie go może spowodować zmianę innych bajtów"/>
+				<Item id="90555" name="Dokumenty, które są obecnie otwarte"/>
+				<Item id="90556" name="Zmodyfikowany"/>
+				<Item id="90557" name="Przypięty"/>
+				<Item id="90558" name="Zakładka %ld z %ld"/>
+				<Item id="90559" name="Zamknij kartę"/>
+				<Item id="91002" name="Sprawdzanie pisowni podczas pisania"/>
+				<Item id="91004" name="Normalny tekst"/>
+				<Item id="91007" name="Klawisz Backspace usuwa jeden poziom wcięcia"/>
+				<Item id="91008" name="Styl składania:"/>
+				<Item id="91009" name="Dopełnienie po lewej stronie (px):"/>
+				<Item id="91010" name="Dopełnienie w prawo (px):"/>
+				<Item id="91013" name="Ikony standardowe (zestaw klasyczny niezależny od trybu)"/>
+				<Item id="91014" name="Kieruj wiadomości wtyczki do redaktorów widoku podzielonego"/>
+				<Item id="91017" name="Pomiń okno ostrzegawcze dotyczące dużych plików"/>
+				<Item id="91025" name="Zaznacz w całym dokumencie"/>
+				<Item id="91028" name="Dodatkowe znaki słów:"/>
+				<Item id="91029" name="Domyślny język (pusty = brak):"/>
+				<Item id="91032" name="Korzystanie z domyślnego folderu kopii zapasowych."/>
+				<Item id="91033" name="Kopie zapasowe są usuwane po zapisaniu lub zamknięciu pliku."/>
+				<Item id="91034" name="Obowiązuje natychmiast.Panele już otwarte zachowują swój stary odcień paska tytułowego do czasu ponownego otwarcia."/>
+				<Item id="91035" name="Zmiany kapsułek obowiązują po ponownym uruchomieniu;grupa Wtyczki aktualizuje się natychmiast."/>
+				<Item id="91036" name="Nieprawidłowe rozszerzenie — użyj np.„.foo”"/>
+				<Item id="91037" name="Już w rozszerzonym stole"/>
+				<Item id="91038" name="Wpisz wyszukiwane hasło i wybierz katalog."/>
+				<Item id="91040" name="Użyj katalogu bieżącego pliku"/>
+				<Item id="91041" name="Nie znaleziono żadnych dopasowań."/>
+				<Item id="91042" name="Proszę wybrać katalog."/>
+				<Item id="91044" name="Wyczyść wyniki"/>
+				<Item id="91045" name="Zamknij filtr"/>
+				<Item id="91055" name="Uruchamianie makro"/>
+				<Item id="91056" name="Uruchamiam makro…"/>
+				<Item id="91065" name="Zatwierdzenie powiodło się."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(bez repozytorium git)"/>
+				<Item id="91069" name="Odśwież katalog"/>
+				<Item id="91070" name="Style globalne"/>
+				<Item id="91071" name="Klucz:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Wyszukaj program…"/>
+				<Item id="91077" name="Wstaw zmienną ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Widok podzielony"/>
+				<Item id="91079" name="Ukryj podzielony widok"/>
+				<Item id="91080" name="Odłącz"/>
+				<Item id="91081" name="Zadokuj z powrotem"/>
+				<Item id="91082" name="Sortuj alfabetycznie"/>
+				<Item id="91083" name="Przeanalizuj ponownie bieżący dokument"/>
+				<Item id="91084" name="Pokaż określone znaki (spacja, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Więcej elementów paska narzędzi"/>
+				<Item id="91087" name="Nazwa karty:"/>
+				<Item id="91088" name="format strftime (np. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Znajdź dowolny znak z punktem kodowym w zakresie:"/>
+				<Item id="91090" name="Min.:"/>
+				<Item id="91091" name="Maks.:"/>
+				<Item id="91092" name="Polecenie przeglądarki (np. „odważny”, „objawienie” lub pełna ścieżka):"/>
+				<Item id="91093" name="Rozmiar tekstu wydruku (w punktach względem edytora):"/>
+				<Item id="91095" name="Do sprawdzenia dostępności aktualizacji wymagane jest polecenie „curl”."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

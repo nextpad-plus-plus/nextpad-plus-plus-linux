@@ -7070,7 +7070,7 @@ static void action_command_palette(GSimpleAction *a, GVariant *p, gpointer u) {
 
     if (!g_cmd_dialog) {
         g_cmd_dialog = gtk_dialog_new();
-        gtk_window_set_title(GTK_WINDOW(g_cmd_dialog), i18n_translate("Command Palette"));
+        gtk_window_set_title(GTK_WINDOW(g_cmd_dialog), i18n_translate("Command Palette…"));
         gtk_window_set_transient_for(GTK_WINDOW(g_cmd_dialog), GTK_WINDOW(g_window));
         gtk_window_set_modal(GTK_WINDOW(g_cmd_dialog), TRUE);
         gtk_window_set_decorated(GTK_WINDOW(g_cmd_dialog), TRUE);
@@ -7170,10 +7170,14 @@ static void action_change_search_engine(GSimpleAction *a, GVariant *p,
     GtkWidget *ca = gtk_dialog_get_content_area(GTK_DIALOG(dlg));
     gtk_container_set_border_width(GTK_CONTAINER(ca), 12);
     gtk_box_set_spacing(GTK_BOX(ca), 8);
+    /* npplnx-5g7 — catalog row 90307 is single-line; wrap replaces the
+     * old hand-placed newline so the dialog keeps its width. */
     GtkWidget *lbl = gtk_label_new(i18n_translate(
-        "Search URL — use %s as the query placeholder\n"
-        "(or omit it to append the query at the end):"));
+        "Enter the search URL. Use %s as the query placeholder "
+        "(or append the query at the end):"));
     gtk_label_set_xalign(GTK_LABEL(lbl), 0.0f);
+    gtk_label_set_wrap(GTK_LABEL(lbl), TRUE);
+    gtk_label_set_max_width_chars(GTK_LABEL(lbl), 56);
     GtkWidget *entry = gtk_entry_new();
     gtk_entry_set_width_chars(GTK_ENTRY(entry), 48);
     gtk_editable_set_text(GTK_EDITABLE(entry),

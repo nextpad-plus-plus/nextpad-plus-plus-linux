@@ -1877,6 +1877,150 @@ Toto dialógové okno môžete neskôr znovu aktivovať v Predvoľbách."/>
 				<Item id="90467" name="Ukončiť Nextpad++"/>
 				<Item id="90468" name="Uložiť aktuálne zaznamenané makro…"/>
 				<Item id="90469" name="Orezajte koncový priestor a uložte"/>
+				<Item id="90470" name="Všetky tlačidlá doplnkov sú skryté, takže kapsula pluginov sa na paneli s nástrojmi nezobrazuje."/>
+				<Item id="90471" name="nenačítané"/>
+				<Item id="90472" name="%@ (obnovené)"/>
+				<Item id="90473" name="Synchronizácia zariadenia"/>
+				<Item id="90474" name="Pokračujte v práci s otvorenými kartami na inom zariadení. Každé zariadenie publikuje svoju reláciu do synchronizovaného priečinka; kým toto nezapnete, nič sa nezdieľa."/>
+				<Item id="90476" name="Priečinok Nextpad++ iCloud"/>
+				<Item id="90477" name="Použiť priečinok:"/>
+				<Item id="90478" name="Zahrnúť neupravené otvorené súbory"/>
+				<Item id="90479" name="Názov tohto zariadenia:"/>
+				<Item id="90480" name="Zariadenia zobrazené v tejto oblasti synchronizácie:"/>
+				<Item id="90481" name="Zabudnite…"/>
+				<Item id="90482" name="Chcete zabudnúť na zariadenie „%@“?"/>
+				<Item id="90483" name="Tým sa odstráni zverejnená relácia a snímky z oblasti synchronizácie. Súbory na tomto zariadení nie sú ovplyvnené."/>
+				<Item id="90484" name="Zabudnite na zariadenie"/>
+				<Item id="90485" name="Naposledy zverejnené: %@"/>
+				<Item id="90486" name="Zatiaľ nič zverejnené."/>
+				<Item id="90487" name="iCloud nie je k dispozícii – vyberte namiesto toho priečinok."/>
+				<Item id="90488" name="z novšieho Nextpad++"/>
+				<Item id="90489" name="%ld kariet (upravených %ld)"/>
+				<Item id="90490" name="Oblasť synchronizácie: %@"/>
+				<Item id="90491" name="Vyberte priečinok, s ktorým sa synchronizujú ostatné zariadenia"/>
+				<Item id="90492" name="Zatiaľ žiadne iné zariadenia."/>
+				<Item id="90493" name="Pokračovať z %@ (karty: %ld, upravené: %ld)…"/>
+				<Item id="90494" name="Duplikovať snímku na úpravu"/>
+				<Item id="90495" name="Relácia tohto zariadenia už nie je k dispozícii."/>
+				<Item id="90496" name="Pokračovať z „%@“?"/>
+				<Item id="90497" name="%ld otvorené priamo · %ld iba na čítanie zo snímky · %ld nedostupné"/>
+				<Item id="90498" name="Túto reláciu zverejnil novší Nextpad++ – všetky karty sa otvárajú zo snímok iba na čítanie."/>
+				<Item id="90499" name="%@ – priamo otvorí lokálny súbor"/>
+				<Item id="90500" name="%@ – len na čítanie zo snímky"/>
+				<Item id="90501" name="%@ – iba na tomto zariadení"/>
+				<Item id="90502" name="Pokračovať"/>
+				<Item id="90503" name="%@ – od %@"/>
+				<Item id="90504" name="Karty (počet: %ld) boli preskočené – snímka ešte nie je úplne synchronizovaná."/>
+				<Item id="90505" name="otvoriť len na čítanie – preskočené"/>
+				<Item id="90506" name="nie UTF-8 – preskočené"/>
+				<Item id="90507" name="Chcete zdieľať „%@“ vo svojich zariadeniach?"/>
+				<Item id="90508" name="Nextpad++ pridá malý súbor so značkou .nextpad-root, aby sa súbory tohto priečinka otvorili na mieste na vašich ostatných zariadeniach, keď sa synchronizuje samotný priečinok. Značku môžete kedykoľvek odstrániť."/>
+				<Item id="90509" name="Pridať značku"/>
+				<Item id="90510" name="Nie pre tento priečinok"/>
+				<Item id="90511" name="K dispozícii je novšia relácia: %ld kariet, %ld upravených."/>
+				<Item id="90512" name="Pokračovať…"/>
+				<Item id="90513" name="%@ – otvorí lokálny súbor priamo, ale lokálny súbor sa líši"/>
+				<Item id="90514" name="Upravené na zariadení %@"/>
+				<Item id="90515" name="„%@“ bolo upravené na zariadení %@ %@."/>
+				<Item id="90516" name="„%@“ bolo upravené na zariadení %@."/>
+				<Item id="90517" name="Táto karta je tu len na čítanie, takže úpravy na ňu nemožno použiť."/>
+				<Item id="90518" name="Odvtedy sa tu zmenila aj táto záložka. Použiť nahradí vašu verziu (Späť ju vráti späť).Pred zlúčením najprv porovnajte."/>
+				<Item id="90519" name="Porovnajte verzie…"/>
+				<Item id="90520" name="Ponechajte si moju verziu"/>
+				<Item id="90521" name="%@ – upravené na zariadení %@"/>
+				<Item id="90522" name="„%@“ bola upravená na zariadení %@, ale táto karta tu nie je otvorená."/>
+				<Item id="90523" name="Otvorte súbor a skontrolujte"/>
+				<Item id="90524" name="Otvoriť ako nová karta"/>
+				<Item id="90525" name="Zahodiť túto úpravu"/>
+				<Item id="90526" name="Skontrolujte úpravu položky „%@“ od používateľa %@…"/>
+				<Item id="90527" name="Jeho neskontrolované úpravy (počet: %ld) na vašich kartách budú tiež zahodené."/>
+				<Item id="90528" name="Ďalšie zariadenie"/>
+				<Item id="90529" name="„%@“ má konfliktnú verziu"/>
+				<Item id="90530" name="„%@“ má %ld konfliktných verzií"/>
+				<Item id="90531" name="Iné zariadenie uložilo inú verziu, zatiaľ čo toto sa tiež zmenilo:"/>
+				<Item id="90532" name="Táto karta obsahuje aj neuložené zmeny."/>
+				<Item id="90533" name="Použiť verziu z %@"/>
+				<Item id="90534" name="Ponechajte obe verzie"/>
+				<Item id="90535" name="Konflikt sa nepodarilo vyriešiť"/>
+				<Item id="90536" name="Obe verzie zachované"/>
+				<Item id="90537" name="Druhá verzia bola uložená vedľa tohto súboru ako:"/>
+				<Item id="90538" name="%@ – upraviteľná kópia, úpravy sa odošlú späť"/>
+				<Item id="90539" name="%@ – od %@, úpravy sa odosielajú späť"/>
+				<Item id="90540" name="Úpravu sa nepodarilo odoslať do zariadenia %@"/>
+				<Item id="90541" name="Tento priečinok obsahuje nastavenia samotného Nextpad++ – vyberte iný synchronizačný priečinok."/>
+				<Item id="90542" name="Záložný priečinok sa nachádza v tejto oblasti synchronizácie – presuňte jeden z nich na iné miesto."/>
+				<Item id="90543" name="Nie je možné tam ukladať zálohy"/>
+				<Item id="90544" name="Tento priečinok sa nachádza v priečinku relácií v oblasti synchronizácie zariadenia, kde sa automaticky spravujú a čistia synchronizované relácie – zálohy, ktoré sú tam uložené, by sa odstránili. Vyberte iný priečinok."/>
+				<Item id="90545" name="%ld otvoriť priamo · %ld ako upraviteľné kópie · %ld nedostupné"/>
+				<Item id="90546" name="%@ – priamo otvorí lokálny súbor · %@"/>
+				<Item id="90547" name="%@ – otvorí miestny súbor priamo, ale miestny súbor sa líši · %@"/>
+				<Item id="90548" name="Vaše neodoslané úpravy (počet: %ld) na ich kartách budú tiež zahodené."/>
+				<Item id="90549" name="Vyhľadávanie v súboroch bolo zrušené: %ld zhôd v %ld súboroch."/>
+				<Item id="90550" name="Vyhľadávanie v projektoch bolo zrušené: zhody v počte %ld v súboroch v počte %ld."/>
+				<Item id="90551" name="Prebieha zrušenie vyhľadávania..."/>
+				<Item id="90552" name="preskočené, pretože súbor nebolo možné prečítať"/>
+				<Item id="90553" name="preskočené, pretože výsledok nemožno uložiť v kódovaní súboru (%@) bez straty údajov"/>
+				<Item id="90554" name="preskočené, pretože súbor sa nedekódoval čisto, takže jeho prepisovanie by mohlo zmeniť ďalšie bajty"/>
+				<Item id="90555" name="Aktuálne otvorené dokumenty"/>
+				<Item id="90556" name="Upravené"/>
+				<Item id="90557" name="Pripnuté"/>
+				<Item id="90558" name="Karta %ld z %ld"/>
+				<Item id="90559" name="Zatvoriť kartu"/>
+				<Item id="91002" name="Kontrola pravopisu pri písaní"/>
+				<Item id="91004" name="Normálny text"/>
+				<Item id="91007" name="Kláves Backspace odstráni jednu úroveň odsadenia"/>
+				<Item id="91008" name="Štýl skladania:"/>
+				<Item id="91009" name="Odsadenie vľavo (px):"/>
+				<Item id="91010" name="Odsadenie vpravo (px):"/>
+				<Item id="91013" name="Štandardné ikony (klasická sada bez ohľadu na režim)"/>
+				<Item id="91014" name="Smerujte správy doplnku do editorov rozdeleného zobrazenia"/>
+				<Item id="91017" name="Potlačiť dialógové okno s upozornením na veľký súbor"/>
+				<Item id="91025" name="Vyberte v celom dokumente"/>
+				<Item id="91028" name="Znaky slov navyše:"/>
+				<Item id="91029" name="Predvolený jazyk (prázdne = žiadne):"/>
+				<Item id="91032" name="Použitie predvoleného priečinka zálohy."/>
+				<Item id="91033" name="Zálohy sa odstránia pri uložení alebo zatvorení súboru."/>
+				<Item id="91034" name="Platí okamžite.Panely, ktoré sú už otvorené, si zachovajú starý odtieň záhlavia, kým sa znova neotvoria."/>
+				<Item id="91035" name="Zmeny kapsuly sa prejavia po reštarte;skupina Plugins sa okamžite aktualizuje."/>
+				<Item id="91036" name="Neplatné rozšírenie — použite napr.&quot;.foo&quot;"/>
+				<Item id="91037" name="Už v tabuľke rozšírenia"/>
+				<Item id="91038" name="Zadajte hľadaný výraz a vyberte adresár."/>
+				<Item id="91040" name="Použiť adresár aktuálneho súboru"/>
+				<Item id="91041" name="Nenašli sa žiadne zhody."/>
+				<Item id="91042" name="Vyberte adresár."/>
+				<Item id="91044" name="Vymazať výsledky"/>
+				<Item id="91045" name="Zatvorte filter"/>
+				<Item id="91055" name="Spustené makro"/>
+				<Item id="91056" name="Spúšťa sa makro…"/>
+				<Item id="91065" name="Záväzok bol úspešný."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(žiadne git repo)"/>
+				<Item id="91069" name="Obnoviť katalóg"/>
+				<Item id="91070" name="Globálne štýly"/>
+				<Item id="91071" name="kľúč:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Prehľadávať program…"/>
+				<Item id="91077" name="Vložiť premennú ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Rozdelené zobrazenie"/>
+				<Item id="91079" name="Skryť rozdelené zobrazenie"/>
+				<Item id="91080" name="Oddeliť"/>
+				<Item id="91081" name="Dock späť"/>
+				<Item id="91082" name="Zoradiť podľa abecedy"/>
+				<Item id="91083" name="Spracovanie aktuálneho dokumentu"/>
+				<Item id="91084" name="Zobraziť špecifické znaky (medzerník, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Viac položiek panela s nástrojmi"/>
+				<Item id="91087" name="Názov karty:"/>
+				<Item id="91088" name="formát strftime (napr. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Nájdite ľubovoľný znak s kódovým bodom v rozsahu:"/>
+				<Item id="91090" name="min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Príkaz prehliadača (napr. „brave“, „epiphany“ alebo úplná cesta):"/>
+				<Item id="91093" name="Veľkosť textu tlače (body, vzhľadom na editor):"/>
+				<Item id="91095" name="Na kontrolu aktualizácií je potrebný príkaz 'curl'."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

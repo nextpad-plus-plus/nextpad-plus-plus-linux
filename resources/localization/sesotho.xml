@@ -1887,6 +1887,150 @@ O ka kenya tshebetsong puisano ena hape ho Dikgethollo hamorao."/>
 				<Item id="90467" name="Tlohela Nextpad++"/>
 				<Item id="90468" name="Boloka Macro e Rekotiloeng Hona Joale..."/>
 				<Item id="90469" name="Fokotsa Sebaka sa ho Tsamaisa 'me u se boloke"/>
+				<Item id="90470" name="Likonopo tsohle tsa plugin li patiloe, kahoo capsule ea Plugins ha e bontšoe ka har'a toolbar."/>
+				<Item id="90471" name="e sa kenngoeng"/>
+				<Item id="90472" name="%@ (e folile)"/>
+				<Item id="90473" name="Sesebediswa Sync"/>
+				<Item id="90474" name="Tsoela pele ho sebetsa ka li-tab tsa hau tse butsoeng sesebelisoa se seng. Sesebelisoa se seng le se seng se phatlalatsa nako ea sona foldareng e lumellanang; ha ho letho le arolelanoang ho fihlela o bulela sena."/>
+				<Item id="90476" name="Nextpad++ iCloud sephutheli"/>
+				<Item id="90477" name="Sebelisa sephutheli:"/>
+				<Item id="90478" name="Kenyelletsa lifaele tse butsoeng tse sa fetoloang"/>
+				<Item id="90479" name="Lebitso la sesebelisoa sena:"/>
+				<Item id="90480" name="Lisebelisoa tse bonoang sebakeng sena sa khokahano:"/>
+				<Item id="90481" name="Lebala…"/>
+				<Item id="90482" name="Na u batla ho lebala sesebelisoa &quot;%@&quot;?"/>
+				<Item id="90483" name="Sena se tlosa karolo ea eona e hatisitsoeng le linepe sebakeng sa sync. Lifaele tse sesebelisoa seo ha li amehe."/>
+				<Item id="90484" name="Lebala sesebelisoa"/>
+				<Item id="90485" name="E qetetse ho hatisoa: %@"/>
+				<Item id="90486" name="Ha ho letho le hatisitsoeng."/>
+				<Item id="90487" name="iCloud ha e fumanehe — khetha sephutheli ho fapana le hoo."/>
+				<Item id="90488" name="ho tsoa ho e ncha Nextpad++"/>
+				<Item id="90489" name="%ld li-tab (%ld li fetotsoe)"/>
+				<Item id="90490" name="Sebaka sa khokahano: %@"/>
+				<Item id="90491" name="Khetha foldara eo lisebelisoa tse ling li hokahaneng le eona"/>
+				<Item id="90492" name="Ha ho lisebelisoa tse ling hajoale."/>
+				<Item id="90493" name="Tsoela pele ho tsoa ho %@ (li-tab tse%ld, %ld li fetotsoe)…"/>
+				<Item id="90494" name="Duplicate Snapshot bakeng sa Editing"/>
+				<Item id="90495" name="Nako ea sesebelisoa seo ha e sa le teng."/>
+				<Item id="90496" name="Na o tswelapele ho tswa ho “%@”?"/>
+				<Item id="90497" name="%ld bula ka kotloloho · %ld bala feela ho tsoa sets'oaneng · %ld ha e fumanehe"/>
+				<Item id="90498" name="Seboka sena se hatisitsoe ke Nextpad++ e ncha - li-tabo tsohle li butsoe hore li baloe feela ho tsoa ho li-snapshots."/>
+				<Item id="90499" name="%@ — e bula faele ea lehae ka kotloloho"/>
+				<Item id="90500" name="%@ — bala feela ho tsoa ho senepe"/>
+				<Item id="90501" name="%@ — sesebelisoa seo feela"/>
+				<Item id="90502" name="Tsoela pele"/>
+				<Item id="90503" name="%@ — ho tsoa ho %@"/>
+				<Item id="90504" name="%ld li-tabo li tlositsoe — senepe ha se so hokahanngoa ka botlalo."/>
+				<Item id="90505" name="bula joalo ka bala-feela - e tlotsoe"/>
+				<Item id="90506" name="eseng UTF-8 - e tlotsoe"/>
+				<Item id="90507" name="Abelana &quot;%@&quot; lisebelisoa tsohle tsa hau?"/>
+				<Item id="90508" name="Nextpad++ e eketsa .nextpad-root faele e nyane ea lesupa hore lifaele tsa foldara ena li bulehe sebakeng sa hau ho lisebelisoa tse ling ha sephutheli ka bosona se hokahantsoe. O ka hlakola lesupa neng kapa neng."/>
+				<Item id="90509" name="Kenya Lesupa"/>
+				<Item id="90510" name="Eseng bakeng sa Sephutheli Sena"/>
+				<Item id="90511" name="Lenaneo le lecha le teng: %ld li-tab, %ld tse fetotsoeng."/>
+				<Item id="90512" name="Tsoela pele..."/>
+				<Item id="90513" name="%@ — e bula faele ea lehae ka kotloloho, empa faele ea lehae ea fapana"/>
+				<Item id="90514" name="E fetotsoe sesebelisoa %@"/>
+				<Item id="90515" name="&quot;%@&quot; e fetotsoe sesebelisoa %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; e fetotsoe sesebelisoa %@."/>
+				<Item id="90517" name="Thebo ena e baloa feela mona, kahoo phetoho e ke ke ea sebelisoa ho eona."/>
+				<Item id="90518" name="Taba ena le eona e fetohile mona ho tloha ka nako eo. Sebelisa sebaka sa mofuta oa hau (Etsolla e khutlisa).Bapisa pele ho kopanya."/>
+				<Item id="90519" name="Bapisa mefuta…"/>
+				<Item id="90520" name="Boloka phetolelo ea ka"/>
+				<Item id="90521" name="%@ — e fetotsoe sesebelisoa %@"/>
+				<Item id="90522" name="“%@” e fetotsoe sesebelisoa %@, empa thepo eo ha e ea buloa mona."/>
+				<Item id="90523" name="Bula Faele le Tlhahlobo"/>
+				<Item id="90524" name="Bula joalo ka Thebo e Ncha"/>
+				<Item id="90525" name="Lahla phetoho ena"/>
+				<Item id="90526" name="Hlahloba liphetoho ho &quot;%@&quot; ho tsoa ho %@..."/>
+				<Item id="90527" name="Liphetoho tsa eona tse %ld tse sa hlahlojoang ho li-tab tsa hau le tsona li tla lahloa."/>
+				<Item id="90528" name="Sesebelisoa se seng"/>
+				<Item id="90529" name="&quot;%@&quot; e na le mofuta o hananang"/>
+				<Item id="90530" name="&quot;%@&quot; e na le %ld mefuta e hanyetsanang"/>
+				<Item id="90531" name="Sesebelisoa se seng se bolokile mofuta o fapaneng ha sena se ntse se fetoha:"/>
+				<Item id="90532" name="Taba ena e boetse e na le liphetoho tse sa bolokoang."/>
+				<Item id="90533" name="Sebelisa mofuta oa %@"/>
+				<Item id="90534" name="Boloka liphetolelo ka bobeli"/>
+				<Item id="90535" name="E hlolehile ho rarolla khohlano"/>
+				<Item id="90536" name="Ka bobeli liphetolelo bolokoa"/>
+				<Item id="90537" name="Mofuta o mong o bolokiloe haufi le faele ena e le:"/>
+				<Item id="90538" name="%@ — kopi e ka fetolehang, liphetoho li khutlisetsoa morao"/>
+				<Item id="90539" name="%@ — ho tsoa ho %@, liphetoho li khutlisetsoa morao"/>
+				<Item id="90540" name="E hlolehile ho romela liphetoho ho sesebelisoa %@"/>
+				<Item id="90541" name="Sephutheli sena se na le litlhophiso tsa Nextpad++ ka boeona — khetha sephutheli se fapaneng sa khokahano."/>
+				<Item id="90542" name="Foldara ea &quot;backup&quot; e ka har'a sebaka sena sa sync - isa e 'ngoe ea tsona sebakeng se seng."/>
+				<Item id="90543" name="Li-backups ha li khone ho bolokoa moo"/>
+				<Item id="90544" name="Foldara eo e ka har'a foldara ea &quot;Device Sync&quot; ea &quot;Device Sync&quot; moo linako tse lumellanang li laoloang le ho hloekisoa ka bo eona - li-backups tse bolokiloeng moo li tla hlakoloa. Khetha sephutheli se fapaneng."/>
+				<Item id="90545" name="%ld bula ka kotloloho · %ld joalo ka likopi tse ka fetolehang · %ld ha e fumanehe"/>
+				<Item id="90546" name="%@ — e bula faele ea lehae ka kotloloho · %@"/>
+				<Item id="90547" name="%@ — e bula faele ea lehae ka kotloloho, empa faele ea lehae ea fapana · %@"/>
+				<Item id="90548" name="Liphetoho tse %ld tse sa romelloang ho li-tab tsa eona le tsona li tla lahloa."/>
+				<Item id="90549" name="Patlisiso ea lifaele e hlakotsoe: %ld tse tšoanang ho (li)faele tse %ld."/>
+				<Item id="90550" name="Patlisiso ea mesebetsi e hlakotsoe: %ld tse tšoanang ho (li)faele tse %ld."/>
+				<Item id="90551" name="E hlakola patlisiso..."/>
+				<Item id="90552" name="e tlotsoe hobane faele ha e ea baloa"/>
+				<Item id="90553" name="e tlositsoe hobane sephetho se ka se bolokehe khoutong ea faele (%@) ntle le tahlehelo ea data"/>
+				<Item id="90554" name="e tlohile hobane faele ha ea ka ea khetholla ka mokhoa o hloekileng, kahoo ho e ngola hape ho ka fetola li-byte tse ling"/>
+				<Item id="90555" name="Litokomane tse butsoeng hajoale"/>
+				<Item id="90556" name="Fetisitsoe"/>
+				<Item id="90557" name="E kentsoe"/>
+				<Item id="90558" name="Thebo ea %ld ea %ld"/>
+				<Item id="90559" name="Koala tab"/>
+				<Item id="91002" name="Ho hlahloba mopeleto ha o ntse o ngola"/>
+				<Item id="91004" name="Mongolo o tlwaelehileng"/>
+				<Item id="91007" name="Senotlolo sa Backspace se tlosa boemo bo le bong ba indent"/>
+				<Item id="91008" name="Mena mokhoa:"/>
+				<Item id="91009" name="Ka ho le letšehali (px):"/>
+				<Item id="91010" name="Ho tšela ka ho le letona (px):"/>
+				<Item id="91013" name="Li-icon tsa maemo a holimo (mode-agnostic classic set)"/>
+				<Item id="91014" name="Tseba melaetsa ea plugin ho arola bahlophisi ba pono"/>
+				<Item id="91017" name="Tobetsa puisano ea tlhokomeliso ea lifaele tse kholo"/>
+				<Item id="91025" name="Khetha ho pholletsa le tokomane eohle"/>
+				<Item id="91028" name="Litlhaku tse ling tsa mantsoe:"/>
+				<Item id="91029" name="Puo ea kamehla (ha e na letho = ha e eo):"/>
+				<Item id="91032" name="Ho sebelisa foldara ea &quot;backup&quot; ea kamehla."/>
+				<Item id="91033" name="Li-backups lia tlosoa ha faele e bolokoa kapa e koetsoe."/>
+				<Item id="91034" name="E sebetsa hang-hang.Liphanele tse seng li butsoe li boloke moriti oa tsona oa khale oa &quot;bar-bar&quot; ho fihlela o buloa hape."/>
+				<Item id="91035" name="Liphetoho tsa capsule li sebetsa ka mor'a ho qala bocha;sehlopha sa li-plugins se ntlafatsa hang-hang."/>
+				<Item id="91036" name="Ha se katoloso e nepahetseng - sebelisa mohlala.&quot;.foo&quot;"/>
+				<Item id="91037" name="E se e le tafoleng ea katoloso"/>
+				<Item id="91038" name="Kenya lentsoe la ho batla ebe u khetha directory."/>
+				<Item id="91040" name="Sebelisa lethathamo la lifaele tsa hajoale"/>
+				<Item id="91041" name="Ha ho tse tšoanang."/>
+				<Item id="91042" name="Ka kopo, khetha lethathamo."/>
+				<Item id="91044" name="Hlakileng Liphetho"/>
+				<Item id="91045" name="Koala sefe"/>
+				<Item id="91055" name="Ho matha Macro"/>
+				<Item id="91056" name="E sebetsa ka bongata…"/>
+				<Item id="91065" name="Boitlamo bo atlehile."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ha ho na git repo)"/>
+				<Item id="91069" name="Hlahisa lethathamo la libuka"/>
+				<Item id="91070" name="Mekhoa ea Lefatše"/>
+				<Item id="91071" name="Senotlolo:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Batla lenaneo…"/>
+				<Item id="91077" name="Kenya phapang ($(FULL_CURRENT_PATH), $(CURRENT_WORD), ...)"/>
+				<Item id="91078" name="Pono e arohaneng"/>
+				<Item id="91079" name="Pata pono e arohaneng"/>
+				<Item id="91080" name="Hlakola"/>
+				<Item id="91081" name="Boema-kepe morao"/>
+				<Item id="91082" name="Hlopha ho latela alfabeta"/>
+				<Item id="91083" name="Fetola tokomane ea hajoale"/>
+				<Item id="91084" name="Hlahisa litlhaku tse ikhethileng (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Lintho tse ling tsa toolbar"/>
+				<Item id="91087" name="Lebitso la thebo:"/>
+				<Item id="91088" name="sebopeho sa strftime (mohlala, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Fumana sebapali leha e le sefe se nang le codepoint sebakeng:"/>
+				<Item id="91090" name="Mots:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Taelo ea sebatli (mohlala, &quot;sebete&quot;, &quot;epiphany&quot;, kapa tsela e felletseng):"/>
+				<Item id="91093" name="Boholo ba mongolo (lintlha, bo amanang le mohlophisi):"/>
+				<Item id="91095" name="Taelo ea 'curl' ea hlokahala ho lekola lintlafatso."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

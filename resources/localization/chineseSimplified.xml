@@ -1879,6 +1879,150 @@ Translation note:
 				<Item id="90467" name="退出 Nextpad++"/>
 				<Item id="90468" name="保存当前录制的宏..."/>
 				<Item id="90469" name="修剪尾随空格并保存"/>
+				<Item id="90470" name="所有插件按钮都是隐藏的，因此插件胶囊不会显示在工具栏中。"/>
+				<Item id="90471" name="未加载"/>
+				<Item id="90472" name="%@（已恢复）"/>
+				<Item id="90473" name="设备同步"/>
+				<Item id="90474" name="继续使用另一台设备上打开的标签页。每个设备将其会话发布到同步文件夹；在您打开此功能之前，不会共享任何内容。"/>
+				<Item id="90476" name="Nextpad++ iCloud 文件夹"/>
+				<Item id="90477" name="使用文件夹："/>
+				<Item id="90478" name="包含未修改的打开文件"/>
+				<Item id="90479" name="该设备名称："/>
+				<Item id="90480" name="在此同步区域中看到的设备："/>
+				<Item id="90481" name="忘记…"/>
+				<Item id="90482" name="您想忘记设备“%@”吗？"/>
+				<Item id="90483" name="这将从同步区域中删除其已发布的会话和快照。该设备上的文件不受影响。"/>
+				<Item id="90484" name="忘记设备"/>
+				<Item id="90485" name="最后发布时间：%@"/>
+				<Item id="90486" name="尚未发布任何内容。"/>
+				<Item id="90487" name="iCloud 不可用 - 请选择一个文件夹。"/>
+				<Item id="90488" name="来自较新的 Nextpad++"/>
+				<Item id="90489" name="%ld 个标签页（%ld 个已修改）"/>
+				<Item id="90490" name="同步区域：%@"/>
+				<Item id="90491" name="选择其他设备同步的文件夹"/>
+				<Item id="90492" name="还没有其他设备。"/>
+				<Item id="90493" name="从 %@ 继续（%ld 个标签页，已修改 %ld 个）..."/>
+				<Item id="90494" name="复制快照以进行编辑"/>
+				<Item id="90495" name="该设备的会话不再可用。"/>
+				<Item id="90496" name="从“%@”继续？"/>
+				<Item id="90497" name="%ld 直接打开 · %ld 从快照只读 · %ld 不可用"/>
+				<Item id="90498" name="此会话由较新的 Nextpad++ 发布 - 所有标签页均从快照以只读方式打开。"/>
+				<Item id="90499" name="%@ — 直接打开本地文件"/>
+				<Item id="90500" name="%@ — 快照中的只读"/>
+				<Item id="90501" name="%@ — 仅在该设备上"/>
+				<Item id="90502" name="继续"/>
+				<Item id="90503" name="%@ — 来自%@"/>
+				<Item id="90504" name="已跳过 %ld 个标签页 — 快照尚未完全同步。"/>
+				<Item id="90505" name="以只读方式打开 — 已跳过"/>
+				<Item id="90506" name="不是 UTF-8 — 已跳过"/>
+				<Item id="90507" name="在您的设备上共享“%@”？"/>
+				<Item id="90508" name="Nextpad++ 添加一个小的 .nextpad-root 标记文件，以便在同步该文件夹本身时，该文件夹的文件可以在您的其他设备上就地打开。您可以随时删除标记。"/>
+				<Item id="90509" name="添加标记"/>
+				<Item id="90510" name="不适用于此文件夹"/>
+				<Item id="90511" name="有较新的会话可用：%ld 个标签页，已修改 %ld 个。"/>
+				<Item id="90512" name="继续…"/>
+				<Item id="90513" name="%@——直接打开本地文件，但本地文件不同"/>
+				<Item id="90514" name="在设备 %@ 上编辑"/>
+				<Item id="90515" name="“%@”已在设备 %@ %@ 上编辑。"/>
+				<Item id="90516" name="“%@”已在设备 %@ 上编辑。"/>
+				<Item id="90517" name="此标签页在此处是只读的，因此无法对其应用编辑。"/>
+				<Item id="90518" name="从那时起，此标签页也发生了变化。应用会替换您的版本（撤消会将其恢复）。先比较再合并。"/>
+				<Item id="90519" name="比较版本…"/>
+				<Item id="90520" name="保留我的版本"/>
+				<Item id="90521" name="%@ — 在设备 %@ 上编辑"/>
+				<Item id="90522" name="“%@”已在设备 %@ 上进行编辑，但该标签页未在此处打开。"/>
+				<Item id="90523" name="打开文件并查看"/>
+				<Item id="90524" name="作为新标签页打开"/>
+				<Item id="90525" name="放弃此编辑"/>
+				<Item id="90526" name="审阅对“%@”的编辑（来自 %@）…"/>
+				<Item id="90527" name="对您的标签页进行的 %ld 项未经审核的编辑也将被丢弃。"/>
+				<Item id="90528" name="另一台设备"/>
+				<Item id="90529" name="“%@”的版本有冲突"/>
+				<Item id="90530" name="“%@”有 %ld 个冲突版本"/>
+				<Item id="90531" name="另一台设备保存了不同的版本，而这台设备也发生了变化："/>
+				<Item id="90532" name="此标签页还有未保存的更改。"/>
+				<Item id="90533" name="使用 %@ 中的版本"/>
+				<Item id="90534" name="保留两个版本"/>
+				<Item id="90535" name="无法解决冲突"/>
+				<Item id="90536" name="两个版本均保留"/>
+				<Item id="90537" name="另一个版本保存在该文件旁边："/>
+				<Item id="90538" name="%@ — 可编辑副本，编辑内容将发回"/>
+				<Item id="90539" name="%@ — 来自 %@，编辑内容将发回"/>
+				<Item id="90540" name="无法将编辑内容发送到设备 %@"/>
+				<Item id="90541" name="此文件夹包含 Nextpad++ 本身的设置 - 选择不同的同步文件夹。"/>
+				<Item id="90542" name="备份文件夹位于此同步区域内 - 将其中一个文件夹移动到另一个位置。"/>
+				<Item id="90543" name="备份不能存储在那里"/>
+				<Item id="90544" name="该文件夹位于设备同步区域的会话文件夹内，同步会话将在其中自动管理和清理 - 存储在那里的备份将被删除。选择不同的文件夹。"/>
+				<Item id="90545" name="%ld 直接打开 · %ld 作为可编辑副本 · %ld 不可用"/>
+				<Item id="90546" name="%@ — 直接打开本地文件 · %@"/>
+				<Item id="90547" name="%@ — 直接打开本地文件，但本地文件不同 · %@"/>
+				<Item id="90548" name="您对其标签的 %ld 条未发送的编辑也将被丢弃。"/>
+				<Item id="90549" name="在文件中查找已取消：%ld 个匹配项，%ld 个文件。"/>
+				<Item id="90550" name="在项目中查找已取消：%ld 个匹配项，%ld 个文件。"/>
+				<Item id="90551" name="正在取消搜索..."/>
+				<Item id="90552" name="由于无法读取文件而被跳过"/>
+				<Item id="90553" name="已跳过，因为无法在不丢失数据的情况下以文件编码 (%@) 保存结果"/>
+				<Item id="90554" name="跳过，因为文件没有完全解码，因此重写它可能会更改其他字节"/>
+				<Item id="90555" name="当前打开的文档"/>
+				<Item id="90556" name="已修改"/>
+				<Item id="90557" name="已固定"/>
+				<Item id="90558" name="第 %ld 个标签页，共 %ld 个"/>
+				<Item id="90559" name="关闭标签页"/>
+				<Item id="91002" name="打字时进行拼写检查"/>
+				<Item id="91004" name="普通文本"/>
+				<Item id="91007" name="退格键可删除一级缩进"/>
+				<Item id="91008" name="折叠样式："/>
+				<Item id="91009" name="左内边距（px）："/>
+				<Item id="91010" name="右内边距 (px)："/>
+				<Item id="91013" name="标准图标（与模式无关的经典集）"/>
+				<Item id="91014" name="将插件消息路由到分割视图编辑器"/>
+				<Item id="91017" name="禁止大文件警告对话框"/>
+				<Item id="91025" name="在整个文档中选择"/>
+				<Item id="91028" name="额外的单词字符："/>
+				<Item id="91029" name="默认语言（空=无）："/>
+				<Item id="91032" name="使用默认备份文件夹。"/>
+				<Item id="91033" name="保存或关闭文件时，备份将被删除。"/>
+				<Item id="91034" name="立即适用。已打开的面板将保留其旧的标题栏阴影，直到重新打开。"/>
+				<Item id="91035" name="胶囊更改在重新启动后生效；插件组立即更新。"/>
+				<Item id="91036" name="不是有效的扩展名 - 使用例如“.foo”"/>
+				<Item id="91037" name="已在扩展表中"/>
+				<Item id="91038" name="输入搜索词并选择目录。"/>
+				<Item id="91040" name="使用当前文件的目录"/>
+				<Item id="91041" name="未找到匹配项。"/>
+				<Item id="91042" name="请选择一个目录。"/>
+				<Item id="91044" name="清晰的结果"/>
+				<Item id="91045" name="关闭过滤器"/>
+				<Item id="91055" name="运行宏"/>
+				<Item id="91056" name="运行宏..."/>
+				<Item id="91065" name="Commit succeeded."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="（没有 git 仓库）"/>
+				<Item id="91069" name="Refresh catalog"/>
+				<Item id="91070" name="Global Styles"/>
+				<Item id="91071" name="关键："/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="浏览程序..."/>
+				<Item id="91077" name="Insert variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="分割视图"/>
+				<Item id="91079" name="Hide split view"/>
+				<Item id="91080" name="分离"/>
+				<Item id="91081" name="Dock back"/>
+				<Item id="91082" name="按字母顺序排序"/>
+				<Item id="91083" name="Reparse current document"/>
+				<Item id="91084" name="Show specific characters (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="More toolbar items"/>
+				<Item id="91087" name="Tab name:"/>
+				<Item id="91088" name="strftime 格式（例如 %Y-%m-%d %H:%M）："/>
+				<Item id="91089" name="查找代码点在范围内的任何字符："/>
+				<Item id="91090" name="分钟："/>
+				<Item id="91091" name="最大："/>
+				<Item id="91092" name="Browser command (e.g. &quot;brave&quot;, &quot;epiphany&quot;, or a full path):"/>
+				<Item id="91093" name="Print text size (points, relative to the editor):"/>
+				<Item id="91095" name="The 'curl' command is required to check for updates."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

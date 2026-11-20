@@ -1264,6 +1264,150 @@ gan/by Aled Powell
 				<Item id="90467" name="Gadael Nextpad++"/>
 				<Item id="90468" name="Cadw'r Macro Presennol a Recordiwyd…"/>
 				<Item id="90469" name="Trimiwch y Gofod Traed ac Arbed"/>
+				<Item id="90470" name="Mae pob botwm ategyn wedi'i guddio, felly nid yw'r capsiwl Ategion yn cael ei ddangos yn y bar offer."/>
+				<Item id="90471" name="heb ei lwytho"/>
+				<Item id="90472" name="%@ (wedi'i adfer)"/>
+				<Item id="90473" name="Cysoni Dyfais"/>
+				<Item id="90474" name="Parhewch i weithio gyda'ch tabiau agored ar ddyfais arall. Mae pob dyfais yn cyhoeddi ei sesiwn i ffolder wedi'i gysoni; nid oes dim yn cael ei rannu nes i chi droi hwn ymlaen."/>
+				<Item id="90476" name="Nextpad++ iCloud ffolder"/>
+				<Item id="90477" name="Defnyddiwch ffolder:"/>
+				<Item id="90478" name="Cynnwys ffeiliau agored heb eu haddasu"/>
+				<Item id="90479" name="Enw'r ddyfais hon:"/>
+				<Item id="90480" name="Dyfeisiau a welir yn y maes cysoni hwn:"/>
+				<Item id="90481" name="Anghofiwch…"/>
+				<Item id="90482" name="Ydych chi am anghofio'r ddyfais “%@”?"/>
+				<Item id="90483" name="Mae hyn yn tynnu ei sesiwn cyhoeddedig a chipluniau o'r ardal cysoni. Nid yw ffeiliau ar y ddyfais honno'n cael eu heffeithio."/>
+				<Item id="90484" name="Anghofiwch ddyfais"/>
+				<Item id="90485" name="Cyhoeddwyd ddiwethaf: %@"/>
+				<Item id="90486" name="Dim wedi ei gyhoeddi eto."/>
+				<Item id="90487" name="Nid yw iCloud ar gael - dewiswch ffolder yn lle hynny."/>
+				<Item id="90488" name="o Nextpad++ mwy newydd"/>
+				<Item id="90489" name="%ld tab (%ld wedi'u haddasu)"/>
+				<Item id="90490" name="Ardal cysoni: %@"/>
+				<Item id="90491" name="Dewiswch y ffolder dyfeisiau eraill cysoni gyda"/>
+				<Item id="90492" name="Dim dyfeisiau eraill eto."/>
+				<Item id="90493" name="Parhau o %@ (%ld tabiau, %ld wedi'u haddasu)…"/>
+				<Item id="90494" name="Ciplun dyblyg ar gyfer Golygu"/>
+				<Item id="90495" name="Nid yw sesiwn y ddyfais honno ar gael bellach."/>
+				<Item id="90496" name="Parhau o “%@”?"/>
+				<Item id="90497" name="%ld agor yn uniongyrchol · %ld darllen-yn-unig o'r ciplun · %ld ddim ar gael"/>
+				<Item id="90498" name="Cyhoeddwyd y sesiwn hon gan Nextpad++ mwy newydd — mae pob tab yn agor darllen yn unig o gipluniau."/>
+				<Item id="90499" name="%@ — yn agor y ffeil leol yn uniongyrchol"/>
+				<Item id="90500" name="%@ — darllen yn unig o'r ciplun"/>
+				<Item id="90501" name="%@ — dim ond ar y ddyfais honno"/>
+				<Item id="90502" name="Parhau"/>
+				<Item id="90503" name="%@ — o %@"/>
+				<Item id="90504" name="%ld tab(iau) wedi'u hepgor - ciplun heb ei gysoni'n llawn eto."/>
+				<Item id="90505" name="agored fel darllen yn unig - hepgor"/>
+				<Item id="90506" name="nid UTF-8 - hepgor"/>
+				<Item id="90507" name="Rhannu “%@” ar draws eich dyfeisiau?"/>
+				<Item id="90508" name="Mae Nextpad++ yn ychwanegu ffeil marcio .nextpad-root fach fel bod ffeiliau'r ffolder hon yn agor yn eu lle ar eich dyfeisiau eraill pan fydd y ffolder ei hun wedi'i chysoni. Gallwch ddileu'r marciwr ar unrhyw adeg."/>
+				<Item id="90509" name="Ychwanegu Marciwr"/>
+				<Item id="90510" name="Nid ar gyfer Y Ffolder Hon"/>
+				<Item id="90511" name="Mae sesiwn mwy newydd ar gael: %ld tab, %ld wedi'i addasu."/>
+				<Item id="90512" name="Parhau…"/>
+				<Item id="90513" name="%@ — yn agor y ffeil leol yn uniongyrchol, ond mae'r ffeil leol yn wahanol"/>
+				<Item id="90514" name="Wedi'i olygu ar y ddyfais %@"/>
+				<Item id="90515" name="Cafodd “%@” ei olygu ar y ddyfais %@ %@."/>
+				<Item id="90516" name="Cafodd “%@” ei olygu ar y ddyfais %@."/>
+				<Item id="90517" name="Mae'r tab hwn yn ddarllen-yn-unig yma, felly ni ellir cymhwyso'r golygiad iddo."/>
+				<Item id="90518" name="Mae'r tab hwn hefyd wedi newid yma ers hynny. Mae Apply yn disodli'ch fersiwn (dadwneud yn dod ag ef yn ôl).Cymharwch y cyntaf i uno."/>
+				<Item id="90519" name="Cymharwch fersiynau…"/>
+				<Item id="90520" name="Cadwch fy fersiwn"/>
+				<Item id="90521" name="%@ — wedi'i olygu ar y ddyfais %@"/>
+				<Item id="90522" name="Cafodd “%@” ei olygu ar y ddyfais %@, ond nid yw'r tab hwnnw ar agor yma."/>
+				<Item id="90523" name="Agor Ffeil ac Adolygu"/>
+				<Item id="90524" name="Agor fel Tab Newydd"/>
+				<Item id="90525" name="Taflwch y golygiad hwn"/>
+				<Item id="90526" name="Adolygwch y golygiad i “%@” o %@…"/>
+				<Item id="90527" name="Bydd ei %ld golygiad(au) i'ch tabiau heb eu hadolygu yn cael eu taflu hefyd."/>
+				<Item id="90528" name="Dyfais arall"/>
+				<Item id="90529" name="Mae gan “%@” fersiwn sy'n gwrthdaro"/>
+				<Item id="90530" name="Mae gan “%@” %ld fersiwn sy’n gwrthdaro"/>
+				<Item id="90531" name="Arbedodd dyfais arall fersiwn wahanol tra newidiodd yr un hwn hefyd:"/>
+				<Item id="90532" name="Mae gan y tab hwn hefyd newidiadau heb eu cadw."/>
+				<Item id="90533" name="Defnyddiwch y fersiwn o %@"/>
+				<Item id="90534" name="Cadwch y ddau fersiwn"/>
+				<Item id="90535" name="Methu datrys y gwrthdaro"/>
+				<Item id="90536" name="Cadwyd y ddau fersiwn"/>
+				<Item id="90537" name="Cadwyd y fersiwn arall wrth ymyl y ffeil hon fel:"/>
+				<Item id="90538" name="%@ — copi golygadwy, golygiadau yn cael eu hanfon yn ôl"/>
+				<Item id="90539" name="%@ — o %@, anfonir golygiadau yn ôl"/>
+				<Item id="90540" name="Methu ag anfon y golygiad i'r ddyfais %@"/>
+				<Item id="90541" name="Mae'r ffolder hon yn cynnwys gosodiadau Nextpad++ ei hun - dewiswch ffolder cysoni gwahanol."/>
+				<Item id="90542" name="Mae'r ffolder wrth gefn y tu mewn i'r ardal gysoni hon - symudwch un ohonyn nhw i leoliad arall."/>
+				<Item id="90543" name="Ni ellir storio copïau wrth gefn yno"/>
+				<Item id="90544" name="Mae'r ffolder honno y tu mewn i ffolder sesiynau ardal Device Sync, lle mae sesiynau synced yn cael eu rheoli a'u glanhau'n awtomatig - byddai copïau wrth gefn sy'n cael eu storio yno yn cael eu dileu. Dewiswch ffolder gwahanol."/>
+				<Item id="90545" name="%ld agor yn uniongyrchol · %ld fel copïau y gellir eu golygu · %ld ddim ar gael"/>
+				<Item id="90546" name="%@ — yn agor y ffeil leol yn uniongyrchol · %@"/>
+				<Item id="90547" name="%@ — yn agor y ffeil leol yn uniongyrchol, ond mae'r ffeil leol yn wahanol · %@"/>
+				<Item id="90548" name="Bydd eich %ld golygiad(au) i'w dabiau heb eu hanfon yn cael eu taflu hefyd."/>
+				<Item id="90549" name="Cafodd y chwiliad mewn ffeiliau ei ganslo: %ld cyfateb(au) mewn %ld ffeil(iau)."/>
+				<Item id="90550" name="Cafodd y chwiliad mewn prosiectau ei ganslo: %ld cyfateb(au) mewn %ld ffeil(iau)."/>
+				<Item id="90551" name="Wrthi'n canslo'r chwiliad..."/>
+				<Item id="90552" name="wedi'i hepgor oherwydd nad oedd modd darllen y ffeil"/>
+				<Item id="90553" name="wedi'i hepgor oherwydd nad oes modd cadw'r canlyniad yn amgodiad y ffeil (%@) heb golli data"/>
+				<Item id="90554" name="wedi'i hepgor oherwydd nad oedd y ffeil yn dadgodio'n lân, felly gallai ei hailysgrifennu newid beit eraill"/>
+				<Item id="90555" name="Dogfennau sydd ar agor ar hyn o bryd"/>
+				<Item id="90556" name="Wedi'i addasu"/>
+				<Item id="90557" name="Wedi'i binio"/>
+				<Item id="90558" name="Tab %ld o %ld"/>
+				<Item id="90559" name="Caewch y tab"/>
+				<Item id="91002" name="Gwirio sillafu wrth deipio"/>
+				<Item id="91004" name="Testun arferol"/>
+				<Item id="91007" name="Mae bysell Backspace yn dileu un lefel mewnoliad"/>
+				<Item id="91008" name="Arddull plygu:"/>
+				<Item id="91009" name="Padin ar ôl (px):"/>
+				<Item id="91010" name="Padio i'r dde (px):"/>
+				<Item id="91013" name="Eiconau safonol (set glasurol modd-agnostig)"/>
+				<Item id="91014" name="Neges ategyn llwybr i olygyddion golwg hollti"/>
+				<Item id="91017" name="Atal deialog rhybudd ffeil fawr"/>
+				<Item id="91025" name="Dewiswch ar draws y ddogfen gyfan"/>
+				<Item id="91028" name="Siartiau geiriau ychwanegol:"/>
+				<Item id="91029" name="Iaith ddiofyn (gwag = dim):"/>
+				<Item id="91032" name="Gan ddefnyddio'r ffolder wrth gefn rhagosodedig."/>
+				<Item id="91033" name="Mae copïau wrth gefn yn cael eu tynnu pan fydd y ffeil yn cael ei chadw neu ei chau."/>
+				<Item id="91034" name="Yn berthnasol ar unwaith.Mae paneli sydd eisoes ar agor yn cadw eu hen gysgod bar teitl nes ei fod wedi'i ailagor."/>
+				<Item id="91035" name="Mae newidiadau capsiwl yn berthnasol ar ôl ailgychwyn;mae'r grŵp Ategion yn diweddaru ar unwaith."/>
+				<Item id="91036" name="Ddim yn estyniad dilys — defnydd e.e.&quot;.foo&quot;"/>
+				<Item id="91037" name="Eisoes yn y tabl estyniad"/>
+				<Item id="91038" name="Rhowch derm chwilio a dewiswch gyfeiriadur."/>
+				<Item id="91040" name="Defnyddiwch gyfeiriadur y ffeil gyfredol"/>
+				<Item id="91041" name="Heb ganfod unrhyw beth sy'n cyfateb."/>
+				<Item id="91042" name="Dewiswch gyfeiriadur."/>
+				<Item id="91044" name="Canlyniadau Clir"/>
+				<Item id="91045" name="Cau'r hidlydd"/>
+				<Item id="91055" name="Rhedeg Macro"/>
+				<Item id="91056" name="Yn rhedeg macro…"/>
+				<Item id="91065" name="Llwyddodd Commit."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(dim git repo)"/>
+				<Item id="91069" name="Adnewyddu'r catalog"/>
+				<Item id="91070" name="Arddulliau Byd-eang"/>
+				<Item id="91071" name="Allwedd:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Pori am raglen…"/>
+				<Item id="91077" name="Mewnosod newidyn ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Golygfa Hollti"/>
+				<Item id="91079" name="Cuddio golwg hollt"/>
+				<Item id="91080" name="Datgysylltu"/>
+				<Item id="91081" name="Doc yn ôl"/>
+				<Item id="91082" name="Trefnu yn nhrefn yr wyddor"/>
+				<Item id="91083" name="Ail-wneud y ddogfen gyfredol"/>
+				<Item id="91084" name="Dangos nodau penodol (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Mwy o eitemau bar offer"/>
+				<Item id="91087" name="Enw tab:"/>
+				<Item id="91088" name="strftime format (e.g. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Dewch o hyd i unrhyw nod gyda phwynt cod mewn ystod:"/>
+				<Item id="91090" name="Isafswm:"/>
+				<Item id="91091" name="Uchafswm:"/>
+				<Item id="91092" name="Gorchymyn porwr (e.e. &quot;dewr&quot;, &quot;epiphany&quot;, neu lwybr llawn):"/>
+				<Item id="91093" name="Argraffu maint y testun (pwyntiau, mewn perthynas â'r golygydd):"/>
+				<Item id="91095" name="Mae angen y gorchymyn 'curl' i wirio am ddiweddariadau."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

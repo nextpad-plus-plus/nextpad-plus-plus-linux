@@ -1887,6 +1887,150 @@ Họrọ &quot;Ee mgbe niile&quot; ma ọ bụrụ na ịchọghị ịhụ mkpa
 				<Item id="90467" name="kwụsị Nextpad++"/>
 				<Item id="90468" name="Chekwaa nnukwu ihe edekọtara ugbu a…"/>
 				<Item id="90469" name="Kpachapụta oghere n'azụ wee chekwaa"/>
+				<Item id="90470" name="Ezochiri bọtịnụ ngwa mgbakwunye niile, yabụ egosighi capsule Plugins na ogwe ngwaọrụ."/>
+				<Item id="90471" name="anaghị ebu"/>
+				<Item id="90472" name="%@ (agbakeela)"/>
+				<Item id="90473" name="Mmekọrịta ngwaọrụ"/>
+				<Item id="90474" name="Gaa n'ihu na-arụ ọrụ na taabụ mepere emepe na ngwaọrụ ọzọ. Ngwaọrụ ọ bụla na-ebipụta nnọkọ ya na folda emekọrịtara; ọ dịghị ihe na-ekekọrịta ruo mgbe ịgbanwuo nke a."/>
+				<Item id="90476" name="Nextpad++ iCloud nchekwa"/>
+				<Item id="90477" name="Jiri folda:"/>
+				<Item id="90478" name="Tinye faịlụ emepeghị emepe"/>
+				<Item id="90479" name="Aha ngwaọrụ a:"/>
+				<Item id="90480" name="Ahụrụ ngwaọrụ na mpaghara mmekọrịta a:"/>
+				<Item id="90481" name="Chezọ…"/>
+				<Item id="90482" name="Ị chọrọ ichefu ngwaọrụ &quot;%@&quot;?"/>
+				<Item id="90483" name="Nke a na-ewepụ oge ebipụtara ya na foto ọnyà na mpaghara mmekọrịta. A naghị emetụta faịlụ dị na ngwaọrụ ahụ."/>
+				<Item id="90484" name="Chezọ ngwaọrụ"/>
+				<Item id="90485" name="Ebipụtara ikpeazụ: %@"/>
+				<Item id="90486" name="Ọnweghị ihe ebipụtara."/>
+				<Item id="90487" name="iCloud adịghị - họrọ folda kama."/>
+				<Item id="90488" name="sitere na Nextpad++ ọhụrụ"/>
+				<Item id="90489" name="Taabụ %ld (%ld emezigharịrị)"/>
+				<Item id="90490" name="Mpaghara mmekọrịta: %@"/>
+				<Item id="90491" name="Họrọ nchekwa ngwaọrụ ndị ọzọ gakọrịta"/>
+				<Item id="90492" name="Enweghị ngwaọrụ ndị ọzọ."/>
+				<Item id="90493" name="Gaa n'ihu na %@ (%ld taabụ, %ld emezigharịrị)…"/>
+				<Item id="90494" name="Ihe onyonyo oyiri maka ndezi"/>
+				<Item id="90495" name="Oge ngwaọrụ ahụ adịkwaghị."/>
+				<Item id="90496" name="Gaa n'ihu na &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld meghere ozugbo · %ld naanị ọgụgụ site na foto foto · %ld adịghị"/>
+				<Item id="90498" name="Ndị ọhụrụ Nextpad++ bipụtara nnọkọ a - taabụ niile mepere naanị ọgụgụ site na snapshots."/>
+				<Item id="90499" name="%@ — na-emepe faịlụ mpaghara ozugbo"/>
+				<Item id="90500" name="%@ - naanị ọgụgụ sitere na foto foto"/>
+				<Item id="90501" name="%@ — naanị na ngwaọrụ ahụ"/>
+				<Item id="90502" name="Gaa n'ihu"/>
+				<Item id="90503" name="%@ - sitere na %@"/>
+				<Item id="90504" name="%ld taabụ amafere - foto emebeghị nke ọma."/>
+				<Item id="90505" name="meghere dị ka-agụ naanị - mafere"/>
+				<Item id="90506" name="ọ bụghị UTF-8 - mafere"/>
+				<Item id="90507" name="Kekọrịta &quot;%@&quot; n'ofe ngwaọrụ gị?"/>
+				<Item id="90508" name="Nextpad++ na-agbakwunye obere faịlụ nrịbama .nextpad-root ka faịlụ nchekwa a meghee ebe na ngwaọrụ gị ndị ọzọ mgbe emekọrịtara folda n'onwe ya. Ị nwere ike ihichapụ akara n'oge ọ bụla."/>
+				<Item id="90509" name="Tinye akara"/>
+				<Item id="90510" name="Ọ bụghị maka folda a"/>
+				<Item id="90511" name="Ọgbakọ ọhụrụ dị: taabụ %ld, emeziri %ld."/>
+				<Item id="90512" name="Gaa n'ihu…"/>
+				<Item id="90513" name="%@ — na-emepe faịlụ mpaghara ozugbo, mana faịlụ mpaghara dị iche"/>
+				<Item id="90514" name="Edeziri na ngwaọrụ %@"/>
+				<Item id="90515" name="&quot;%@&quot; ka edeziri na ngwaọrụ %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; ka edeziri na ngwaọrụ %@."/>
+				<Item id="90517" name="A na-agụ taabụ a naanị ebe a, yabụ enweghị ike itinye ndezi ya na ya."/>
+				<Item id="90518" name="Nke a taabụ agbanweela ebe a kemgbe ahụ. Ngwa dochie ụdị gị (Wepu weghachi ya).Tulee nke mbụ iji jikọta."/>
+				<Item id="90519" name="Tulee ụdịdị…"/>
+				<Item id="90520" name="Debe ụdị m"/>
+				<Item id="90521" name="%@ — edeziri na ngwaọrụ %@"/>
+				<Item id="90522" name="Edeziri &quot;%@&quot; na ngwaọrụ %@, mana taabụ ahụ emegheghị ebe a."/>
+				<Item id="90523" name="Mepee faịlụ na nyocha"/>
+				<Item id="90524" name="Mepee dị ka Tab ọhụrụ"/>
+				<Item id="90525" name="Tufuo ndezi a"/>
+				<Item id="90526" name="Nyochaa ndezi ahụ gaa na &quot;%@&quot; sitere na %@…"/>
+				<Item id="90527" name="A ga-atụfukwa ndezi ya %ld enyochaghị na taabụ gị."/>
+				<Item id="90528" name="Ngwaọrụ ọzọ"/>
+				<Item id="90529" name="&quot;%@&quot; nwere ụdị na-emegiderịta onwe ya"/>
+				<Item id="90530" name="&quot;%@&quot; nwere %ld nsụgharị na-emegiderịta onwe ya"/>
+				<Item id="90531" name="Ngwaọrụ ọzọ chekwara ụdị dị iche ebe nke a gbanwere:"/>
+				<Item id="90532" name="Nke a taabụ nwekwara mgbanwe na-echekwaghị."/>
+				<Item id="90533" name="Jiri ụdị si na %@"/>
+				<Item id="90534" name="Debe ụdị abụọ ahụ"/>
+				<Item id="90535" name="Enweghị ike idozi esemokwu ahụ"/>
+				<Item id="90536" name="Edere nsụgharị abụọ ahụ"/>
+				<Item id="90537" name="Ụdị nke ọzọ echekwara n'akụkụ faịlụ a dị ka:"/>
+				<Item id="90538" name="%@ — oyiri enwere ike edezi, ezighachi azụ azụ"/>
+				<Item id="90539" name="%@ — site na %@, a na-ezigaghachi ndezigharị"/>
+				<Item id="90540" name="Enweghị ike izipu ndezi ahụ na ngwaọrụ %@"/>
+				<Item id="90541" name="Mpempe akwụkwọ a nwere ntọala nke Nextpad++ n'onwe ya - họrọ folda mmekọrịta dị iche."/>
+				<Item id="90542" name="Ebe nchekwa nchekwa dị n'ime mpaghara mmekọrịta a - bugharịa otu n'ime ha gaa ebe ọzọ."/>
+				<Item id="90543" name="Enweghị ike ịchekwa ndabere ebe ahụ"/>
+				<Item id="90544" name="Mpempe akwụkwọ ahụ dị n'ime nchekwa nnọkọ mpaghara mmekọrịta ngwaọrụ, ebe a na-ejikwa ma hichaa nnọkọ mmekọrịta na-akpaghị aka - a ga-ehichapụ nkwado ndabere na mpaghara ebe ahụ. Họrọ folda dị iche."/>
+				<Item id="90545" name="%ld mepere ozugbo · %ld dị ka mbipụta edezi · %ld adịghị"/>
+				<Item id="90546" name="%@ — mepere faịlụ mpaghara ozugbo · %@"/>
+				<Item id="90547" name="%@ — na-emepe faịlụ mpaghara ozugbo, mana faịlụ mpaghara dị iche iche · %@"/>
+				<Item id="90548" name="A ga-atụfukwa ndezigharị %ld gị na taabụ ya."/>
+				<Item id="90549" name="A kagbuola ọchụchọ dị na faịlụ: %ld dakọtara na faịlụ %ld."/>
+				<Item id="90550" name="A kagbuola ọchụchọ n'ime oru ngo: %ld dakọtara na faịlụ %ld."/>
+				<Item id="90551" name="Na-akagbu ọchụchọ..."/>
+				<Item id="90552" name="mafere n'ihi na enweghị ike ịgụ faịlụ ahụ"/>
+				<Item id="90553" name="mafere n'ihi na enweghị ike ịchekwa nsonaazụ ya na ntinye faịlụ (%@) na-enweghị mfu data"/>
+				<Item id="90554" name="mafere n'ihi na faịlụ ahụ edepụtaghị koodu nke ọma, yabụ idegharị ya nwere ike ịgbanwe bytes ndị ọzọ"/>
+				<Item id="90555" name="Akwụkwọ ndị mepere emepe ugbu a"/>
+				<Item id="90556" name="Emegharịrị"/>
+				<Item id="90557" name="Etinyere"/>
+				<Item id="90558" name="Taabụ %ld nke %ld"/>
+				<Item id="90559" name="Mechie taabụ"/>
+				<Item id="91002" name="Nlele asụpe mgbe ị na-ede"/>
+				<Item id="91004" name="Ederede nkịtị"/>
+				<Item id="91007" name="Igodo oghere azụ na-ewepụ otu ọkwa mgbaba"/>
+				<Item id="91008" name="Ụdị mpịaji:"/>
+				<Item id="91009" name="Mkpuchi aka ekpe (px):"/>
+				<Item id="91010" name="Mkpuchi aka nri (px):"/>
+				<Item id="91013" name="Akara ọkọlọtọ (ụdị-agnostic kpochapụwo set)"/>
+				<Item id="91014" name="Megharịa ozi ngwa mgbakwunye ka ndị ndezi echiche kewara"/>
+				<Item id="91017" name="Wepụ mkparịta ụka ịdọ aka ná ntị buru ibu"/>
+				<Item id="91025" name="Họrọ n'ofe akwụkwọ niile"/>
+				<Item id="91028" name="Chars okwu ọzọ:"/>
+				<Item id="91029" name="Asụsụ mbụ (efu = ọ dịghị):"/>
+				<Item id="91032" name="Iji nchekwa ndabere ndabere."/>
+				<Item id="91033" name="A na-ewepụ ihe ndabere mgbe echekwara ma ọ bụ mechie faịlụ."/>
+				<Item id="91034" name="Na-etinye ozugbo.Ogwe emepelarị na-edobe ndo-ogwe ochie ha ruo mgbe emepegharịrị."/>
+				<Item id="91035" name="Mgbanwe Capsule na-emetụta mgbe ịmalitegharịa;otu ngwa mgbakwunye na-emelite ozugbo."/>
+				<Item id="91036" name="Ọ bụghị ezigbo ndọtị - jiri dịka ọmụmaatụ.&quot;.foo&quot;"/>
+				<Item id="91037" name="Ugbua na tebụl ndọtị"/>
+				<Item id="91038" name="Tinye okwu ọchụchọ wee họrọ ndekọ."/>
+				<Item id="91040" name="Jiri ndekọ ndekọ faịlụ ugbu a"/>
+				<Item id="91041" name="Ọnweghị ihe egwuregwu ahụrụ."/>
+				<Item id="91042" name="Biko họrọ ndekọ."/>
+				<Item id="91044" name="Kpochapụ nsonaazụ"/>
+				<Item id="91045" name="Mechie nzacha"/>
+				<Item id="91055" name="Macro na-agba ọsọ"/>
+				<Item id="91056" name="Macro na-agba ọsọ…"/>
+				<Item id="91065" name="Nkwenye gara nke ọma."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(enweghị git repo)"/>
+				<Item id="91069" name="Weghachite katalọgụ"/>
+				<Item id="91070" name="Ụdị zuru ụwa ọnụ"/>
+				<Item id="91071" name="Igodo:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Chọgharịa maka mmemme…"/>
+				<Item id="91077" name="Fanye mgbanwe ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Nleba anya nkewa"/>
+				<Item id="91079" name="Zoo echiche nkewa"/>
+				<Item id="91080" name="Kewapụ"/>
+				<Item id="91081" name="Dochie azụ"/>
+				<Item id="91082" name="Hazie na mkpụrụedemede"/>
+				<Item id="91083" name="Megharịa akwụkwọ dị ugbu a"/>
+				<Item id="91084" name="Gosi mkpụrụedemede akọwapụtara (Oghere, EOL, njikwa, Unicode)"/>
+				<Item id="91085" name="Ihe mmanya ngwaọrụ ndị ọzọ"/>
+				<Item id="91087" name="Aha tab:"/>
+				<Item id="91088" name="usoro strftime (dịka %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Chọta agwa ọ bụla nwere akara koodu na oke:"/>
+				<Item id="91090" name="Nkeji:"/>
+				<Item id="91091" name="Nke kacha:"/>
+				<Item id="91092" name="Iwu ihe nchọgharị (dịka &quot;dike&quot;, &quot;epiphany&quot;, ma ọ bụ ụzọ zuru ezu):"/>
+				<Item id="91093" name="Bipụta nha ederede (isi ihe, metụtara onye ndezi):"/>
+				<Item id="91095" name="Achọrọ iwu 'curl' ka ịlele maka mmelite."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

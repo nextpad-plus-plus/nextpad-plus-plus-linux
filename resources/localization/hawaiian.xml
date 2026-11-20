@@ -1887,6 +1887,150 @@ Hiki iā ʻoe ke hoʻāla hou i kēia kamaʻilio ma nā Koho ma hope."/>
 				<Item id="90467" name="Haʻalele Nextpad++"/>
 				<Item id="90468" name="E mālama i ka Macro i hoʻopaʻa ʻia i kēia manawa…"/>
 				<Item id="90469" name="E ʻoki i ka Trailing Space a mālama"/>
+				<Item id="90470" name="Ua hūnā ʻia nā pihi plugin a pau, no laila ʻaʻole i hōʻike ʻia ka plugins capsule ma ka hāmeʻa."/>
+				<Item id="90471" name="ʻaʻole i hoʻouka ʻia"/>
+				<Item id="90472" name="%@ (hoʻōla hou ʻia)"/>
+				<Item id="90473" name="Mea hoʻopili"/>
+				<Item id="90474" name="E hoʻomau i ka hana ʻana me kāu mau ʻaoʻao wehe ma kahi mea ʻē aʻe. Hoʻopuka kēlā me kēia mea i kāna kau i kahi waihona i hoʻonohonoho ʻia; ʻAʻohe mea e kaʻana like a hiki i kou hoʻā ʻana i kēia."/>
+				<Item id="90476" name="Nextpad++ iCloud waihona"/>
+				<Item id="90477" name="E hoʻohana i ka waihona:"/>
+				<Item id="90478" name="E hoʻokomo i nā faila wehe ʻole ʻia"/>
+				<Item id="90479" name="ʻO kēia inoa mea hana:"/>
+				<Item id="90480" name="Nā mea i ʻike ʻia ma kēia wahi sync:"/>
+				<Item id="90481" name="Poina…"/>
+				<Item id="90482" name="Makemake ʻoe e poina i ka hāmeʻa “%@”?"/>
+				<Item id="90483" name="Hoʻopau kēia i kāna kau i paʻi ʻia a me nā kiʻi paʻi mai ka wahi sync. ʻAʻole pili nā faila ma ia mea."/>
+				<Item id="90484" name="Poina i ka mea hana"/>
+				<Item id="90485" name="Paʻi hope ʻia: %@"/>
+				<Item id="90486" name="ʻAʻohe mea i paʻi ʻia."/>
+				<Item id="90487" name="ʻAʻole loaʻa ʻo iCloud — koho i kahi waihona."/>
+				<Item id="90488" name="mai Nextpad++ hou aku"/>
+				<Item id="90489" name="%ld mau pā (%ld hoʻololi ʻia)"/>
+				<Item id="90490" name="ʻĀpana hoʻonohonoho: %@"/>
+				<Item id="90491" name="E koho i ka waihona i hui pū ʻia me nā mea ʻē aʻe"/>
+				<Item id="90492" name="ʻAʻohe mea ʻē aʻe i kēia manawa."/>
+				<Item id="90493" name="E hoʻomau mai ka %@ (%ld tabs, %ld hoʻololi ʻia)…"/>
+				<Item id="90494" name="Paʻi kope kope no ka hoʻoponopono"/>
+				<Item id="90495" name="ʻAʻole loaʻa ke kau o kēlā hāmeʻa."/>
+				<Item id="90496" name="E hoʻomau mai “%@”?"/>
+				<Item id="90497" name="%ld wehe pololei · %ld heluhelu-wale mai ka paʻi kiʻi · %ld loaʻa ʻole"/>
+				<Item id="90498" name="Ua paʻi ʻia kēia kau e kahi Nextpad++ hou aʻe — wehe nā ʻaoʻao āpau i ka heluhelu wale nō mai nā kiʻi paʻi kiʻi."/>
+				<Item id="90499" name="%@ — wehe pololei i ka faila kūloko"/>
+				<Item id="90500" name="%@ — heluhelu-wale mai ka paʻi kiʻi"/>
+				<Item id="90501" name="%@ — ma kēlā mea hana wale nō"/>
+				<Item id="90502" name="E hoʻomau"/>
+				<Item id="90503" name="%@ — mai %@"/>
+				<Item id="90504" name="%ld (mau) ʻaoʻao i hoʻokuʻu ʻia — ʻaʻole i hoʻonohonoho pono ʻia ka paʻi kiʻi."/>
+				<Item id="90505" name="wehe ʻia ma ke ʻano he heluhelu wale nō - lele"/>
+				<Item id="90506" name="ʻaʻole UTF-8 - lele"/>
+				<Item id="90507" name="Kaʻana like “%@” ma kāu mau polokalamu?"/>
+				<Item id="90508" name="Hoʻohui ʻo Nextpad++ i kahi faila māka .nextpad-root liʻiliʻi no laila e wehe ʻia nā faila o kēia waihona ma kāu mau polokalamu ʻē aʻe ke hoʻonohonoho pono ʻia ka waihona. Hiki iā ʻoe ke holoi i ka māka i kēlā me kēia manawa."/>
+				<Item id="90509" name="Hoʻohui i ka Marker"/>
+				<Item id="90510" name="ʻAʻole no kēia waihona"/>
+				<Item id="90511" name="Loaʻa kahi kau hou aʻe: %ld tabs, %ld hoʻololi ʻia."/>
+				<Item id="90512" name="E hoʻomau…"/>
+				<Item id="90513" name="%@ — wehe pololei i ka faila kūloko, akā ʻokoʻa ka faila kūloko"/>
+				<Item id="90514" name="Hoʻoponopono ʻia ma ke kelepona %@"/>
+				<Item id="90515" name="Ua hoʻoponopono ʻia ʻo “%@” ma ka polokalamu %@ %@."/>
+				<Item id="90516" name="Ua hoʻoponopono ʻia ʻo “%@” ma ka polokalamu %@."/>
+				<Item id="90517" name="Heluhelu wale ʻia kēia pā ma ʻaneʻi, no laila ʻaʻole hiki ke hoʻohana ʻia ka hoʻoponopono iā ia."/>
+				<Item id="90518" name="Ua hoʻololi ʻia kēia ʻaoʻao ma ʻaneʻi mai ia manawa. Hoʻopili ʻo Apply i kāu mana (Hoʻihoʻi hou ʻo Undo).Hoʻohālikelike mua e hoʻohui."/>
+				<Item id="90519" name="Hoʻohālikelike i nā mana…"/>
+				<Item id="90520" name="E mālama i kaʻu mana"/>
+				<Item id="90521" name="%@ — hoʻoponopono ʻia ma ka polokalamu %@"/>
+				<Item id="90522" name="Ua hoʻoponopono ʻia ʻo “%@” ma ka hāmeʻa %@, akā ʻaʻole i wehe ʻia kēlā ʻaoʻao ma aneʻi."/>
+				<Item id="90523" name="E wehe i ka faila a me ka loiloi"/>
+				<Item id="90524" name="Wehe e like me ka New Tab"/>
+				<Item id="90525" name="E kāpae i kēia hoʻoponopono"/>
+				<Item id="90526" name="E nānā i ka hoʻoponopono iā “%@” mai %@…"/>
+				<Item id="90527" name="E hoʻolei ʻia kāna %ld hoʻoponopono i nānā ʻole ʻia i kāu mau pā."/>
+				<Item id="90528" name="ʻO kekahi mea hana"/>
+				<Item id="90529" name="He mana paio ko “%@”"/>
+				<Item id="90530" name="&quot;%@&quot; he %ld mau mana paio"/>
+				<Item id="90531" name="Ua mālama kekahi mea ʻē aʻe i kahi mana ʻokoʻa ʻoiai ua hoʻololi pū kekahi:"/>
+				<Item id="90532" name="Loaʻa i kēia ʻaoʻao nā loli i mālama ʻole ʻia."/>
+				<Item id="90533" name="E hoʻohana i ka mana mai %@"/>
+				<Item id="90534" name="E mālama i nā mana ʻelua"/>
+				<Item id="90535" name="ʻAʻole hiki ke hoʻonā i ka paio"/>
+				<Item id="90536" name="Ua mālama ʻia nā mana ʻelua"/>
+				<Item id="90537" name="Ua mālama ʻia ka mana ʻē aʻe ma hope o kēia faila penei:"/>
+				<Item id="90538" name="%@ — kope hoʻoponopono, hoʻihoʻi ʻia nā hoʻoponopono"/>
+				<Item id="90539" name="%@ — mai %@, hoʻihoʻi ʻia nā hoʻoponopono"/>
+				<Item id="90540" name="ʻAʻole hiki ke hoʻouna i ka hoʻoponopono i ka polokalamu %@"/>
+				<Item id="90541" name="Aia i loko o kēia waihona nā hoʻonohonoho o Nextpad++ ponoʻī — e koho i kahi waihona hoʻonohonoho ʻokoʻa."/>
+				<Item id="90542" name="Aia ka waihona waihona i loko o kēia wahi sync - e neʻe i kekahi o lākou i kahi ʻē aʻe."/>
+				<Item id="90543" name="ʻAʻole hiki ke mālama ʻia nā waihona ma laila"/>
+				<Item id="90544" name="Aia kēlā waihona i loko o ka waihona manawa o ka Device Sync, kahi e mālama ʻia a hoʻomaʻemaʻe ʻia nā manawa i hoʻonohonoho ʻia - e holoi ʻia nā waihona i mālama ʻia ma laila. E koho i kahi waihona ʻokoʻa."/>
+				<Item id="90545" name="%ld wehe pololei · %ld me he mau kope hiki ke hoʻololi ʻia · %ld ʻaʻole loaʻa"/>
+				<Item id="90546" name="%@ — wehe pololei i ka faila kūloko · %@"/>
+				<Item id="90547" name="%@ — wehe pololei i ka faila kūloko, akā ʻokoʻa ka faila kūloko · %@"/>
+				<Item id="90548" name="E hoʻolei ʻia kāu %ld hoʻoponopono ʻole i hoʻouna ʻia i kāna mau ʻaoʻao."/>
+				<Item id="90549" name="Ua kāpae ʻia ka ʻimi ʻana i nā faila: %ld mau pāʻani ma %ld waihona."/>
+				<Item id="90550" name="Ua kāpae ʻia ka ʻimi ʻana i nā papahana: %ld mau pāʻani ma %ld faila."/>
+				<Item id="90551" name="Ke kāpae nei i ka huli ʻana..."/>
+				<Item id="90552" name="lele no ka hiki ʻole ke heluhelu ʻia ka faila"/>
+				<Item id="90553" name="lele ʻia no ka mea ʻaʻole hiki ke mālama ʻia ka hopena ma ka hoʻopili ʻana o ka faila (%@) me ka nalowale ʻole o ka ʻikepili"/>
+				<Item id="90554" name="lele ʻia no ka mea ʻaʻole i hoʻokaʻawale ʻia ka faila, no laila hiki ke hoʻololi i ke kākau hou ʻana i nā bytes ʻē aʻe"/>
+				<Item id="90555" name="Nā palapala e wehe ʻia nei"/>
+				<Item id="90556" name="Hoʻololi ʻia"/>
+				<Item id="90557" name="Hoʻopaʻa ʻia"/>
+				<Item id="90558" name="Papa %ld o %ld"/>
+				<Item id="90559" name="Pani i ka pā"/>
+				<Item id="91002" name="E nānā i ka ʻōlelo ʻana i ka wā e paʻi ana"/>
+				<Item id="91004" name="kikokikona maʻamau"/>
+				<Item id="91007" name="Hoʻopau ke kī backspace i hoʻokahi pae indent"/>
+				<Item id="91008" name="Kaila pelu:"/>
+				<Item id="91009" name="ʻO ka pale hema (px):"/>
+				<Item id="91010" name="Hoʻopili ʻākau (px):"/>
+				<Item id="91013" name="Nā ikona maʻamau (mode-agnostic classic set)"/>
+				<Item id="91014" name="E hoʻokaʻawale i nā mea hoʻoponopono nānā"/>
+				<Item id="91017" name="Kāohi i ka ʻōlelo hoʻolaha nui-faila"/>
+				<Item id="91025" name="E koho i ka palapala holoʻokoʻa"/>
+				<Item id="91028" name="Nā huaʻōlelo hou aku:"/>
+				<Item id="91029" name="ʻŌlelo paʻamau (hema = ʻaʻohe):"/>
+				<Item id="91032" name="Ke hoʻohana nei i ka waihona waihona paʻamau."/>
+				<Item id="91033" name="Wehe ʻia nā waihona ke mālama ʻia a pani ʻia paha ka faila."/>
+				<Item id="91034" name="Pili koke.Ua wehe ʻia nā panela e mālama i ko lākou pale poʻo inoa kahiko a wehe hou ʻia."/>
+				<Item id="91035" name="Hoʻololi ʻia ka hoʻololi ʻana o ka capsule ma hope o ka hoʻomaka hou ʻana;hoʻonui koke ka pūʻulu Plugins."/>
+				<Item id="91036" name="ʻAʻole kahi hoʻonui kūpono - hoʻohana e.g.&quot;.foo&quot;"/>
+				<Item id="91037" name="Aia i ka papa hoʻonui"/>
+				<Item id="91038" name="E hoʻokomo i kahi huaʻōlelo huli a koho i kahi papa kuhikuhi."/>
+				<Item id="91040" name="E hoʻohana i ka papa kuhikuhi waihona o kēia manawa"/>
+				<Item id="91041" name="ʻAʻohe mea i loaʻa."/>
+				<Item id="91042" name="E ʻoluʻolu e koho i kahi papa kuhikuhi."/>
+				<Item id="91044" name="Nā hualoaʻa akaka"/>
+				<Item id="91045" name="Hoʻopili kānana"/>
+				<Item id="91055" name="Holo Macro"/>
+				<Item id="91056" name="Ke holo nei i ka macro…"/>
+				<Item id="91065" name="Ua lanakila ʻo Commit."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ʻaʻohe git repo)"/>
+				<Item id="91069" name="Hōʻano hou i ka papa inoa"/>
+				<Item id="91070" name="Nā ʻano honua"/>
+				<Item id="91071" name="Ki:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="E ʻimi no ka polokalamu…"/>
+				<Item id="91077" name="Hoʻokomo i ka mea hoʻololi ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Māhele Nānā"/>
+				<Item id="91079" name="Hūnā ʻike māhele"/>
+				<Item id="91080" name="Wehewehe"/>
+				<Item id="91081" name="Hoʻi hope"/>
+				<Item id="91082" name="Hoʻokaʻawale ma ke ʻano pīʻāpā"/>
+				<Item id="91083" name="Hoʻopau i ka palapala o kēia manawa"/>
+				<Item id="91084" name="Hōʻike i nā huaʻōlelo kikoʻī (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="ʻImi mea hana hou aku"/>
+				<Item id="91087" name="Ka inoa papa:"/>
+				<Item id="91088" name="format strftime (e laʻa. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="E ʻimi i kekahi ʻano me ka codepoint ma ka laulā:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Ke kauoha polokalamu kele (e laʻa. &quot;brave&quot;, &quot;epiphany&quot;, a i ʻole he ala piha):"/>
+				<Item id="91093" name="Paʻi kikokikona (nā kiko, pili i ka mea hoʻoponopono):"/>
+				<Item id="91095" name="Pono ke kauoha 'curl' e nānā i nā mea hou."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

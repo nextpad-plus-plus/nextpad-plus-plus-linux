@@ -1280,6 +1280,150 @@
 				<Item id="90467" name="Iziet no Nextpad++"/>
 				<Item id="90468" name="Saglabāt pašreizējo ierakstīto makro…"/>
 				<Item id="90469" name="Apgrieziet aizmugures vietu un ietaupiet"/>
+				<Item id="90470" name="Visas spraudņu pogas ir paslēptas, tāpēc rīkjoslā netiek rādīta spraudņu kapsula."/>
+				<Item id="90471" name="nav ielādēts"/>
+				<Item id="90472" name="%@ (atkopts)"/>
+				<Item id="90473" name="Ierīces sinhronizācija"/>
+				<Item id="90474" name="Turpiniet strādāt ar atvērtajām cilnēm citā ierīcē. Katra ierīce publicē savu sesiju sinhronizētā mapē; nekas netiek kopīgots, kamēr to neieslēdzat."/>
+				<Item id="90476" name="Nextpad++ iCloud mape"/>
+				<Item id="90477" name="Izmantot mapi:"/>
+				<Item id="90478" name="Iekļaujiet nemodificētus atvērtos failus"/>
+				<Item id="90479" name="Šīs ierīces nosaukums:"/>
+				<Item id="90480" name="Šajā sinhronizācijas apgabalā redzamās ierīces:"/>
+				<Item id="90481" name="Aizmirstiet…"/>
+				<Item id="90482" name="Vai vēlaties aizmirst ierīci “%@”?"/>
+				<Item id="90483" name="Tādējādi no sinhronizācijas apgabala tiek noņemta publicētā sesija un momentuzņēmumi. Faili šajā ierīcē netiek ietekmēti."/>
+				<Item id="90484" name="Aizmirstiet ierīci"/>
+				<Item id="90485" name="Pēdējo reizi publicēts: %@"/>
+				<Item id="90486" name="Vēl nekas nav publicēts."/>
+				<Item id="90487" name="iCloud nav pieejams — tā vietā izvēlieties mapi."/>
+				<Item id="90488" name="no jaunāka Nextpad++"/>
+				<Item id="90489" name="%ld cilnes (%ld pārveidotas)"/>
+				<Item id="90490" name="Sinhronizācijas apgabals: %@"/>
+				<Item id="90491" name="Atlasiet mapi, ar kuru tiek sinhronizētas citas ierīces"/>
+				<Item id="90492" name="Citu ierīču vēl nav."/>
+				<Item id="90493" name="Turpināt no %@ (%ld cilnes, %ld mainītas)…"/>
+				<Item id="90494" name="Momentuzņēmuma dublikāts rediģēšanai"/>
+				<Item id="90495" name="Šīs ierīces sesija vairs nav pieejama."/>
+				<Item id="90496" name="Vai turpināt no “%@”?"/>
+				<Item id="90497" name="%ld atvērt tieši · %ld tikai lasāms no momentuzņēmuma · %ld nav pieejams"/>
+				<Item id="90498" name="Šo sesiju publicēja jaunāks Nextpad++ — visas cilnes ir atvērtas tikai lasāmā veidā no momentuzņēmumiem."/>
+				<Item id="90499" name="%@ — tieši atver vietējo failu"/>
+				<Item id="90500" name="%@ — tikai lasāms no momentuzņēmuma"/>
+				<Item id="90501" name="%@ — tikai šajā ierīcē"/>
+				<Item id="90502" name="Turpināt"/>
+				<Item id="90503" name="%@ — no %@"/>
+				<Item id="90504" name="%ld cilnes(-es) izlaistas — momentuzņēmums vēl nav pilnībā sinhronizēts."/>
+				<Item id="90505" name="atvērts kā tikai lasāms — izlaists"/>
+				<Item id="90506" name="nav UTF-8 — izlaists"/>
+				<Item id="90507" name="Vai kopīgot “%@” savās ierīcēs?"/>
+				<Item id="90508" name="Nextpad++ pievieno nelielu .nextpad-root marķiera failu, lai šīs mapes faili tiktu atvērti citās jūsu ierīcēs, kad pati mape tiek sinhronizēta. Jūs varat dzēst marķieri jebkurā laikā."/>
+				<Item id="90509" name="Pievienot marķieri"/>
+				<Item id="90510" name="Nav paredzēta šai mapei"/>
+				<Item id="90511" name="Ir pieejama jaunāka sesija: %ld cilnes, %ld pārveidotas."/>
+				<Item id="90512" name="Turpināt…"/>
+				<Item id="90513" name="%@ — tieši atver vietējo failu, taču lokālais fails atšķiras"/>
+				<Item id="90514" name="Rediģēts ierīcē %@"/>
+				<Item id="90515" name="&quot;%@&quot; tika rediģēts ierīcē %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; tika rediģēts ierīcē %@."/>
+				<Item id="90517" name="Šī cilne šeit ir tikai lasāma, tāpēc tai nevar piemērot labojumu."/>
+				<Item id="90518" name="Kopš tā laika arī šī cilne šeit ir mainījusies. Lietotne aizstāj jūsu versiju (Atsaucot, tā tiek atgriezta).Vispirms salīdziniet, lai apvienotu."/>
+				<Item id="90519" name="Salīdzināt versijas…"/>
+				<Item id="90520" name="Saglabā manu versiju"/>
+				<Item id="90521" name="%@ — rediģēts ierīcē %@"/>
+				<Item id="90522" name="“%@” tika rediģēts ierīcē %@, taču šī cilne šeit nav atvērta."/>
+				<Item id="90523" name="Atveriet failu un pārskatiet"/>
+				<Item id="90524" name="Atvērt kā jaunu cilni"/>
+				<Item id="90525" name="Atmest šo labojumu"/>
+				<Item id="90526" name="Pārskatiet labojumu “%@” no %@…"/>
+				<Item id="90527" name="Tiks atmesti arī tā %ld nepārskatītais(-ie) labojums(-i) jūsu cilnēs."/>
+				<Item id="90528" name="Vēl viena ierīce"/>
+				<Item id="90529" name="&quot;%@&quot; ir konfliktējoša versija"/>
+				<Item id="90530" name="&quot;%@&quot; ir %ld konfliktējošas versijas"/>
+				<Item id="90531" name="Cita ierīce saglabāja citu versiju, bet arī šī tika mainīta:"/>
+				<Item id="90532" name="Šajā cilnē ir arī nesaglabātas izmaiņas."/>
+				<Item id="90533" name="Izmantojiet versiju no %@"/>
+				<Item id="90534" name="Saglabājiet abas versijas"/>
+				<Item id="90535" name="Nevarēja atrisināt konfliktu"/>
+				<Item id="90536" name="Abas versijas saglabātas"/>
+				<Item id="90537" name="Otra versija tika saglabāta blakus šim failam kā:"/>
+				<Item id="90538" name="%@ — rediģējama kopija, labojumi tiek nosūtīti atpakaļ"/>
+				<Item id="90539" name="%@ — no %@ labojumi tiek nosūtīti atpakaļ"/>
+				<Item id="90540" name="Nevarēja nosūtīt labojumu uz ierīci %@"/>
+				<Item id="90541" name="Šajā mapē ir paša Nextpad++ iestatījumi — izvēlieties citu sinhronizācijas mapi."/>
+				<Item id="90542" name="Dublējuma mape atrodas šajā sinhronizācijas apgabalā — pārvietojiet vienu no tām uz citu vietu."/>
+				<Item id="90543" name="Tur nevar glabāt dublējumus"/>
+				<Item id="90544" name="Šī mape atrodas ierīces sinhronizācijas apgabala sesiju mapē, kur sinhronizētās sesijas tiek pārvaldītas un automātiski iztīrītas — tajā saglabātās dublējumkopijas tiks dzēstas. Izvēlieties citu mapi."/>
+				<Item id="90545" name="%ld atvērt tieši · %ld kā rediģējamas kopijas · %ld nav pieejams"/>
+				<Item id="90546" name="%@ — tieši atver vietējo failu · %@"/>
+				<Item id="90547" name="%@ — tieši atver vietējo failu, bet lokālais fails atšķiras · %@"/>
+				<Item id="90548" name="Tiks atmesti arī jūsu %ld nenosūtītie labojumi(-i) tās cilnēs."/>
+				<Item id="90549" name="Meklēšana failos tika atcelta: %ld atbilstība(-es) %ld failā(-os)."/>
+				<Item id="90550" name="Meklēšana projektos tika atcelta: %ld atbilstība(-es) %ld failā(-os)."/>
+				<Item id="90551" name="Tiek atcelta meklēšana..."/>
+				<Item id="90552" name="izlaists, jo failu nevarēja nolasīt"/>
+				<Item id="90553" name="izlaists, jo rezultātu nevar saglabāt faila kodējumā (%@), nezaudējot datus"/>
+				<Item id="90554" name="izlaists, jo fails netika tīri dekodēts, tāpēc tā pārrakstīšana var mainīt citus baitus"/>
+				<Item id="90555" name="Pašlaik atvērtie dokumenti"/>
+				<Item id="90556" name="Pārveidots"/>
+				<Item id="90557" name="Piesprausts"/>
+				<Item id="90558" name="%ld. cilne no %ld"/>
+				<Item id="90559" name="Aizvērt cilni"/>
+				<Item id="91002" name="Pareizrakstības pārbaude rakstīšanas laikā"/>
+				<Item id="91004" name="Normāls teksts"/>
+				<Item id="91007" name="Backspace taustiņš noņem vienu atkāpes līmeni"/>
+				<Item id="91008" name="Salocīšanas stils:"/>
+				<Item id="91009" name="Polsterējums pa kreisi (pikseļi):"/>
+				<Item id="91010" name="Polsterējums pa labi (pikseļi):"/>
+				<Item id="91013" name="Standarta ikonas (režīmu agnostiķa klasiskais komplekts)"/>
+				<Item id="91014" name="Maršrutējiet spraudņu ziņojumus sadalītā skata redaktoriem"/>
+				<Item id="91017" name="Apspiest liela faila brīdinājuma dialoglodziņu"/>
+				<Item id="91025" name="Atlasiet visā dokumentā"/>
+				<Item id="91028" name="Papildu vārdu rakstzīmes:"/>
+				<Item id="91029" name="Noklusējuma valoda (tukšs = nav):"/>
+				<Item id="91032" name="Izmantojot noklusējuma dublējuma mapi."/>
+				<Item id="91033" name="Dublējumkopijas tiek noņemtas, kad fails tiek saglabāts vai aizvērts."/>
+				<Item id="91034" name="Attiecas nekavējoties.Paneļi, kas jau ir atvērti, saglabā savu veco virsrakstjoslas toni līdz atkārtotai atvēršanai."/>
+				<Item id="91035" name="Kapsulas izmaiņas tiek piemērotas pēc restartēšanas;Plugins grupa tiek atjaunināta nekavējoties."/>
+				<Item id="91036" name="Nav derīgs paplašinājums — izmantojiet, piemēram,&quot;.foo&quot;"/>
+				<Item id="91037" name="Jau pagarinājuma tabulā"/>
+				<Item id="91038" name="Ievadiet meklēšanas vienumu un izvēlieties direktoriju."/>
+				<Item id="91040" name="Izmantojiet pašreizējā faila direktoriju"/>
+				<Item id="91041" name="Nav atrasta neviena atbilstība."/>
+				<Item id="91042" name="Lūdzu, atlasiet direktoriju."/>
+				<Item id="91044" name="Notīrīt rezultātus"/>
+				<Item id="91045" name="Aizveriet filtru"/>
+				<Item id="91055" name="Darbojas makro"/>
+				<Item id="91056" name="Notiek makro…"/>
+				<Item id="91065" name="Apņemšanās izdevās."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(bez git repo)"/>
+				<Item id="91069" name="Atsvaidzināt katalogu"/>
+				<Item id="91070" name="Globālie stili"/>
+				<Item id="91071" name="Taustiņš:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Pārlūkot programmu…"/>
+				<Item id="91077" name="Ievietot mainīgo ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Sadalīts skats"/>
+				<Item id="91079" name="Paslēpt dalīto skatu"/>
+				<Item id="91080" name="Atvienot"/>
+				<Item id="91081" name="Dociet atpakaļ"/>
+				<Item id="91082" name="Kārtot alfabētiskā secībā"/>
+				<Item id="91083" name="Pārpublicēt pašreizējo dokumentu"/>
+				<Item id="91084" name="Rādīt noteiktas rakstzīmes (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Vairāk rīkjoslas vienumu"/>
+				<Item id="91087" name="Cilnes nosaukums:"/>
+				<Item id="91088" name="strftime formāts (piemēram, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Atrodiet jebkuru rakstzīmi ar koda punktu diapazonā:"/>
+				<Item id="91090" name="Min.:"/>
+				<Item id="91091" name="Maks.:"/>
+				<Item id="91092" name="Pārlūka komanda (piemēram, &quot;drosmīgs&quot;, &quot;epifānija&quot; vai pilns ceļš):"/>
+				<Item id="91093" name="Drukas teksta lielums (punkti, attiecībā pret redaktoru):"/>
+				<Item id="91095" name="Lai pārbaudītu atjauninājumus, ir nepieciešama komanda “curl”."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -185,7 +185,7 @@ static void bp_init(BatchProgress *bp, GtkWindow *parent)
 {
     memset(bp, 0, sizeof(*bp));
     bp->window = gtk_window_new();
-    gtk_window_set_title(GTK_WINDOW(bp->window), i18n_translate("Running Macro on Files"));
+    gtk_window_set_title(GTK_WINDOW(bp->window), i18n_translate("Run Macro on Files"));
     gtk_window_set_modal(GTK_WINDOW(bp->window), TRUE);
     gtk_window_set_resizable(GTK_WINDOW(bp->window), FALSE);
     gtk_window_set_default_size(GTK_WINDOW(bp->window), 420, -1);
@@ -468,7 +468,7 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
         g_signal_connect(browse, "clicked", G_CALLBACK(on_browse), &bd);
         gtk_grid_attach(GTK_GRID(grid), browse, 2, row++, 1, 1);
     } else {
-        l = gtk_label_new(i18n_translate("Files from:"));
+        l = gtk_label_new(i18n_translate("Folder:"));
         gtk_widget_set_halign(l, GTK_ALIGN_END);
         gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
         GtkWidget *src = gtk_label_new(source_desc ? source_desc : "");
@@ -487,16 +487,16 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
 
     if (!fixed_files) {
         GtkWidget *hb = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 12);
-        bd.chk_recurse = gtk_check_button_new_with_label(i18n_translate("In subfolders"));
+        bd.chk_recurse = gtk_check_button_new_with_label(i18n_translate("Recurse subdirectories"));
         npp_toggle_set_active(bd.chk_recurse, TRUE);
-        bd.chk_hidden = gtk_check_button_new_with_label(i18n_translate("Include hidden"));
+        bd.chk_hidden = gtk_check_button_new_with_label(i18n_translate("Include hidden files"));
         npp_box_pack(GTK_BOX(hb), bd.chk_recurse, FALSE, 0);
         npp_box_pack(GTK_BOX(hb), bd.chk_hidden, FALSE, 0);
         gtk_grid_attach(GTK_GRID(grid), hb, 1, row++, 2, 1);
     }
 
     /* Size cap */
-    l = gtk_label_new(i18n_translate("Skip files over:"));
+    l = gtk_label_new(i18n_translate("Max size:"));
     gtk_widget_set_halign(l, GTK_ALIGN_END);
     gtk_grid_attach(GTK_GRID(grid), l, 0, row, 1, 1);
     bd.combo_size = gtk_combo_box_text_new();
@@ -509,14 +509,14 @@ static void show_dialog_common(GtkWindow *parent, const char *preselect_folder,
     gtk_grid_attach(GTK_GRID(grid), bd.combo_size, 1, row++, 1, 1);
 
     /* Per-file behavior */
-    bd.chk_save = gtk_check_button_new_with_label(i18n_translate("Save after running"));
+    bd.chk_save = gtk_check_button_new_with_label(i18n_translate("Save if modified"));
     npp_toggle_set_active(bd.chk_save, TRUE);
     gtk_grid_attach(GTK_GRID(grid), bd.chk_save, 1, row++, 2, 1);
-    bd.chk_close = gtk_check_button_new_with_label(i18n_translate("Close after running"));
+    bd.chk_close = gtk_check_button_new_with_label(i18n_translate("Close after"));
     npp_toggle_set_active(bd.chk_close, TRUE);
     gtk_grid_attach(GTK_GRID(grid), bd.chk_close, 1, row++, 2, 1);
     bd.chk_close_pre = gtk_check_button_new_with_label(
-        i18n_translate("Also close tabs that were already open"));
+        i18n_translate("Close even files that were already open"));
     gtk_grid_attach(GTK_GRID(grid), bd.chk_close_pre, 1, row++, 2, 1);
 
     /* Error policy */

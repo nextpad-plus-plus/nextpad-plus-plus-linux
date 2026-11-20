@@ -1897,6 +1897,150 @@ Ovaj dijalog možete kasnije ponovo aktivirati u Postavkama."/>
 				<Item id="90467" name="Napusti Nextpad++"/>
 				<Item id="90468" name="Spremi trenutno snimljenu makronaredbu…"/>
 				<Item id="90469" name="Skratite razmak na kraju i spremite"/>
+				<Item id="90470" name="Svi gumbi dodataka su skriveni, tako da kapsula dodataka nije prikazana na alatnoj traci."/>
+				<Item id="90471" name="nije učitano"/>
+				<Item id="90472" name="%@ (oporavljeno)"/>
+				<Item id="90473" name="Sinkronizacija uređaja"/>
+				<Item id="90474" name="Nastavite raditi s otvorenim karticama na drugom uređaju. Svaki uređaj objavljuje svoju sesiju u sinkroniziranoj mapi; ništa se ne dijeli dok ovo ne uključite."/>
+				<Item id="90476" name="Mapa Nextpad++ iCloud"/>
+				<Item id="90477" name="Koristi mapu:"/>
+				<Item id="90478" name="Uključi neizmijenjene otvorene datoteke"/>
+				<Item id="90479" name="Naziv ovog uređaja:"/>
+				<Item id="90480" name="Uređaji viđeni u ovom području sinkronizacije:"/>
+				<Item id="90481" name="Zaboravi…"/>
+				<Item id="90482" name="Želite li zaboraviti uređaj “%@”?"/>
+				<Item id="90483" name="Ovo uklanja njegovu objavljenu sesiju i snimke iz područja sinkronizacije. To ne utječe na datoteke na tom uređaju."/>
+				<Item id="90484" name="Zaboravi uređaj"/>
+				<Item id="90485" name="Zadnje objavljeno: %@"/>
+				<Item id="90486" name="Još ništa nije objavljeno."/>
+				<Item id="90487" name="iCloud nije dostupan — umjesto toga odaberite mapu."/>
+				<Item id="90488" name="iz novijeg Nextpad++"/>
+				<Item id="90489" name="%ld kartica (%ld izmijenjeno)"/>
+				<Item id="90490" name="Područje sinkronizacije: %@"/>
+				<Item id="90491" name="Odaberite mapu s kojom se sinkroniziraju drugi uređaji"/>
+				<Item id="90492" name="Još nema drugih uređaja."/>
+				<Item id="90493" name="Nastavi od %@ (%ld kartica, %ld izmijenjeno)…"/>
+				<Item id="90494" name="Dvostruka snimka za uređivanje"/>
+				<Item id="90495" name="Sesija tog uređaja više nije dostupna."/>
+				<Item id="90496" name="Nastaviti od “%@”?"/>
+				<Item id="90497" name="%ld otvoriti izravno · %ld samo za čitanje iz snimke · %ld nedostupno"/>
+				<Item id="90498" name="Ovu je sesiju objavio noviji Nextpad++ — sve kartice otvorene su samo za čitanje iz snimki."/>
+				<Item id="90499" name="%@ — izravno otvara lokalnu datoteku"/>
+				<Item id="90500" name="%@ — samo za čitanje iz snimke"/>
+				<Item id="90501" name="%@ — samo na tom uređaju"/>
+				<Item id="90502" name="nastavi"/>
+				<Item id="90503" name="%@ — od %@"/>
+				<Item id="90504" name="Broj preskočenih kartica: %ld — snimak još nije u potpunosti sinkroniziran."/>
+				<Item id="90505" name="otvoreno kao samo za čitanje — preskočeno"/>
+				<Item id="90506" name="nije UTF-8 — preskočeno"/>
+				<Item id="90507" name="Podijeliti “%@” na svim svojim uređajima?"/>
+				<Item id="90508" name="Nextpad++ dodaje malu datoteku markera .nextpad-root tako da se datoteke ove mape otvaraju na mjestu na vašim drugim uređajima kada se sama mapa sinkronizira. Oznaku možete izbrisati u bilo kojem trenutku."/>
+				<Item id="90509" name="Dodaj marker"/>
+				<Item id="90510" name="Nije za ovu mapu"/>
+				<Item id="90511" name="Dostupna je novija sesija: %ld kartica, %ld izmijenjeno."/>
+				<Item id="90512" name="Nastavi…"/>
+				<Item id="90513" name="%@ — otvara lokalnu datoteku izravno, ali lokalna datoteka se razlikuje"/>
+				<Item id="90514" name="Uređeno na uređaju %@"/>
+				<Item id="90515" name="“%@” je uređen na uređaju %@ %@."/>
+				<Item id="90516" name="“%@” je uređen na uređaju %@."/>
+				<Item id="90517" name="Ova je kartica ovdje samo za čitanje, tako da se uređivanje ne može primijeniti na nju."/>
+				<Item id="90518" name="Od tada se ovdje promijenila i ova kartica. Primijeni zamjenjuje vašu verziju (Poništi je vraća).Prvo usporedite za spajanje."/>
+				<Item id="90519" name="Usporedite verzije…"/>
+				<Item id="90520" name="Zadrži moju verziju"/>
+				<Item id="90521" name="%@ — uređeno na uređaju %@"/>
+				<Item id="90522" name="“%@” je uređen na uređaju %@, ali ta kartica nije ovdje otvorena."/>
+				<Item id="90523" name="Otvorite datoteku i pregledajte"/>
+				<Item id="90524" name="Otvori kao nova kartica"/>
+				<Item id="90525" name="Odbaci ovo uređivanje"/>
+				<Item id="90526" name="Pregledajte uređivanje “%@” od %@…"/>
+				<Item id="90527" name="Njegovih %ld nepregledanih izmjena vaših kartica također će biti odbačeno."/>
+				<Item id="90528" name="Drugi uređaj"/>
+				<Item id="90529" name="“%@” ima proturječnu verziju"/>
+				<Item id="90530" name="“%@” ima %ld proturječnih verzija"/>
+				<Item id="90531" name="Drugi je uređaj spremio drugačiju verziju dok se ovaj također promijenio:"/>
+				<Item id="90532" name="Ova kartica također ima nespremljene promjene."/>
+				<Item id="90533" name="Koristite verziju od %@"/>
+				<Item id="90534" name="Zadrži obje verzije"/>
+				<Item id="90535" name="Nije moguće riješiti sukob"/>
+				<Item id="90536" name="Zadržane obje verzije"/>
+				<Item id="90537" name="Druga verzija je spremljena pored ove datoteke kao:"/>
+				<Item id="90538" name="%@ — kopija koja se može uređivati, izmjene se šalju natrag"/>
+				<Item id="90539" name="%@ — od %@, izmjene se šalju natrag"/>
+				<Item id="90540" name="Nije moguće poslati uređivanje na uređaj %@"/>
+				<Item id="90541" name="Ova mapa sadrži postavke samog Nextpad++ — odaberite drugu mapu za sinkronizaciju."/>
+				<Item id="90542" name="Mapa sigurnosne kopije nalazi se unutar ovog područja sinkronizacije — premjestite jednu od njih na drugo mjesto."/>
+				<Item id="90543" name="Sigurnosne kopije se tamo ne mogu pohraniti"/>
+				<Item id="90544" name="Ta se mapa nalazi unutar mape sesija područja sinkronizacije uređaja, gdje se sinkroniziranim sesijama upravlja i automatski čisti — sigurnosne kopije tamo pohranjene bile bi izbrisane. Odaberite drugu mapu."/>
+				<Item id="90545" name="%ld otvoriti izravno · %ld kao kopije koje je moguće uređivati · %ld nedostupno"/>
+				<Item id="90546" name="%@ — izravno otvara lokalnu datoteku · %@"/>
+				<Item id="90547" name="%@ — otvara lokalnu datoteku izravno, ali lokalna datoteka se razlikuje · %@"/>
+				<Item id="90548" name="Vaša %ld neposlana uređivanja njegovih kartica također će biti odbačena."/>
+				<Item id="90549" name="Pretraživanje u datotekama je otkazano: %ld podudaranja u %ld datotekama."/>
+				<Item id="90550" name="Pretraživanje u projektima je otkazano: %ld podudaranja u %ld datotekama."/>
+				<Item id="90551" name="Otkazivanje pretrage..."/>
+				<Item id="90552" name="preskočeno jer se datoteka ne može pročitati"/>
+				<Item id="90553" name="preskočeno jer se rezultat ne može spremiti u kodiranju datoteke (%@) bez gubitka podataka"/>
+				<Item id="90554" name="preskočen jer datoteka nije dekodirana čisto, pa bi njezino ponovno pisanje moglo promijeniti druge bajtove"/>
+				<Item id="90555" name="Dokumenti koji su trenutno otvoreni"/>
+				<Item id="90556" name="Izmijenjeno"/>
+				<Item id="90557" name="Prikvačeno"/>
+				<Item id="90558" name="Kartica %ld od %ld"/>
+				<Item id="90559" name="Zatvori karticu"/>
+				<Item id="91002" name="Provjera pravopisa tijekom tipkanja"/>
+				<Item id="91004" name="Normalni tekst"/>
+				<Item id="91007" name="Tipka Backspace uklanja jednu razinu uvlake"/>
+				<Item id="91008" name="Stil presavijanja:"/>
+				<Item id="91009" name="Razmak lijevo (px):"/>
+				<Item id="91010" name="Razmak desno (px):"/>
+				<Item id="91013" name="Standardne ikone (klasični set bez načina rada)"/>
+				<Item id="91014" name="Usmjerite poruke dodataka u uređivače podijeljenog prikaza"/>
+				<Item id="91017" name="Poništi dijaloški okvir upozorenja velike datoteke"/>
+				<Item id="91025" name="Odaberite preko cijelog dokumenta"/>
+				<Item id="91028" name="Dodatni znakovi riječi:"/>
+				<Item id="91029" name="Zadani jezik (prazno = ništa):"/>
+				<Item id="91032" name="Korištenje zadane mape sigurnosne kopije."/>
+				<Item id="91033" name="Sigurnosne kopije se uklanjaju kada se datoteka spremi ili zatvori."/>
+				<Item id="91034" name="Primjenjuje se odmah.Već otvorene ploče zadržavaju svoju staru nijansu naslovne trake do ponovnog otvaranja."/>
+				<Item id="91035" name="Promjene kapsule primjenjuju se nakon ponovnog pokretanja;grupa dodataka ažurira se odmah."/>
+				<Item id="91036" name="Nije važeće proširenje — upotrijebite npr.&quot;.foo&quot;"/>
+				<Item id="91037" name="Već u stolu za proširenje"/>
+				<Item id="91038" name="Unesite pojam za pretraživanje i odaberite imenik."/>
+				<Item id="91040" name="Koristi trenutni direktorij datoteke"/>
+				<Item id="91041" name="Nije pronađeno nijedno podudaranje."/>
+				<Item id="91042" name="Odaberite imenik."/>
+				<Item id="91044" name="Brisanje rezultata"/>
+				<Item id="91045" name="Zatvori filter"/>
+				<Item id="91055" name="Pokretanje makroa"/>
+				<Item id="91056" name="Pokretanje makronaredbe…"/>
+				<Item id="91065" name="Potvrda je uspjela."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(nema git repo)"/>
+				<Item id="91069" name="Osvježi katalog"/>
+				<Item id="91070" name="Globalni stilovi"/>
+				<Item id="91071" name="ključ:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Potražite program..."/>
+				<Item id="91077" name="Umetni varijablu ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Sakrij podijeljeni prikaz"/>
+				<Item id="91080" name="odvojiti"/>
+				<Item id="91081" name="Dock natrag"/>
+				<Item id="91082" name="Poredaj po abecedi"/>
+				<Item id="91083" name="Ponovno analiziraj trenutni dokument"/>
+				<Item id="91084" name="Prikaži određene znakove (razmak, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Više stavki alatne trake"/>
+				<Item id="91087" name="Naziv kartice:"/>
+				<Item id="91088" name="strftime format (npr. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Pronađite bilo koji znak s kodnom točkom u rasponu:"/>
+				<Item id="91090" name="Min.:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Naredba preglednika (npr. &quot;brave&quot;, &quot;epiphany&quot; ili puni put):"/>
+				<Item id="91093" name="Veličina teksta za ispis (točke, u odnosu na uređivač):"/>
+				<Item id="91095" name="Za provjeru ažuriranja potrebna je naredba 'curl'."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

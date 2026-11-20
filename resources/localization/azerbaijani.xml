@@ -1831,6 +1831,150 @@ Bu dialoqu daha sonra Nizamlamalarda yenidən aktivləşdirə bilərsiniz."/>
 				<Item id="90467" name="Nextpad++ çıxın"/>
 				<Item id="90468" name="Cari qeydə alınmış makronu yadda saxla..."/>
 				<Item id="90469" name="Arxadakı yerini kəsin və saxla"/>
+				<Item id="90470" name="Bütün plagin düymələri gizlidir, ona görə də Plugins kapsulu alətlər panelində göstərilmir."/>
+				<Item id="90471" name="yüklənməyib"/>
+				<Item id="90472" name="%@ (bərpa edildi)"/>
+				<Item id="90473" name="Cihaz Sinxronizasiyası"/>
+				<Item id="90474" name="Başqa cihazda açıq tablarınızla işləməyə davam edin. Hər bir cihaz öz sessiyasını sinxronlaşdırılmış qovluğa dərc edir; siz bunu yandırana qədər heç nə paylaşılmır."/>
+				<Item id="90476" name="Nextpad++ iCloud qovluq"/>
+				<Item id="90477" name="Qovluqdan istifadə edin:"/>
+				<Item id="90478" name="Dəyişdirilməmiş açıq faylları daxil edin"/>
+				<Item id="90479" name="Bu cihazın adı:"/>
+				<Item id="90480" name="Bu sinxronizasiya sahəsində görülən cihazlar:"/>
+				<Item id="90481" name="Unut..."/>
+				<Item id="90482" name="“%@” cihazını unutmaq istəyirsiniz?"/>
+				<Item id="90483" name="Bu, dərc edilmiş sessiyanı və snapshotları sinxronizasiya sahəsindən silir. Bu cihazdakı fayllar təsirlənmir."/>
+				<Item id="90484" name="Cihazı unudun"/>
+				<Item id="90485" name="Son nəşr: %@"/>
+				<Item id="90486" name="Hələ heç nə dərc olunmayıb."/>
+				<Item id="90487" name="iCloud əlçatan deyil — əvəzinə qovluq seçin."/>
+				<Item id="90488" name="daha yeni Nextpad++-dan"/>
+				<Item id="90489" name="%ld tab (%ld dəyişdirildi)"/>
+				<Item id="90490" name="Sinxronizasiya sahəsi: %@"/>
+				<Item id="90491" name="Digər cihazların sinxronlaşdığı qovluğu seçin"/>
+				<Item id="90492" name="Hələ başqa cihazlar yoxdur."/>
+				<Item id="90493" name="%@ (%ld tab, %ld dəyişdirilib) ilə davam edin..."/>
+				<Item id="90494" name="Redaktə üçün Dublikat Snapshot"/>
+				<Item id="90495" name="Həmin cihazın sessiyası artıq əlçatan deyil."/>
+				<Item id="90496" name="“%@” dan davam edilsin?"/>
+				<Item id="90497" name="%ld birbaşa açın · %ld snapshotdan yalnız oxunur · %ld əlçatan deyil"/>
+				<Item id="90498" name="Bu sessiya daha yeni Nextpad++ tərəfindən dərc edilib — bütün tablar snapşotlardan yalnız oxunmaq üçün açılır."/>
+				<Item id="90499" name="%@ — yerli faylı birbaşa açır"/>
+				<Item id="90500" name="%@ — snapshotdan yalnız oxunur"/>
+				<Item id="90501" name="%@ — yalnız həmin cihazda"/>
+				<Item id="90502" name="Davam et"/>
+				<Item id="90503" name="%@ — %@ tarixindən"/>
+				<Item id="90504" name="%ld tab(lar) atlandı — snapshot hələ tam sinxronlaşdırılmayıb."/>
+				<Item id="90505" name="yalnız oxumaq üçün açın - atlandı"/>
+				<Item id="90506" name="UTF-8 deyil - atlandı"/>
+				<Item id="90507" name="“%@” cihazlarınız arasında paylaşılsın?"/>
+				<Item id="90508" name="Nextpad++ kiçik .nextpad-root marker faylı əlavə edir ki, qovluğun özü sinxronlaşdırıldıqda bu qovluğun faylları digər cihazlarınızda açılsın. Siz istənilən vaxt markeri silə bilərsiniz."/>
+				<Item id="90509" name="Marker əlavə edin"/>
+				<Item id="90510" name="Bu Qovluq üçün deyil"/>
+				<Item id="90511" name="Daha yeni sessiya əlçatandır: %ld tab, %ld dəyişdirilib."/>
+				<Item id="90512" name="Davam et..."/>
+				<Item id="90513" name="%@ — yerli faylı birbaşa açır, lakin yerli fayl fərqlidir"/>
+				<Item id="90514" name="%@ cihazında redaktə edilib"/>
+				<Item id="90515" name="“%@” %@ %@ cihazında redaktə edildi."/>
+				<Item id="90516" name="“%@” %@ cihazında redaktə edildi."/>
+				<Item id="90517" name="Bu tab burada yalnız oxunur, ona görə də redaktə ona tətbiq edilə bilməz."/>
+				<Item id="90518" name="Bu nişan da o vaxtdan bəri burada dəyişdi. Tətbiq etmək versiyanızı əvəz edir (Geri qaytarmaq onu geri gətirir).Birləşdirmək üçün əvvəlcə müqayisə edin."/>
+				<Item id="90519" name="Versiyaları müqayisə edin..."/>
+				<Item id="90520" name="Mənim versiyamı saxla"/>
+				<Item id="90521" name="%@ — %@ cihazında redaktə edilib"/>
+				<Item id="90522" name="“%@” %@ cihazında redaktə edilib, lakin bu tab burada açıq deyil."/>
+				<Item id="90523" name="Faylı açın və nəzərdən keçirin"/>
+				<Item id="90524" name="Yeni Tab kimi açın"/>
+				<Item id="90525" name="Bu redaktəni ləğv edin"/>
+				<Item id="90526" name="“%@” üçün redaktəni nəzərdən keçirin: %@…"/>
+				<Item id="90527" name="Onun tablarınıza nəzərdən keçirilməmiş %ld redaktəsi də silinəcək."/>
+				<Item id="90528" name="Başqa bir cihaz"/>
+				<Item id="90529" name="“%@” ziddiyyətli versiyaya malikdir"/>
+				<Item id="90530" name="“%@” %ld ziddiyyətli versiyaya malikdir"/>
+				<Item id="90531" name="Başqa bir cihaz fərqli versiyanı saxladı, bu da dəyişdi:"/>
+				<Item id="90532" name="Bu tabda da yadda saxlanılmamış dəyişikliklər var."/>
+				<Item id="90533" name="%@ versiyasından istifadə edin"/>
+				<Item id="90534" name="Hər iki versiyanı saxlayın"/>
+				<Item id="90535" name="Münaqişəni həll edə bilmədi"/>
+				<Item id="90536" name="Hər iki versiya saxlanılır"/>
+				<Item id="90537" name="Digər versiya bu faylın yanında qeyd edildi:"/>
+				<Item id="90538" name="%@ — redaktə edilə bilən nüsxə, redaktələr geri göndərilir"/>
+				<Item id="90539" name="%@ — %@ ünvanından, redaktələr geri göndərilir"/>
+				<Item id="90540" name="Redaktəni %@ cihazına göndərmək mümkün olmadı"/>
+				<Item id="90541" name="Bu qovluqda Nextpad++ parametrlərinin özü var — başqa sinxronizasiya qovluğu seçin."/>
+				<Item id="90542" name="Yedək qovluğu bu sinxronizasiya sahəsinin içərisindədir — onlardan birini başqa yerə köçürün."/>
+				<Item id="90543" name="Yedəkləri orada saxlamaq olmaz"/>
+				<Item id="90544" name="Həmin qovluq Cihaz Sinxronizasiya sahəsinin seanslar qovluğundadır, burada sinxronlaşdırılmış seanslar avtomatik olaraq idarə olunur və təmizlənir – orada saxlanılan ehtiyat nüsxələr silinəcək. Fərqli qovluq seçin."/>
+				<Item id="90545" name="%ld birbaşa açın · %ld redaktə edilə bilən nüsxələr kimi · %ld əlçatan deyil"/>
+				<Item id="90546" name="%@ — yerli faylı birbaşa açır · %@"/>
+				<Item id="90547" name="%@ — yerli faylı birbaşa açır, lakin yerli fayl fərqlidir · %@"/>
+				<Item id="90548" name="Onun tablarına göndərilməmiş %ld redaktəniz də silinəcək."/>
+				<Item id="90549" name="Find in Files cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90550" name="Find in Projects cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90551" name="Axtarış ləğv edilir..."/>
+				<Item id="90552" name="faylı oxumaq mümkün olmadığı üçün atlandı"/>
+				<Item id="90553" name="atlandı, çünki nəticə data itkisi olmadan faylın kodlaşdırmasında (%@) yadda saxlanıla bilməz"/>
+				<Item id="90554" name="fayl təmiz şəkildə deşifrə edilmədiyi üçün atlandı, ona görə də onu yenidən yazmaq digər baytları dəyişə bilər"/>
+				<Item id="90555" name="Hazırda açıq olan sənədlər"/>
+				<Item id="90556" name="Dəyişdirilib"/>
+				<Item id="90557" name="Saxlanmış"/>
+				<Item id="90558" name="Tab %ld/%ld"/>
+				<Item id="90559" name="Nişanı bağlayın"/>
+				<Item id="91002" name="Yazarkən orfoqrafiya yoxlanışı"/>
+				<Item id="91004" name="Normal mətn"/>
+				<Item id="91007" name="Backspace düyməsi bir abzas səviyyəsini silir"/>
+				<Item id="91008" name="Qatlama tərzi:"/>
+				<Item id="91009" name="Sola doldurma (px):"/>
+				<Item id="91010" name="Sağa doldurma (px):"/>
+				<Item id="91013" name="Standart nişanlar (rejim-aqnostik klassik dəst)"/>
+				<Item id="91014" name="Görünüş redaktorlarını bölmək üçün plagin mesajlarını yönləndirin"/>
+				<Item id="91017" name="Böyük fayllı xəbərdarlıq dialoqunu sıxışdırın"/>
+				<Item id="91025" name="Bütün sənəd üzrə seçin"/>
+				<Item id="91028" name="Əlavə söz simvolları:"/>
+				<Item id="91029" name="Defolt dil (boş = heç biri):"/>
+				<Item id="91032" name="Standart ehtiyat qovluğundan istifadə."/>
+				<Item id="91033" name="Fayl saxlandıqda və ya bağlandıqda ehtiyat nüsxələri silinir."/>
+				<Item id="91034" name="Dərhal tətbiq olunur.Artıq açıq olan panellər yenidən açılana qədər köhnə başlıq çubuğu kölgəsini saxlayır."/>
+				<Item id="91035" name="Kapsul dəyişiklikləri yenidən başladıqdan sonra tətbiq edilir;Plugins qrupu dərhal yenilənir."/>
+				<Item id="91036" name="Etibarlı genişləndirmə deyil - məsələn, istifadə edin.&quot;.foo&quot;"/>
+				<Item id="91037" name="Artıq genişləndirmə cədvəlində"/>
+				<Item id="91038" name="Axtarış termini daxil edin və kataloq seçin."/>
+				<Item id="91040" name="Cari faylın kataloqundan istifadə edin"/>
+				<Item id="91041" name="Heç bir uyğunluq tapılmadı."/>
+				<Item id="91042" name="Lütfən, kataloq seçin."/>
+				<Item id="91044" name="Nəticələri təmizləyin"/>
+				<Item id="91045" name="Filtri bağlayın"/>
+				<Item id="91055" name="Makro işlədir"/>
+				<Item id="91056" name="Makro çalışır..."/>
+				<Item id="91065" name="Öhdəlik müvəffəq oldu."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(git repo yoxdur)"/>
+				<Item id="91069" name="Kataloqu yeniləyin"/>
+				<Item id="91070" name="Qlobal Üslublar"/>
+				<Item id="91071" name="Açar:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Proqramı axtarın..."/>
+				<Item id="91077" name="Dəyişən daxil edin ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Görünüşü bölün"/>
+				<Item id="91079" name="Ayrılmış görünüşü gizlədin"/>
+				<Item id="91080" name="Ayırmaq"/>
+				<Item id="91081" name="Geri otur"/>
+				<Item id="91082" name="Əlifba sırası ilə çeşidləyin"/>
+				<Item id="91083" name="Cari sənədi yenidən nəzərdən keçirin"/>
+				<Item id="91084" name="Xüsusi simvolları göstərin (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Daha çox alətlər paneli elementləri"/>
+				<Item id="91087" name="Tab adı:"/>
+				<Item id="91088" name="strftime formatı (məsələn, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Aralıqda kod nöqtəsi olan istənilən simvolu tapın:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maks:"/>
+				<Item id="91092" name="Brauzer əmri (məsələn, &quot;cəsur&quot;, &quot;epiphany&quot; və ya tam yol):"/>
+				<Item id="91093" name="Mətn ölçüsünü çap edin (redaktora nisbətən nöqtələr):"/>
+				<Item id="91095" name="Yeniləmələri yoxlamaq üçün 'curl' əmri tələb olunur."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

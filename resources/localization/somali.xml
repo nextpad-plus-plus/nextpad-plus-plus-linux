@@ -1888,6 +1888,150 @@ Waxaad dib u hawlgelin kartaa wada-hadalkan gudaha Dookhyada dambe."/>
 				<Item id="90467" name="Jooji Nextpad++"/>
 				<Item id="90468" name="Kaydi Macro hadda la duubay…"/>
 				<Item id="90469" name="Ka jar booska raadraaca oo Keydi"/>
+				<Item id="90470" name="Dhammaan badhamada plugins waa qarsoon yihiin, markaa kaabsoosha Plugins lagama tusin aaladda."/>
+				<Item id="90471" name="aan la rarin"/>
+				<Item id="90472" name="%@ (soo kabsaday)"/>
+				<Item id="90473" name="Isku-xidhka Aaladda"/>
+				<Item id="90474" name="Ku sii wad ku shaqeynta tabskaaga furan aalad kale. Qalab kastaa wuxuu ku daabacaa fadhigiisa galka la mideeyey; waxba lama wadaago ilaa aad tan shid."/>
+				<Item id="90476" name="Nextpad++ iCloud gal"/>
+				<Item id="90477" name="Isticmaal gal:"/>
+				<Item id="90478" name="Ku dar faylal furan oo aan la beddelin"/>
+				<Item id="90479" name="Qalabkan magaca:"/>
+				<Item id="90480" name="Aaladaha lagu arkay goobtan isku xidhka ah:"/>
+				<Item id="90481" name="Ilow…"/>
+				<Item id="90482" name="Ma doonaysaa inaad ilowdo qalabka &quot;%@&quot;?"/>
+				<Item id="90483" name="Tani waxay ka saartaa fadhigeeda la daabacay iyo sawir-qaadista aagga isku xidhka. Faylasha qalabkaas ma saameeyaan"/>
+				<Item id="90484" name="Qalab iska ilow"/>
+				<Item id="90485" name="Markii u dambaysay ee la daabacay: %@"/>
+				<Item id="90486" name="Weli waxba lama daabicin"/>
+				<Item id="90487" name="iCloud lama heli karo - beddelkeeda dooro gal"/>
+				<Item id="90488" name="ka cusub Nextpad++"/>
+				<Item id="90489" name="%ld tab (%ld wax laga beddelay)"/>
+				<Item id="90490" name="Goobta isku xidhka: %@"/>
+				<Item id="90491" name="Dooro galka qalabka kale ee la mid ah"/>
+				<Item id="90492" name="Ma jiro qalab kale weli."/>
+				<Item id="90493" name="Ka wad %@ (%ld tabs, %ld wax laga beddelay)…"/>
+				<Item id="90494" name="Sawir-qaade nuqul ah oo loogu talagalay Tafatirka"/>
+				<Item id="90495" name="Qalabkaas fadhigiisa hadda lama heli karo."/>
+				<Item id="90496" name="Ka sii wad &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld si toos ah u fur · %ld akhri-kaliya laga soo qaaday sawir-qaadis · %ld lama heli karo"/>
+				<Item id="90498" name="Kalfadhigan waxa daabacay mid cusub Nextpad++ - dhammaan tabsku waxay furan yihiin akhris-kaliya laga bilaabo sawir-qaadista."/>
+				<Item id="90499" name="%@ — si toos ah ayuu u furaa faylka deegaanka"/>
+				<Item id="90500" name="%@ - akhri-kaliya laga soo qaaday sawir-qaadis"/>
+				<Item id="90501" name="%@ - kaliya qalabkaas"/>
+				<Item id="90502" name="Sii wad"/>
+				<Item id="90503" name="%@ - laga bilaabo %@"/>
+				<Item id="90504" name="%ld tab(yada) waa la booday - sawirka sawirka weli si buuxda looma wada shaqayn"/>
+				<Item id="90505" name="u furan sida akhris-kaliya - la booday"/>
+				<Item id="90506" name="maaha UTF-8 - waa la booday"/>
+				<Item id="90507" name="Wadaag &quot;%@&quot; qalabkaaga oo dhan?"/>
+				<Item id="90508" name="Nextpad++ waxa uu ku darayaa .nextpad-root fayl yar oo sumadeeyaha si galkan fayladiisu ugu furmaan meesha qalabkaaga kale marka galka laftiisa la isku dhejiyo. Waad tirtiri kartaa calaamadeeyaha wakhti kasta."/>
+				<Item id="90509" name="Ku dar calaamadeeyaha"/>
+				<Item id="90510" name="Ma aha Folderkan"/>
+				<Item id="90511" name="Kalfadhi cusub ayaa diyaar ah: %ld tabs, %ld wax laga beddelay."/>
+				<Item id="90512" name="Sii wad…"/>
+				<Item id="90513" name="%@ — si toos ah ayuu u furaa faylka deegaanka, laakiin faylka maxaliga ahi wuu ka duwan yahay"/>
+				<Item id="90514" name="Lagu tafatiray aaladda %@"/>
+				<Item id="90515" name="&quot;%@&quot; ayaa lagu tafatiray qalabka %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; ayaa lagu tafatiray qalabka %@."/>
+				<Item id="90517" name="Tabkani waa akhri-kaliya halkan, markaa wax ka beddelka laguma dabaqi karo."/>
+				<Item id="90518" name="Tabtani sidoo kale way is bedeshay halkan ilaa waagaas. Codso waxay beddeshaa noocaaga (Ka noqo dib bay u soo celinaysaa).Is barbar dhig marka hore isku darka"/>
+				<Item id="90519" name="Is barbar dhig noocyada…"/>
+				<Item id="90520" name="Ilaali noocayga"/>
+				<Item id="90521" name="%@ - lagu tafatiray aaladda %@"/>
+				<Item id="90522" name="&quot;%@&quot; ayaa lagu tafatiray qalabka %@, laakiin tabkaas halkan kama furna."/>
+				<Item id="90523" name="Fur faylka oo dib u eegis"/>
+				<Item id="90524" name="U Fur sidii Tab Cusub"/>
+				<Item id="90525" name="Tuur wax ka beddelkan"/>
+				<Item id="90526" name="Dib u eeg wax ka beddelka &quot;%@&quot; ka %@…"/>
+				<Item id="90527" name="Wax ka beddelkeeda %ld ee aan dib loo eegin tabyadaada sidoo kale waa la tuuri doonaa."/>
+				<Item id="90528" name="Qalab kale"/>
+				<Item id="90529" name="&quot;%@&quot; waxa uu leeyahay nooc khilaafsan"/>
+				<Item id="90530" name="&quot;%@&quot; waxa uu leeyahay %ld noocyo iska hor imanaya"/>
+				<Item id="90531" name="Qalab kale ayaa badbaadiyay nooc ka duwan halka kan uu sidoo kale bedelay:"/>
+				<Item id="90532" name="Tabahani waxa kale oo uu leeyahay isbedelo aan la kaydin"/>
+				<Item id="90533" name="Isticmaal nooca ka yimid %@"/>
+				<Item id="90534" name="Hayso labada nooc"/>
+				<Item id="90535" name="Ma xallin karin khilaafka"/>
+				<Item id="90536" name="Labada noocba waa la hayaa"/>
+				<Item id="90537" name="Nuqulka kale waxa loo kaydiyay dhinaca faylkan sida:"/>
+				<Item id="90538" name="%@ — Nuqul la tafatiran karo, dib baa loo soo diray"/>
+				<Item id="90539" name="%@ — laga bilaabo %@, wax ka beddelka dib ayaa loo soo diray"/>
+				<Item id="90540" name="Ma soo diri karin wax ka beddelka qalabka %@"/>
+				<Item id="90541" name="Galkan waxa uu ka kooban yahay setinka Nextpad++ laftiisa — dooro galka isku xidhka ee ka duwan."/>
+				<Item id="90542" name="Galka kaydku waxa uu ku yaalaa gudaha aagga isku xidhka-mid ka mid ah u dhaqaaq meel kale."/>
+				<Item id="90543" name="Kaabta laguma kaydin karo halkaas"/>
+				<Item id="90544" name="Galkaas waxa uu ku dhexyaalaa galka kalfadhiyada aagga sync Device, halkaas oo fadhiyada la isku hagaajiyay lagu maamulo oo si toos ah loo nadiifiyo - kaydka lagu kaydiyo halkaas waa la tirtiri doonaa. Dooro gal ka duwan"/>
+				<Item id="90545" name="%ld si toos ah u fur · %ld sida nuqullo la tafatiran karo · %ld lama heli karo"/>
+				<Item id="90546" name="%@ — si toos ah ayuu u furaa faylka deegaanka · %@"/>
+				<Item id="90547" name="%@ — si toos ah ayuu u furaa faylka deegaanka, laakiin faylka maxaliga ahi wuu ka duwan yahay · %@"/>
+				<Item id="90548" name="Wax ka beddelkaaga %ld aan la dirin tabtiisa waa la tuuri doonaa sidoo kale."/>
+				<Item id="90549" name="Raadinta faylalka waa la joojiyay: %ldkulan(yada) ku jira %ld fayl(yada)."/>
+				<Item id="90550" name="Raadinta mashaariicda waa la baabi'iyay: %ld ciyaar(is) ku jirta %ld fayl(yada)."/>
+				<Item id="90551" name="Joojinta raadinta..."/>
+				<Item id="90552" name="laga booday sababtoo ah faylka lama akhrin karo"/>
+				<Item id="90553" name="la booday sababtoo ah natiijadu laguma kaydin karo codeeynta faylka (%@) iyada oo aan xog la lumin"/>
+				<Item id="90554" name="waa la booday sababtoo ah feylku si nadiif ah uma go'aamin, markaa dib u qorida waxay bedeli kartaa bytes kale"/>
+				<Item id="90555" name="Dukumentiyada hadda furan"/>
+				<Item id="90556" name="wax laga beddelay"/>
+				<Item id="90557" name="Ku dheggan"/>
+				<Item id="90558" name="Tab %ld ee %ld"/>
+				<Item id="90559" name="Xir tab"/>
+				<Item id="91002" name="Hubinta higaada marka aad wax qorayso"/>
+				<Item id="91004" name="Qoraalka caadiga ah"/>
+				<Item id="91007" name="Furaha booska dambe wuxuu meesha ka saarayaa hal heer gal ah"/>
+				<Item id="91008" name="Qaabka laabi:"/>
+				<Item id="91009" name="Ku dhejinta bidix (px):"/>
+				<Item id="91010" name="Saxanka midig (px):"/>
+				<Item id="91013" name="Astaamaha caadiga ah (habka caadiga ah ee agnostic)"/>
+				<Item id="91014" name="Jid farriimaha plugin si aad u kala qaybiso tifaftirayaasha"/>
+				<Item id="91017" name="Cadaadis wada hadalka digniinta fayl-weyn"/>
+				<Item id="91025" name="Ka dooro dhammaan dukumeentiga"/>
+				<Item id="91028" name="Chars erey dheeri ah:"/>
+				<Item id="91029" name="Luuqadda caadiga ah (madhan = midna):"/>
+				<Item id="91032" name="Isticmaalka galka kaydka caadiga ah."/>
+				<Item id="91033" name="Kaydka waxa la saaraa marka faylka la kaydiyo ama la xiro."/>
+				<Item id="91034" name="Isla markiiba codsadaGuddiyada mar hore furnaa waxay hayaan hadhkoodii hore ee cinwaanka ilaa dib loo furayo."/>
+				<Item id="91035" name="Isbeddellada kaabsoosha ayaa khuseeya dib u bilaabista ka dib;Kooxda Plugins ayaa isla markaaba cusbooneysiiya."/>
+				<Item id="91036" name="Ma aha kordhin sax ah - isticmaal tusaale.&quot;foo&quot;"/>
+				<Item id="91037" name="Horeba miiska kordhinta"/>
+				<Item id="91038" name="Geli erey raadin oo dooro hage."/>
+				<Item id="91040" name="Isticmaal tusaha faylka hadda jira"/>
+				<Item id="91041" name="Wax u dhigma lama helin"/>
+				<Item id="91042" name="Fadlan door tusaha."/>
+				<Item id="91044" name="Nadiifi Natiijooyinka"/>
+				<Item id="91045" name="Xir filtarka"/>
+				<Item id="91055" name="Macro ordaya"/>
+				<Item id="91056" name="Macro ordaya"/>
+				<Item id="91065" name="Ballanqaadku wuu guulaystay."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ma jiro git repo)"/>
+				<Item id="91069" name="Cusbooneysii buug-yaraha"/>
+				<Item id="91070" name="Qaababka Caalamiga ah"/>
+				<Item id="91071" name="Furaha:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Ka baadho barnaamijka…"/>
+				<Item id="91077" name="Geli doorsoome ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Muuqaalka Kala Qaybsan"/>
+				<Item id="91079" name="Qari aragtida kala qaybsan"/>
+				<Item id="91080" name="Ka bixi"/>
+				<Item id="91081" name="Dib u xidho"/>
+				<Item id="91082" name="U kala sooc alifbeetada"/>
+				<Item id="91083" name="Dib u habeyn dukumeenti hadda"/>
+				<Item id="91084" name="Muuji xarfo gaar ah (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Alaabooyin badan oo qalab ah"/>
+				<Item id="91087" name="Magaca tab:"/>
+				<Item id="91088" name="qaabka strftime ( tusaale %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Soo hel xaraf kasta oo leh kood kood ku jira:"/>
+				<Item id="91090" name="Ugu yaraan:"/>
+				<Item id="91091" name="Ugu badnaan:"/>
+				<Item id="91092" name="Amarka browserka (tusaale, &quot;geesinimo&quot;, &quot;epiphany&quot;, ama waddo buuxa):"/>
+				<Item id="91093" name="Daabac cabbirka qoraalka (dhibcaha, marka loo eego tifaftiraha):"/>
+				<Item id="91095" name="Amarka 'curl' ayaa loo baahan yahay si loo hubiyo wixii cusub."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

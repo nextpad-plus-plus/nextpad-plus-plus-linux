@@ -1405,6 +1405,150 @@ By Hiro5 <groccat at gmail>
 				<Item id="90467" name="Surt de Nextpad++"/>
 				<Item id="90468" name="Desa la macro gravada actual..."/>
 				<Item id="90469" name="Retalla l'espai final i desa"/>
+				<Item id="90470" name="Tots els botons dels connectors estan ocults, de manera que la càpsula de connectors no es mostra a la barra d'eines."/>
+				<Item id="90471" name="no carregat"/>
+				<Item id="90472" name="%@ (recuperat)"/>
+				<Item id="90473" name="Sincronització del dispositiu"/>
+				<Item id="90474" name="Continueu treballant amb les pestanyes obertes en un altre dispositiu. Cada dispositiu publica la seva sessió en una carpeta sincronitzada; no es comparteix res fins que l'activeu."/>
+				<Item id="90476" name="Nextpad++ iCloud carpeta"/>
+				<Item id="90477" name="Utilitza la carpeta:"/>
+				<Item id="90478" name="Inclou fitxers oberts sense modificar"/>
+				<Item id="90479" name="Nom d'aquest dispositiu:"/>
+				<Item id="90480" name="Dispositius que es veuen en aquesta àrea de sincronització:"/>
+				<Item id="90481" name="oblidar..."/>
+				<Item id="90482" name="Voleu oblidar el dispositiu “%@”?"/>
+				<Item id="90483" name="Això elimina la sessió publicada i les instantànies de l'àrea de sincronització. Els fitxers d'aquest dispositiu no es veuen afectats."/>
+				<Item id="90484" name="Oblida el dispositiu"/>
+				<Item id="90485" name="Última publicació: %@"/>
+				<Item id="90486" name="Encara no s'ha publicat res."/>
+				<Item id="90487" name="iCloud no està disponible; trieu una carpeta."/>
+				<Item id="90488" name="d'un Nextpad++ més nou"/>
+				<Item id="90489" name="%ld pestanyes (%ld modificades)"/>
+				<Item id="90490" name="Àrea de sincronització: %@"/>
+				<Item id="90491" name="Seleccioneu la carpeta amb la qual es sincronitzen altres dispositius"/>
+				<Item id="90492" name="Encara no hi ha cap altre dispositiu."/>
+				<Item id="90493" name="Continueu des de %@ (%ld pestanyes, %ld modificades)..."/>
+				<Item id="90494" name="Instantània duplicada per editar"/>
+				<Item id="90495" name="La sessió d'aquest dispositiu ja no està disponible."/>
+				<Item id="90496" name="Voleu continuar des de &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld obert directament · %ld només lectura des de la instantània · %ld no disponible"/>
+				<Item id="90498" name="Aquesta sessió la va publicar un Nextpad++ més recent: totes les pestanyes s'obren només de lectura a partir de les instantànies."/>
+				<Item id="90499" name="%@: obre el fitxer local directament"/>
+				<Item id="90500" name="%@: només lectura de la instantània"/>
+				<Item id="90501" name="%@: només en aquest dispositiu"/>
+				<Item id="90502" name="Continua"/>
+				<Item id="90503" name="%@ — de %@"/>
+				<Item id="90504" name="S'han omès %ld pestanyes: la instantània encara no s'ha sincronitzat completament."/>
+				<Item id="90505" name="obert com a només de lectura — omès"/>
+				<Item id="90506" name="no UTF-8 — s'ha omès"/>
+				<Item id="90507" name="Vols compartir &quot;%@&quot; als teus dispositius?"/>
+				<Item id="90508" name="Nextpad++ afegeix un fitxer de marcador .nextpad-root petit perquè els fitxers d'aquesta carpeta s'obrin al seu lloc als altres dispositius quan la carpeta mateixa es sincronitzi. Podeu esborrar el marcador en qualsevol moment."/>
+				<Item id="90509" name="Afegeix un marcador"/>
+				<Item id="90510" name="No per a aquesta carpeta"/>
+				<Item id="90511" name="Hi ha disponible una sessió més recent: %ld pestanyes, %ld modificades."/>
+				<Item id="90512" name="Continuar…"/>
+				<Item id="90513" name="%@: obre el fitxer local directament, però el fitxer local és diferent"/>
+				<Item id="90514" name="Editat al dispositiu %@"/>
+				<Item id="90515" name="&quot;%@&quot; s'ha editat al dispositiu %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; s'ha editat al dispositiu %@."/>
+				<Item id="90517" name="Aquesta pestanya és només de lectura aquí, de manera que l'edició no s'hi pot aplicar."/>
+				<Item id="90518" name="Aquesta pestanya també ha canviat aquí des de llavors. Aplicar substitueix la teva versió (Desfés la torna).Primer compareu per combinar."/>
+				<Item id="90519" name="Comparar versions..."/>
+				<Item id="90520" name="Conserva la meva versió"/>
+				<Item id="90521" name="%@ — editat al dispositiu %@"/>
+				<Item id="90522" name="&quot;%@&quot; s'ha editat al dispositiu %@, però aquesta pestanya no està oberta aquí."/>
+				<Item id="90523" name="Obre l'arxiu i revisa"/>
+				<Item id="90524" name="Obre com a pestanya nova"/>
+				<Item id="90525" name="Descarta aquesta edició"/>
+				<Item id="90526" name="Revisa l'edició a &quot;%@&quot; de %@..."/>
+				<Item id="90527" name="Les seves %ld modificacions no revisades a les vostres pestanyes també es descartaran."/>
+				<Item id="90528" name="Un altre dispositiu"/>
+				<Item id="90529" name="“%@” té una versió en conflicte"/>
+				<Item id="90530" name="“%@” té %ld versions conflictives"/>
+				<Item id="90531" name="Un altre dispositiu ha desat una versió diferent mentre que aquesta també ha canviat:"/>
+				<Item id="90532" name="Aquesta pestanya també té canvis no desats."/>
+				<Item id="90533" name="Utilitza la versió de %@"/>
+				<Item id="90534" name="Conserveu les dues versions"/>
+				<Item id="90535" name="No s'ha pogut resoldre el conflicte"/>
+				<Item id="90536" name="Es mantenen les dues versions"/>
+				<Item id="90537" name="L'altra versió s'ha desat al costat d'aquest fitxer com a:"/>
+				<Item id="90538" name="%@: còpia editable, les modificacions es tornen"/>
+				<Item id="90539" name="%@: des de %@, les modificacions es tornen a enviar"/>
+				<Item id="90540" name="No s'ha pogut enviar l'edició al dispositiu %@"/>
+				<Item id="90541" name="Aquesta carpeta conté la configuració del propi Nextpad++: trieu una carpeta de sincronització diferent."/>
+				<Item id="90542" name="La carpeta de còpia de seguretat es troba dins d'aquesta àrea de sincronització; moveu una d'elles a una altra ubicació."/>
+				<Item id="90543" name="Les còpies de seguretat no es poden emmagatzemar allà"/>
+				<Item id="90544" name="Aquesta carpeta es troba dins de la carpeta de sessions de l'àrea de sincronització del dispositiu, on les sessions sincronitzades es gestionen i es netegen automàticament; les còpies de seguretat emmagatzemades allà se suprimirien. Trieu una carpeta diferent."/>
+				<Item id="90545" name="%ld obert directament · %ld com a còpies editables · %ld no disponible"/>
+				<Item id="90546" name="%@: obre el fitxer local directament · %@"/>
+				<Item id="90547" name="%@: obre el fitxer local directament, però el fitxer local és diferent · %@"/>
+				<Item id="90548" name="Les vostres %ld modificacions no enviades a les seves pestanyes també es descartaran."/>
+				<Item id="90549" name="La cerca als fitxers s'ha cancel·lat: %ld coincidències en %ld fitxers."/>
+				<Item id="90550" name="La cerca en projectes s'ha cancel·lat: %ld coincidències en %ld fitxers."/>
+				<Item id="90551" name="S'està cancel·lant la cerca..."/>
+				<Item id="90552" name="s'ha saltat perquè no s'ha pogut llegir el fitxer"/>
+				<Item id="90553" name="s'ha omès perquè el resultat no es pot desar a la codificació del fitxer (%@) sense pèrdua de dades"/>
+				<Item id="90554" name="s'ha saltat perquè el fitxer no s'ha descodificat de manera neta, de manera que reescriure'l podria canviar altres bytes"/>
+				<Item id="90555" name="Documents que estan oberts actualment"/>
+				<Item id="90556" name="Modificat"/>
+				<Item id="90557" name="Fixat"/>
+				<Item id="90558" name="Pestanya %ld de %ld"/>
+				<Item id="90559" name="Tanca la pestanya"/>
+				<Item id="91002" name="Corrector ortogràfic mentre escriviu"/>
+				<Item id="91004" name="Text normal"/>
+				<Item id="91007" name="La tecla de retrocés elimina un nivell de sagnat"/>
+				<Item id="91008" name="Estil de plegat:"/>
+				<Item id="91009" name="Encoixinat a l'esquerra (px):"/>
+				<Item id="91010" name="Farciment a la dreta (px):"/>
+				<Item id="91013" name="Icones estàndard (conjunt clàssic independent del mode)"/>
+				<Item id="91014" name="Encamina els missatges del connector als editors de visualització dividida"/>
+				<Item id="91017" name="Suprimeix el diàleg d'avís de fitxers grans"/>
+				<Item id="91025" name="Seleccioneu a tot el document"/>
+				<Item id="91028" name="Caràcters de paraula addicionals:"/>
+				<Item id="91029" name="Idioma per defecte (buit = cap):"/>
+				<Item id="91032" name="Utilitzant la carpeta de còpia de seguretat predeterminada."/>
+				<Item id="91033" name="Les còpies de seguretat s'eliminen quan el fitxer es desa o es tanca."/>
+				<Item id="91034" name="S'aplica immediatament.Els panells ja oberts mantenen la seva antiga ombra de la barra de títol fins que es reobrin."/>
+				<Item id="91035" name="Els canvis de càpsula s'apliquen després del reinici;el grup de connectors s'actualitza immediatament."/>
+				<Item id="91036" name="No és una extensió vàlida; utilitzeu, p.&quot;.foo&quot;"/>
+				<Item id="91037" name="Ja a la taula d'ampliació"/>
+				<Item id="91038" name="Introduïu un terme de cerca i trieu un directori."/>
+				<Item id="91040" name="Utilitzeu el directori del fitxer actual"/>
+				<Item id="91041" name="No s'han trobat coincidències."/>
+				<Item id="91042" name="Seleccioneu un directori."/>
+				<Item id="91044" name="Resultats clars"/>
+				<Item id="91045" name="Tanca el filtre"/>
+				<Item id="91055" name="Execució de macro"/>
+				<Item id="91056" name="S'està executant la macro..."/>
+				<Item id="91065" name="El compromís ha tingut èxit."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(sense git repo)"/>
+				<Item id="91069" name="Actualitzar el catàleg"/>
+				<Item id="91070" name="Estils globals"/>
+				<Item id="91071" name="Clau:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Busca el programa..."/>
+				<Item id="91077" name="Insereix variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Vista dividida"/>
+				<Item id="91079" name="Amaga la vista dividida"/>
+				<Item id="91080" name="Separar"/>
+				<Item id="91081" name="Acoblar enrere"/>
+				<Item id="91082" name="Ordena alfabèticament"/>
+				<Item id="91083" name="Reparar el document actual"/>
+				<Item id="91084" name="Mostra caràcters específics (espai, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Més elements de la barra d'eines"/>
+				<Item id="91087" name="Nom de la pestanya:"/>
+				<Item id="91088" name="format strftime (per exemple, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Trobeu qualsevol caràcter amb punt de codi dins l'interval:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Màxim:"/>
+				<Item id="91092" name="Ordre del navegador (per exemple, &quot;valent&quot;, &quot;epifania&quot; o un camí complet):"/>
+				<Item id="91093" name="Mida del text d'impressió (punts, en relació amb l'editor):"/>
+				<Item id="91095" name="L'ordre 'curl' és necessària per comprovar si hi ha actualitzacions."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

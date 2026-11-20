@@ -984,6 +984,150 @@
 				<Item id="90467" name="Verlaat Nextpad++"/>
 				<Item id="90468" name="Stoor huidige opgeneemde makro..."/>
 				<Item id="90469" name="Knip sleepruimte af en stoor"/>
+				<Item id="90470" name="Alle inpropknoppies is versteek, dus word die inpropkapsule nie in die nutsbalk gewys nie."/>
+				<Item id="90471" name="nie gelaai nie"/>
+				<Item id="90472" name="%@ (herwin)"/>
+				<Item id="90473" name="Toestelsinkronisering"/>
+				<Item id="90474" name="Gaan voort om met jou oop oortjies op 'n ander toestel te werk. Elke toestel publiseer sy sessie na 'n gesinkroniseerde vouer; niks word gedeel totdat jy dit aanskakel nie."/>
+				<Item id="90476" name="Nextpad++ iCloud vouer"/>
+				<Item id="90477" name="Gebruik gids:"/>
+				<Item id="90478" name="Sluit ongewysigde oop lêers in"/>
+				<Item id="90479" name="Hierdie toestel se naam:"/>
+				<Item id="90480" name="Toestelle wat in hierdie sinkroniseringsarea gesien word:"/>
+				<Item id="90481" name="Vergeet…"/>
+				<Item id="90482" name="Wil jy die toestel &quot;%@&quot; vergeet?"/>
+				<Item id="90483" name="Dit verwyder die gepubliseerde sessie en foto's uit die sinkroniseringsarea. Lêers op daardie toestel word nie geraak nie."/>
+				<Item id="90484" name="Vergeet toestel"/>
+				<Item id="90485" name="Laas gepubliseer: %@"/>
+				<Item id="90486" name="Nog niks gepubliseer nie."/>
+				<Item id="90487" name="iCloud is nie beskikbaar nie — kies eerder 'n vouer."/>
+				<Item id="90488" name="van 'n nuwer Nextpad++"/>
+				<Item id="90489" name="%ld oortjies (%ld gewysig)"/>
+				<Item id="90490" name="Sinkroniseringsarea: %@"/>
+				<Item id="90491" name="Kies die vouer waarmee ander toestelle sinkroniseer"/>
+				<Item id="90492" name="Nog geen ander toestelle nie."/>
+				<Item id="90493" name="Gaan voort vanaf %@ (%ld oortjies, %ld gewysig)..."/>
+				<Item id="90494" name="Duplikaat Snapshot vir redigering"/>
+				<Item id="90495" name="Daardie toestel se sessie is nie meer beskikbaar nie."/>
+				<Item id="90496" name="Gaan voort vanaf &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld maak direk oop · %ld leesalleen vanaf momentopname · %ld nie beskikbaar nie"/>
+				<Item id="90498" name="Hierdie sessie is gepubliseer deur 'n nuwer Nextpad++ — alle oortjies maak leesalleen oop vanaf momentopnames."/>
+				<Item id="90499" name="%@ — maak die plaaslike lêer direk oop"/>
+				<Item id="90500" name="%@ — leesalleen vanaf momentopname"/>
+				<Item id="90501" name="%@ – net op daardie toestel"/>
+				<Item id="90502" name="Gaan voort"/>
+				<Item id="90503" name="%@ — vanaf %@"/>
+				<Item id="90504" name="%ld oortjies is oorgeslaan — momentopname nog nie ten volle gesinkroniseer nie."/>
+				<Item id="90505" name="oop as leesalleen — oorgeslaan"/>
+				<Item id="90506" name="nie UTF-8 nie — oorgeslaan"/>
+				<Item id="90507" name="Deel &quot;%@&quot; oor jou toestelle?"/>
+				<Item id="90508" name="Nextpad++ voeg 'n klein .nextpad-root merkerlêer by sodat hierdie vouer se lêers in plek op jou ander toestelle oopmaak wanneer die vouer self gesinkroniseer word. Jy kan die merker enige tyd uitvee."/>
+				<Item id="90509" name="Voeg merker by"/>
+				<Item id="90510" name="Nie vir hierdie gids nie"/>
+				<Item id="90511" name="'n Nuwer sessie is beskikbaar: %ld oortjies, %ld gewysig."/>
+				<Item id="90512" name="Gaan voort..."/>
+				<Item id="90513" name="%@ — maak die plaaslike lêer direk oop, maar die plaaslike lêer verskil"/>
+				<Item id="90514" name="Gewysig op die toestel %@"/>
+				<Item id="90515" name="&quot;%@&quot; is op die toestel %@ %@ geredigeer."/>
+				<Item id="90516" name="&quot;%@&quot; is op die toestel %@ geredigeer."/>
+				<Item id="90517" name="Hierdie oortjie is leesalleen hier, so die wysiging kan nie daarop toegepas word nie."/>
+				<Item id="90518" name="Hierdie oortjie het ook sedertdien hier verander. Toepas vervang jou weergawe (Ontdoen bring dit terug).Vergelyk eerste om saam te smelt."/>
+				<Item id="90519" name="Vergelyk weergawes..."/>
+				<Item id="90520" name="Hou my weergawe"/>
+				<Item id="90521" name="%@ — geredigeer op die toestel %@"/>
+				<Item id="90522" name="&quot;%@&quot; is op die toestel %@ geredigeer, maar daardie oortjie is nie hier oop nie."/>
+				<Item id="90523" name="Maak lêer oop en hersien"/>
+				<Item id="90524" name="Maak oop as nuwe oortjie"/>
+				<Item id="90525" name="Gooi hierdie wysiging weg"/>
+				<Item id="90526" name="Hersien die wysiging na &quot;%@&quot; van %@..."/>
+				<Item id="90527" name="Die %ld ongekontroleerde wysiging(s) aan jou oortjies sal ook weggegooi word."/>
+				<Item id="90528" name="Nog 'n toestel"/>
+				<Item id="90529" name="&quot;%@&quot; het 'n botsende weergawe"/>
+				<Item id="90530" name="&quot;%@&quot; het %ld teenstrydige weergawes"/>
+				<Item id="90531" name="'n Ander toestel het 'n ander weergawe gestoor terwyl hierdie een ook verander het:"/>
+				<Item id="90532" name="Hierdie oortjie het ook ongestoorde veranderinge."/>
+				<Item id="90533" name="Gebruik die weergawe van %@"/>
+				<Item id="90534" name="Hou albei weergawes"/>
+				<Item id="90535" name="Kon nie die konflik oplos nie"/>
+				<Item id="90536" name="Beide weergawes behou"/>
+				<Item id="90537" name="Die ander weergawe is langs hierdie lêer gestoor as:"/>
+				<Item id="90538" name="%@ — bewerkbare kopie, wysigings word teruggestuur"/>
+				<Item id="90539" name="%@ — vanaf %@ word wysigings teruggestuur"/>
+				<Item id="90540" name="Kon nie die wysiging na die toestel stuur nie %@"/>
+				<Item id="90541" name="Hierdie vouer bevat die instellings van Nextpad++ self — kies 'n ander sinkroniseringsvouer."/>
+				<Item id="90542" name="Die rugsteunlêer is binne hierdie sinkroniseringsarea - skuif een van hulle na 'n ander plek."/>
+				<Item id="90543" name="Rugsteun kan nie daar gestoor word nie"/>
+				<Item id="90544" name="Daardie vouer is in die Device Sync-area se sessielêergids, waar gesinkroniseerde sessies outomaties bestuur en skoongemaak word - rugsteun wat daar gestoor word, sal uitgevee word. Kies 'n ander vouer."/>
+				<Item id="90545" name="%ld maak direk oop · %ld as bewerkbare kopieë · %ld nie beskikbaar nie"/>
+				<Item id="90546" name="%@ — maak die plaaslike lêer direk oop · %@"/>
+				<Item id="90547" name="%@ — maak die plaaslike lêer direk oop, maar die plaaslike lêer verskil · %@"/>
+				<Item id="90548" name="Jou %ld ongestuurde wysiging(s) aan sy oortjies sal ook weggegooi word."/>
+				<Item id="90549" name="Die soektog in lêers is gekanselleer: %ld pas(e) in %ld lêer(s)."/>
+				<Item id="90550" name="Die soektog in projekte is gekanselleer: %ld pasmaat(s) in %ld lêer(s)."/>
+				<Item id="90551" name="Kanselleer tans die soektog..."/>
+				<Item id="90552" name="oorgeslaan omdat die lêer nie gelees kon word nie"/>
+				<Item id="90553" name="oorgeslaan omdat die resultaat nie in die lêer se enkodering (%@) gestoor kan word sonder dataverlies nie"/>
+				<Item id="90554" name="oorgeslaan omdat die lêer nie skoon gedekodeer het nie, so herskryf kan ander grepe verander"/>
+				<Item id="90555" name="Dokumente wat tans oop is"/>
+				<Item id="90556" name="Gewysig"/>
+				<Item id="90557" name="Vasgespeld"/>
+				<Item id="90558" name="Oortjie %ld van %ld"/>
+				<Item id="90559" name="Maak oortjie toe"/>
+				<Item id="91002" name="Speltoets terwyl jy tik"/>
+				<Item id="91004" name="Normale teks"/>
+				<Item id="91007" name="Backspace-sleutel verwyder een inkeepvlak"/>
+				<Item id="91008" name="Vou styl:"/>
+				<Item id="91009" name="Opvulling links (px):"/>
+				<Item id="91010" name="Opvulling regs (px):"/>
+				<Item id="91013" name="Standaard ikone (modus-agnostiese klassieke stel)"/>
+				<Item id="91014" name="Stuur inpropboodskappe na gesplete aansig-redakteurs"/>
+				<Item id="91017" name="Onderdruk grootlêerwaarskuwingsdialoog"/>
+				<Item id="91025" name="Kies oor die hele dokument"/>
+				<Item id="91028" name="Ekstra woordkarakters:"/>
+				<Item id="91029" name="Verstektaal (leeg = geen):"/>
+				<Item id="91032" name="Gebruik die verstek rugsteunlêergids."/>
+				<Item id="91033" name="Rugsteune word verwyder wanneer die lêer gestoor of gesluit word."/>
+				<Item id="91034" name="Van toepassing onmiddellik.Panele wat reeds oop is, hou hul ou titelbalkskakering totdat hulle weer oopgemaak word."/>
+				<Item id="91035" name="Kapsuleveranderinge geld na herbegin;die Inprop-groep werk onmiddellik op."/>
+				<Item id="91036" name="Nie 'n geldige uitbreiding nie — gebruik bv.&quot;.foo&quot;"/>
+				<Item id="91037" name="Reeds in die uitbreidingstabel"/>
+				<Item id="91038" name="Voer 'n soekterm in en kies 'n gids."/>
+				<Item id="91040" name="Gebruik die huidige lêergids"/>
+				<Item id="91041" name="Geen passings gevind nie."/>
+				<Item id="91042" name="Kies asseblief 'n gids."/>
+				<Item id="91044" name="Duidelike resultate"/>
+				<Item id="91045" name="Maak filter toe"/>
+				<Item id="91055" name="Lopende makro"/>
+				<Item id="91056" name="Loop tans makro …"/>
+				<Item id="91065" name="Commit het geslaag."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(geen git-repo nie)"/>
+				<Item id="91069" name="Herlaai katalogus"/>
+				<Item id="91070" name="Global Styles"/>
+				<Item id="91071" name="Sleutel:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Blaai vir program..."/>
+				<Item id="91077" name="Voeg veranderlike in ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Verdeelde aansig"/>
+				<Item id="91079" name="Versteek gesplete aansig"/>
+				<Item id="91080" name="Losmaak"/>
+				<Item id="91081" name="Dok terug"/>
+				<Item id="91082" name="Sorteer alfabeties"/>
+				<Item id="91083" name="Hersien huidige dokument"/>
+				<Item id="91084" name="Wys spesifieke karakters (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Meer nutsbalkitems"/>
+				<Item id="91087" name="Oortjienaam:"/>
+				<Item id="91088" name="strftime-formaat (bv. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Vind enige karakter met kodepunt in reeks:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maksimum:"/>
+				<Item id="91092" name="Blaaieropdrag (bv. &quot;dapper&quot;, &quot;openbaring&quot;, of 'n volledige pad):"/>
+				<Item id="91093" name="Druk teksgrootte (punte, relatief tot die redigeerder):"/>
+				<Item id="91095" name="Die 'krul'-opdrag is nodig om te kyk vir opdaterings."/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

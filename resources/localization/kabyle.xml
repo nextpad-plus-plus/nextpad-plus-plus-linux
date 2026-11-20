@@ -1224,6 +1224,150 @@
 				<Item id="90467" name="Quit Nextpad++"/>
 				<Item id="90468" name="Save Current Recorded Macro…"/>
 				<Item id="90469" name="Trim Trailing Space and Save"/>
+				<Item id="90470" name="All plugin buttons are hidden, so the Plugins capsule is not shown in the toolbar."/>
+				<Item id="90471" name="not loaded"/>
+				<Item id="90472" name="%@ (recovered)"/>
+				<Item id="90473" name="Device Sync"/>
+				<Item id="90474" name="Continue your open tabs on another device. Each device publishes its session to a synced folder; nothing is shared until you turn this on."/>
+				<Item id="90476" name="Nextpad++ iCloud folder"/>
+				<Item id="90477" name="Use folder:"/>
+				<Item id="90478" name="Include unmodified open files"/>
+				<Item id="90479" name="This device name:"/>
+				<Item id="90480" name="Devices seen in this sync area:"/>
+				<Item id="90481" name="Forget…"/>
+				<Item id="90482" name="Forget device “%@”?"/>
+				<Item id="90483" name="This removes its published session and snapshots from the sync area. Files on that device are not affected."/>
+				<Item id="90484" name="Forget"/>
+				<Item id="90485" name="Last published: %@"/>
+				<Item id="90486" name="Nothing published yet."/>
+				<Item id="90487" name="iCloud is unavailable — choose a folder instead."/>
+				<Item id="90488" name="from a newer Nextpad++"/>
+				<Item id="90489" name="%ld tabs (%ld modified)"/>
+				<Item id="90490" name="Sync area: %@"/>
+				<Item id="90491" name="Select the folder other devices sync with"/>
+				<Item id="90492" name="No other devices yet."/>
+				<Item id="90493" name="Continue from %@ (%ld tabs, %ld modified)…"/>
+				<Item id="90494" name="Duplicate Snapshot to Edit"/>
+				<Item id="90495" name="That device's session is no longer available."/>
+				<Item id="90496" name="Continue from “%@”?"/>
+				<Item id="90497" name="%ld in place · %ld read-only from snapshot · %ld unavailable"/>
+				<Item id="90498" name="This session was published by a newer Nextpad++ — all tabs open read-only from snapshots."/>
+				<Item id="90499" name="%@ — opens in place"/>
+				<Item id="90500" name="%@ — read-only from snapshot"/>
+				<Item id="90501" name="%@ — only on that device"/>
+				<Item id="90502" name="Continue"/>
+				<Item id="90503" name="%@ — from %@"/>
+				<Item id="90504" name="%ld tab(s) skipped — snapshot not fully synced yet."/>
+				<Item id="90505" name="open as read-only — skipped"/>
+				<Item id="90506" name="not UTF-8 — skipped"/>
+				<Item id="90507" name="Share “%@” across your devices?"/>
+				<Item id="90508" name="Nextpad++ adds a small .nextpad-root marker file so this folder's files open in place on your other devices when the folder itself is synced. You can delete the marker at any time."/>
+				<Item id="90509" name="Add Marker"/>
+				<Item id="90510" name="Not for This Folder"/>
+				<Item id="90511" name="A newer session is available: %ld tabs, %ld modified."/>
+				<Item id="90512" name="Continue…"/>
+				<Item id="90513" name="%@ — opens in place, local file differs"/>
+				<Item id="90514" name="Edited on %@"/>
+				<Item id="90515" name="“%@” was edited on %@ %@."/>
+				<Item id="90516" name="“%@” was edited on %@."/>
+				<Item id="90517" name="This tab is read-only here, so the edit can't be applied to it."/>
+				<Item id="90518" name="This tab has also changed here since then — Apply replaces your version (Undo brings it back). Compare first to merge."/>
+				<Item id="90519" name="Compare…"/>
+				<Item id="90520" name="Keep Mine"/>
+				<Item id="90521" name="%@ — edited on %@"/>
+				<Item id="90522" name="“%@” was edited on %@, but that tab isn't open here."/>
+				<Item id="90523" name="Open File and Review"/>
+				<Item id="90524" name="Open as New Tab"/>
+				<Item id="90525" name="Discard Edit"/>
+				<Item id="90526" name="Review Edit to “%@” from %@…"/>
+				<Item id="90527" name="Its %ld unreviewed edit(s) to your tabs will be discarded too."/>
+				<Item id="90528" name="Another device"/>
+				<Item id="90529" name="“%@” has a conflicting version"/>
+				<Item id="90530" name="“%@” has %ld conflicting versions"/>
+				<Item id="90531" name="Another device saved a different version while this one changed too:"/>
+				<Item id="90532" name="This tab also has unsaved changes."/>
+				<Item id="90533" name="Use %@'s Version"/>
+				<Item id="90534" name="Keep Both"/>
+				<Item id="90535" name="Couldn't resolve the conflict"/>
+				<Item id="90536" name="Kept both"/>
+				<Item id="90537" name="The other version was saved next to this file as:"/>
+				<Item id="90538" name="%@ — editable copy, edits go back"/>
+				<Item id="90539" name="%@ — from %@, edits go back"/>
+				<Item id="90540" name="Couldn't send the edit to %@"/>
+				<Item id="90541" name="This folder holds Nextpad++'s own settings — choose a different sync folder."/>
+				<Item id="90542" name="The backup folder is inside this sync area — move one of them apart."/>
+				<Item id="90543" name="Backups can't live there"/>
+				<Item id="90544" name="That folder is inside the Device Sync area's sessions folder, where synced sessions are managed and cleaned up automatically — backups stored there would be deleted. Choose a different folder."/>
+				<Item id="90545" name="%ld in place · %ld as editable copies · %ld unavailable"/>
+				<Item id="90546" name="%@ — opens in place · %@"/>
+				<Item id="90547" name="%@ — opens in place, local file differs · %@"/>
+				<Item id="90548" name="Your %ld unsent edit(s) to its tabs will be discarded too."/>
+				<Item id="90549" name="Find in Files cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90550" name="Find in Projects cancelled: %ld hit(s) in %ld file(s)."/>
+				<Item id="90551" name="Cancelling..."/>
+				<Item id="90552" name="skipped, the file could not be read"/>
+				<Item id="90553" name="skipped, the result cannot be saved in the file's encoding (%@) without data loss"/>
+				<Item id="90554" name="skipped, the file did not decode cleanly, so rewriting it could change other bytes"/>
+				<Item id="90555" name="Open documents"/>
+				<Item id="90556" name="Edited"/>
+				<Item id="90557" name="Pinned"/>
+				<Item id="90558" name="Tab %ld of %ld"/>
+				<Item id="90559" name="Close tab"/>
+				<Item id="91002" name="Spell check while typing"/>
+				<Item id="91004" name="Normal text"/>
+				<Item id="91007" name="Backspace key removes one indent level"/>
+				<Item id="91008" name="Fold style:"/>
+				<Item id="91009" name="Padding left (px):"/>
+				<Item id="91010" name="Padding right (px):"/>
+				<Item id="91013" name="Standard icons (mode-agnostic classic set)"/>
+				<Item id="91014" name="Route plugin messages to split view editors"/>
+				<Item id="91017" name="Suppress large-file warning dialog"/>
+				<Item id="91025" name="Select across the entire document"/>
+				<Item id="91028" name="Extra word chars:"/>
+				<Item id="91029" name="Default language (empty = none):"/>
+				<Item id="91032" name="Using the default backup folder."/>
+				<Item id="91033" name="Backups are removed when the file is saved or closed."/>
+				<Item id="91034" name="Applies immediately. Panels already open keep their old title-bar shade until reopened."/>
+				<Item id="91035" name="Capsule changes apply after restart; the Plugins group updates immediately."/>
+				<Item id="91036" name="Not a valid extension — use e.g. &quot;.foo&quot;"/>
+				<Item id="91037" name="Already in the extension table"/>
+				<Item id="91038" name="Enter a search term and pick a directory."/>
+				<Item id="91040" name="Use current file's directory"/>
+				<Item id="91041" name="No matches found."/>
+				<Item id="91042" name="Please select a directory."/>
+				<Item id="91044" name="Clear Results"/>
+				<Item id="91045" name="Close filter"/>
+				<Item id="91055" name="Running Macro"/>
+				<Item id="91056" name="Running macro…"/>
+				<Item id="91065" name="Commit succeeded."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(no git repo)"/>
+				<Item id="91069" name="Refresh catalog"/>
+				<Item id="91070" name="Global Styles"/>
+				<Item id="91071" name="Key:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Browse for program…"/>
+				<Item id="91077" name="Insert variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Hide split view"/>
+				<Item id="91080" name="Detach"/>
+				<Item id="91081" name="Dock back"/>
+				<Item id="91082" name="Sort alphabetically"/>
+				<Item id="91083" name="Reparse current document"/>
+				<Item id="91084" name="Show specific characters (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="More toolbar items"/>
+				<Item id="91087" name="Tab name:"/>
+				<Item id="91088" name="strftime format (e.g. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Find any character with codepoint in range:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Browser command (e.g. &quot;brave&quot;, &quot;epiphany&quot;, or a full path):"/>
+				<Item id="91093" name="Print text size (points, relative to the editor):"/>
+				<Item id="91095" name="The 'curl' command is required to check for updates."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

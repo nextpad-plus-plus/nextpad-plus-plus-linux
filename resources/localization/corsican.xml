@@ -1914,6 +1914,150 @@ Pudete attivà torna st’ozzione in u dialogu di e preferenze."/>
 				<Item id="90467" name="Esci da Nextpad++"/>
 				<Item id="90468" name="Salvà a macro registrata attuale..."/>
 				<Item id="90469" name="Tagliate u Spaziu Finale è Salvate"/>
+				<Item id="90470" name="Tutti i buttoni di u plugin sò oculati, cusì a capsula Plugins ùn hè micca mostrata in a toolbar."/>
+				<Item id="90471" name="micca caricatu"/>
+				<Item id="90472" name="%@ (ricuperatu)"/>
+				<Item id="90473" name="Sincronizazione di u dispusitivu"/>
+				<Item id="90474" name="Cuntinuà à travaglià cù e vostre tabulazioni aperte in un altru dispositivu. Ogni dispusitivu publica a so sessione in un cartulare sincronizatu; nunda ùn hè spartutu finu à chì vi accende."/>
+				<Item id="90476" name="Nextpad++ iCloud cartulare"/>
+				<Item id="90477" name="Utilizà u cartulare:"/>
+				<Item id="90478" name="Includite i fugliali aperti senza modificazioni"/>
+				<Item id="90479" name="Stu nomu di u dispusitivu:"/>
+				<Item id="90480" name="Dispositivi vistu in questa zona di sincronia:"/>
+				<Item id="90481" name="scurdate…"/>
+				<Item id="90482" name="Vulete scurdà u dispusitivu &quot;%@&quot;?"/>
+				<Item id="90483" name="Questu elimina a so sessione publicata è i snapshots da l'area di sincronia. I schedari nantu à quellu dispusitivu ùn sò micca affettati."/>
+				<Item id="90484" name="Scurdate di u dispusitivu"/>
+				<Item id="90485" name="Ultima publicazione: %@"/>
+				<Item id="90486" name="Nunda publicatu ancora."/>
+				<Item id="90487" name="iCloud ùn hè micca dispunibule - sceglite invece un cartulare."/>
+				<Item id="90488" name="da un novu Nextpad++"/>
+				<Item id="90489" name="%ld tabs (%ld mudificate)"/>
+				<Item id="90490" name="Zona di sincronizazione: %@"/>
+				<Item id="90491" name="Selezziunà u cartulare cù altri dispusitivi sync"/>
+				<Item id="90492" name="Nisun altru dispositivu ancora."/>
+				<Item id="90493" name="Cuntinuà da %@ (%ld tabs, %ld mudificate)..."/>
+				<Item id="90494" name="Duplicate Snapshot per l'edità"/>
+				<Item id="90495" name="A sessione di quellu dispusitivu ùn hè più dispunibule."/>
+				<Item id="90496" name="Cuntinuà da &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld aperta direttamente · %ld sola lettura da snapshot · %ld indisponibile"/>
+				<Item id="90498" name="Sta sessione hè stata publicata da un novu Nextpad++ - tutte e tabulazioni aperte solu lettura da i snapshots."/>
+				<Item id="90499" name="%@ - apre u schedariu lucale direttamente"/>
+				<Item id="90500" name="%@ - sola lettura da snapshot"/>
+				<Item id="90501" name="%@ - solu nantu à quellu dispusitivu"/>
+				<Item id="90502" name="Cuntinuà"/>
+				<Item id="90503" name="%@ - da %@"/>
+				<Item id="90504" name="%ld tabulazione (s) saltata (s) - l'istantanea ùn hè micca sincronizzata completamente."/>
+				<Item id="90505" name="apertu cum'è lettura solu - saltatu"/>
+				<Item id="90506" name="micca UTF-8 - saltatu"/>
+				<Item id="90507" name="Condividi &quot;%@&quot; in i vostri dispositi?"/>
+				<Item id="90508" name="Nextpad++ aghjusta un picculu schedariu di marcatore .nextpad-root cusì i schedarii di stu cartulare si apre in u locu nantu à i vostri altri dispositi quandu u cartulare stessu hè sincronizatu. Pudete sguassà u marcatore in ogni mumentu."/>
+				<Item id="90509" name="Aggiungi Marker"/>
+				<Item id="90510" name="Micca per stu cartulare"/>
+				<Item id="90511" name="Una sessione più nova hè dispunibule: %ld tabs, %ld mudificate."/>
+				<Item id="90512" name="Cuntinuà…"/>
+				<Item id="90513" name="%@ - apre u schedariu lucale direttamente, ma u schedariu lucale hè diversu"/>
+				<Item id="90514" name="Editatu nantu à u dispusitivu %@"/>
+				<Item id="90515" name="&quot;%@&quot; hè statu editatu nant'à u dispusitivu %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; hè statu editatu nantu à u dispusitivu %@."/>
+				<Item id="90517" name="Questa tabulazione hè di sola lettura quì, cusì l'editazione ùn pò esse appiicata à questu."/>
+				<Item id="90518" name="Questa tabulazione hè ancu cambiata quì da tandu. Apply rimpiazza a vostra versione (Annulla a porta torna).Comparare prima per unisce."/>
+				<Item id="90519" name="Comparare versioni..."/>
+				<Item id="90520" name="Mantene a mo versione"/>
+				<Item id="90521" name="%@ - editatu nantu à u dispusitivu %@"/>
+				<Item id="90522" name="&quot;%@&quot; hè statu editatu nant'à u dispusitivu %@, ma sta tabulazione ùn hè micca aperta quì."/>
+				<Item id="90523" name="Apertura File è Review"/>
+				<Item id="90524" name="Apertura cum'è New Tab"/>
+				<Item id="90525" name="Scarta sta mudificazione"/>
+				<Item id="90526" name="Revisate l'editu à &quot;%@&quot; da %@..."/>
+				<Item id="90527" name="I so %ld mudificazioni senza rivisione à e vostre tabulazioni seranu ancu scartate."/>
+				<Item id="90528" name="Un altru dispusitivu"/>
+				<Item id="90529" name="&quot;%@&quot; hà una versione cunflittu"/>
+				<Item id="90530" name="&quot;%@&quot; hà %ld versioni cunflittu"/>
+				<Item id="90531" name="Un altru dispusitivu hà salvatu una versione sfarente mentre chì questu hè cambiatu ancu:"/>
+				<Item id="90532" name="Questa tabulazione hà ancu cambiamenti micca salvati."/>
+				<Item id="90533" name="Aduprate a versione da %@"/>
+				<Item id="90534" name="Mantene e duie versioni"/>
+				<Item id="90535" name="Ùn pudia risolve u cunflittu"/>
+				<Item id="90536" name="Tramindui versioni manteni"/>
+				<Item id="90537" name="L'altra versione hè stata salvata accantu à stu schedariu cum'è:"/>
+				<Item id="90538" name="%@ - Copia editable, e modifiche sò rimandate"/>
+				<Item id="90539" name="%@ - da %@, e mudificazioni sò rimandate"/>
+				<Item id="90540" name="Ùn pudia micca mandà l'edità à u dispusitivu %@"/>
+				<Item id="90541" name="Stu cartulare cuntene i paràmetri di Nextpad++ stessu - sceglite un altru cartulare di sincronia."/>
+				<Item id="90542" name="U cartulare di salvezza hè in questa zona di sincronia - move unu di elli in un altru locu."/>
+				<Item id="90543" name="I backups ùn ponu esse guardati quì"/>
+				<Item id="90544" name="Ddu cartulare si trova in u cartulare di sessione di l'area di Sincronizazione di u Dispositivu, induve e sessioni sincronizzate sò gestite è pulite automaticamente - i backups almacenati quì seranu eliminati. Scegli un cartulare differente."/>
+				<Item id="90545" name="%ld aperta direttamente · %ld cum'è copie editable · %ld indisponibile"/>
+				<Item id="90546" name="%@ - apre u schedariu lucale direttamente · %@"/>
+				<Item id="90547" name="%@ - apre u schedariu lucale direttamente, ma u schedariu lucale hè diversu · %@"/>
+				<Item id="90548" name="I vostri %ld mudificazioni micca mandate à e so tabulazioni seranu ancu scartate."/>
+				<Item id="90549" name="A ricerca in i schedari hè stata annullata: %ld match(s) in %ld file(s)."/>
+				<Item id="90550" name="A ricerca in prughjetti hè stata annullata: %ld match(s) in %ld file(s)."/>
+				<Item id="90551" name="Annullamentu di a ricerca..."/>
+				<Item id="90552" name="saltatu perchè u schedariu ùn si pudia leghje"/>
+				<Item id="90553" name="saltatu perchè u risultatu ùn pò micca esse salvatu in a codificazione di u schedariu (%@) senza perdita di dati"/>
+				<Item id="90554" name="saltatu perchè u schedariu ùn hà micca decodificatu in modu pulitu, cusì a riscrittura puderia cambià altri byte"/>
+				<Item id="90555" name="Documenti chì sò attualmente aperti"/>
+				<Item id="90556" name="Modificatu"/>
+				<Item id="90557" name="Appuntatu"/>
+				<Item id="90558" name="Tabulazione %ld di %ld"/>
+				<Item id="90559" name="Chiudi tab"/>
+				<Item id="91002" name="Verificate l'ortografia mentre scrive"/>
+				<Item id="91004" name="Testu normale"/>
+				<Item id="91007" name="A chjave Backspace elimina un livellu di indentamentu"/>
+				<Item id="91008" name="Stile di piegate:"/>
+				<Item id="91009" name="Padding left (px):"/>
+				<Item id="91010" name="Padding right (px):"/>
+				<Item id="91013" name="Icone standard (set classicu indipendente di modalità)"/>
+				<Item id="91014" name="Instrada i missaghji di plugin à split view editors"/>
+				<Item id="91017" name="Supprime u dialogu di avvisu di grande file"/>
+				<Item id="91025" name="Sceglite in tuttu u documentu"/>
+				<Item id="91028" name="Caratteri di parole extra:"/>
+				<Item id="91029" name="Lingua predefinita (viota = nimu):"/>
+				<Item id="91032" name="Utilizà u cartulare di salvezza predeterminatu."/>
+				<Item id="91033" name="I backups sò eliminati quandu u schedariu hè salvatu o chjusu."/>
+				<Item id="91034" name="Applica subitu.I pannelli digià aperti mantenenu a so vechja ombra di a barra di titulu finu à a riapertura."/>
+				<Item id="91035" name="I cambiamenti di a capsula s'applicanu dopu à riavvia;u gruppu Plugins aghjurnà immediatamente."/>
+				<Item id="91036" name="Ùn hè micca una estensione valida - utilizate per esempiu.&quot;.foo&quot;"/>
+				<Item id="91037" name="Dighjà in a tavola di estensione"/>
+				<Item id="91038" name="Inserite un termu di ricerca è sceglite un repertoriu."/>
+				<Item id="91040" name="Aduprà u cartulare di u schedariu attuale"/>
+				<Item id="91041" name="Nisuna partita truvata."/>
+				<Item id="91042" name="Per piacè selezziunate un repertoriu."/>
+				<Item id="91044" name="Chjara i risultati"/>
+				<Item id="91045" name="Chiudi filtru"/>
+				<Item id="91055" name="Macro in esecuzione"/>
+				<Item id="91056" name="Macro in esecuzione..."/>
+				<Item id="91065" name="Cummit hà successu."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(senza git repo)"/>
+				<Item id="91069" name="Refresh catalogu"/>
+				<Item id="91070" name="Stili Globali"/>
+				<Item id="91071" name="Chjave:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Cerca u prugramma ..."/>
+				<Item id="91077" name="Inserisci variabile ($(FULL_CURRENT_PATH), $(CURRENT_WORD), ...)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Oculta a vista split"/>
+				<Item id="91080" name="Staccate"/>
+				<Item id="91081" name="Dock back"/>
+				<Item id="91082" name="Sorte in ordine alfabeticu"/>
+				<Item id="91083" name="Riparate u documentu attuale"/>
+				<Item id="91084" name="Mostra caratteri specifichi (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Più elementi di toolbar"/>
+				<Item id="91087" name="Nome di tabulazione:"/>
+				<Item id="91088" name="formatu strftime (per esempiu, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Truvate qualsiasi caratteru cù codepoint in intervallu:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Cumandamentu di u navigatore (per esempiu &quot;brave&quot;, &quot;epifania&quot;, o una strada completa):"/>
+				<Item id="91093" name="Stampa dimensione di testu (punti, relative à l'editore):"/>
+				<Item id="91095" name="U cumandamentu &quot;curl&quot; hè necessariu per verificà l'aghjurnamenti."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

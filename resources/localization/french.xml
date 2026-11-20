@@ -1875,6 +1875,150 @@ Vous pourrez réactiver cette boîte de dialogue dans les Préférences ultérie
 				<Item id="90467" name="Quitter Nextpad++"/>
 				<Item id="90468" name="Enregistrer la macro actuellement enregistrée…"/>
 				<Item id="90469" name="Coupez l'espace de fin et enregistrez"/>
+				<Item id="90470" name="Tous les boutons du plugin sont masqués, donc la capsule Plugins n'est pas affichée dans la barre d'outils."/>
+				<Item id="90471" name="pas chargé"/>
+				<Item id="90472" name="%@ (récupéré)"/>
+				<Item id="90473" name="Synchronisation des appareils"/>
+				<Item id="90474" name="Continuez à travailler avec vos onglets ouverts sur un autre appareil. Chaque appareil publie sa session dans un dossier synchronisé ; rien n'est partagé tant que vous n'activez pas cette option."/>
+				<Item id="90476" name="Dossier iCloud de Nextpad++"/>
+				<Item id="90477" name="Utiliser le dossier :"/>
+				<Item id="90478" name="Inclure les fichiers ouverts non modifiés"/>
+				<Item id="90479" name="Ce nom d'appareil :"/>
+				<Item id="90480" name="Appareils vus dans cette zone de synchronisation :"/>
+				<Item id="90481" name="Oublier…"/>
+				<Item id="90482" name="Voulez-vous oublier l'appareil « %@ » ?"/>
+				<Item id="90483" name="Cela supprime sa session publiée et ses instantanés de la zone de synchronisation. Les fichiers sur cet appareil ne sont pas affectés."/>
+				<Item id="90484" name="Oublier l'appareil"/>
+				<Item id="90485" name="Dernière publication : %@"/>
+				<Item id="90486" name="Rien de publié pour l'instant."/>
+				<Item id="90487" name="iCloud n'est pas disponible : choisissez plutôt un dossier."/>
+				<Item id="90488" name="d'un Nextpad++ plus récent"/>
+				<Item id="90489" name="%ld onglets (%ld modifiés)"/>
+				<Item id="90490" name="Zone de synchronisation : %@"/>
+				<Item id="90491" name="Sélectionnez le dossier avec lequel d'autres appareils se synchronisent"/>
+				<Item id="90492" name="Aucun autre appareil pour l'instant."/>
+				<Item id="90493" name="Continuer à partir de %@ (%ld onglets, %ld modifiés)…"/>
+				<Item id="90494" name="Dupliquer un instantané pour le modifier"/>
+				<Item id="90495" name="La session de cet appareil n'est plus disponible."/>
+				<Item id="90496" name="Continuer à partir de « %@ » ?"/>
+				<Item id="90497" name="%ld ouverts directement · %ld en lecture seule depuis l'instantané · %ld indisponibles"/>
+				<Item id="90498" name="Cette session a été publiée par un Nextpad++ plus récent : tous les onglets s'ouvrent en lecture seule à partir des instantanés."/>
+				<Item id="90499" name="%@ : ouvre directement le fichier local"/>
+				<Item id="90500" name="%@ : lecture seule à partir de l'instantané"/>
+				<Item id="90501" name="%@ : uniquement sur cet appareil"/>
+				<Item id="90502" name="Continuer"/>
+				<Item id="90503" name="%@ — à partir de %@"/>
+				<Item id="90504" name="%ld onglet(s) ignoré(s) : l'instantané n'est pas encore entièrement synchronisé."/>
+				<Item id="90505" name="ouvert en lecture seule - ignoré"/>
+				<Item id="90506" name="pas UTF-8 — ignoré"/>
+				<Item id="90507" name="Partager « %@ » sur vos appareils ?"/>
+				<Item id="90508" name="Nextpad++ ajoute un petit fichier de marqueur .nextpad-root afin que les fichiers de ce dossier s'ouvrent sur place sur vos autres appareils lorsque le dossier lui-même est synchronisé. Vous pouvez supprimer le marqueur à tout moment."/>
+				<Item id="90509" name="Ajouter un marqueur"/>
+				<Item id="90510" name="Pas pour ce dossier"/>
+				<Item id="90511" name="Une session plus récente est disponible : %ld onglets, %ld modifiés."/>
+				<Item id="90512" name="Continuer…"/>
+				<Item id="90513" name="%@ : ouvre directement le fichier local, mais le fichier local diffère"/>
+				<Item id="90514" name="Modifié sur l'appareil %@"/>
+				<Item id="90515" name="« %@ » a été modifié sur l'appareil %@ %@."/>
+				<Item id="90516" name="« %@ » a été modifié sur l'appareil %@."/>
+				<Item id="90517" name="Cet onglet est ici en lecture seule, la modification ne peut donc pas lui être appliquée."/>
+				<Item id="90518" name="Cet onglet a également changé ici depuis. Appliquer remplace votre version (Annuler la ramène).Comparez d'abord pour fusionner."/>
+				<Item id="90519" name="Comparer les versions…"/>
+				<Item id="90520" name="Garder ma version"/>
+				<Item id="90521" name="%@ : modifié sur l'appareil %@"/>
+				<Item id="90522" name="« %@ » a été modifié sur l'appareil %@, mais cet onglet n'est pas ouvert ici."/>
+				<Item id="90523" name="Ouvrir le fichier et l'examiner"/>
+				<Item id="90524" name="Ouvrir en tant que nouvel onglet"/>
+				<Item id="90525" name="Supprimer cette modification"/>
+				<Item id="90526" name="Examiner la modification de « %@ » depuis %@…"/>
+				<Item id="90527" name="Ses %ld modifications non vérifiées apportées à vos onglets seront également ignorées."/>
+				<Item id="90528" name="Un autre appareil"/>
+				<Item id="90529" name="&quot;%@&quot; a une version conflictuelle"/>
+				<Item id="90530" name="« %@ » comporte %ld versions en conflit"/>
+				<Item id="90531" name="Un autre appareil a enregistré une version différente tandis que celle-ci a également changé :"/>
+				<Item id="90532" name="Cet onglet contient également des modifications non enregistrées."/>
+				<Item id="90533" name="Utiliser la version de %@"/>
+				<Item id="90534" name="Conserver les deux versions"/>
+				<Item id="90535" name="Impossible de résoudre le conflit"/>
+				<Item id="90536" name="Les deux versions ont été conservées"/>
+				<Item id="90537" name="L'autre version a été enregistrée à côté de ce fichier sous le nom :"/>
+				<Item id="90538" name="%@ : copie modifiable, les modifications sont renvoyées"/>
+				<Item id="90539" name="%@ : à partir de %@, les modifications sont renvoyées"/>
+				<Item id="90540" name="Impossible d'envoyer la modification à l'appareil %@"/>
+				<Item id="90541" name="Ce dossier contient les paramètres de Nextpad++ lui-même : choisissez un autre dossier de synchronisation."/>
+				<Item id="90542" name="Le dossier de sauvegarde se trouve dans cette zone de synchronisation : déplacez l'un d'eux vers un autre emplacement."/>
+				<Item id="90543" name="Les sauvegardes ne peuvent pas y être stockées"/>
+				<Item id="90544" name="Ce dossier se trouve dans le dossier des sessions de la zone Device Sync, où les sessions synchronisées sont gérées et nettoyées automatiquement – les sauvegardes qui y sont stockées seraient supprimées. Choisissez un autre dossier."/>
+				<Item id="90545" name="%ld ouverts directement · %ld en copies modifiables · %ld indisponibles"/>
+				<Item id="90546" name="%@ : ouvre directement le fichier local · %@"/>
+				<Item id="90547" name="%@ : ouvre le fichier local directement, mais le fichier local diffère · %@"/>
+				<Item id="90548" name="Vos %ld modifications non envoyées dans ses onglets seront également supprimées."/>
+				<Item id="90549" name="La recherche dans les fichiers a été annulée : %ld correspondance(s) dans %ld fichier(s)."/>
+				<Item id="90550" name="La recherche dans les projets a été annulée : %ld correspondance(s) dans %ld fichier(s)."/>
+				<Item id="90551" name="Annulation de la recherche..."/>
+				<Item id="90552" name="ignoré car le fichier n'a pas pu être lu"/>
+				<Item id="90553" name="ignoré car le résultat ne peut pas être enregistré dans l'encodage du fichier (%@) sans perte de données"/>
+				<Item id="90554" name="ignoré car le fichier n'a pas été décodé proprement, donc sa réécriture pourrait modifier d'autres octets"/>
+				<Item id="90555" name="Documents actuellement ouverts"/>
+				<Item id="90556" name="Modifié"/>
+				<Item id="90557" name="Épinglé"/>
+				<Item id="90558" name="Onglet %ld sur %ld"/>
+				<Item id="90559" name="Fermer l'onglet"/>
+				<Item id="91002" name="Vérification orthographique lors de la saisie"/>
+				<Item id="91004" name="Texte normal"/>
+				<Item id="91007" name="La touche Retour arrière supprime un niveau de retrait"/>
+				<Item id="91008" name="Style de pliage :"/>
+				<Item id="91009" name="Remplissage gauche (px) :"/>
+				<Item id="91010" name="Remplissage à droite (px) :"/>
+				<Item id="91013" name="Icônes standard (ensemble classique indépendant du mode)"/>
+				<Item id="91014" name="Acheminer les messages du plugin vers les éditeurs de vues fractionnées"/>
+				<Item id="91017" name="Supprimer la boîte de dialogue d'avertissement relative aux fichiers volumineux"/>
+				<Item id="91025" name="Sélectionner sur tout le document"/>
+				<Item id="91028" name="Caractères de mots supplémentaires :"/>
+				<Item id="91029" name="Langue par défaut (vide = aucune) :"/>
+				<Item id="91032" name="Utilisation du dossier de sauvegarde par défaut."/>
+				<Item id="91033" name="Les sauvegardes sont supprimées lorsque le fichier est enregistré ou fermé."/>
+				<Item id="91034" name="S'applique immédiatement.Les panneaux déjà ouverts conservent leur ancienne teinte de barre de titre jusqu'à leur réouverture."/>
+				<Item id="91035" name="Les modifications apportées aux capsules s'appliquent après le redémarrage ;le groupe Plugins se met à jour immédiatement."/>
+				<Item id="91036" name="Ce n'est pas une extension valide - utilisez par ex.&quot;.foo&quot;"/>
+				<Item id="91037" name="Déjà dans la table d'extension"/>
+				<Item id="91038" name="Entrez un terme de recherche et choisissez un répertoire."/>
+				<Item id="91040" name="Utiliser le répertoire du fichier actuel"/>
+				<Item id="91041" name="Aucune correspondance trouvée."/>
+				<Item id="91042" name="Veuillez sélectionner un répertoire."/>
+				<Item id="91044" name="Des résultats clairs"/>
+				<Item id="91045" name="Fermer le filtre"/>
+				<Item id="91055" name="Exécution d'une macro"/>
+				<Item id="91056" name="Exécution d'une macro…"/>
+				<Item id="91065" name="La validation a réussi."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(pas de dépôt git)"/>
+				<Item id="91069" name="Actualiser le catalogue"/>
+				<Item id="91070" name="Styles globaux"/>
+				<Item id="91071" name="Clé :"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Rechercher le programme…"/>
+				<Item id="91077" name="Insérer une variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Vue fractionnée"/>
+				<Item id="91079" name="Masquer la vue fractionnée"/>
+				<Item id="91080" name="Détacher"/>
+				<Item id="91081" name="Quai arrière"/>
+				<Item id="91082" name="Trier par ordre alphabétique"/>
+				<Item id="91083" name="Analyser le document actuel"/>
+				<Item id="91084" name="Afficher des caractères spécifiques (Espace, EOL, Contrôle, Unicode)"/>
+				<Item id="91085" name="Plus d'éléments de la barre d'outils"/>
+				<Item id="91087" name="Nom de l'onglet :"/>
+				<Item id="91088" name="format strftime (par exemple %Y-%m-%d %H:%M) :"/>
+				<Item id="91089" name="Trouvez n'importe quel caractère avec un point de code à portée :"/>
+				<Item id="91090" name="Min :"/>
+				<Item id="91091" name="Maximale :"/>
+				<Item id="91092" name="Commande du navigateur (par exemple &quot;brave&quot;, &quot;epiphany&quot; ou un chemin complet) :"/>
+				<Item id="91093" name="Taille du texte d'impression (points, par rapport à l'éditeur) :"/>
+				<Item id="91095" name="La commande 'curl' est requise pour vérifier les mises à jour."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

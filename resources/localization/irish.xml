@@ -1510,6 +1510,150 @@ You can define several column markers by using white space to separate the diffe
 				<Item id="90467" name="Scoir Nextpad++"/>
 				<Item id="90468" name="Sábháil an Macra Taifeadta Reatha…"/>
 				<Item id="90469" name="Spás Trailing Baile Átha Troim agus Sábháil"/>
+				<Item id="90470" name="Tá na cnaipí breiseán go léir i bhfolach, mar sin ní thaispeántar an capsule Breiseán sa bharra uirlisí."/>
+				<Item id="90471" name="gan luchtú"/>
+				<Item id="90472" name="%@ (athshlánaithe)"/>
+				<Item id="90473" name="Sioncronú Gléas"/>
+				<Item id="90474" name="Lean ort ag obair le do chuid cluaisíní oscailte ar ghléas eile. Foilsíonn gach gléas a seisiún chuig fillteán sioncronaithe; ní roinntear aon rud go dtí go gcuirfidh tú é seo ar siúl."/>
+				<Item id="90476" name="Nextpad++ iCloud fillteán"/>
+				<Item id="90477" name="Úsáid fillteán:"/>
+				<Item id="90478" name="Cuir comhaid oscailte neamhathraithe san áireamh"/>
+				<Item id="90479" name="Ainm an ghléis seo:"/>
+				<Item id="90480" name="Feictear gléasanna sa réimse sioncronaithe seo:"/>
+				<Item id="90481" name="Déan dearmad…"/>
+				<Item id="90482" name="Ar mhaith leat dearmad a dhéanamh ar an ngléas “%@”?"/>
+				<Item id="90483" name="Baineann sé seo a sheisiún foilsithe agus a ghrianghraif den limistéar sioncronaithe. Ní dhéantar difear do chomhaid ar an ngléas sin."/>
+				<Item id="90484" name="Dearmad gléas"/>
+				<Item id="90485" name="Foilsíodh go deireanach: %@"/>
+				<Item id="90486" name="Níl aon rud foilsithe fós."/>
+				<Item id="90487" name="Níl iCloud ar fáil - roghnaigh fillteán ina ionad sin."/>
+				<Item id="90488" name="ó Nextpad++ níos nuaí"/>
+				<Item id="90489" name="%ld cluaisín (%ld modhnaithe)"/>
+				<Item id="90490" name="Réimse sioncronaithe: %@"/>
+				<Item id="90491" name="Roghnaigh an fillteán a shioncronaíonn gléasanna eile leis"/>
+				<Item id="90492" name="Uimh gléasanna eile fós."/>
+				<Item id="90493" name="Lean ar aghaidh ó %@ (%ld chluaisín, %ld modhnaithe)…"/>
+				<Item id="90494" name="Pictiúr Dúblach don Eagarthóireacht"/>
+				<Item id="90495" name="Níl seisiún an ghléis sin ar fáil a thuilleadh."/>
+				<Item id="90496" name="Lean ort ó “%@”?"/>
+				<Item id="90497" name="%ld oscail go díreach · %ld inléite amháin ón seat · %ld ar fáil"/>
+				<Item id="90498" name="D'fhoilsigh Nextpad++ níos nuaí an seisiún seo — osclaíonn gach cluaisín inléite amháin ó ghrianghraif."/>
+				<Item id="90499" name="%@ — osclaíonn sé an comhad áitiúil go díreach"/>
+				<Item id="90500" name="%@ — inléite amháin ón ngrianghraf"/>
+				<Item id="90501" name="%@ — ar an ngléas sin amháin"/>
+				<Item id="90502" name="Lean ort"/>
+				<Item id="90503" name="%@ — ó %@"/>
+				<Item id="90504" name="Léimeadh %ld cluaisín – níor sioncronaíodh an pictiúr go hiomlán fós."/>
+				<Item id="90505" name="oscailte mar inléite amháin - níor éirigh leis"/>
+				<Item id="90506" name="ní UTF-8 - scipeáil"/>
+				<Item id="90507" name="Comhroinn &quot;%@&quot; thar do ghléasanna?"/>
+				<Item id="90508" name="Cuireann Nextpad++ comhad marcála beag .nextpad-root leis ionas go n-osclaítear comhaid an fhillteáin seo in áit ar do ghléasanna eile nuair a shioncronaítear an fillteán féin. Is féidir leat an marcóir a scriosadh am ar bith."/>
+				<Item id="90509" name="Cuir Marcóir leis"/>
+				<Item id="90510" name="Ní don Fhillteán Seo"/>
+				<Item id="90511" name="Tá seisiún níos nuaí ar fáil: %ld cluaisín, %ld modhnaithe."/>
+				<Item id="90512" name="Lean ar aghaidh…"/>
+				<Item id="90513" name="%@ - osclaíonn sé an comhad áitiúil go díreach, ach tá difríocht idir an comhad áitiúil"/>
+				<Item id="90514" name="Curtha in eagar ar an ngléas %@"/>
+				<Item id="90515" name="Cuireadh “%@” in eagar ar an ngléas %@ %@."/>
+				<Item id="90516" name="Cuireadh “%@” in eagar ar an ngléas %@."/>
+				<Item id="90517" name="Tá an cluaisín seo inléite amháin anseo, mar sin ní féidir an eagarthóireacht a chur i bhfeidhm air."/>
+				<Item id="90518" name="Tá an cluaisín seo athraithe anseo ó shin i leith freisin. Tagann iarratas isteach in ionad do leagan (Cealaigh tugann sé ar ais é).Déan comparáid idir an chéad cheann a chumasc."/>
+				<Item id="90519" name="Déan comparáid idir leaganacha…"/>
+				<Item id="90520" name="Coinnigh mo leagan"/>
+				<Item id="90521" name="%@ — curtha in eagar ar an ngléas %@"/>
+				<Item id="90522" name="Cuireadh “%@” in eagar ar an ngléas %@, ach níl an cluaisín sin ar oscailt anseo."/>
+				<Item id="90523" name="Oscail Comhad agus Athbhreithniú"/>
+				<Item id="90524" name="Oscail mar Chluaisín Nua"/>
+				<Item id="90525" name="Scrios an t-eagar seo"/>
+				<Item id="90526" name="Athbhreithnigh an t-eagar go “%@” ó %@…"/>
+				<Item id="90527" name="Scriosfar a %ld eagar(i)r neamhathbhreithnithe ar do chuid cluaisíní freisin."/>
+				<Item id="90528" name="Gléas eile"/>
+				<Item id="90529" name="Tá leagan contrártha ag “%@”"/>
+				<Item id="90530" name="“%@” has %ld conflicting versions"/>
+				<Item id="90531" name="Shábháil gléas eile leagan eile agus d'athraigh an ceann seo freisin:"/>
+				<Item id="90532" name="Tá athruithe gan sábháil ar an gcluaisín seo freisin."/>
+				<Item id="90533" name="Úsáid an leagan ó %@"/>
+				<Item id="90534" name="Coinnigh an dá leagan"/>
+				<Item id="90535" name="Níorbh fhéidir an choimhlint a réiteach"/>
+				<Item id="90536" name="Coinníodh an dá leagan"/>
+				<Item id="90537" name="Sábháladh an leagan eile in aice leis an gcomhad seo mar:"/>
+				<Item id="90538" name="%@ — cóip inathraithe, seoltar athruithe ar ais"/>
+				<Item id="90539" name="%@ — ó %@, seoltar athruithe ar ais"/>
+				<Item id="90540" name="Níorbh fhéidir an t-eagar a sheoladh chuig an ngléas %@"/>
+				<Item id="90541" name="Tá socruithe Nextpad++ féin san fhillteán seo — roghnaigh fillteán sioncronaithe eile."/>
+				<Item id="90542" name="Tá an fillteán cúltaca taobh istigh den limistéar sioncronaithe seo - bog ceann acu go suíomh eile."/>
+				<Item id="90543" name="Ní féidir cúltacaí a stóráil ann"/>
+				<Item id="90544" name="Tá an fillteán sin laistigh d'fhillteán seisiúin an cheantair Device Sync, ina ndéantar seisiúin sioncronaithe a bhainistiú agus a ghlanadh go huathoibríoch - scriosfaí na cúltacaí atá stóráilte ann. Roghnaigh fillteán eile."/>
+				<Item id="90545" name="%ld oscailte go díreach · %ld mar chóipeanna ineagarthóireachta · %ld gan fáil"/>
+				<Item id="90546" name="%@ — osclaíonn sé an comhad áitiúil go díreach · %@"/>
+				<Item id="90547" name="%@ — osclaíonn sé an comhad áitiúil go díreach, ach tá difríocht idir an comhad áitiúil · %@"/>
+				<Item id="90548" name="Scriosfar do %ld eagar(i)r neamhsheolta ar a chuid cluaisíní freisin."/>
+				<Item id="90549" name="Cuireadh an cuardach i gcomhaid ar ceal: %ld meaitseáil(e) i %ld gcomhad(i)."/>
+				<Item id="90550" name="Cuireadh an cuardach i dtionscadail ar ceal: %ld meaitseáil(e) i %ld chomhad(i)."/>
+				<Item id="90551" name="An cuardach á chur ar ceal..."/>
+				<Item id="90552" name="skip mar níorbh fhéidir an comhad a léamh"/>
+				<Item id="90553" name="scipeáladh toisc nach féidir an toradh a shábháil in ionchódú an chomhaid (%@) gan sonraí a chailliúint"/>
+				<Item id="90554" name="níor éirigh leis an gcomhad a dhíchódú go glan, agus mar sin d'fhéadfaí bearta eile a athrú dá ndéanfaí é a athscríobh"/>
+				<Item id="90555" name="Doiciméid atá oscailte faoi láthair"/>
+				<Item id="90556" name="Athraithe"/>
+				<Item id="90557" name="Pionnáilte"/>
+				<Item id="90558" name="Cluaisín %ld de %ld"/>
+				<Item id="90559" name="Dún cluaisín"/>
+				<Item id="91002" name="Seiceáil litrithe agus tú ag clóscríobh"/>
+				<Item id="91004" name="Gnáth-théacs"/>
+				<Item id="91007" name="Baineann eochair Backspace leibhéal fleasc amháin"/>
+				<Item id="91008" name="Stíl fillte:"/>
+				<Item id="91009" name="Stuála ar chlé (px):"/>
+				<Item id="91010" name="Ceart stuála (px):"/>
+				<Item id="91013" name="Deilbhíní caighdeánacha (tacar clasaiceach mód-agnostic)"/>
+				<Item id="91014" name="Teachtaireachtaí breiseán bealaí chun eagarthóirí amhairc scoilte"/>
+				<Item id="91017" name="Cuir dialóg rabhaidh faoi chomhaid mhóra"/>
+				<Item id="91025" name="Roghnaigh trasna an doiciméid ar fad"/>
+				<Item id="91028" name="Carachtair focal breise:"/>
+				<Item id="91029" name="Teanga réamhshocraithe (folamh = gan aon):"/>
+				<Item id="91032" name="Ag baint úsáide as an fillteán cúltaca réamhshocraithe."/>
+				<Item id="91033" name="Baintear cúltacaí nuair a shábháiltear nó nuair a dhúntar an comhad."/>
+				<Item id="91034" name="Baineann láithreach.Coinníonn painéil atá oscailte cheana féin a seanscáth barra teidil go dtí go n-athosclaítear iad."/>
+				<Item id="91035" name="Tá feidhm ag athruithe capsúil tar éis atosú;nuashonraíonn an grúpa Breiseáin láithreach."/>
+				<Item id="91036" name="Ní síneadh bailí é — úsáid e.g.&quot;.foo&quot;"/>
+				<Item id="91037" name="Cheana féin sa tábla síneadh"/>
+				<Item id="91038" name="Cuir isteach téarma cuardaigh agus roghnaigh eolaire."/>
+				<Item id="91040" name="Úsáid eolaire an chomhaid reatha"/>
+				<Item id="91041" name="Níor aimsíodh aon mheaitseáil."/>
+				<Item id="91042" name="Roghnaigh eolaire le do thoil."/>
+				<Item id="91044" name="Torthaí Glan"/>
+				<Item id="91045" name="Dún an scagaire"/>
+				<Item id="91055" name="Macra Rith"/>
+				<Item id="91056" name="Macra á rith…"/>
+				<Item id="91065" name="D'éirigh le tiomnú."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(gan git repo)"/>
+				<Item id="91069" name="Íoslódáil catalóg a athnuachan"/>
+				<Item id="91070" name="Stíleanna Domhanda"/>
+				<Item id="91071" name="eochair:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Brabhsáil don chlár…"/>
+				<Item id="91077" name="Ionsáigh athróg ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Amharc Scoilte"/>
+				<Item id="91079" name="Folaigh radharc scoilte"/>
+				<Item id="91080" name="Dícheangail"/>
+				<Item id="91081" name="Duga ar ais"/>
+				<Item id="91082" name="Sórtáil in ord aibítre"/>
+				<Item id="91083" name="Cuir an doiciméad reatha ar ais"/>
+				<Item id="91084" name="Taispeáin carachtair ar leith (Spás, EOL, Rialú, Unicode)"/>
+				<Item id="91085" name="Tuilleadh míreanna barra uirlisí"/>
+				<Item id="91087" name="Ainm cluaisín:"/>
+				<Item id="91088" name="strftime format (e.g. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Aimsigh carachtar ar bith a bhfuil códphointe sa raon aige:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Uasmhéid:"/>
+				<Item id="91092" name="Ordú brabhsálaí (m.sh. &quot;cróga&quot;, &quot;epiphany&quot;, nó cosán iomlán):"/>
+				<Item id="91093" name="Priontáil méid an téacs (pointí, i gcoibhneas leis an eagarthóir):"/>
+				<Item id="91095" name="Tá an t-ordú 'curl' ag teastáil chun nuashonruithe a sheiceáil."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

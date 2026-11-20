@@ -1880,6 +1880,150 @@ Pode reactivalo en Preferencias se o desexa."/>
 				<Item id="90467" name="Saír de Nextpad++"/>
 				<Item id="90468" name="Gardar a macro gravada actual..."/>
 				<Item id="90469" name="Recorta o espazo final e garda"/>
+				<Item id="90470" name="Todos os botóns de complementos están ocultos, polo que a cápsula de complementos non se mostra na barra de ferramentas."/>
+				<Item id="90471" name="non cargado"/>
+				<Item id="90472" name="%@ (recuperado)"/>
+				<Item id="90473" name="Sincronización do dispositivo"/>
+				<Item id="90474" name="Continúa traballando coas túas pestanas abertas noutro dispositivo. Cada dispositivo publica a súa sesión nun cartafol sincronizado; non se comparte nada ata que o actives."/>
+				<Item id="90476" name="Cartafol Nextpad++ iCloud"/>
+				<Item id="90477" name="Usar cartafol:"/>
+				<Item id="90478" name="Incluír ficheiros abertos non modificados"/>
+				<Item id="90479" name="Nome deste dispositivo:"/>
+				<Item id="90480" name="Dispositivos vistos nesta área de sincronización:"/>
+				<Item id="90481" name="Esquece…"/>
+				<Item id="90482" name="Queres esquecer o dispositivo “%@”?"/>
+				<Item id="90483" name="Isto elimina a súa sesión publicada e as instantáneas da área de sincronización. Os ficheiros dese dispositivo non se ven afectados."/>
+				<Item id="90484" name="Esquece o dispositivo"/>
+				<Item id="90485" name="Última publicación: %@"/>
+				<Item id="90486" name="Aínda non se publicou nada."/>
+				<Item id="90487" name="iCloud non está dispoñible; escolle un cartafol no seu lugar."/>
+				<Item id="90488" name="dun Nextpad++ máis novo"/>
+				<Item id="90489" name="%ld pestanas (%ld modificadas)"/>
+				<Item id="90490" name="Área de sincronización: %@"/>
+				<Item id="90491" name="Seleccione o cartafol co que se sincronizan outros dispositivos"/>
+				<Item id="90492" name="Aínda non hai outros dispositivos."/>
+				<Item id="90493" name="Continuar desde %@ (%ld pestanas, %ld modificadas)..."/>
+				<Item id="90494" name="Instantánea duplicada para editar"/>
+				<Item id="90495" name="A sesión dese dispositivo xa non está dispoñible."/>
+				<Item id="90496" name="Queres continuar desde &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld abrir directamente · %ld só lectura desde a instantánea · %ld non dispoñible"/>
+				<Item id="90498" name="Esta sesión foi publicada por un Nextpad++ máis recente: todas as pestanas abren só lectura desde instantáneas."/>
+				<Item id="90499" name="%@: abre o ficheiro local directamente"/>
+				<Item id="90500" name="%@: só lectura desde a instantánea"/>
+				<Item id="90501" name="%@: só nese dispositivo"/>
+				<Item id="90502" name="Continuar"/>
+				<Item id="90503" name="%@ — de %@"/>
+				<Item id="90504" name="Omitiuse(s) %ld pestanas: a instantánea aínda non se sincronizou completamente."/>
+				<Item id="90505" name="abrir como de só lectura: omitido"/>
+				<Item id="90506" name="non UTF-8 — saltouse"/>
+				<Item id="90507" name="Queres compartir &quot;%@&quot; nos teus dispositivos?"/>
+				<Item id="90508" name="Nextpad++ engade un pequeno ficheiro de marcador .nextpad-root para que os ficheiros deste cartafol se abran nos outros dispositivos cando se sincronice o propio cartafol. Podes eliminar o marcador en calquera momento."/>
+				<Item id="90509" name="Engadir marcador"/>
+				<Item id="90510" name="Non para este cartafol"/>
+				<Item id="90511" name="Hai unha sesión máis nova dispoñible: %ld pestanas, %ld modificadas."/>
+				<Item id="90512" name="Continuar…"/>
+				<Item id="90513" name="%@: abre o ficheiro local directamente, pero o ficheiro local é diferente"/>
+				<Item id="90514" name="Editado no dispositivo %@"/>
+				<Item id="90515" name="&quot;%@&quot; editouse no dispositivo %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; editouse no dispositivo %@."/>
+				<Item id="90517" name="Esta pestana é só de lectura aquí, polo que non se lle pode aplicar a edición."/>
+				<Item id="90518" name="Esta pestana tamén cambiou aquí desde entón. Aplicar substitúe a túa versión (Desfacer devolvela).Compare primeiro para fusionar."/>
+				<Item id="90519" name="Comparar versións..."/>
+				<Item id="90520" name="Mantén a miña versión"/>
+				<Item id="90521" name="%@ — editouse no dispositivo %@"/>
+				<Item id="90522" name="&quot;%@&quot; editouse no dispositivo %@, pero esa pestana non está aberta aquí."/>
+				<Item id="90523" name="Abre o ficheiro e revisa"/>
+				<Item id="90524" name="Abrir como nova pestana"/>
+				<Item id="90525" name="Descarta esta edición"/>
+				<Item id="90526" name="Revisa a edición en “%@” de %@…"/>
+				<Item id="90527" name="Tamén se descartarán as súas %ld edicións sen revisar nas túas pestanas."/>
+				<Item id="90528" name="Outro dispositivo"/>
+				<Item id="90529" name="“%@” ten unha versión en conflito"/>
+				<Item id="90530" name="“%@” ten %ld versións en conflito"/>
+				<Item id="90531" name="Outro dispositivo gardou unha versión diferente mentres esta tamén cambiou:"/>
+				<Item id="90532" name="Esta pestana tamén ten cambios sen gardar."/>
+				<Item id="90533" name="Usa a versión de %@"/>
+				<Item id="90534" name="Mantén as dúas versións"/>
+				<Item id="90535" name="Non se puido resolver o conflito"/>
+				<Item id="90536" name="Ambas versións mantidas"/>
+				<Item id="90537" name="A outra versión gardouse xunto a este ficheiro como:"/>
+				<Item id="90538" name="%@: copia editable, as edicións son enviadas de volta"/>
+				<Item id="90539" name="%@: desde %@, as edicións son enviadas de volta"/>
+				<Item id="90540" name="Non se puido enviar a edición ao dispositivo %@"/>
+				<Item id="90541" name="Este cartafol contén a configuración de Nextpad++. Escolla un cartafol de sincronización diferente."/>
+				<Item id="90542" name="O cartafol de copia de seguranza está dentro desta área de sincronización: move un deles a outra localización."/>
+				<Item id="90543" name="As copias de seguranza non se poden almacenar alí"/>
+				<Item id="90544" name="Ese cartafol atópase dentro do cartafol de sesións da área de Sincronización do dispositivo, onde as sesións sincronizadas son xestionadas e limpas automaticamente; as copias de seguranza almacenadas alí eliminaranse. Escolla un cartafol diferente."/>
+				<Item id="90545" name="%ld ábrese directamente · %ld como copias editables · %ld non dispoñible"/>
+				<Item id="90546" name="%@: abre o ficheiro local directamente · %@"/>
+				<Item id="90547" name="%@: abre o ficheiro local directamente, pero o ficheiro local é diferente · %@"/>
+				<Item id="90548" name="As túas %ld edicións sen enviar ás súas pestanas tamén se descartarán."/>
+				<Item id="90549" name="Cancelouse a busca en ficheiros: %ld coincidencias en %ld ficheiros."/>
+				<Item id="90550" name="Cancelouse a busca en proxectos: %ld coincidencias en %ld ficheiros."/>
+				<Item id="90551" name="Cancelando a busca..."/>
+				<Item id="90552" name="saltouse porque non se puido ler o ficheiro"/>
+				<Item id="90553" name="saltouse porque o resultado non se pode gardar na codificación do ficheiro (%@) sen perda de datos"/>
+				<Item id="90554" name="saltouse porque o ficheiro non se decodificou de forma limpa, polo que reescribilo podería cambiar outros bytes"/>
+				<Item id="90555" name="Documentos que están actualmente abertos"/>
+				<Item id="90556" name="Modificado"/>
+				<Item id="90557" name="Fixado"/>
+				<Item id="90558" name="Pestana %ld de %ld"/>
+				<Item id="90559" name="Pechar a pestana"/>
+				<Item id="91002" name="Corrección ortográfica ao escribir"/>
+				<Item id="91004" name="Texto normal"/>
+				<Item id="91007" name="A tecla de retroceso elimina un nivel de sangría"/>
+				<Item id="91008" name="Estilo dobrar:"/>
+				<Item id="91009" name="Recheo á esquerda (px):"/>
+				<Item id="91010" name="Recheo á dereita (px):"/>
+				<Item id="91013" name="Iconas estándar (conxunto clásico independente do modo)"/>
+				<Item id="91014" name="Encamiña as mensaxes do complemento aos editores de vista dividida"/>
+				<Item id="91017" name="Suprimir o diálogo de aviso de ficheiros grandes"/>
+				<Item id="91025" name="Seleccione en todo o documento"/>
+				<Item id="91028" name="Palabras adicionais:"/>
+				<Item id="91029" name="Idioma predeterminado (baleiro = ningún):"/>
+				<Item id="91032" name="Usando o cartafol de copia de seguridade predeterminado."/>
+				<Item id="91033" name="As copias de seguridade elimínanse cando se garda ou se pecha o ficheiro."/>
+				<Item id="91034" name="Aplícase inmediatamente.Os paneis xa abertos manteñen a súa antiga sombra da barra de título ata que se volvan abrir."/>
+				<Item id="91035" name="Os cambios na cápsula aplícanse despois do reinicio;o grupo de complementos actualízase inmediatamente."/>
+				<Item id="91036" name="Non é unha extensión válida; use p.&quot;.foo&quot;"/>
+				<Item id="91037" name="Xa na táboa de ampliación"/>
+				<Item id="91038" name="Introduza un termo de busca e escolle un directorio."/>
+				<Item id="91040" name="Usa o directorio do ficheiro actual"/>
+				<Item id="91041" name="Non se atoparon coincidencias."/>
+				<Item id="91042" name="Seleccione un directorio."/>
+				<Item id="91044" name="Resultados claros"/>
+				<Item id="91045" name="Pechar o filtro"/>
+				<Item id="91055" name="Execución de macro"/>
+				<Item id="91056" name="Executando macro..."/>
+				<Item id="91065" name="O compromiso foi exitoso."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(sen repositorio git)"/>
+				<Item id="91069" name="Actualizar catálogo"/>
+				<Item id="91070" name="Estilos globais"/>
+				<Item id="91071" name="Clave:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Busca o programa..."/>
+				<Item id="91077" name="Inserir variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Vista dividida"/>
+				<Item id="91079" name="Ocultar a vista dividida"/>
+				<Item id="91080" name="Separar"/>
+				<Item id="91081" name="Acoplar cara atrás"/>
+				<Item id="91082" name="Ordena alfabeticamente"/>
+				<Item id="91083" name="Revisar o documento actual"/>
+				<Item id="91084" name="Mostrar caracteres específicos (Espazo, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Máis elementos da barra de ferramentas"/>
+				<Item id="91087" name="Nome da pestana:"/>
+				<Item id="91088" name="formato strftime (por exemplo, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Atopar calquera carácter con punto de código no rango:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Máximo:"/>
+				<Item id="91092" name="Comando do navegador (por exemplo, &quot;valente&quot;, &quot;epifanía&quot; ou unha ruta completa):"/>
+				<Item id="91093" name="Tamaño de texto de impresión (puntos, relativo ao editor):"/>
+				<Item id="91095" name="O comando &quot;curl&quot; é necesario para comprobar se hai actualizacións."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

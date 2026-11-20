@@ -1903,6 +1903,150 @@ Poți reactiva această casetă de dialog mai târziu, în Preferințe."/>
 				<Item id="90467" name="Ieșiți din Nextpad++"/>
 				<Item id="90468" name="Salvați macrocomanda înregistrată curent..."/>
 				<Item id="90469" name="Tăiați spațiul final și salvați"/>
+				<Item id="90470" name="Toate butoanele de plugin sunt ascunse, astfel încât capsula Plugins nu este afișată în bara de instrumente."/>
+				<Item id="90471" name="neîncărcat"/>
+				<Item id="90472" name="%@ (recuperat)"/>
+				<Item id="90473" name="Sincronizare dispozitiv"/>
+				<Item id="90474" name="Continuați să lucrați cu filele deschise pe alt dispozitiv. Fiecare dispozitiv își publică sesiunea într-un folder sincronizat; nimic nu este partajat până nu activați acest lucru."/>
+				<Item id="90476" name="folderul Nextpad++ iCloud"/>
+				<Item id="90477" name="Folosește folderul:"/>
+				<Item id="90478" name="Includeți fișiere deschise nemodificate"/>
+				<Item id="90479" name="Numele acestui dispozitiv:"/>
+				<Item id="90480" name="Dispozitive văzute în această zonă de sincronizare:"/>
+				<Item id="90481" name="uita…"/>
+				<Item id="90482" name="Doriți să uitați dispozitivul „%@”?"/>
+				<Item id="90483" name="Aceasta elimină sesiunea publicată și instantaneele din zona de sincronizare. Fișierele de pe acel dispozitiv nu sunt afectate."/>
+				<Item id="90484" name="Uitați dispozitivul"/>
+				<Item id="90485" name="Ultima publicare: %@"/>
+				<Item id="90486" name="Nimic încă publicat."/>
+				<Item id="90487" name="iCloud nu este disponibil - alegeți un dosar."/>
+				<Item id="90488" name="dintr-un Nextpad++ mai nou"/>
+				<Item id="90489" name="%ld file (%ld modificate)"/>
+				<Item id="90490" name="Zona de sincronizare: %@"/>
+				<Item id="90491" name="Selectați folderul cu care se sincronizează alte dispozitive"/>
+				<Item id="90492" name="Niciun alt dispozitiv încă."/>
+				<Item id="90493" name="Continuați de la %@ (%ld file, %ld modificate)..."/>
+				<Item id="90494" name="Instantaneu duplicat pentru editare"/>
+				<Item id="90495" name="Sesiunea dispozitivului respectiv nu mai este disponibilă."/>
+				<Item id="90496" name="Continuați de la „%@”?"/>
+				<Item id="90497" name="%ld deschis direct · %ld numai pentru citire din instantaneu · %ld indisponibil"/>
+				<Item id="90498" name="Această sesiune a fost publicată de un Nextpad++ mai nou — toate filele se deschid numai în citire din instantanee."/>
+				<Item id="90499" name="%@ — deschide direct fișierul local"/>
+				<Item id="90500" name="%@ — numai citire din instantaneu"/>
+				<Item id="90501" name="%@ — numai pe dispozitivul respectiv"/>
+				<Item id="90502" name="Continuă"/>
+				<Item id="90503" name="%@ — de la %@"/>
+				<Item id="90504" name="%ld filă(e) omisă(e) — instantaneul nu este încă complet sincronizat."/>
+				<Item id="90505" name="deschis ca doar în citire — omis"/>
+				<Item id="90506" name="nu UTF-8 — omis"/>
+				<Item id="90507" name="Distribuiți „%@” pe dispozitivele dvs.?"/>
+				<Item id="90508" name="Nextpad++ adaugă un mic fișier marcator .nextpad-root, astfel încât fișierele acestui dosar să se deschidă pe celelalte dispozitive ale dvs. atunci când folderul în sine este sincronizat. Puteți șterge marcatorul în orice moment."/>
+				<Item id="90509" name="Adăugați un marcator"/>
+				<Item id="90510" name="Nu pentru acest folder"/>
+				<Item id="90511" name="Este disponibilă o sesiune mai nouă: %ld file, %ld modificate."/>
+				<Item id="90512" name="Continuă…"/>
+				<Item id="90513" name="%@ — deschide direct fișierul local, dar fișierul local diferă"/>
+				<Item id="90514" name="Editat pe dispozitivul %@"/>
+				<Item id="90515" name="„%@” a fost editat pe dispozitivul %@ %@."/>
+				<Item id="90516" name="„%@” a fost editat pe dispozitivul %@."/>
+				<Item id="90517" name="Această filă este doar pentru citire aici, așa că editarea nu poate fi aplicată."/>
+				<Item id="90518" name="Această filă s-a schimbat și aici de atunci. Aplicați înlocuiește versiunea dvs. (Anulați o aduce înapoi).Comparați mai întâi pentru a îmbina."/>
+				<Item id="90519" name="Compara versiuni..."/>
+				<Item id="90520" name="Păstrează-mi versiunea"/>
+				<Item id="90521" name="%@ — editat pe dispozitivul %@"/>
+				<Item id="90522" name="„%@” a fost editat pe dispozitivul %@, dar acea filă nu este deschisă aici."/>
+				<Item id="90523" name="Deschideți fișierul și examinați"/>
+				<Item id="90524" name="Deschideți ca filă nouă"/>
+				<Item id="90525" name="Renunțați la această modificare"/>
+				<Item id="90526" name="Examinați editarea la „%@” de la %@…"/>
+				<Item id="90527" name="Cele %ld modificări neexaminate ale filelor dvs. vor fi și ele eliminate."/>
+				<Item id="90528" name="Un alt dispozitiv"/>
+				<Item id="90529" name="„%@” are o versiune conflictuală"/>
+				<Item id="90530" name="„%@” are %ld versiuni aflate în conflict"/>
+				<Item id="90531" name="Un alt dispozitiv a salvat o versiune diferită, în timp ce și aceasta s-a schimbat:"/>
+				<Item id="90532" name="Această filă are și modificări nesalvate."/>
+				<Item id="90533" name="Utilizați versiunea de la %@"/>
+				<Item id="90534" name="Păstrați ambele versiuni"/>
+				<Item id="90535" name="Nu s-a putut rezolva conflictul"/>
+				<Item id="90536" name="Ambele versiuni păstrate"/>
+				<Item id="90537" name="Cealaltă versiune a fost salvată lângă acest fișier ca:"/>
+				<Item id="90538" name="%@ — copie editabilă, editările sunt trimise înapoi"/>
+				<Item id="90539" name="%@ — de la %@, editările sunt trimise înapoi"/>
+				<Item id="90540" name="Editarea nu a putut fi trimisă pe dispozitivul %@"/>
+				<Item id="90541" name="Acest dosar conține setările pentru Nextpad++ în sine — alegeți un alt dosar de sincronizare."/>
+				<Item id="90542" name="Dosarul de rezervă se află în această zonă de sincronizare - mutați unul dintre ele în altă locație."/>
+				<Item id="90543" name="Backup-urile nu pot fi stocate acolo"/>
+				<Item id="90544" name="Dosarul respectiv se află în dosarul de sesiuni al zonei Device Sync, unde sesiunile sincronizate sunt gestionate și curățate automat - copiile de siguranță stocate acolo vor fi șterse. Alegeți un alt folder."/>
+				<Item id="90545" name="%ld deschis direct · %ld ca copii editabile · %ld indisponibil"/>
+				<Item id="90546" name="%@ — deschide direct fișierul local · %@"/>
+				<Item id="90547" name="%@ — deschide direct fișierul local, dar fișierul local diferă · %@"/>
+				<Item id="90548" name="%ld editările dvs. netrimise la filele sale vor fi de asemenea eliminate."/>
+				<Item id="90549" name="Căutarea în fișiere a fost anulată: %ld potriviri în %ld fișiere."/>
+				<Item id="90550" name="Căutarea în proiecte a fost anulată: %ld potriviri în %ld fișiere."/>
+				<Item id="90551" name="Se anulează căutarea..."/>
+				<Item id="90552" name="a fost sărit deoarece fișierul nu a putut fi citit"/>
+				<Item id="90553" name="a omis deoarece rezultatul nu poate fi salvat în codificarea fișierului (%@) fără pierderi de date"/>
+				<Item id="90554" name="a fost sărit deoarece fișierul nu a fost decodat curat, așa că rescrierea acestuia ar putea schimba alți octeți"/>
+				<Item id="90555" name="Documente care sunt deschise în prezent"/>
+				<Item id="90556" name="Modificat"/>
+				<Item id="90557" name="Fixat"/>
+				<Item id="90558" name="Fila %ld din %ld"/>
+				<Item id="90559" name="Închide fila"/>
+				<Item id="91002" name="Verificare ortografică în timp ce tastezi"/>
+				<Item id="91004" name="Text normal"/>
+				<Item id="91007" name="Tasta Backspace elimină un nivel de indentare"/>
+				<Item id="91008" name="Stilul de pliere:"/>
+				<Item id="91009" name="Umplutură la stânga (px):"/>
+				<Item id="91010" name="Umplutură la dreapta (px):"/>
+				<Item id="91013" name="Pictograme standard (set clasic independent de mod)"/>
+				<Item id="91014" name="Dirijați mesajele plugin către editorii de vizualizare divizată"/>
+				<Item id="91017" name="Suprimați dialogul de avertizare pentru fișiere mari"/>
+				<Item id="91025" name="Selectați pe întregul document"/>
+				<Item id="91028" name="Caractere de cuvinte suplimentare:"/>
+				<Item id="91029" name="Limba implicită (gol = niciun):"/>
+				<Item id="91032" name="Folosind folderul de rezervă implicit."/>
+				<Item id="91033" name="Copiile de rezervă sunt eliminate când fișierul este salvat sau închis."/>
+				<Item id="91034" name="Se aplică imediat.Panourile deja deschise își păstrează vechea nuanță din bara de titlu până când sunt redeschise."/>
+				<Item id="91035" name="Modificările capsulei se aplică după repornire;grupul de pluginuri se actualizează imediat."/>
+				<Item id="91036" name="Nu este o extensie validă - utilizați de ex.&quot;.foo&quot;"/>
+				<Item id="91037" name="Deja în tabelul de extensie"/>
+				<Item id="91038" name="Introduceți un termen de căutare și alegeți un director."/>
+				<Item id="91040" name="Utilizați directorul fișierului curent"/>
+				<Item id="91041" name="Nu s-au găsit potriviri."/>
+				<Item id="91042" name="Vă rugăm să selectați un director."/>
+				<Item id="91044" name="Rezultate clare"/>
+				<Item id="91045" name="Închide filtrul"/>
+				<Item id="91055" name="Rularea Macro"/>
+				<Item id="91056" name="Se rulează macrocomandă..."/>
+				<Item id="91065" name="Commit a reușit."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(fără git repo)"/>
+				<Item id="91069" name="Actualizează catalogul"/>
+				<Item id="91070" name="Stiluri globale"/>
+				<Item id="91071" name="Cheie:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Căutați programul..."/>
+				<Item id="91077" name="Inserați variabila ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Ascunde vizualizarea divizată"/>
+				<Item id="91080" name="Detașează"/>
+				<Item id="91081" name="Acoperiți înapoi"/>
+				<Item id="91082" name="Sortați alfabetic"/>
+				<Item id="91083" name="Reparați documentul curent"/>
+				<Item id="91084" name="Afișați caractere specifice (Spațiu, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Mai multe elemente din bara de instrumente"/>
+				<Item id="91087" name="Numele filei:"/>
+				<Item id="91088" name="format strftime (de exemplu, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Găsiți orice caracter cu punct de cod în interval:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Comandă din browser (de exemplu, „curaj”, „epifanie” sau o cale completă):"/>
+				<Item id="91093" name="Dimensiunea textului tipărit (puncte, raportat la editor):"/>
+				<Item id="91095" name="Comanda „curl” este necesară pentru a verifica dacă există actualizări."/>
 			</MacStrings>
 		</Dialog>
         <MessageBox> 

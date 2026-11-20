@@ -1803,6 +1803,150 @@ To pogovorno okno lahko pozneje znova aktivirate v nastavitvah."/>
 				<Item id="90467" name="Zapri Nextpad++"/>
 				<Item id="90468" name="Shrani trenutno posneti makro ..."/>
 				<Item id="90469" name="Odrežite zadnji prostor in shranite"/>
+				<Item id="90470" name="Vsi gumbi vtičnikov so skriti, zato kapsula vtičnikov ni prikazana v orodni vrstici."/>
+				<Item id="90471" name="ni naložen"/>
+				<Item id="90472" name="%@ (obnovljeno)"/>
+				<Item id="90473" name="Sinhronizacija naprave"/>
+				<Item id="90474" name="Nadaljujte z delom z odprtimi zavihki v drugi napravi. Vsaka naprava objavi svojo sejo v sinhronizirani mapi; nič se ne deli, dokler tega ne vklopite."/>
+				<Item id="90476" name="Nextpad++ iCloud mapa"/>
+				<Item id="90477" name="Uporabi mapo:"/>
+				<Item id="90478" name="Vključi nespremenjene odprte datoteke"/>
+				<Item id="90479" name="Ime te naprave:"/>
+				<Item id="90480" name="Naprave, vidne v tem območju sinhronizacije:"/>
+				<Item id="90481" name="Pozabi ..."/>
+				<Item id="90482" name="Ali želite pozabiti napravo »%@«?"/>
+				<Item id="90483" name="To odstrani njegovo objavljeno sejo in posnetke iz območja za sinhronizacijo. To ne vpliva na datoteke v tej napravi."/>
+				<Item id="90484" name="Pozabi napravo"/>
+				<Item id="90485" name="Zadnja objava: %@"/>
+				<Item id="90486" name="Nič še ni objavljeno."/>
+				<Item id="90487" name="iCloud ni na voljo — namesto tega izberite mapo."/>
+				<Item id="90488" name="iz novejšega Nextpad++"/>
+				<Item id="90489" name="%ld zavihkov (%ld spremenjenih)"/>
+				<Item id="90490" name="Območje sinhronizacije: %@"/>
+				<Item id="90491" name="Izberite mapo, s katero se sinhronizirajo druge naprave"/>
+				<Item id="90492" name="Drugih naprav še ni."/>
+				<Item id="90493" name="Nadaljuj od %@ (%ld zavihkov, %ld spremenjenih)…"/>
+				<Item id="90494" name="Podvojeni posnetek za urejanje"/>
+				<Item id="90495" name="Seja te naprave ni več na voljo."/>
+				<Item id="90496" name="Nadaljevati od »%@«?"/>
+				<Item id="90497" name="%ld odpri neposredno · %ld samo za branje iz posnetka · %ld ni na voljo"/>
+				<Item id="90498" name="To sejo je objavil novejši Nextpad++ — vsi zavihki se odprejo samo za branje iz posnetkov."/>
+				<Item id="90499" name="%@ — neposredno odpre lokalno datoteko"/>
+				<Item id="90500" name="%@ — samo za branje iz posnetka"/>
+				<Item id="90501" name="%@ – samo v tej napravi"/>
+				<Item id="90502" name="Nadaljuj"/>
+				<Item id="90503" name="%@ — od %@"/>
+				<Item id="90504" name="Št. preskočenih zavihkov: %ld — posnetek še ni v celoti sinhroniziran."/>
+				<Item id="90505" name="odprto kot samo za branje — preskočeno"/>
+				<Item id="90506" name="ne UTF-8 — preskočeno"/>
+				<Item id="90507" name="Želite dati »%@« v skupno rabo v svojih napravah?"/>
+				<Item id="90508" name="Nextpad++ doda majhno označevalno datoteko .nextpad-root, tako da se datoteke te mape odprejo na mestu v vaših drugih napravah, ko se sama mapa sinhronizira. Oznako lahko kadar koli izbrišete."/>
+				<Item id="90509" name="Dodaj marker"/>
+				<Item id="90510" name="Ni za to mapo"/>
+				<Item id="90511" name="Na voljo je novejša seja: %ld zavihkov, %ld spremenjenih."/>
+				<Item id="90512" name="Nadaljuj ..."/>
+				<Item id="90513" name="%@ — neposredno odpre lokalno datoteko, vendar se lokalna datoteka razlikuje"/>
+				<Item id="90514" name="Urejeno v napravi %@"/>
+				<Item id="90515" name="»%@« je bil urejen v napravi %@ %@."/>
+				<Item id="90516" name="»%@« je bil urejen v napravi %@."/>
+				<Item id="90517" name="Ta zavihek je tukaj samo za branje, zato urejanja zanj ni mogoče uporabiti."/>
+				<Item id="90518" name="Ta zavihek se je od takrat spremenil tudi tukaj. Uporabi zamenja vašo različico (razveljavi jo vrne).Najprej primerjaj za združitev."/>
+				<Item id="90519" name="Primerjaj različice…"/>
+				<Item id="90520" name="Obdrži mojo različico"/>
+				<Item id="90521" name="%@ — urejeno v napravi %@"/>
+				<Item id="90522" name="»%@« je bil urejen v napravi %@, vendar ta zavihek tukaj ni odprt."/>
+				<Item id="90523" name="Odprite datoteko in preglejte"/>
+				<Item id="90524" name="Odpri kot nov zavihek"/>
+				<Item id="90525" name="Zavrzi to urejanje"/>
+				<Item id="90526" name="Preglejte urejanje »%@« od %@…"/>
+				<Item id="90527" name="Zavrženih bo tudi %ld nepregledanih popravkov vaših zavihkov."/>
+				<Item id="90528" name="Druga naprava"/>
+				<Item id="90529" name="»%@« ima različico v sporu"/>
+				<Item id="90530" name="»%@« ima %ld nasprotujočih si različic"/>
+				<Item id="90531" name="Druga naprava je shranila drugo različico, medtem ko se je tudi ta spremenila:"/>
+				<Item id="90532" name="Ta zavihek ima tudi neshranjene spremembe."/>
+				<Item id="90533" name="Uporabi različico od %@"/>
+				<Item id="90534" name="Obdrži obe različici"/>
+				<Item id="90535" name="Konflikta ni bilo mogoče rešiti"/>
+				<Item id="90536" name="Obe različici ohranjeni"/>
+				<Item id="90537" name="Druga različica je bila shranjena poleg te datoteke kot:"/>
+				<Item id="90538" name="%@ — kopija, ki jo je mogoče urejati, popravki se pošljejo nazaj"/>
+				<Item id="90539" name="%@ — od %@, popravki so poslani nazaj"/>
+				<Item id="90540" name="Ni bilo mogoče poslati urejanja v napravo %@"/>
+				<Item id="90541" name="Ta mapa vsebuje nastavitve samega Nextpad++ — izberite drugo mapo za sinhronizacijo."/>
+				<Item id="90542" name="Mapa varnostne kopije je znotraj tega območja za sinhronizacijo — premaknite eno od njih na drugo mesto."/>
+				<Item id="90543" name="Tam ni mogoče shranjevati varnostnih kopij"/>
+				<Item id="90544" name="Ta mapa je znotraj mape sej območja sinhronizacije naprave, kjer se sinhronizirane seje upravljajo in samodejno očistijo – tam shranjene varnostne kopije bodo izbrisane. Izberite drugo mapo."/>
+				<Item id="90545" name="%ld odpreti neposredno · %ld kot kopije, ki jih je mogoče urejati · %ld ni na voljo"/>
+				<Item id="90546" name="%@ — neposredno odpre lokalno datoteko · %@"/>
+				<Item id="90547" name="%@ — neposredno odpre lokalno datoteko, vendar se lokalna datoteka razlikuje · %@"/>
+				<Item id="90548" name="Zavržena bodo tudi vaša %ld neposlana urejanja zavihkov."/>
+				<Item id="90549" name="Iskanje v datotekah je bilo preklicano: %ld ujemanja v %ld datotekah."/>
+				<Item id="90550" name="Iskanje v projektih je bilo preklicano: %ld ujemanja v %ld datotekah."/>
+				<Item id="90551" name="Preklic iskanja ..."/>
+				<Item id="90552" name="preskočeno, ker datoteke ni bilo mogoče prebrati"/>
+				<Item id="90553" name="preskočeno, ker rezultata ni mogoče shraniti v kodiranje datoteke (%@) brez izgube podatkov"/>
+				<Item id="90554" name="preskočeno, ker datoteka ni bila dekodirana čisto, tako da bi njeno ponovno pisanje lahko spremenilo druge bajte"/>
+				<Item id="90555" name="Dokumenti, ki so trenutno odprti"/>
+				<Item id="90556" name="Spremenjeno"/>
+				<Item id="90557" name="Pripeto"/>
+				<Item id="90558" name="Zavihek %ld od %ld"/>
+				<Item id="90559" name="Zapri zavihek"/>
+				<Item id="91002" name="Preverjanje črkovanja med tipkanjem"/>
+				<Item id="91004" name="Običajno besedilo"/>
+				<Item id="91007" name="Tipka vračalka odstrani eno raven zamika"/>
+				<Item id="91008" name="Zloži slog:"/>
+				<Item id="91009" name="Odmik levo (px):"/>
+				<Item id="91010" name="Odmik desno (px):"/>
+				<Item id="91013" name="Standardne ikone (klasični nabor, neodvisen od načina)"/>
+				<Item id="91014" name="Usmerite sporočila vtičnikov v urejevalnike ločenih pogledov"/>
+				<Item id="91017" name="Zavrni opozorilno pogovorno okno velike datoteke"/>
+				<Item id="91025" name="Izberite po celotnem dokumentu"/>
+				<Item id="91028" name="Dodatni besedni znaki:"/>
+				<Item id="91029" name="Privzeti jezik (prazno = nič):"/>
+				<Item id="91032" name="Uporaba privzete varnostne mape."/>
+				<Item id="91033" name="Varnostne kopije se odstranijo, ko je datoteka shranjena ali zaprta."/>
+				<Item id="91034" name="Uporablja se takoj.Plošče, ki so že odprte, ohranijo svoj stari odtenek naslovne vrstice, dokler se ponovno ne odprejo."/>
+				<Item id="91035" name="Spremembe kapsule veljajo po ponovnem zagonu;skupina vtičnikov se takoj posodobi."/>
+				<Item id="91036" name="Ni veljavna razširitev — uporabite npr.&quot;.foo&quot;"/>
+				<Item id="91037" name="Že v razširitveni mizi"/>
+				<Item id="91038" name="Vnesite iskalni izraz in izberite imenik."/>
+				<Item id="91040" name="Uporabi trenutni imenik datoteke"/>
+				<Item id="91041" name="Ni zadetkov."/>
+				<Item id="91042" name="Izberite imenik."/>
+				<Item id="91044" name="Počisti rezultate"/>
+				<Item id="91045" name="Zapri filter"/>
+				<Item id="91055" name="Izvajanje makra"/>
+				<Item id="91056" name="Izvajanje makra ..."/>
+				<Item id="91065" name="Potrditev je uspela."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ni git repo)"/>
+				<Item id="91069" name="Osveži katalog"/>
+				<Item id="91070" name="Globalni slogi"/>
+				<Item id="91071" name="ključ:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Pobrskajte po programu ..."/>
+				<Item id="91077" name="Vstavi spremenljivko ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Razdeljeni pogled"/>
+				<Item id="91079" name="Skrij razdeljeni pogled"/>
+				<Item id="91080" name="Loči"/>
+				<Item id="91081" name="Zasidrajte nazaj"/>
+				<Item id="91082" name="Razvrsti po abecedi"/>
+				<Item id="91083" name="Ponovno razčleni trenutni dokument"/>
+				<Item id="91084" name="Prikaži določene znake (presledek, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Več elementov orodne vrstice"/>
+				<Item id="91087" name="Ime zavihka:"/>
+				<Item id="91088" name="format strftime (npr. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Poiščite kateri koli znak s kodno točko v območju:"/>
+				<Item id="91090" name="Min.:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Ukaz brskalnika (npr. &quot;brave&quot;, &quot;epiphany&quot; ali polna pot):"/>
+				<Item id="91093" name="Velikost besedila za tiskanje (točke, glede na urejevalnik):"/>
+				<Item id="91095" name="Za preverjanje posodobitev je potreben ukaz 'curl'."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1882,6 +1882,150 @@ Du kan aktivera denna dialogruta i inställningarna senare."/>
 				<Item id="90467" name="Avsluta Nextpad++"/>
 				<Item id="90468" name="Spara aktuellt inspelat makro..."/>
 				<Item id="90469" name="Trimma efterföljande utrymme och spara"/>
+				<Item id="90470" name="Alla plugin-knappar är dolda, så plugin-kapseln visas inte i verktygsfältet."/>
+				<Item id="90471" name="inte laddad"/>
+				<Item id="90472" name="%@ (återställd)"/>
+				<Item id="90473" name="Enhetssynkronisering"/>
+				<Item id="90474" name="Fortsätt arbeta med dina öppna flikar på en annan enhet. Varje enhet publicerar sin session till en synkroniserad mapp; ingenting delas förrän du aktiverar detta."/>
+				<Item id="90476" name="Nextpad++ iCloud mapp"/>
+				<Item id="90477" name="Använd mapp:"/>
+				<Item id="90478" name="Inkludera omodifierade öppna filer"/>
+				<Item id="90479" name="Detta enhetsnamn:"/>
+				<Item id="90480" name="Enheter som visas i det här synkroniseringsområdet:"/>
+				<Item id="90481" name="Glöm..."/>
+				<Item id="90482" name="Vill du glömma enheten &quot;%@&quot;?"/>
+				<Item id="90483" name="Detta tar bort dess publicerade session och ögonblicksbilder från synkroniseringsområdet. Filer på den enheten påverkas inte."/>
+				<Item id="90484" name="Glöm enheten"/>
+				<Item id="90485" name="Senast publicerad: %@"/>
+				<Item id="90486" name="Inget publicerat ännu."/>
+				<Item id="90487" name="iCloud är inte tillgänglig – välj en mapp istället."/>
+				<Item id="90488" name="från en nyare Nextpad++"/>
+				<Item id="90489" name="%ld flikar (%ld ändrade)"/>
+				<Item id="90490" name="Synkroniseringsområde: %@"/>
+				<Item id="90491" name="Välj den mapp som andra enheter synkroniserar med"/>
+				<Item id="90492" name="Inga andra enheter än."/>
+				<Item id="90493" name="Fortsätt från %@ (%ld flikar, %ld modifierad)..."/>
+				<Item id="90494" name="Duplicera ögonblicksbild för redigering"/>
+				<Item id="90495" name="Den enhetens session är inte längre tillgänglig."/>
+				<Item id="90496" name="Vill du fortsätta från &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld öppnas direkt · %ld skrivskyddad från ögonblicksbild · %ld inte tillgänglig"/>
+				<Item id="90498" name="Den här sessionen publicerades av en nyare Nextpad++ – alla flikar öppnas skrivskyddat från ögonblicksbilder."/>
+				<Item id="90499" name="%@ – öppnar den lokala filen direkt"/>
+				<Item id="90500" name="%@ – skrivskyddad från ögonblicksbild"/>
+				<Item id="90501" name="%@ – endast på den enheten"/>
+				<Item id="90502" name="Fortsätt"/>
+				<Item id="90503" name="%@ – från %@"/>
+				<Item id="90504" name="%ld flik(ar) hoppade över — ögonblicksbilden är inte helt synkroniserad ännu."/>
+				<Item id="90505" name="öppen som skrivskyddad — hoppade över"/>
+				<Item id="90506" name="inte UTF-8 — hoppat över"/>
+				<Item id="90507" name="Vill du dela &quot;%@&quot; på dina enheter?"/>
+				<Item id="90508" name="Nextpad++ lägger till en liten .nextpad-root markörfil så att mappens filer öppnas på plats på dina andra enheter när själva mappen synkroniseras. Du kan ta bort markören när som helst."/>
+				<Item id="90509" name="Lägg till markör"/>
+				<Item id="90510" name="Inte för den här mappen"/>
+				<Item id="90511" name="En nyare session är tillgänglig: %ld flikar, %ld modifierad."/>
+				<Item id="90512" name="Fortsätt..."/>
+				<Item id="90513" name="%@ – öppnar den lokala filen direkt, men den lokala filen skiljer sig"/>
+				<Item id="90514" name="Redigerat på enheten %@"/>
+				<Item id="90515" name="&quot;%@&quot; redigerades på enheten %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; redigerades på enheten %@."/>
+				<Item id="90517" name="Den här fliken är skrivskyddad här, så redigeringen kan inte tillämpas på den."/>
+				<Item id="90518" name="Den här fliken har också ändrats här sedan dess. Apply ersätter din version (Ångra tar tillbaka den).Jämför först för att slå samman."/>
+				<Item id="90519" name="Jämför versioner..."/>
+				<Item id="90520" name="Behåll min version"/>
+				<Item id="90521" name="%@ — redigerad på enheten %@"/>
+				<Item id="90522" name="&quot;%@&quot; redigerades på enheten %@, men den fliken är inte öppen här."/>
+				<Item id="90523" name="Öppna Arkiv och granska"/>
+				<Item id="90524" name="Öppna som ny flik"/>
+				<Item id="90525" name="Släng denna redigering"/>
+				<Item id="90526" name="Granska redigeringen till &quot;%@&quot; från %@..."/>
+				<Item id="90527" name="Dess %ld ogranskade redigering(ar) av dina flikar kommer också att kasseras."/>
+				<Item id="90528" name="En annan enhet"/>
+				<Item id="90529" name="&quot;%@&quot; har en motstridig version"/>
+				<Item id="90530" name="&quot;%@&quot; har %ld motstridiga versioner"/>
+				<Item id="90531" name="En annan enhet sparade en annan version medan den här också ändrades:"/>
+				<Item id="90532" name="Den här fliken har också osparade ändringar."/>
+				<Item id="90533" name="Använd versionen från %@"/>
+				<Item id="90534" name="Behåll båda versionerna"/>
+				<Item id="90535" name="Det gick inte att lösa konflikten"/>
+				<Item id="90536" name="Båda versionerna behölls"/>
+				<Item id="90537" name="Den andra versionen sparades bredvid den här filen som:"/>
+				<Item id="90538" name="%@ — redigerbar kopia, redigeringar skickas tillbaka"/>
+				<Item id="90539" name="%@ – från %@ skickas redigeringar tillbaka"/>
+				<Item id="90540" name="Det gick inte att skicka redigeringen till enheten %@"/>
+				<Item id="90541" name="Den här mappen innehåller inställningarna för själva Nextpad++ – välj en annan synkroniseringsmapp."/>
+				<Item id="90542" name="Säkerhetskopieringsmappen finns i det här synkroniseringsområdet - flytta en av dem till en annan plats."/>
+				<Item id="90543" name="Säkerhetskopior kan inte lagras där"/>
+				<Item id="90544" name="Den mappen finns i Device Sync-områdets sessionsmapp, där synkroniserade sessioner hanteras och rensas upp automatiskt - säkerhetskopior som lagras där skulle raderas. Välj en annan mapp."/>
+				<Item id="90545" name="%ld öppnas direkt · %ld som redigerbara kopior · %ld inte tillgänglig"/>
+				<Item id="90546" name="%@ — öppnar den lokala filen direkt · %@"/>
+				<Item id="90547" name="%@ — öppnar den lokala filen direkt, men den lokala filen skiljer sig · %@"/>
+				<Item id="90548" name="Dina %ld oskickade ändringar av dess flikar kommer också att kasseras."/>
+				<Item id="90549" name="Sökningen i filer avbröts: %ld match(ar) i %ld fil(er)."/>
+				<Item id="90550" name="Sökningen i projekt avbröts: %ld matchningar i %ld fil(er)."/>
+				<Item id="90551" name="Avbryter sökningen..."/>
+				<Item id="90552" name="hoppade över eftersom filen inte kunde läsas"/>
+				<Item id="90553" name="hoppade över eftersom resultatet inte kan sparas i filens kodning (%@) utan dataförlust"/>
+				<Item id="90554" name="hoppade över eftersom filen inte avkodades rent, så om du skriver om den kan andra byte ändras"/>
+				<Item id="90555" name="Dokument som för närvarande är öppna"/>
+				<Item id="90556" name="Modifierad"/>
+				<Item id="90557" name="Fäst"/>
+				<Item id="90558" name="Flik %ld av %ld"/>
+				<Item id="90559" name="Stäng fliken"/>
+				<Item id="91002" name="Stavningskontroll medan du skriver"/>
+				<Item id="91004" name="Normal text"/>
+				<Item id="91007" name="Backstegstangenten tar bort en indragsnivå"/>
+				<Item id="91008" name="Vik stil:"/>
+				<Item id="91009" name="Utfyllnad vänster (px):"/>
+				<Item id="91010" name="Utfyllnad höger (px):"/>
+				<Item id="91013" name="Standardikoner (mode-agnostisk klassisk uppsättning)"/>
+				<Item id="91014" name="Dirigera insticksmeddelanden till redaktörer för delad vy"/>
+				<Item id="91017" name="Undertryck varningsdialogrutan för stora filer"/>
+				<Item id="91025" name="Välj över hela dokumentet"/>
+				<Item id="91028" name="Extra ordtecken:"/>
+				<Item id="91029" name="Standardspråk (tomt = inget):"/>
+				<Item id="91032" name="Använder standardmappen för säkerhetskopiering."/>
+				<Item id="91033" name="Säkerhetskopieringar tas bort när filen sparas eller stängs."/>
+				<Item id="91034" name="Gäller omgående.Paneler som redan är öppna behåller sin gamla rubriklist tills de öppnas igen."/>
+				<Item id="91035" name="Kapseländringar gäller efter omstart;Plugins-gruppen uppdateras omedelbart."/>
+				<Item id="91036" name="Ej giltig förlängning — använd t.ex.&quot;.foo&quot;"/>
+				<Item id="91037" name="Redan i förlängningstabellen"/>
+				<Item id="91038" name="Ange en sökterm och välj en katalog."/>
+				<Item id="91040" name="Använd den aktuella filens katalog"/>
+				<Item id="91041" name="Inga matchningar hittades."/>
+				<Item id="91042" name="Välj en katalog."/>
+				<Item id="91044" name="Rensa resultat"/>
+				<Item id="91045" name="Stäng filtret"/>
+				<Item id="91055" name="Kör makro"/>
+				<Item id="91056" name="Kör makro..."/>
+				<Item id="91065" name="Commit lyckades."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ingen git-repo)"/>
+				<Item id="91069" name="Uppdatera katalogen"/>
+				<Item id="91070" name="Globala stilar"/>
+				<Item id="91071" name="Nyckel:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Bläddra efter program..."/>
+				<Item id="91077" name="Infoga variabel ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Delad vy"/>
+				<Item id="91079" name="Dölj delad vy"/>
+				<Item id="91080" name="Lossa"/>
+				<Item id="91081" name="Docka tillbaka"/>
+				<Item id="91082" name="Sortera alfabetiskt"/>
+				<Item id="91083" name="Reparera aktuellt dokument"/>
+				<Item id="91084" name="Visa specifika tecken (mellanslag, EOL, kontroll, Unicode)"/>
+				<Item id="91085" name="Fler objekt i verktygsfältet"/>
+				<Item id="91087" name="Fliknamn:"/>
+				<Item id="91088" name="strftime-format (t.ex. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Hitta valfritt tecken med kodpunkt i intervallet:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Webbläsarkommando (t.ex. &quot;modig&quot;, &quot;uppenbarelse&quot; eller en fullständig sökväg):"/>
+				<Item id="91093" name="Skriv ut textstorlek (punkter, i förhållande till editorn):"/>
+				<Item id="91095" name="Kommandot 'curl' krävs för att söka efter uppdateringar."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

@@ -1393,6 +1393,150 @@
 				<Item id="90467" name="Yeka Nextpad++"/>
 				<Item id="90468" name="Londoloza Imakhro Yamanje Erekhodiwe..."/>
 				<Item id="90469" name="Sika Isikhala Sokulandela bese Ulondoloza"/>
+				<Item id="90470" name="Zonke izinkinobho ze-plugin zifihliwe, ngakho-ke i-capsule yama-Plugins ayiboniswa kubha yamathuluzi."/>
+				<Item id="90471" name="ayilayishiwe"/>
+				<Item id="90472" name="%@ (itholiwe)"/>
+				<Item id="90473" name="Ukuvumelanisa Kwedivayisi"/>
+				<Item id="90474" name="Qhubeka nokusebenza ngamathebhu akho avuliwe kwenye idivayisi. Idivayisi ngayinye ishicilela iseshini yayo kufolda evumelanisiwe; akukho okwabiwe uze uvule lokhu."/>
+				<Item id="90476" name="Nextpad++ iCloud ifolda"/>
+				<Item id="90477" name="Sebenzisa ifolda:"/>
+				<Item id="90478" name="Faka amafayela avuliwe angalungiswanga"/>
+				<Item id="90479" name="Igama ledivayisi:"/>
+				<Item id="90480" name="Amadivayisi abonwe kule ndawo yokuvumelanisa:"/>
+				<Item id="90481" name="Khohlwa..."/>
+				<Item id="90482" name="Ingabe ufuna ukukhohlwa idivayisi &quot;%@&quot;?"/>
+				<Item id="90483" name="Lokhu kususa iseshini eshicilelwe nezifinyezo endaweni yokuvumelanisa. Amafayela akuleyo divayisi awathinteki."/>
+				<Item id="90484" name="Khohlwa idivayisi"/>
+				<Item id="90485" name="Igcine ukushicilelwa: %@"/>
+				<Item id="90486" name="Akukho okushicilelwe okwamanje."/>
+				<Item id="90487" name="I-iCloud ayitholakali — khetha ifolda esikhundleni salokho."/>
+				<Item id="90488" name="kusuka kwentsha Nextpad++"/>
+				<Item id="90489" name="%ld amathebhu (%ld alungisiwe)"/>
+				<Item id="90490" name="Vumelanisa indawo: %@"/>
+				<Item id="90491" name="Khetha ifolda okuvumelanisa ngayo amanye amadivayisi"/>
+				<Item id="90492" name="Awekho amanye amadivayisi okwamanje."/>
+				<Item id="90493" name="Qhubeka ukusuka ku-%@ (%ld amathebhu, %ld alungisiwe)…"/>
+				<Item id="90494" name="Phinda Isifinyezo Sokuhlela"/>
+				<Item id="90495" name="Isikhathi saleyo divayisi ayisatholakali."/>
+				<Item id="90496" name="Qhubeka usuka kokuthi “%@”?"/>
+				<Item id="90497" name="%ld vula ngqo · %ld funda kuphela esifinyezweni · %ld ayitholakali"/>
+				<Item id="90498" name="Le seshini ishicilelwe yi-Nextpad++ entsha — wonke amathebhu avula ukufunda kuphela ezifinyezweni."/>
+				<Item id="90499" name="%@ — ivula ifayela lendawo ngokuqondile"/>
+				<Item id="90500" name="%@ — funda kuphela kusuka kusifinyezo"/>
+				<Item id="90501" name="%@ — kuleyo divayisi kuphela"/>
+				<Item id="90502" name="Qhubeka"/>
+				<Item id="90503" name="%@ — kusuka ku-%@"/>
+				<Item id="90504" name="%ld amathebhu eqiwe — isifinyezo asikavunyelaniswa ngokugcwele okwamanje."/>
+				<Item id="90505" name="vula njengokufunda kuphela - kweqiwe"/>
+				<Item id="90506" name="hhayi UTF-8 — kweqiwe"/>
+				<Item id="90507" name="Yabelana ngokuthi “%@” kuwo wonke amadivayisi akho?"/>
+				<Item id="90508" name="Nextpad++ yengeza .nextpad-root ifayela lomaka elincane ukuze amafayela ale folda avuleke endaweni kwamanye amadivaysi akho lapho ifolda ngokwayo ivumelaniswa. Ungasusa umaki noma kunini."/>
+				<Item id="90509" name="Engeza umaka"/>
+				<Item id="90510" name="Hhayi Okwale Folda"/>
+				<Item id="90511" name="Iseshini entsha iyatholakala: %ld amathebhu, %ld alungisiwe."/>
+				<Item id="90512" name="Qhubeka..."/>
+				<Item id="90513" name="%@ — ivula ifayela lendawo ngokuqondile, kodwa ifayela lasendaweni liyahluka"/>
+				<Item id="90514" name="Kuhlelwe kudivayisi %@"/>
+				<Item id="90515" name="I-“%@” ihlelwe kudivayisi %@ %@."/>
+				<Item id="90516" name="I-“%@” ihlelwe kudivayisi %@."/>
+				<Item id="90517" name="Le thebhu ifundwa kuphela lapha, ngakho ukuhlela ngeke kusetshenziswe kuyo."/>
+				<Item id="90518" name="Le thebhu nayo ishintshile lapha kusukela ngaleso sikhathi. Faka esikhundleni senguqulo yakho (Hlehlisa ukuyibuyisela emuva).Qhathanisa kuqala ukuze uhlanganise."/>
+				<Item id="90519" name="Qhathanisa izinguqulo..."/>
+				<Item id="90520" name="Gcina inguqulo yami"/>
+				<Item id="90521" name="%@ — kuhlelwe kudivayisi %@"/>
+				<Item id="90522" name="“%@” ihlelwe kudivayisi %@, kodwa leyo thebhu ayivuliwe lapha."/>
+				<Item id="90523" name="Vula Ifayela futhi Buyekeza"/>
+				<Item id="90524" name="Vula njengethebhu entsha"/>
+				<Item id="90525" name="Lahla lokhu kuhlelwa"/>
+				<Item id="90526" name="Buyekeza ukuhlela kokuthi “%@” kusuka ku-%@…"/>
+				<Item id="90527" name="Ukuhlela kwakho %ld okungabuyekeziwe kumathebhu wakho nakho kuzolahlwa."/>
+				<Item id="90528" name="Enye idivayisi"/>
+				<Item id="90529" name="I-“%@” inenguqulo engqubuzanayo"/>
+				<Item id="90530" name="I-“%@” inezinguqulo %ld ezingqubuzanayo"/>
+				<Item id="90531" name="Enye idivayisi ilondoloze inguqulo ehlukile ngenkathi lena nayo ishintsha:"/>
+				<Item id="90532" name="Le thebhu futhi inezinguquko ezingalondoloziwe."/>
+				<Item id="90533" name="Sebenzisa inguqulo evela ku-%@"/>
+				<Item id="90534" name="Gcina zombili izinguqulo"/>
+				<Item id="90535" name="Ayikwazanga ukuxazulula ukungqubuzana"/>
+				<Item id="90536" name="Zombili izinguqulo zigcinwe"/>
+				<Item id="90537" name="Enye inguqulo ilondolozwe eduze kwaleli fayela njenge:"/>
+				<Item id="90538" name="%@ — ikhophi ehlelekayo, ukuhlela kuyabuyiselwa"/>
+				<Item id="90539" name="%@ — kusuka ku-%@, ukuhlela kubuyiselwa emuva"/>
+				<Item id="90540" name="Ayikwazanga ukuthumela ukuhlela kudivayisi %@"/>
+				<Item id="90541" name="Le folda iqukethe izilungiselelo ze-Nextpad++ ngokwayo — khetha ifolda yokuvumelanisa ehlukile."/>
+				<Item id="90542" name="Ifolda eyisipele ingaphakathi kwale ndawo yokuvumelanisa — hambisa enye yazo kwenye indawo."/>
+				<Item id="90543" name="Izipele azikwazi ukugcinwa lapho"/>
+				<Item id="90544" name="Leyo folda ingaphakathi kwefolda yendawo ye-Device Sync, lapho izikhathi ezivumelanisiwe ziphathwa futhi zihlanzwe ngokuzenzakalelayo - izipele ezigcinwe lapho zizosuswa. Khetha ifolda ehlukile."/>
+				<Item id="90545" name="%ld vula ngqo · %ld njengamakhophi ahlelekayo · %ld akutholakali"/>
+				<Item id="90546" name="%@ — ivula ifayela lendawo ngokuqondile · %@"/>
+				<Item id="90547" name="%@ — ivula ifayela lendawo ngokuqondile, kodwa ifayela lasendaweni liyahluka · %@"/>
+				<Item id="90548" name="Ukuhlela kwakho %ld okungathunyelwanga kumathebhu ako nakho kuzolahlwa."/>
+				<Item id="90549" name="Ukusesha emafayelini kukhanseliwe: %ld okufanayo(ama)kufayela %ld."/>
+				<Item id="90550" name="Ukusesha kumaphrojekthi kukhanseliwe: %ld okufanayo ku(ama)fayela %ld."/>
+				<Item id="90551" name="Ikhansela ukusesha..."/>
+				<Item id="90552" name="yeqiwe ngoba ifayela alikwazanga ukufundwa"/>
+				<Item id="90553" name="yeqiwe ngenxa yokuthi umphumela awukwazi ukulondolozwa ekubhalweni kwefayela (%@) ngaphandle kokulahlekelwa idatha"/>
+				<Item id="90554" name="yeqiwe ngenxa yokuthi ifayela alizange likhiphe ikhodi ngokuhlanzekile, ngakho ukulibhala kabusha kungase kuguqule amanye amabhayithi"/>
+				<Item id="90555" name="Amadokhumenti avuliwe okwamanje"/>
+				<Item id="90556" name="Kulungisiwe"/>
+				<Item id="90557" name="Kuphiniwe"/>
+				<Item id="90558" name="Ithebhu %ld kwangu-%ld"/>
+				<Item id="90559" name="Vala ithebhu"/>
+				<Item id="91002" name="Ukuhlola ukupela ngenkathi uthayipha"/>
+				<Item id="91004" name="Umbhalo ojwayelekile"/>
+				<Item id="91007" name="Ukhiye we-Backspace ususa ileveli yokuhlehlisa eyodwa"/>
+				<Item id="91008" name="Isitayela sokugoqa:"/>
+				<Item id="91009" name="Iphekela kwesokunxele (px):"/>
+				<Item id="91010" name="Ukugwedla kwesokudla (px):"/>
+				<Item id="91013" name="Izithonjana ezijwayelekile (isethi yakudala ye-mode-agnostic)"/>
+				<Item id="91014" name="Thumela imilayezo ye-plugin ukuze uhlukanise abahleli bokubuka"/>
+				<Item id="91017" name="Cindezela ibhokisi lesixwayiso lefayela elikhulu"/>
+				<Item id="91025" name="Khetha kuyo yonke idokhumenti"/>
+				<Item id="91028" name="Izinhlamvu zamagama engeziwe:"/>
+				<Item id="91029" name="Ulimi oluzenzakalelayo (alunalutho = alukho):"/>
+				<Item id="91032" name="Ukusebenzisa ifolda eyisipele ezenzakalelayo."/>
+				<Item id="91033" name="Izipele ziyasuswa lapho ifayela lilondolozwa noma livaliwe."/>
+				<Item id="91034" name="Isebenza ngokushesha.Amaphaneli asevele evuliwe agcina umthunzi wawo webha yesihloko esidala aze aphinde avulwe."/>
+				<Item id="91035" name="Izinguquko ze-Capsule zisebenza ngemva kokuqala kabusha;iqembu lama-plugins libuyekeza ngokushesha."/>
+				<Item id="91036" name="Akusona isandiso esivumelekile — sebenzisa isb.&quot;.foo&quot;"/>
+				<Item id="91037" name="Sekuvele kuthebula lesandiso"/>
+				<Item id="91038" name="Faka igama lokusesha bese ukhetha uhla lwemibhalo."/>
+				<Item id="91040" name="Sebenzisa uhla lwemibhalo lwamanje lwefayela"/>
+				<Item id="91041" name="Akukho okufanayo okutholiwe."/>
+				<Item id="91042" name="Sicela ukhethe uhla lwemibhalo."/>
+				<Item id="91044" name="Sula Imiphumela"/>
+				<Item id="91045" name="Vala isihlungi"/>
+				<Item id="91055" name="Isebenzisa iMacro"/>
+				<Item id="91056" name="Isebenzisa amakhro..."/>
+				<Item id="91065" name="Ukuzibophezela kuphumelele."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ayikho i-git repo)"/>
+				<Item id="91069" name="Vuselela ikhathalogi"/>
+				<Item id="91070" name="Izitayela Zomhlaba"/>
+				<Item id="91071" name="Ukhiye:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Phequlula uhlelo..."/>
+				<Item id="91077" name="Faka okuguquguqukayo ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Hlukanisa Ukubuka"/>
+				<Item id="91079" name="Fihla ukubuka okuhlukene"/>
+				<Item id="91080" name="Hlukanisa"/>
+				<Item id="91081" name="Dokha emuva"/>
+				<Item id="91082" name="Hlunga ngama-alfabhethi"/>
+				<Item id="91083" name="Hlaziya idokhumenti yamanje"/>
+				<Item id="91084" name="Bonisa izinhlamvu ezithile (Isikhala, i-EOL, i-Control, i-Unicode)"/>
+				<Item id="91085" name="Izinto eziningi zebha yamathuluzi"/>
+				<Item id="91087" name="Igama lethebhu:"/>
+				<Item id="91088" name="ifomethi ye-strftime (isb. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Thola noma imuphi uhlamvu olune-codepoint ebangeni:"/>
+				<Item id="91090" name="Ubuncane:"/>
+				<Item id="91091" name="Ubukhulu:"/>
+				<Item id="91092" name="Umyalo wesiphequluli (isb. &quot;isibindi&quot;, &quot;i-epiphany&quot;, noma indlela egcwele):"/>
+				<Item id="91093" name="Usayizi wombhalo wokuphrinta (amaphuzu, ahlobene nomhleli):"/>
+				<Item id="91095" name="Umyalo 'we-curl' uyadingeka ukuze uhlole izibuyekezo."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

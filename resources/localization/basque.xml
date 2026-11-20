@@ -1642,6 +1642,150 @@ Beranduago mezu hau Hobespenak ataletik berriz aktibatu dezakezu."/>
 				<Item id="90467" name="Irten Nextpad++"/>
 				<Item id="90468" name="Gorde uneko grabatutako makroa…"/>
 				<Item id="90469" name="Moztu amaierako espazioa eta gorde"/>
+				<Item id="90470" name="Plugin-botoi guztiak ezkutatuta daude, beraz, Plugin-en kapsula ez da tresna-barran agertzen."/>
+				<Item id="90471" name="kargatu gabe"/>
+				<Item id="90472" name="%@ (berreskuratua)"/>
+				<Item id="90473" name="Gailuaren sinkronizazioa"/>
+				<Item id="90474" name="Jarraitu irekita dituzun fitxekin beste gailu batean lanean. Gailu bakoitzak bere saioa sinkronizatutako karpeta batean argitaratzen du; ez da ezer partekatzen hau aktibatu arte."/>
+				<Item id="90476" name="Nextpad++ iCloud karpeta"/>
+				<Item id="90477" name="Erabili karpeta:"/>
+				<Item id="90478" name="Sartu aldatu gabeko fitxategi irekiak"/>
+				<Item id="90479" name="Gailuaren izena:"/>
+				<Item id="90480" name="Sinkronizazio eremu honetan ikusten diren gailuak:"/>
+				<Item id="90481" name="Ahaztu…"/>
+				<Item id="90482" name="&quot;%@&quot; gailua ahaztu nahi duzu?"/>
+				<Item id="90483" name="Honek argitaratutako saioa eta argazkiak sinkronizazio eremutik kentzen ditu. Gailu horretako fitxategiek ez dute eraginik izango."/>
+				<Item id="90484" name="Ahaztu gailua"/>
+				<Item id="90485" name="Azken argitaratua: %@"/>
+				<Item id="90486" name="Oraindik ez da ezer argitaratu."/>
+				<Item id="90487" name="iCloud ez dago erabilgarri; aukeratu karpeta bat ordez."/>
+				<Item id="90488" name="Nextpad++ berriago batetik"/>
+				<Item id="90489" name="%ld fitxa (%ld aldatuta)"/>
+				<Item id="90490" name="Sinkronizazio eremua: %@"/>
+				<Item id="90491" name="Hautatu beste gailu batzuekin sinkronizatzen duten karpeta"/>
+				<Item id="90492" name="Oraindik ez dago beste gailurik."/>
+				<Item id="90493" name="Jarraitu %@tik (%ld fitxak, %ld aldatuta)..."/>
+				<Item id="90494" name="Bikoiztu argazkia editatzeko"/>
+				<Item id="90495" name="Gailu horren saioa jada ez dago erabilgarri."/>
+				<Item id="90496" name="&quot;%@&quot;-tik jarraitu nahi duzu?"/>
+				<Item id="90497" name="%ld zuzenean ireki · %ld argazkitik irakurtzeko soilik · %ld ez dago erabilgarri"/>
+				<Item id="90498" name="Saio hau Nextpad++ berriago batek argitaratu du: fitxa guztiak irakurtzeko soilik irekitzen dira argazkietatik."/>
+				<Item id="90499" name="%@ — fitxategi lokala zuzenean irekitzen du"/>
+				<Item id="90500" name="%@ - argazkitik irakurtzeko soilik"/>
+				<Item id="90501" name="%@ — gailu horretan bakarrik"/>
+				<Item id="90502" name="Jarraitu"/>
+				<Item id="90503" name="%@ — %@-tik"/>
+				<Item id="90504" name="%ld fitxa(k) saltatu dira — argazkia ez da guztiz sinkronizatuta oraindik."/>
+				<Item id="90505" name="ireki irakurtzeko soilik bezala — saltatu"/>
+				<Item id="90506" name="ez UTF-8 — saltatu"/>
+				<Item id="90507" name="&quot;%@&quot; zure gailuetan partekatu?"/>
+				<Item id="90508" name="Nextpad++-k .nextpad-root markatzaile-fitxategi txiki bat gehitzen du, karpeta honen fitxategiak zure beste gailuetan irekitzeko karpeta bera sinkronizatzean. Markagailua edozein unetan ezaba dezakezu."/>
+				<Item id="90509" name="Gehitu markatzailea"/>
+				<Item id="90510" name="Ez karpeta honetarako"/>
+				<Item id="90511" name="Saio berriagoa dago erabilgarri: %ld fitxak, %ld aldatuta."/>
+				<Item id="90512" name="Jarraitu…"/>
+				<Item id="90513" name="%@ — fitxategi lokala zuzenean irekitzen du, baina fitxategi lokala desberdina da"/>
+				<Item id="90514" name="%@ gailuan editatua"/>
+				<Item id="90515" name="&quot;%@&quot; %@ %@ gailuan editatu da."/>
+				<Item id="90516" name="&quot;%@&quot; editatu da %@ gailuan."/>
+				<Item id="90517" name="Fitxa hau irakurtzeko soilik dago hemen, beraz, ezin zaio aldaketa horri aplikatu."/>
+				<Item id="90518" name="Hemendik ere fitxa hau aldatu da. Aplikatu zure bertsioa ordezkatzen du (Desegin itzultzen da).Konparatu lehenik bat egiteko."/>
+				<Item id="90519" name="Konparatu bertsioak…"/>
+				<Item id="90520" name="Mantendu nire bertsioa"/>
+				<Item id="90521" name="%@ — gailuan editatua %@"/>
+				<Item id="90522" name="&quot;%@&quot; %@ gailuan editatu da, baina fitxa hori ez dago hemen irekita."/>
+				<Item id="90523" name="Ireki Fitxategia eta Berrikusi"/>
+				<Item id="90524" name="Ireki fitxa berri gisa"/>
+				<Item id="90525" name="Baztertu aldaketa hau"/>
+				<Item id="90526" name="Berrikusi &quot;%@&quot;-ri egindako aldaketa %@..."/>
+				<Item id="90527" name="Zure fitxetan berrikusi gabeko %ld aldaketak ere baztertu egingo dira."/>
+				<Item id="90528" name="Beste gailu bat"/>
+				<Item id="90529" name="&quot;%@&quot;-k bertsio gatazkatsua du"/>
+				<Item id="90530" name="&quot;%@&quot;-k %ld bertsio gatazkatsu ditu"/>
+				<Item id="90531" name="Beste gailu batek beste bertsio bat gorde zuen hau ere aldatzen zen bitartean:"/>
+				<Item id="90532" name="Fitxa honek gorde gabeko aldaketak ere baditu."/>
+				<Item id="90533" name="Erabili %@ren bertsioa"/>
+				<Item id="90534" name="Mantendu bi bertsioak"/>
+				<Item id="90535" name="Ezin izan da gatazka konpondu"/>
+				<Item id="90536" name="Bi bertsioak mantendu"/>
+				<Item id="90537" name="Beste bertsioa fitxategi honen ondoan gorde da:"/>
+				<Item id="90538" name="%@ — kopia editagarria, aldaketak itzultzen dira"/>
+				<Item id="90539" name="%@ — %@-tik, aldaketak itzultzen dira"/>
+				<Item id="90540" name="Ezin izan da bidali aldaketa %@ gailura"/>
+				<Item id="90541" name="Karpeta honek Nextpad++ beraren ezarpenak ditu — aukeratu beste sinkronizazio karpeta bat."/>
+				<Item id="90542" name="Babeskopia-karpeta sinkronizazio-eremu honen barruan dago; eraman horietako bat beste kokapen batera."/>
+				<Item id="90543" name="Ezin dira gorde babeskopiak bertan"/>
+				<Item id="90544" name="Karpeta hori Device Sync eremuko saioen karpetaren barruan dago, non sinkronizatutako saioak automatikoki kudeatzen eta garbitzen diren - bertan gordetako babeskopiak ezabatuko lirateke. Aukeratu beste karpeta bat."/>
+				<Item id="90545" name="%ld zuzenean ireki · %ld kopia editagarri gisa · %ld ez dago erabilgarri"/>
+				<Item id="90546" name="%@ — fitxategi lokala zuzenean irekitzen du · %@"/>
+				<Item id="90547" name="%@ — fitxategi lokala zuzenean irekitzen du, baina fitxategi lokala desberdina da · %@"/>
+				<Item id="90548" name="Bere fitxetan bidali gabeko %ld aldaketak ere baztertu egingo dira."/>
+				<Item id="90549" name="Fitxategietan bilaketa bertan behera utzi da: %ld bat-etortze(k) %ld fitxategitan."/>
+				<Item id="90550" name="Proiektuetan bilaketa bertan behera utzi da: %ld bat-etortze(k) %ld fitxategitan."/>
+				<Item id="90551" name="Bilaketa bertan behera uzten..."/>
+				<Item id="90552" name="saltatu egin da fitxategia ezin izan delako irakurri"/>
+				<Item id="90553" name="saltatu egin da emaitza ezin delako fitxategiaren kodifikazioan gorde (%@) datuak galdu gabe"/>
+				<Item id="90554" name="saltatu egin da fitxategia garbi deskodetu ez delako, beraz, berridazteak beste byte batzuk alda ditzake"/>
+				<Item id="90555" name="Une honetan irekita dauden dokumentuak"/>
+				<Item id="90556" name="Aldatua"/>
+				<Item id="90557" name="Ainguratuta"/>
+				<Item id="90558" name="%ld/%ld fitxa"/>
+				<Item id="90559" name="Itxi fitxa"/>
+				<Item id="91002" name="Zuzenketa ortografikoa idazten duzun bitartean"/>
+				<Item id="91004" name="Testu arrunta"/>
+				<Item id="91007" name="Atzera atzera teklak koska maila bat kentzen du"/>
+				<Item id="91008" name="Tolestu estiloa:"/>
+				<Item id="91009" name="Ezkerreko betegarria (px):"/>
+				<Item id="91010" name="Eskuineko betegarria (px):"/>
+				<Item id="91013" name="Ikono estandarrak (modu-agnostikoa multzo klasikoa)"/>
+				<Item id="91014" name="Bideratu plugin-mezuak zatitutako ikuspegien editoreetara"/>
+				<Item id="91017" name="Ezabatu fitxategi handiko abisu-elkarrizketa"/>
+				<Item id="91025" name="Hautatu dokumentu osoan zehar"/>
+				<Item id="91028" name="Hitzen karaktere gehigarriak:"/>
+				<Item id="91029" name="Hizkuntza lehenetsia (hutsik = bat ere ez):"/>
+				<Item id="91032" name="Babeskopia-karpeta lehenetsia erabiliz."/>
+				<Item id="91033" name="Fitxategia gordetzen edo ixten denean kentzen dira babeskopiak."/>
+				<Item id="91034" name="Berehala aplikatzen da.Dagoeneko irekita dauden panelek izenburu-barraren itzal zaharra mantentzen dute berriro ireki arte."/>
+				<Item id="91035" name="Kapsularen aldaketak berrabiarazi ondoren aplikatzen dira;Plugins taldea berehala eguneratzen da."/>
+				<Item id="91036" name="Ez da baliozko luzapena — erabili adibidez.&quot;.foo&quot;"/>
+				<Item id="91037" name="Dagoeneko luzapen taulan"/>
+				<Item id="91038" name="Sartu bilaketa-termino bat eta hautatu direktorio bat."/>
+				<Item id="91040" name="Erabili uneko fitxategiaren direktorioa"/>
+				<Item id="91041" name="Ez da bat-etorrik aurkitu."/>
+				<Item id="91042" name="Mesedez, hautatu direktorio bat."/>
+				<Item id="91044" name="Emaitzak garbi"/>
+				<Item id="91045" name="Itxi iragazkia"/>
+				<Item id="91055" name="Makroa exekutatzen"/>
+				<Item id="91056" name="Makroa exekutatzen…"/>
+				<Item id="91065" name="Konpromisoak arrakasta izan du."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ez dago git repo)"/>
+				<Item id="91069" name="Freskatu katalogoa"/>
+				<Item id="91070" name="Estilo globalak"/>
+				<Item id="91071" name="Gakoa:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Arakatu programa..."/>
+				<Item id="91077" name="Txertatu aldagaia ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Ikuspegi zatitua"/>
+				<Item id="91079" name="Ezkutatu zatitutako ikuspegia"/>
+				<Item id="91080" name="Desegin"/>
+				<Item id="91081" name="Atzera atrakatu"/>
+				<Item id="91082" name="Ordenatu alfabetikoki"/>
+				<Item id="91083" name="Berrikusi uneko dokumentua"/>
+				<Item id="91084" name="Erakutsi karaktere zehatzak (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Tresna-barrako elementu gehiago"/>
+				<Item id="91087" name="Fitxaren izena:"/>
+				<Item id="91088" name="strftime formatua (adibidez, %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Bilatu barrutian kode-puntua duen edozein karaktere:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Gehienez:"/>
+				<Item id="91092" name="Arakatzailearen komandoa (adibidez, &quot;ausarta&quot;, &quot;epifania&quot; edo bide osoa):"/>
+				<Item id="91093" name="Inprimatu testuaren tamaina (puntuak, editorearekiko):"/>
+				<Item id="91095" name="'Curl' komandoa beharrezkoa da eguneratzeak egiaztatzeko."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox><!-- $INT_REPLACE$ is a place holder, don't translate it -->

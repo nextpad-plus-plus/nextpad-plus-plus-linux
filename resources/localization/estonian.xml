@@ -1340,6 +1340,150 @@ https://github.com/AndresTraks/
 				<Item id="90467" name="Lõpeta Nextpad++"/>
 				<Item id="90468" name="Salvesta praegune salvestatud makro…"/>
 				<Item id="90469" name="Kärbi mahajäänud ruumi ja säästa"/>
+				<Item id="90470" name="Kõik pistikprogrammide nupud on peidetud, seega ei kuvata tööriistaribal pistikprogrammide kapslit."/>
+				<Item id="90471" name="laadimata"/>
+				<Item id="90472" name="%@ (taastatud)"/>
+				<Item id="90473" name="Seadme sünkroonimine"/>
+				<Item id="90474" name="Jätkake avatud vahelehtedega töötamist mõnes teises seadmes. Iga seade avaldab oma seansi sünkroonitud kaustas; midagi ei jagata enne, kui selle sisse lülitate."/>
+				<Item id="90476" name="Nextpad++ iCloud kaust"/>
+				<Item id="90477" name="Kasuta kausta:"/>
+				<Item id="90478" name="Kaasake muutmata avatud failid"/>
+				<Item id="90479" name="Selle seadme nimi:"/>
+				<Item id="90480" name="Selles sünkroonimisalas kuvatud seadmed:"/>
+				<Item id="90481" name="Unusta…"/>
+				<Item id="90482" name="Kas soovite seadme „%@” unustada?"/>
+				<Item id="90483" name="See eemaldab selle avaldatud seansi ja hetktõmmised sünkroonimisalast. Selles seadmes olevaid faile see ei mõjuta."/>
+				<Item id="90484" name="Unustage seade"/>
+				<Item id="90485" name="Viimati avaldatud: %@"/>
+				<Item id="90486" name="Midagi pole veel avaldatud."/>
+				<Item id="90487" name="iCloud pole saadaval – valige selle asemel kaust."/>
+				<Item id="90488" name="uuemast Nextpad++"/>
+				<Item id="90489" name="%ld vahekaarti (%ld muudetud)"/>
+				<Item id="90490" name="Sünkroonimisala: %@"/>
+				<Item id="90491" name="Valige kaust, millega teised seadmed sünkroonivad"/>
+				<Item id="90492" name="Teisi seadmeid veel pole."/>
+				<Item id="90493" name="Jätka alates %@ (%ld vahekaarti, %ld muudetud)…"/>
+				<Item id="90494" name="Redigeerimiseks dubleeritud hetktõmmis"/>
+				<Item id="90495" name="Selle seadme seanss pole enam saadaval."/>
+				<Item id="90496" name="Kas jätkata kohast „%@”?"/>
+				<Item id="90497" name="%ld ava otse · %ld kirjutuskaitstud hetktõmmisest · %ld pole saadaval"/>
+				<Item id="90498" name="Selle seansi avaldas uuem Nextpad++ – kõik vahekaardid on hetktõmmistest avatud kirjutuskaitstud kujul."/>
+				<Item id="90499" name="%@ – avab kohaliku faili otse"/>
+				<Item id="90500" name="%@ – kirjutuskaitstud hetktõmmisest"/>
+				<Item id="90501" name="%@ – ainult selles seadmes"/>
+				<Item id="90502" name="Jätka"/>
+				<Item id="90503" name="%@ – alates %@"/>
+				<Item id="90504" name="%ld vahekaarti jäeti vahele – hetktõmmis pole veel täielikult sünkroonitud."/>
+				<Item id="90505" name="avatud kirjutuskaitstud kujul – vahele jäetud"/>
+				<Item id="90506" name="mitte UTF-8 – vahele jäetud"/>
+				<Item id="90507" name="Kas jagada „%@” kõigis seadmetes?"/>
+				<Item id="90508" name="Nextpad++ lisab väikese markeri faili .nextpad-root, nii et selle kausta failid avanevad kausta enda sünkroonimisel teie teistes seadmetes. Markeri saate igal ajal kustutada."/>
+				<Item id="90509" name="Lisa marker"/>
+				<Item id="90510" name="Mitte selle kausta jaoks"/>
+				<Item id="90511" name="Saadaval on uuem seanss: %ld vahekaarti, %ld muudetud."/>
+				<Item id="90512" name="Jätka…"/>
+				<Item id="90513" name="%@ – avab kohaliku faili otse, kuid kohalik fail erineb"/>
+				<Item id="90514" name="Muudetud seadmes %@"/>
+				<Item id="90515" name="„%@” muudeti seadmes %@ %@."/>
+				<Item id="90516" name="„%@” muudeti seadmes %@."/>
+				<Item id="90517" name="See vahekaart on siin kirjutuskaitstud, nii et muudatust ei saa sellele rakendada."/>
+				<Item id="90518" name="Sellest ajast on siin ka vahekaart muutunud. Rakendamine asendab teie versiooni (Undo toob selle tagasi).Ühendamiseks võrrelge kõigepealt."/>
+				<Item id="90519" name="Võrdle versioone…"/>
+				<Item id="90520" name="Jäta minu versioon"/>
+				<Item id="90521" name="%@ – muudetud seadmes %@"/>
+				<Item id="90522" name="„%@” muudeti seadmes %@, kuid see vahekaart pole siin avatud."/>
+				<Item id="90523" name="Avage fail ja vaata üle"/>
+				<Item id="90524" name="Ava uue vahekaardina"/>
+				<Item id="90525" name="Loobu sellest muudatusest"/>
+				<Item id="90526" name="Vaadake üle muudatused dokumendile „%@” kasutajalt %@…"/>
+				<Item id="90527" name="Samuti loobutakse selle %ld ülevaatamata muudatusest teie vahelehtedel."/>
+				<Item id="90528" name="Teine seade"/>
+				<Item id="90529" name="„%@” on vastuolulise versiooniga"/>
+				<Item id="90530" name="„%@” sisaldab %ld vastuolulist versiooni"/>
+				<Item id="90531" name="Teine seade salvestas erineva versiooni, samas kui ka see muutus:"/>
+				<Item id="90532" name="Sellel vahekaardil on ka salvestamata muudatusi."/>
+				<Item id="90533" name="Kasutage versiooni %@"/>
+				<Item id="90534" name="Jäta mõlemad versioonid alles"/>
+				<Item id="90535" name="Konflikti ei õnnestunud lahendada"/>
+				<Item id="90536" name="Mõlemad versioonid säilinud"/>
+				<Item id="90537" name="Teine versioon salvestati selle faili kõrvale järgmiselt:"/>
+				<Item id="90538" name="%@ – muudetav koopia, muudatused saadetakse tagasi"/>
+				<Item id="90539" name="%@ – alates %@ saadetakse muudatused tagasi"/>
+				<Item id="90540" name="Muudatust ei saanud seadmesse %@ saata"/>
+				<Item id="90541" name="See kaust sisaldab kausta Nextpad++ seadeid – valige mõni muu sünkroonimiskaust."/>
+				<Item id="90542" name="Varukaust asub selles sünkroonimisalas – teisaldage üks neist teise asukohta."/>
+				<Item id="90543" name="Varukoopiaid sinna salvestada ei saa"/>
+				<Item id="90544" name="See kaust asub seadme sünkroonimise ala seansside kaustas, kus sünkroonitud seansse hallatakse ja puhastatakse automaatselt – sinna salvestatud varukoopiad kustutatakse. Valige mõni muu kaust."/>
+				<Item id="90545" name="%ld ava otse · %ld redigeeritavate koopiatena · %ld pole saadaval"/>
+				<Item id="90546" name="%@ – avab kohaliku faili otse · %@"/>
+				<Item id="90547" name="%@ – avab kohaliku faili otse, kuid kohalik fail erineb · %@"/>
+				<Item id="90548" name="Samuti hüljatakse teie %ld saatmata muudatus(t) selle vahelehtedel."/>
+				<Item id="90549" name="Otsing failides tühistati: %ld vastet %ld failis."/>
+				<Item id="90550" name="Otsing projektides tühistati: %ld vastet %ld failis."/>
+				<Item id="90551" name="Otsingu tühistamine..."/>
+				<Item id="90552" name="jäeti vahele, kuna faili ei saanud lugeda"/>
+				<Item id="90553" name="jäetakse vahele, kuna tulemust ei saa ilma andmete kadumiseta faili kodeeringusse (%@) salvestada"/>
+				<Item id="90554" name="jäetakse vahele, kuna faili ei dekodeeritud puhtalt, seega võib selle ümberkirjutamine muuta teisi baite"/>
+				<Item id="90555" name="Hetkel avatud dokumendid"/>
+				<Item id="90556" name="Muudetud"/>
+				<Item id="90557" name="Kinnitatud"/>
+				<Item id="90558" name="Vahekaart %ld/%ld"/>
+				<Item id="90559" name="Sule vahekaart"/>
+				<Item id="91002" name="Õigekirjakontroll tippimise ajal"/>
+				<Item id="91004" name="Tavaline tekst"/>
+				<Item id="91007" name="Tagasilükkeklahv eemaldab ühe taandetaseme"/>
+				<Item id="91008" name="Voldi stiil:"/>
+				<Item id="91009" name="Vasakpoolne polsterdus (px):"/>
+				<Item id="91010" name="Parempoolne polsterdus (px):"/>
+				<Item id="91013" name="Standardsed ikoonid (klassikaline režiimiagnostiline komplekt)"/>
+				<Item id="91014" name="Suunake pluginateated jagatud vaate redaktoritesse"/>
+				<Item id="91017" name="Sule suure faili hoiatusdialoog"/>
+				<Item id="91025" name="Valige kogu dokumendi ulatuses"/>
+				<Item id="91028" name="Täiendavad sõnamärgid:"/>
+				<Item id="91029" name="Vaikekeel (tühi = puudub):"/>
+				<Item id="91032" name="Vaikimisi varukausta kasutamine."/>
+				<Item id="91033" name="Varukoopiad eemaldatakse faili salvestamisel või sulgemisel."/>
+				<Item id="91034" name="Kehtib kohe.Juba avatud paneelid säilitavad oma vana tiitliriba varju kuni uuesti avamiseni."/>
+				<Item id="91035" name="Kapsli muudatused rakenduvad pärast taaskäivitamist;gruppi Pluginad värskendatakse kohe."/>
+				<Item id="91036" name="Ei ole kehtiv laiend — kasutage nt.&quot;.foo&quot;"/>
+				<Item id="91037" name="Juba pikendustabelis"/>
+				<Item id="91038" name="Sisestage otsingutermin ja valige kataloog."/>
+				<Item id="91040" name="Kasuta praeguse faili kataloogi"/>
+				<Item id="91041" name="Ühtegi vastet ei leitud."/>
+				<Item id="91042" name="Palun valige kataloog."/>
+				<Item id="91044" name="Selge tulemused"/>
+				<Item id="91045" name="Sule filter"/>
+				<Item id="91055" name="Makro käivitamine"/>
+				<Item id="91056" name="Makro käivitamine…"/>
+				<Item id="91065" name="Pühendumine õnnestus."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(git repot pole)"/>
+				<Item id="91069" name="Värskenda kataloogi"/>
+				<Item id="91070" name="Globaalsed stiilid"/>
+				<Item id="91071" name="Võti:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Sirvige programmi…"/>
+				<Item id="91077" name="Sisesta muutuja ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Poolitatud vaade"/>
+				<Item id="91079" name="Peida poolitatud vaade"/>
+				<Item id="91080" name="Eralda"/>
+				<Item id="91081" name="Dokkige tagasi"/>
+				<Item id="91082" name="Sorteeri tähestiku järgi"/>
+				<Item id="91083" name="Parenda praegune dokument"/>
+				<Item id="91084" name="Kuva konkreetsed tähemärgid (tühik, EOL, juhtelement, Unicode)"/>
+				<Item id="91085" name="Rohkem tööriistariba elemente"/>
+				<Item id="91087" name="Vahekaardi nimi:"/>
+				<Item id="91088" name="strftime vorming (nt %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Leidke mis tahes tähemärk, mille koodipunkt on vahemikus:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Brauseri käsk (nt &quot;brave&quot;, &quot;epiphany&quot; või täielik tee):"/>
+				<Item id="91093" name="Prinditeksti suurus (punktid, toimetaja suhtes):"/>
+				<Item id="91095" name="Värskenduste kontrollimiseks on vajalik käsk curl."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

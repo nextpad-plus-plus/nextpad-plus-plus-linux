@@ -2145,7 +2145,7 @@ static GtkWidget *page_editor(void)
     /* Top group — view checkboxes (mirrors macOS preferences02.png). */
     make_check(g, r++, "Show line numbers",                     g_prefs.show_line_numbers,      G_CALLBACK(on_show_ln));
     make_check(g, r++, "Word wrap",                             g_prefs.word_wrap,              G_CALLBACK(on_word_wrap));
-    make_check(g, r++, "Show indent guides",                    g_prefs.show_indent_guides,     G_CALLBACK(on_show_indent_guides));
+    make_check(g, r++, "Show Indent Guide",                    g_prefs.show_indent_guides,     G_CALLBACK(on_show_indent_guides));
     /* GAP-119 — sits right under Word wrap, as on macOS. */
     make_check(g, r++, "CJK-friendly word wrap",                g_prefs.cjk_wrap,               G_CALLBACK(on_cjk_wrap));
     make_check(g, r++, "Highlight current line",                g_prefs.highlight_current_line, G_CALLBACK(on_hl_line));
@@ -2218,7 +2218,12 @@ static GtkWidget *page_indentation(void)
      * [Default] edits the global pair; a language row edits its
      * TabCustom override, guarded by "Use default value". */
     GtkWidget *lc = gtk_combo_box_text_new();
-    gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(lc), i18n_translate("[Default]"));
+    {   /* npplnx-5g7 — brackets composed around the catalog row (6248,
+         * pinned in i18n.c): "[Default]" itself has no catalog row. */
+        gchar *defrow = g_strdup_printf("[%s]", i18n_translate("Default"));
+        gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(lc), defrow);
+        g_free(defrow);
+    }
     gtk_combo_box_text_append_text(GTK_COMBO_BOX_TEXT(lc), i18n_translate("Normal text"));
     for (int i = 0; ; i++) {
         const char *disp = main_lang_entry(i, NULL);
@@ -2234,11 +2239,11 @@ static GtkWidget *page_indentation(void)
 
     GtkWidget *tw = gtk_spin_button_new_with_range(1, 16, 1);
     gtk_spin_button_set_value(GTK_SPIN_BUTTON(tw), g_prefs.tab_width);
-    row(g, r++, "Tab / indent size:", tw);
+    row(g, r++, "Indent size:", tw);
     g_signal_connect(tw, "value-changed", G_CALLBACK(on_tab_width), NULL);
 
     GtkWidget *rtabs = gtk_radio_button_new_with_label(NULL, i18n_translate("Tab character"));
-    GtkWidget *rsp   = gtk_radio_button_new_with_label_from_widget(GTK_RADIO_BUTTON(rtabs), i18n_translate("Space characters"));
+    GtkWidget *rsp   = gtk_radio_button_new_with_label_from_widget(GTK_RADIO_BUTTON(rtabs), i18n_translate("Space character(s)"));
     if (g_prefs.use_tabs) gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(rtabs), TRUE);
     else                  gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(rsp),   TRUE);
     s_ind_tw = tw; s_ind_rtabs = rtabs; s_ind_rsp = rsp;
@@ -2382,7 +2387,7 @@ static GtkWidget *page_searching(void)
     row(g, r++, "In-selection auto-check threshold (bytes):", is);
     g_signal_connect(is, "value-changed", G_CALLBACK(on_in_sel), NULL);
 
-    str_row(g, r++, "Search engine URL (%s = query):",
+    str_row(g, r++, "Set your search engine here:",
             g_prefs.search_engine_url, sizeof(g_prefs.search_engine_url));
 
     return g;
@@ -2393,17 +2398,17 @@ static GtkWidget *page_delimiter(void)
     GtkWidget *g = make_grid();
     int r = 0;
 
-    str_row(g, r++, "Open delimiter:",  g_prefs.delim_open,  sizeof(g_prefs.delim_open));
-    str_row(g, r++, "Close delimiter:", g_prefs.delim_close, sizeof(g_prefs.delim_close));
+    str_row(g, r++, "Open",  g_prefs.delim_open,  sizeof(g_prefs.delim_open));
+    str_row(g, r++, "Close", g_prefs.delim_close, sizeof(g_prefs.delim_close));
     make_check(g, r++, "Select across the entire document", g_prefs.delim_entire_doc, G_CALLBACK(on_delim_doc));
 
     GtkWidget *sep = gtk_separator_new(GTK_ORIENTATION_HORIZONTAL);
     gtk_grid_attach(GTK_GRID(g), sep, 0, r++, 2, 1);
-    GtkWidget *lb = gtk_label_new(i18n_translate("Word characters"));
+    GtkWidget *lb = gtk_label_new(i18n_translate("Word character list"));
     gtk_widget_set_halign(lb, GTK_ALIGN_START);
     gtk_grid_attach(GTK_GRID(g), lb, 0, r++, 2, 1);
 
-    make_check(g, r++, "Use Scintilla default word characters", g_prefs.word_chars_use_default, G_CALLBACK(on_wc_default));
+    make_check(g, r++, "Use default Word character list as it is", g_prefs.word_chars_use_default, G_CALLBACK(on_wc_default));
     {
         GtkWidget *e = str_row(g, r++, "Extra word chars:",
                                g_prefs.word_chars, sizeof(g_prefs.word_chars));
@@ -2483,7 +2488,7 @@ static GtkWidget *page_toolbar(void)
     int r = 0;
 
     GtkWidget *h = gtk_label_new(NULL);
-    prefs_markup_bold(GTK_LABEL(h), "Icon colorization");
+    prefs_markup_bold(GTK_LABEL(h), "Colorization");
     gtk_widget_set_halign(h, GTK_ALIGN_START);
     gtk_grid_attach(GTK_GRID(g), h, 0, r++, 2, 1);
 
@@ -2533,7 +2538,7 @@ static GtkWidget *page_toolbar(void)
     g_signal_connect(well, "color-set", G_CALLBACK(on_tbc_custom), NULL);
     row(g, r++, "Custom color:", well);
 
-    make_check(g, r++, "Apply color to plugin icons",
+    make_check(g, r++, "Apply to plugin toolbar icons",
                g_prefs.toolbar_color_plugins, G_CALLBACK(on_tbc_plugins));
     make_check(g, r++, "Standard icons (mode-agnostic classic set)",
                g_prefs.toolbar_standard_icons, G_CALLBACK(on_tbc_standard));
@@ -2674,7 +2679,7 @@ static GtkWidget *page_cloud_link(void)
     {   /* GAP-160 — entry + "…" chooser side by side + status line. */
         GtkWidget *hb = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 6);
         GtkWidget *browse = gtk_button_new_with_label(i18n_translate("…"));
-        gtk_widget_set_tooltip_text(browse, i18n_translate("Choose folder"));
+        gtk_widget_set_tooltip_text(browse, i18n_translate("Browse…"));
         npp_box_pack(GTK_BOX(hb), path_entry, TRUE, 0);
         npp_box_pack(GTK_BOX(hb), browse, FALSE, 0);
         gtk_grid_attach(GTK_GRID(g), hb, 0, r++, 2, 1);
@@ -2723,19 +2728,19 @@ static GtkWidget *page_performance(void)
     GtkWidget *g = make_grid();
     int r = 0;
 
-    make_check(g, r++, "Enable large-file mode",             g_prefs.large_file_enabled, G_CALLBACK(on_lf_enable));
+    make_check(g, r++, "Enable Large File Restriction (no syntax highlighting)",             g_prefs.large_file_enabled, G_CALLBACK(on_lf_enable));
 
     GtkWidget *sz = gtk_spin_button_new_with_range(1, 100000, 10);
     gtk_spin_button_set_value(GTK_SPIN_BUTTON(sz), g_prefs.large_file_size_mb);
-    row(g, r++, "Trigger at file size (MB):", sz);
+    row(g, r++, "Define Large File Size:", sz);
     g_signal_connect(sz, "value-changed", G_CALLBACK(on_lf_size), NULL);
 
     make_check(g, r++, "Suppress large-file warning dialog", g_prefs.large_file_suppress, G_CALLBACK(on_lf_suppress));
-    make_check(g, r++, "Disable word wrap for large files",  g_prefs.large_file_no_wrap, G_CALLBACK(on_lf_nowrap));
-    make_check(g, r++, "Allow auto-completion in large files", g_prefs.large_file_allow_autocomplete, G_CALLBACK(on_lf_allow_ac));
-    make_check(g, r++, "Allow smart highlight in large files", g_prefs.large_file_allow_smart_hilite, G_CALLBACK(on_lf_allow_sh));
-    make_check(g, r++, "Allow brace matching in large files",  g_prefs.large_file_allow_brace_match,  G_CALLBACK(on_lf_allow_bm));
-    make_check(g, r++, "Allow URL hot-spot clicks in large files", g_prefs.large_file_allow_url_click, G_CALLBACK(on_lf_allow_url));
+    make_check(g, r++, "Deactivate Word Wrap globally",  g_prefs.large_file_no_wrap, G_CALLBACK(on_lf_nowrap));
+    make_check(g, r++, "Allow Auto-Completion", g_prefs.large_file_allow_autocomplete, G_CALLBACK(on_lf_allow_ac));
+    make_check(g, r++, "Allow Smart Highlighting", g_prefs.large_file_allow_smart_hilite, G_CALLBACK(on_lf_allow_sh));
+    make_check(g, r++, "Allow Brace Match",  g_prefs.large_file_allow_brace_match,  G_CALLBACK(on_lf_allow_bm));
+    make_check(g, r++, "Allow URL Clickable Link", g_prefs.large_file_allow_url_click, G_CALLBACK(on_lf_allow_url));
 
     return g;
 }

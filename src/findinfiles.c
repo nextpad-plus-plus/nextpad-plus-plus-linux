@@ -732,7 +732,7 @@ static void build_dialog(GtkWidget *parent)
     npp_box_pack(GTK_BOX(vbox), opts, FALSE, 0);
     s_chk_case   = gtk_check_button_new_with_label(i18n_translate("Match case"));
     s_chk_word   = gtk_check_button_new_with_label(i18n_translate("Whole word"));
-    s_chk_subdirs = gtk_check_button_new_with_label(i18n_translate("Search in subdirectories"));
+    s_chk_subdirs = gtk_check_button_new_with_label(i18n_translate("In all sub-folders"));
     gtk_toggle_button_set_active(GTK_TOGGLE_BUTTON(s_chk_subdirs), TRUE);
     npp_box_pack(GTK_BOX(opts), s_chk_case, FALSE, 0);
     npp_box_pack(GTK_BOX(opts), s_chk_word, FALSE, 0);

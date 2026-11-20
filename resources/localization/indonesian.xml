@@ -1728,6 +1728,150 @@ Anda dapat mengaktifkan kembali dialog ini di Preferensi nanti."/>
 				<Item id="90467" name="Keluar Nextpad++"/>
 				<Item id="90468" name="Simpan Makro yang Direkam Saat Ini…"/>
 				<Item id="90469" name="Pangkas Ruang Tambahan dan Simpan"/>
+				<Item id="90470" name="Semua tombol plugin disembunyikan, sehingga kapsul Plugins tidak ditampilkan di toolbar."/>
+				<Item id="90471" name="tidak dimuat"/>
+				<Item id="90472" name="%@ (pulih)"/>
+				<Item id="90473" name="Sinkronisasi Perangkat"/>
+				<Item id="90474" name="Lanjutkan bekerja dengan tab terbuka di perangkat lain. Setiap perangkat menerbitkan sesinya ke folder yang disinkronkan; tidak ada yang dibagikan sampai Anda mengaktifkannya."/>
+				<Item id="90476" name="Nextpad++ iCloud map"/>
+				<Item id="90477" name="Gunakan map:"/>
+				<Item id="90478" name="Sertakan file terbuka yang tidak dimodifikasi"/>
+				<Item id="90479" name="Nama perangkat ini:"/>
+				<Item id="90480" name="Perangkat yang terlihat di area sinkronisasi ini:"/>
+				<Item id="90481" name="Lupakan…"/>
+				<Item id="90482" name="Apakah Anda ingin melupakan perangkat “%@”?"/>
+				<Item id="90483" name="Tindakan ini akan menghapus sesi dan snapshot yang dipublikasikan dari area sinkronisasi. File di perangkat itu tidak terpengaruh."/>
+				<Item id="90484" name="Lupakan perangkat"/>
+				<Item id="90485" name="Terakhir diterbitkan: %@"/>
+				<Item id="90486" name="Belum ada yang dipublikasikan."/>
+				<Item id="90487" name="iCloud tidak tersedia — pilih folder saja."/>
+				<Item id="90488" name="dari Nextpad++ yang lebih baru"/>
+				<Item id="90489" name="%ld tab (%ld diubah)"/>
+				<Item id="90490" name="Area sinkronisasi: %@"/>
+				<Item id="90491" name="Pilih folder yang disinkronkan dengan perangkat lain"/>
+				<Item id="90492" name="Belum ada perangkat lain."/>
+				<Item id="90493" name="Lanjutkan dari %@ (%ld tab, %ld diubah)…"/>
+				<Item id="90494" name="Duplikat Snapshot untuk Pengeditan"/>
+				<Item id="90495" name="Sesi perangkat tersebut tidak lagi tersedia."/>
+				<Item id="90496" name="Lanjutan dari “%@”?"/>
+				<Item id="90497" name="%ld terbuka secara langsung · %ld hanya-baca dari cuplikan · %ld tidak tersedia"/>
+				<Item id="90498" name="Sesi ini diterbitkan oleh Nextpad++ yang lebih baru — semua tab terbuka hanya untuk dibaca dari cuplikan."/>
+				<Item id="90499" name="%@ — membuka file lokal secara langsung"/>
+				<Item id="90500" name="%@ — hanya baca dari cuplikan"/>
+				<Item id="90501" name="%@ — hanya di perangkat tersebut"/>
+				<Item id="90502" name="Lanjutkan"/>
+				<Item id="90503" name="%@ — dari %@"/>
+				<Item id="90504" name="%ld tab dilewati — cuplikan belum sepenuhnya disinkronkan."/>
+				<Item id="90505" name="buka sebagai hanya-baca — dilewati"/>
+				<Item id="90506" name="bukan UTF-8 — dilewati"/>
+				<Item id="90507" name="Bagikan “%@” di seluruh perangkat Anda?"/>
+				<Item id="90508" name="Nextpad++ menambahkan file penanda .nextpad-root kecil sehingga file folder ini terbuka di perangkat Anda yang lain saat folder itu sendiri disinkronkan. Anda dapat menghapus penanda kapan saja."/>
+				<Item id="90509" name="Tambahkan Penanda"/>
+				<Item id="90510" name="Bukan untuk Folder Ini"/>
+				<Item id="90511" name="Sesi yang lebih baru tersedia: %ld tab, %ld diubah."/>
+				<Item id="90512" name="Lanjutkan…"/>
+				<Item id="90513" name="%@ — membuka file lokal secara langsung, namun file lokalnya berbeda"/>
+				<Item id="90514" name="Diedit pada perangkat %@"/>
+				<Item id="90515" name="“%@” telah diedit pada perangkat %@ %@."/>
+				<Item id="90516" name="“%@” telah diedit pada perangkat %@."/>
+				<Item id="90517" name="Tab ini bersifat hanya baca di sini, jadi pengeditan tidak dapat diterapkan padanya."/>
+				<Item id="90518" name="Tab ini juga telah berubah di sini sejak saat itu. Terapkan menggantikan versi Anda (Batalkan mengembalikannya).Bandingkan dulu untuk digabungkan."/>
+				<Item id="90519" name="Bandingkan versi…"/>
+				<Item id="90520" name="Pertahankan versi saya"/>
+				<Item id="90521" name="%@ — diedit pada perangkat %@"/>
+				<Item id="90522" name="“%@” telah diedit pada perangkat %@, namun tab tersebut tidak terbuka di sini."/>
+				<Item id="90523" name="Buka File dan Tinjau"/>
+				<Item id="90524" name="Buka sebagai Tab Baru"/>
+				<Item id="90525" name="Buang hasil edit ini"/>
+				<Item id="90526" name="Tinjau hasil edit pada “%@” dari %@…"/>
+				<Item id="90527" name="%ld suntingan yang belum ditinjau pada tab Anda juga akan dibuang."/>
+				<Item id="90528" name="Perangkat lain"/>
+				<Item id="90529" name="“%@” memiliki versi yang bertentangan"/>
+				<Item id="90530" name="“%@” memiliki %ld versi yang bertentangan"/>
+				<Item id="90531" name="Perangkat lain menyimpan versi berbeda sementara versi ini juga berubah:"/>
+				<Item id="90532" name="Tab ini juga memiliki perubahan yang belum disimpan."/>
+				<Item id="90533" name="Gunakan versi dari %@"/>
+				<Item id="90534" name="Simpan kedua versi tersebut"/>
+				<Item id="90535" name="Tidak dapat menyelesaikan konflik"/>
+				<Item id="90536" name="Kedua versi tetap dipertahankan"/>
+				<Item id="90537" name="Versi lainnya disimpan di sebelah file ini sebagai:"/>
+				<Item id="90538" name="%@ — salinan yang dapat diedit, hasil edit dikirim kembali"/>
+				<Item id="90539" name="%@ — dari %@, hasil edit dikirim kembali"/>
+				<Item id="90540" name="Tidak dapat mengirimkan hasil edit ke perangkat %@"/>
+				<Item id="90541" name="Folder ini berisi setelan Nextpad++ itu sendiri — pilih folder sinkronisasi lain."/>
+				<Item id="90542" name="Folder cadangan ada di dalam area sinkronisasi ini — pindahkan salah satunya ke lokasi lain."/>
+				<Item id="90543" name="Cadangan tidak dapat disimpan di sana"/>
+				<Item id="90544" name="Folder tersebut berada di dalam folder sesi area Sinkronisasi Perangkat, tempat sesi yang disinkronkan dikelola dan dibersihkan secara otomatis — cadangan yang disimpan di sana akan dihapus. Pilih folder lain."/>
+				<Item id="90545" name="%ld dibuka secara langsung · %ld sebagai salinan yang dapat diedit · %ld tidak tersedia"/>
+				<Item id="90546" name="%@ — membuka file lokal secara langsung · %@"/>
+				<Item id="90547" name="%@ — membuka file lokal secara langsung, namun file lokalnya berbeda · %@"/>
+				<Item id="90548" name="%ld suntingan Anda yang belum terkirim pada tabnya juga akan dibuang."/>
+				<Item id="90549" name="Pencarian dalam file dibatalkan: %ld kecocokan dalam %ld file."/>
+				<Item id="90550" name="Pencarian dalam proyek dibatalkan: %ld kecocokan dalam %ld file."/>
+				<Item id="90551" name="Membatalkan pencarian..."/>
+				<Item id="90552" name="dilewati karena file tidak dapat dibaca"/>
+				<Item id="90553" name="dilewati karena hasilnya tidak dapat disimpan dalam pengkodean file (%@) tanpa kehilangan data"/>
+				<Item id="90554" name="dilewati karena file tidak didekode dengan bersih, jadi menulis ulang dapat mengubah byte lainnya"/>
+				<Item id="90555" name="Dokumen yang sedang terbuka"/>
+				<Item id="90556" name="Dimodifikasi"/>
+				<Item id="90557" name="Disematkan"/>
+				<Item id="90558" name="Tab %ld dari %ld"/>
+				<Item id="90559" name="Tutup tab"/>
+				<Item id="91002" name="Periksa ejaan saat mengetik"/>
+				<Item id="91004" name="Teks biasa"/>
+				<Item id="91007" name="Tombol backspace menghapus satu level indentasi"/>
+				<Item id="91008" name="Gaya lipat:"/>
+				<Item id="91009" name="Bantalan kiri (px):"/>
+				<Item id="91010" name="Bantalan kanan (px):"/>
+				<Item id="91013" name="Ikon standar (set klasik mode-agnostik)"/>
+				<Item id="91014" name="Rutekan pesan plugin ke editor tampilan terpisah"/>
+				<Item id="91017" name="Sembunyikan dialog peringatan file besar"/>
+				<Item id="91025" name="Pilih di seluruh dokumen"/>
+				<Item id="91028" name="Karakter kata tambahan:"/>
+				<Item id="91029" name="Bahasa default (kosong = tidak ada):"/>
+				<Item id="91032" name="Menggunakan folder cadangan default."/>
+				<Item id="91033" name="Cadangan dihapus saat file disimpan atau ditutup."/>
+				<Item id="91034" name="Berlaku segera.Panel yang sudah terbuka tetap mempertahankan naungan bilah judul lama hingga dibuka kembali."/>
+				<Item id="91035" name="Perubahan kapsul berlaku setelah restart;grup Plugin segera diperbarui."/>
+				<Item id="91036" name="Bukan ekstensi yang valid — gunakan mis.&quot;.foo&quot;"/>
+				<Item id="91037" name="Sudah ada di tabel ekstensi"/>
+				<Item id="91038" name="Masukkan istilah pencarian dan pilih direktori."/>
+				<Item id="91040" name="Gunakan direktori file saat ini"/>
+				<Item id="91041" name="Tidak ada kecocokan yang ditemukan."/>
+				<Item id="91042" name="Silakan pilih direktori."/>
+				<Item id="91044" name="Hasil yang Jelas"/>
+				<Item id="91045" name="Tutup penyaring"/>
+				<Item id="91055" name="Menjalankan Makro"/>
+				<Item id="91056" name="Menjalankan makro…"/>
+				<Item id="91065" name="Komit berhasil."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(tidak ada repo git)"/>
+				<Item id="91069" name="Segarkan katalog"/>
+				<Item id="91070" name="Gaya Global"/>
+				<Item id="91071" name="Kunci:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Telusuri program…"/>
+				<Item id="91077" name="Masukkan variabel ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Tampilan Terpisah"/>
+				<Item id="91079" name="Sembunyikan tampilan terpisah"/>
+				<Item id="91080" name="Lepaskan"/>
+				<Item id="91081" name="Berlabuh kembali"/>
+				<Item id="91082" name="Urutkan berdasarkan abjad"/>
+				<Item id="91083" name="Parse ulang dokumen saat ini"/>
+				<Item id="91084" name="Tampilkan karakter tertentu (Spasi, EOL, Kontrol, Unicode)"/>
+				<Item id="91085" name="Item bilah alat lainnya"/>
+				<Item id="91087" name="Nama tab:"/>
+				<Item id="91088" name="format strftime (misalnya %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Temukan karakter apa pun dengan titik kode dalam jangkauan:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maks:"/>
+				<Item id="91092" name="Perintah browser (misalnya &quot;berani&quot;, &quot;pencerahan&quot;, atau jalur lengkap):"/>
+				<Item id="91093" name="Ukuran teks cetak (poin, relatif terhadap editor):"/>
+				<Item id="91095" name="Perintah 'curl' diperlukan untuk memeriksa pembaruan."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

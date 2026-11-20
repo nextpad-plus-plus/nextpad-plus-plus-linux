@@ -1891,6 +1891,150 @@ Unogona kudzorera nhaurirano iyi muZvido pave paya."/>
 				<Item id="90467" name="Siya Nextpad++"/>
 				<Item id="90468" name="Sevha Yazvino Yakarekodhwa Macro…"/>
 				<Item id="90469" name="Cheka Trailing Space uye Chengetedza"/>
+				<Item id="90470" name="Ese mabhatani eplugin akavanzwa, saka iyo plugin capsule haina kuratidzwa mubhara rekushandisa."/>
+				<Item id="90471" name="not loaded"/>
+				<Item id="90472" name="%@ (yapora)"/>
+				<Item id="90473" name="Kubatanidza mudziyo"/>
+				<Item id="90474" name="Ramba uchishanda nematabu ako akavhurika pane imwe mudziyo. Chishandiso chega chega chinoburitsa chikamu chayo kune yakawiriraniswa folda; hapana chinogoverwa kusvika wabatidza ichi."/>
+				<Item id="90476" name="Nextpad++ iCloud folda"/>
+				<Item id="90477" name="Shandisa folda:"/>
+				<Item id="90478" name="Batanidza mafaira akavhurwa asina kuchinjwa"/>
+				<Item id="90479" name="Zita remudziyo uyu:"/>
+				<Item id="90480" name="Zvishandiso zvinoonekwa munzvimbo ino yekubatanidza:"/>
+				<Item id="90481" name="Kanganwa..."/>
+				<Item id="90482" name="Unoda kukanganwa mudziyo &quot;%@&quot; here?"/>
+				<Item id="90483" name="Izvi zvinobvisa chikamu chayo chakaburitswa uye mapikicha kubva munzvimbo yesync. Mafaira ari pamudziyo iwoyo haana kukanganiswa."/>
+				<Item id="90484" name="Kanganwa mudziyo"/>
+				<Item id="90485" name="Kuburitswa kwekupedzisira: %@"/>
+				<Item id="90486" name="Hapana chakatsikiswa."/>
+				<Item id="90487" name="iCloud haisipo — sarudza folda pane kudaro."/>
+				<Item id="90488" name="kubva kune itsva Nextpad++"/>
+				<Item id="90489" name="%ld tab (%ld zvakagadziridzwa)"/>
+				<Item id="90490" name="Sync nzvimbo: %@"/>
+				<Item id="90491" name="Sarudza iyo folda mimwe midziyo inowiriraniswa nayo"/>
+				<Item id="90492" name="Hapana mimwe michina parizvino."/>
+				<Item id="90493" name="Ramba uchibva ku%@ (%ld tab, %ld zvakagadziridzwa)…"/>
+				<Item id="90494" name="Duplicate Snapshot yeKugadzirisa"/>
+				<Item id="90495" name="Iyo nguva yemudziyo haichawanikwi."/>
+				<Item id="90496" name="Kuenderera mberi kubva ku“%@”?"/>
+				<Item id="90497" name="%ld vhura zvakananga · %ld kuverenga-chete kubva pamufananidzo · %ld handipo"/>
+				<Item id="90498" name="Chirongwa ichi chakatsikiswa neitsva Nextpad++ - ma tabs ese anovhura kuverenga-chete kubva mumifananidzo."/>
+				<Item id="90499" name="%@ - inovhura faira remunharaunda zvakananga"/>
+				<Item id="90500" name="%@ — kuverenga-chete kubva pamufananidzo"/>
+				<Item id="90501" name="%@ — pamudziyo iwoyo chete"/>
+				<Item id="90502" name="Enderera mberi"/>
+				<Item id="90503" name="%@ - kubva ku%@"/>
+				<Item id="90504" name="%ld tab(s) akarukwa - mufananidzo hausati wanyatso kuwiriraniswa."/>
+				<Item id="90505" name="vhura sekuverenga-chete - svetuka"/>
+				<Item id="90506" name="kwete UTF-8 - svetuka"/>
+				<Item id="90507" name="Govera &quot;%@&quot; pamidziyo yako yese?"/>
+				<Item id="90508" name="Nextpad++ inowedzera kadiki .nextpad-root marker faira kuitira kuti mafaera eforodha iyi avhure panzvimbo pane mimwe midziyo yako kana folda pachayo yawiriraniswa. Unogona kudzima chiratidzo chero nguva."/>
+				<Item id="90509" name="Wedzera Marker"/>
+				<Item id="90510" name="Kwete yeFolder Iri"/>
+				<Item id="90511" name="Chikamu chitsva chiripo: %ld ma tabo, %ld akagadziridzwa."/>
+				<Item id="90512" name="Enderera mberi..."/>
+				<Item id="90513" name="%@ - inovhura faira remunharaunda zvakananga, asi faira remunharaunda rinosiyana"/>
+				<Item id="90514" name="Yakagadziriswa pachishandiswa %@"/>
+				<Item id="90515" name="&quot;%@&quot; yakapepetwa pachishandiswa %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; yakagadziriswa pachishandiswa %@."/>
+				<Item id="90517" name="Iyi tab inoverengwa-chete pano, saka gadziriso haigone kuiswa pairi."/>
+				<Item id="90518" name="Iyi tab yakachinjawo pano kubva ipapo. Isa inotsiva vhezheni yako (Undo inodzosa).Enzanisa kutanga kusanganisa."/>
+				<Item id="90519" name="Enzanisa shanduro…"/>
+				<Item id="90520" name="Chengetedza shanduro yangu"/>
+				<Item id="90521" name="%@ — yakapepetwa pamudziyo %@"/>
+				<Item id="90522" name="&quot;%@&quot; yakagadziridzwa pamudziyo %@, asi iyo tebhu haina kuvhurwa pano."/>
+				<Item id="90523" name="Vhura Faira uye Ongorora"/>
+				<Item id="90524" name="Vhura seNew Tab"/>
+				<Item id="90525" name="Rasa izvi"/>
+				<Item id="90526" name="Wongorora gadziriso ye&quot;%@&quot; kubva %@..."/>
+				<Item id="90527" name="Zvayo %ld zvisina kuongororwa edit(s) kumatabo ako zvicharaswawo."/>
+				<Item id="90528" name="Imwe mudziyo"/>
+				<Item id="90529" name="&quot;%@&quot; ine shanduro inopikisana"/>
+				<Item id="90530" name="&quot;%@&quot; ine %ld shanduro dzinopikisana"/>
+				<Item id="90531" name="Mumwe mudziyo wakachengeta imwe vhezheni iyi ichichinjawo:"/>
+				<Item id="90532" name="Iyi tab ine zvakare isina kuchengetwa shanduko."/>
+				<Item id="90533" name="Shandisa shanduro ye%@"/>
+				<Item id="90534" name="Chengetedza zvese zviri zviviri shanduro"/>
+				<Item id="90535" name="Hatina kukwanisa kugadzirisa kunetsana"/>
+				<Item id="90536" name="MaBhaibheri ese akachengetwa"/>
+				<Item id="90537" name="Imwe vhezheni yakachengetwa padivi pefaira iri se:"/>
+				<Item id="90538" name="%@ — kopi inogadzirika, zvakagadziridzwa zvinodzoserwa"/>
+				<Item id="90539" name="%@ — kubva %@, magadzirirwo anodzoserwa"/>
+				<Item id="90540" name="Hatina kukwanisa kutumira shanduko kumudziyo %@"/>
+				<Item id="90541" name="Folda iyi ine zvigadziriso zveNextpad++ pachayo — sarudza imwe folda yekuwiriranisa."/>
+				<Item id="90542" name="Iyo backup folda iri mukati meiyi nzvimbo yekuwiriranisa - fambisa imwe yacho kune imwe nzvimbo."/>
+				<Item id="90543" name="Zvekare hazvigone kuchengetwa ipapo"/>
+				<Item id="90544" name="Iyo folda iri mukati meDhidhiyo Sync nzvimbo yezvikamu folda, uko masisitimu akawiriraniswa anodzorwa uye anocheneswa otomatiki - ma backups akachengetwa ipapo anobviswa. Sarudza imwe folda."/>
+				<Item id="90545" name="%ld vhura zvakananga · %ld semakopi anogadzirika · %ld asipo"/>
+				<Item id="90546" name="%@ — inovhura faira remunharaunda zvakananga · %@"/>
+				<Item id="90547" name="%@ — inovhura faira remunharaunda zvakananga, asi faira remunharaunda rinosiyana · %@"/>
+				<Item id="90548" name="Yako %ld edit(s) isina kutumirwa kumatab ayo inoraswawo."/>
+				<Item id="90549" name="Kutsvaga mumafaira kwakanzurwa: %ld match(s) mu%ld mafaira."/>
+				<Item id="90550" name="Kutsvaga mumapurojekiti kwakanzurwa: %ld match(es) mu%ld mafaira."/>
+				<Item id="90551" name="Kukanzura kutsvaga..."/>
+				<Item id="90552" name="yadarikwa nekuti faira harigone kuverengwa"/>
+				<Item id="90553" name="Svikwa nekuti mhedzisiro haigone kuchengetwa mufaira reencoding (%@) pasina kurasikirwa nedata"/>
+				<Item id="90554" name="yakasvetuka nekuti iyo faira haina kudhirodha zvakachena, saka kuinyora zvakare kunogona kuchinja mamwe mabyte"/>
+				<Item id="90555" name="Zvinyorwa zvakavhurwa parizvino"/>
+				<Item id="90556" name="Modified"/>
+				<Item id="90557" name="Yakapiniwa"/>
+				<Item id="90558" name="Tab %ld ye%ld"/>
+				<Item id="90559" name="Vhara tab"/>
+				<Item id="91002" name="Kuongorora zviperengo paunenge uchitaipa"/>
+				<Item id="91004" name="Normal text"/>
+				<Item id="91007" name="Backspace kiyi inobvisa imwe indent level"/>
+				<Item id="91008" name="Peta maitiro:"/>
+				<Item id="91009" name="Padding kuruboshwe (px):"/>
+				<Item id="91010" name="Padding kurudyi (px):"/>
+				<Item id="91013" name="Yakajairwa icons (modhi-agnostic classic set)"/>
+				<Item id="91014" name="Route plugin meseji kuti upatsanure maonero edhita"/>
+				<Item id="91017" name="Dzvinyirira huru-faira yambiro dialog"/>
+				<Item id="91025" name="Sarudza mukati megwaro rese"/>
+				<Item id="91028" name="Mamwe mavara emazwi:"/>
+				<Item id="91029" name="Mutauro unogara uripo (isina = hapana):"/>
+				<Item id="91032" name="Uchishandisa iyo default backup folda."/>
+				<Item id="91033" name="Backups inobviswa kana faira yachengetwa kana kuvharwa."/>
+				<Item id="91034" name="Inoshanda pakarepo.Mapaneru atovhurwa chengetedza mumvuri wavo wekare-bhara kusvika avhurwazve."/>
+				<Item id="91035" name="Capsule shanduko dzinoshanda mushure mekutangazve;boka rePlugins rinogadziridza pakarepo."/>
+				<Item id="91036" name="Kwete yekuwedzera inoshanda - shandisa semuenzaniso.&quot;.foo&quot;"/>
+				<Item id="91037" name="Yatova mutafura yekuwedzera"/>
+				<Item id="91038" name="Isa izwi rekutsvaga uye sarudza dhairekitori."/>
+				<Item id="91040" name="Shandisa dhairekitori refaira razvino"/>
+				<Item id="91041" name="Hapana zvawanikwa"/>
+				<Item id="91042" name="Ndapota sarudza dhairekitori."/>
+				<Item id="91044" name="Clear Results"/>
+				<Item id="91045" name="Vhara sefa"/>
+				<Item id="91055" name="Kumhanya Macro"/>
+				<Item id="91056" name="Kumhanya macro…"/>
+				<Item id="91065" name="Kuzvipira kwakabudirira."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(hapana git repo)"/>
+				<Item id="91069" name="Refresh catalog"/>
+				<Item id="91070" name="Global Styles"/>
+				<Item id="91071" name="Kiyi:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Bhurawuza chirongwa…"/>
+				<Item id="91077" name="Isa musiyano ($(FULL_CURRENT_PATH), $(CURRENT_WORD), ...)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Viga maonero ekupatsanurwa"/>
+				<Item id="91080" name="Detach"/>
+				<Item id="91081" name="Dock back"/>
+				<Item id="91082" name="Ronga nemaarufabheti"/>
+				<Item id="91083" name="Ongorora gwaro razvino"/>
+				<Item id="91084" name="Ratidza mavara chaiwo (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="More toolbar zvinhu"/>
+				<Item id="91087" name="Tabhu zita:"/>
+				<Item id="91088" name="strftime fomati (e.g. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Tsvaga chero mavara ane codepoint muhuwandu:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Browser command (semuenzaniso &quot;ushingi&quot;, &quot;epiphany&quot;, kana nzira yakazara):"/>
+				<Item id="91093" name="Dhinda saizi yemavara (mapoinzi, hama nemupepeti):"/>
+				<Item id="91095" name="Iwo 'curl' murairo unodiwa kuti utarise zvigadziriso."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

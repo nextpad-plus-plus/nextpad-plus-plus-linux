@@ -1865,6 +1865,150 @@ Il messaggio può essere riattivato da Preferenze."/>
 				<Item id="90467" name="Esci da Nextpad++"/>
 				<Item id="90468" name="Salva la macro registrata corrente…"/>
 				<Item id="90469" name="Taglia lo spazio finale e salva"/>
+				<Item id="90470" name="Tutti i pulsanti dei plugin sono nascosti, quindi la capsula dei plugin non viene mostrata nella barra degli strumenti."/>
+				<Item id="90471" name="non caricato"/>
+				<Item id="90472" name="%@ (recuperato)"/>
+				<Item id="90473" name="Sincronizzazione dispositivo"/>
+				<Item id="90474" name="Continua a lavorare con le schede aperte su un altro dispositivo. Ogni dispositivo pubblica la propria sessione in una cartella sincronizzata; nulla viene condiviso finché non attivi questa opzione."/>
+				<Item id="90476" name="Nextpad++ iCloud cartella"/>
+				<Item id="90477" name="Usa la cartella:"/>
+				<Item id="90478" name="Includere file aperti non modificati"/>
+				<Item id="90479" name="Questo nome del dispositivo:"/>
+				<Item id="90480" name="Dispositivi visualizzati in quest'area di sincronizzazione:"/>
+				<Item id="90481" name="Dimentica…"/>
+				<Item id="90482" name="Vuoi dimenticare il dispositivo “%@”?"/>
+				<Item id="90483" name="Ciò rimuove la sessione pubblicata e gli snapshot dall'area di sincronizzazione. I file su quel dispositivo non sono interessati."/>
+				<Item id="90484" name="Dimentica il dispositivo"/>
+				<Item id="90485" name="Ultima pubblicazione: %@"/>
+				<Item id="90486" name="Niente ancora pubblicato."/>
+				<Item id="90487" name="iCloud non è disponibile: scegli invece una cartella."/>
+				<Item id="90488" name="da un Nextpad++ più recente"/>
+				<Item id="90489" name="%ld schede (%ld modificate)"/>
+				<Item id="90490" name="Area di sincronizzazione: %@"/>
+				<Item id="90491" name="Seleziona la cartella con cui si sincronizzano gli altri dispositivi"/>
+				<Item id="90492" name="Nessun altro dispositivo per ora."/>
+				<Item id="90493" name="Continua da %@ (%ld schede, %ld modificate)…"/>
+				<Item id="90494" name="Istantanea duplicata per la modifica"/>
+				<Item id="90495" name="La sessione di quel dispositivo non è più disponibile."/>
+				<Item id="90496" name="Continuare da &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld aperto direttamente · %ld di sola lettura dall'istantanea · %ld non disponibile"/>
+				<Item id="90498" name="Questa sessione è stata pubblicata da un Nextpad++ più recente: tutte le schede si aprono in sola lettura dagli snapshot."/>
+				<Item id="90499" name="%@: apre direttamente il file locale"/>
+				<Item id="90500" name="%@: sola lettura dall'istantanea"/>
+				<Item id="90501" name="%@: solo su quel dispositivo"/>
+				<Item id="90502" name="Continua"/>
+				<Item id="90503" name="%@ — da %@"/>
+				<Item id="90504" name="%ld scheda/e saltata/e: istantanea non ancora completamente sincronizzata."/>
+				<Item id="90505" name="aperto in sola lettura: saltato"/>
+				<Item id="90506" name="non UTF-8: saltato"/>
+				<Item id="90507" name="Condividere &quot;%@&quot; tra i tuoi dispositivi?"/>
+				<Item id="90508" name="Nextpad++ aggiunge un piccolo file marcatore .nextpad-root in modo che i file di questa cartella si aprano sugli altri dispositivi quando la cartella stessa viene sincronizzata. Puoi eliminare il marcatore in qualsiasi momento."/>
+				<Item id="90509" name="Aggiungi marcatore"/>
+				<Item id="90510" name="Non per questa cartella"/>
+				<Item id="90511" name="È disponibile una sessione più recente: %ld schede, %ld modificate."/>
+				<Item id="90512" name="Continua..."/>
+				<Item id="90513" name="%@: apre direttamente il file locale, ma il file locale è diverso"/>
+				<Item id="90514" name="Modificato sul dispositivo %@"/>
+				<Item id="90515" name="&quot;%@&quot; è stato modificato sul dispositivo %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; è stato modificato sul dispositivo %@."/>
+				<Item id="90517" name="Questa scheda è di sola lettura qui, quindi la modifica non può essere applicata ad essa."/>
+				<Item id="90518" name="Da allora anche questa scheda è cambiata qui. Applica sostituisce la tua versione (Annulla la ripristina).Confronta prima per unire."/>
+				<Item id="90519" name="Confronta le versioni..."/>
+				<Item id="90520" name="Mantieni la mia versione"/>
+				<Item id="90521" name="%@: modificato sul dispositivo %@"/>
+				<Item id="90522" name="&quot;%@&quot; è stato modificato sul dispositivo %@, ma la scheda non è aperta qui."/>
+				<Item id="90523" name="Apri file e rivedi"/>
+				<Item id="90524" name="Apri come nuova scheda"/>
+				<Item id="90525" name="Elimina questa modifica"/>
+				<Item id="90526" name="Rivedi la modifica a &quot;%@&quot; da %@..."/>
+				<Item id="90527" name="Verranno ignorate anche le sue %ld modifiche non revisionate alle tue schede."/>
+				<Item id="90528" name="Un altro dispositivo"/>
+				<Item id="90529" name="&quot;%@&quot; ha una versione in conflitto"/>
+				<Item id="90530" name="&quot;%@&quot; ha %ld versioni in conflitto"/>
+				<Item id="90531" name="Un altro dispositivo ha salvato una versione diversa mentre anche questa è cambiata:"/>
+				<Item id="90532" name="Questa scheda contiene anche modifiche non salvate."/>
+				<Item id="90533" name="Utilizza la versione da %@"/>
+				<Item id="90534" name="Conserva entrambe le versioni"/>
+				<Item id="90535" name="Impossibile risolvere il conflitto"/>
+				<Item id="90536" name="Entrambe le versioni sono state mantenute"/>
+				<Item id="90537" name="L'altra versione è stata salvata accanto a questo file come:"/>
+				<Item id="90538" name="%@: copia modificabile, le modifiche vengono restituite"/>
+				<Item id="90539" name="%@: da %@, le modifiche vengono restituite"/>
+				<Item id="90540" name="Impossibile inviare la modifica al dispositivo %@"/>
+				<Item id="90541" name="Questa cartella contiene le impostazioni di Nextpad++ stesso: scegli una cartella di sincronizzazione diversa."/>
+				<Item id="90542" name="La cartella di backup si trova all'interno di quest'area di sincronizzazione: spostane una in un'altra posizione."/>
+				<Item id="90543" name="I backup non possono essere archiviati lì"/>
+				<Item id="90544" name="Quella cartella si trova all'interno della cartella delle sessioni dell'area Device Sync, dove le sessioni sincronizzate vengono gestite e ripulite automaticamente: i backup archiviati lì verranno eliminati. Scegli una cartella diversa."/>
+				<Item id="90545" name="%ld aperti direttamente · %ld come copie modificabili · %ld non disponibile"/>
+				<Item id="90546" name="%@: apre direttamente il file locale · %@"/>
+				<Item id="90547" name="%@: apre direttamente il file locale, ma il file locale è diverso · %@"/>
+				<Item id="90548" name="Anche le tue %ld modifiche non inviate alle relative schede verranno ignorate."/>
+				<Item id="90549" name="La ricerca nei file è stata annullata: %ld corrispondenze in %ld file."/>
+				<Item id="90550" name="La ricerca nei progetti è stata annullata: %ld corrispondenze in %ld file."/>
+				<Item id="90551" name="Annullamento della ricerca..."/>
+				<Item id="90552" name="saltato perché non è stato possibile leggere il file"/>
+				<Item id="90553" name="saltato perché il risultato non può essere salvato nella codifica del file (%@) senza perdita di dati"/>
+				<Item id="90554" name="saltato perché il file non è stato decodificato in modo pulito, quindi riscriverlo potrebbe modificare altri byte"/>
+				<Item id="90555" name="Documenti attualmente aperti"/>
+				<Item id="90556" name="Modificato"/>
+				<Item id="90557" name="Appuntato"/>
+				<Item id="90558" name="Scheda %ld di %ld"/>
+				<Item id="90559" name="Chiudi scheda"/>
+				<Item id="91002" name="Controllo ortografico durante la digitazione"/>
+				<Item id="91004" name="Testo normale"/>
+				<Item id="91007" name="Il tasto Backspace rimuove un livello di rientro"/>
+				<Item id="91008" name="Stile di piegatura:"/>
+				<Item id="91009" name="Imbottitura a sinistra (px):"/>
+				<Item id="91010" name="Imbottitura a destra (px):"/>
+				<Item id="91013" name="Icone standard (set classico indipendente dalla modalità)"/>
+				<Item id="91014" name="Indirizza i messaggi del plugin agli editor con visualizzazione divisa"/>
+				<Item id="91017" name="Elimina la finestra di dialogo di avviso di file di grandi dimensioni"/>
+				<Item id="91025" name="Seleziona l'intero documento"/>
+				<Item id="91028" name="Caratteri di parole extra:"/>
+				<Item id="91029" name="Lingua predefinita (vuoto = nessuna):"/>
+				<Item id="91032" name="Utilizzando la cartella di backup predefinita."/>
+				<Item id="91033" name="I backup vengono rimossi quando il file viene salvato o chiuso."/>
+				<Item id="91034" name="Si applica immediatamente.I pannelli già aperti mantengono la vecchia tonalità della barra del titolo fino alla riapertura."/>
+				<Item id="91035" name="Le modifiche alla capsula si applicano dopo il riavvio;il gruppo Plugin si aggiorna immediatamente."/>
+				<Item id="91036" name="Non è un'estensione valida: utilizza ad es.&quot;.foo&quot;"/>
+				<Item id="91037" name="Già nella tabella allungabile"/>
+				<Item id="91038" name="Inserisci un termine di ricerca e scegli una directory."/>
+				<Item id="91040" name="Utilizza la directory del file corrente"/>
+				<Item id="91041" name="Nessuna corrispondenza trovata."/>
+				<Item id="91042" name="Seleziona una directory."/>
+				<Item id="91044" name="Risultati chiari"/>
+				<Item id="91045" name="Chiudi filtro"/>
+				<Item id="91055" name="Esecuzione di macro"/>
+				<Item id="91056" name="Esecuzione della macro…"/>
+				<Item id="91065" name="Impegno riuscito."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(nessun repository git)"/>
+				<Item id="91069" name="Aggiorna catalogo"/>
+				<Item id="91070" name="Stili globali"/>
+				<Item id="91071" name="Chiave:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Sfoglia il programma..."/>
+				<Item id="91077" name="Inserisci variabile ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Vista divisa"/>
+				<Item id="91079" name="Nascondi vista divisa"/>
+				<Item id="91080" name="Stacca"/>
+				<Item id="91081" name="Attracco indietro"/>
+				<Item id="91082" name="Ordina in ordine alfabetico"/>
+				<Item id="91083" name="Analizza il documento corrente"/>
+				<Item id="91084" name="Mostra caratteri specifici (Spazio, EOL, Controllo, Unicode)"/>
+				<Item id="91085" name="Altri elementi della barra degli strumenti"/>
+				<Item id="91087" name="Nome della scheda:"/>
+				<Item id="91088" name="formato strftime (ad esempio %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Trova qualsiasi carattere con punto di codice nell'intervallo:"/>
+				<Item id="91090" name="Minimo:"/>
+				<Item id="91091" name="Massimo:"/>
+				<Item id="91092" name="Comando del browser (ad esempio &quot;coraggioso&quot;, &quot;epifania&quot; o un percorso completo):"/>
+				<Item id="91093" name="Dimensioni del testo di stampa (punti, relativi all'editor):"/>
+				<Item id="91095" name="Il comando 'curl' è necessario per verificare la presenza di aggiornamenti."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

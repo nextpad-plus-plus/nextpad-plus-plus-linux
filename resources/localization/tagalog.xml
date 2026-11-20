@@ -981,6 +981,150 @@
 				<Item id="90467" name="Umalis sa Nextpad++"/>
 				<Item id="90468" name="I-save ang Kasalukuyang Naka-record na Macro..."/>
 				<Item id="90469" name="I-trim ang Trailing Space at I-save"/>
+				<Item id="90470" name="Nakatago ang lahat ng mga button ng plugin, kaya hindi ipinapakita sa toolbar ang Capsule ng Plugins."/>
+				<Item id="90471" name="hindi load"/>
+				<Item id="90472" name="%@ (nabawi)"/>
+				<Item id="90473" name="Pag-sync ng Device"/>
+				<Item id="90474" name="Ipagpatuloy ang pagtatrabaho sa iyong mga nakabukas na tab sa isa pang device. Ang bawat device ay nagpa-publish ng session nito sa isang naka-sync na folder; walang ibabahagi hanggang sa i-on mo ito."/>
+				<Item id="90476" name="Nextpad++ iCloud na folder"/>
+				<Item id="90477" name="Gamitin ang folder:"/>
+				<Item id="90478" name="Isama ang mga hindi binagong bukas na file"/>
+				<Item id="90479" name="Ang pangalan ng device na ito:"/>
+				<Item id="90480" name="Mga device na nakikita sa sync area na ito:"/>
+				<Item id="90481" name="Kalimutan…"/>
+				<Item id="90482" name="Gusto mo bang kalimutan ang device na “%@”?"/>
+				<Item id="90483" name="Inaalis nito ang na-publish na session at mga snapshot nito mula sa lugar ng pag-sync. Hindi apektado ang mga file sa device na iyon."/>
+				<Item id="90484" name="Kalimutan ang device"/>
+				<Item id="90485" name="Huling na-publish: %@"/>
+				<Item id="90486" name="Wala pang na-publish."/>
+				<Item id="90487" name="Hindi available ang iCloud — pumili na lang ng folder."/>
+				<Item id="90488" name="mula sa mas bagong Nextpad++"/>
+				<Item id="90489" name="%ld (na) tab (%ld binago)"/>
+				<Item id="90490" name="Lugar sa pag-sync: %@"/>
+				<Item id="90491" name="Piliin ang folder kung saan naka-sync ang iba pang mga device"/>
+				<Item id="90492" name="Wala pang ibang device."/>
+				<Item id="90493" name="Magpatuloy mula sa %@ (%ld tab, %ld binago)…"/>
+				<Item id="90494" name="Duplicate na Snapshot para sa Pag-edit"/>
+				<Item id="90495" name="Hindi na available ang session ng device na iyon."/>
+				<Item id="90496" name="Magpatuloy mula sa “%@”?"/>
+				<Item id="90497" name="Direktang buksan ang %ld · %ld read-only mula sa snapshot · %ld hindi magagamit"/>
+				<Item id="90498" name="Ang session na ito ay nai-publish ng isang mas bagong Nextpad++ — lahat ng tab ay nakabukas na read-only mula sa mga snapshot."/>
+				<Item id="90499" name="%@ — direktang binubuksan ang lokal na file"/>
+				<Item id="90500" name="%@ — read-only mula sa snapshot"/>
+				<Item id="90501" name="%@ — sa device lang na iyon"/>
+				<Item id="90502" name="Magpatuloy"/>
+				<Item id="90503" name="%@ — mula kay %@"/>
+				<Item id="90504" name="Nilaktawan ang %ld (na) tab — hindi pa ganap na naka-sync ang snapshot."/>
+				<Item id="90505" name="bukas bilang read-only — nilaktawan"/>
+				<Item id="90506" name="hindi UTF-8 — nilaktawan"/>
+				<Item id="90507" name="Ibahagi ang “%@” sa iyong mga device?"/>
+				<Item id="90508" name="Nagdaragdag ang Nextpad++ ng maliit na .nextpad-root marker file upang ang mga file ng folder na ito ay nakabukas sa lugar sa iyong iba pang mga device kapag ang folder mismo ay naka-sync. Maaari mong tanggalin ang marker anumang oras."/>
+				<Item id="90509" name="Magdagdag ng Marker"/>
+				<Item id="90510" name="Hindi para sa Folder na Ito"/>
+				<Item id="90511" name="Available ang isang mas bagong session: %ld tab, %ld binago."/>
+				<Item id="90512" name="Magpatuloy…"/>
+				<Item id="90513" name="%@ — direktang binubuksan ang lokal na file, ngunit naiiba ang lokal na file"/>
+				<Item id="90514" name="Na-edit sa device na %@"/>
+				<Item id="90515" name="Ang “%@” ay na-edit sa device na %@ %@."/>
+				<Item id="90516" name="Ang “%@” ay na-edit sa device na %@."/>
+				<Item id="90517" name="Ang tab na ito ay read-only dito, kaya ang pag-edit ay hindi mailalapat dito."/>
+				<Item id="90518" name="Ang tab na ito ay nagbago din dito mula noon. Pinapalitan ng Apply ang iyong bersyon (Ibinabalik ito ng I-undo).Ikumpara muna para pagsamahin."/>
+				<Item id="90519" name="Ihambing ang mga bersyon…"/>
+				<Item id="90520" name="Panatilihin ang aking bersyon"/>
+				<Item id="90521" name="%@ — na-edit sa device %@"/>
+				<Item id="90522" name="Ang “%@” ay na-edit sa device %@, ngunit ang tab na iyon ay hindi nakabukas dito."/>
+				<Item id="90523" name="Buksan ang File at Suriin"/>
+				<Item id="90524" name="Buksan bilang Bagong Tab"/>
+				<Item id="90525" name="Itapon ang pag-edit na ito"/>
+				<Item id="90526" name="Suriin ang pag-edit sa “%@” mula sa %@…"/>
+				<Item id="90527" name="Itatapon din ang %ld (mga) hindi nasuri na pag-edit nito sa iyong mga tab."/>
+				<Item id="90528" name="Isa pang device"/>
+				<Item id="90529" name="Ang “%@” ay may sumasalungat na bersyon"/>
+				<Item id="90530" name="Ang “%@” ay may %ld magkasalungat na bersyon"/>
+				<Item id="90531" name="Nag-save ang isa pang device ng ibang bersyon habang nagbago din ang isang ito:"/>
+				<Item id="90532" name="Ang tab na ito ay mayroon ding mga hindi na-save na pagbabago."/>
+				<Item id="90533" name="Gamitin ang bersyon mula sa %@"/>
+				<Item id="90534" name="Panatilihin ang parehong bersyon"/>
+				<Item id="90535" name="Hindi malutas ang salungatan"/>
+				<Item id="90536" name="Ang parehong mga bersyon ay itinatago"/>
+				<Item id="90537" name="Ang ibang bersyon ay na-save sa tabi ng file na ito bilang:"/>
+				<Item id="90538" name="%@ — nae-edit na kopya, ibinabalik ang mga pag-edit"/>
+				<Item id="90539" name="%@ — mula sa %@, ibinalik ang mga pag-edit"/>
+				<Item id="90540" name="Hindi maipadala ang pag-edit sa device %@"/>
+				<Item id="90541" name="Ang folder na ito ay naglalaman ng mga setting ng Nextpad++ mismo — pumili ng ibang folder ng pag-sync."/>
+				<Item id="90542" name="Ang backup na folder ay nasa loob ng sync area na ito — ilipat ang isa sa mga ito sa ibang lokasyon."/>
+				<Item id="90543" name="Hindi maiimbak doon ang mga backup"/>
+				<Item id="90544" name="Ang folder na iyon ay nasa loob ng folder ng session ng lugar ng Device Sync, kung saan ang mga naka-sync na session ay pinamamahalaan at awtomatikong nililinis — ang mga backup na nakaimbak doon ay tatanggalin. Pumili ng ibang folder."/>
+				<Item id="90545" name="Direktang buksan ang %ld · %ld bilang mga nae-edit na kopya · %ld hindi magagamit"/>
+				<Item id="90546" name="%@ — direktang binubuksan ang lokal na file · %@"/>
+				<Item id="90547" name="%@ — direktang binubuksan ang lokal na file, ngunit naiiba ang lokal na file · %@"/>
+				<Item id="90548" name="Itatapon din ang iyong %ld (mga) hindi naipadalang pag-edit sa mga tab nito."/>
+				<Item id="90549" name="Ang paghahanap sa mga file ay kinansela: %ld (mga) tugma sa %ld (mga) file."/>
+				<Item id="90550" name="Ang paghahanap sa mga proyekto ay kinansela: %ld (mga) tugma sa %ld (mga) file."/>
+				<Item id="90551" name="Kinakansela ang paghahanap..."/>
+				<Item id="90552" name="nilaktawan dahil hindi mabasa ang file"/>
+				<Item id="90553" name="nilaktawan dahil hindi mase-save ang resulta sa pag-encode ng file (%@) nang walang pagkawala ng data"/>
+				<Item id="90554" name="Nilaktawan dahil ang file ay hindi na-decode nang malinis, kaya ang muling pagsulat nito ay maaaring magbago ng iba pang mga byte"/>
+				<Item id="90555" name="Mga dokumentong kasalukuyang bukas"/>
+				<Item id="90556" name="Binago"/>
+				<Item id="90557" name="Naka-pin"/>
+				<Item id="90558" name="Tab %ld ng %ld"/>
+				<Item id="90559" name="Isara ang tab"/>
+				<Item id="91002" name="Spell check habang nagta-type"/>
+				<Item id="91004" name="Normal na text"/>
+				<Item id="91007" name="Ang backspace key ay nag-aalis ng isang antas ng indent"/>
+				<Item id="91008" name="Istilo ng fold:"/>
+				<Item id="91009" name="Padding kaliwa (px):"/>
+				<Item id="91010" name="Padding sa kanan (px):"/>
+				<Item id="91013" name="Mga karaniwang icon (mode-agnostic classic set)"/>
+				<Item id="91014" name="Iruta ang mga mensahe ng plugin upang hatiin ang mga editor ng view"/>
+				<Item id="91017" name="Pigilan ang malaking file na dialog ng babala"/>
+				<Item id="91025" name="Pumili sa buong dokumento"/>
+				<Item id="91028" name="Mga karagdagang character na salita:"/>
+				<Item id="91029" name="Default na wika (walang laman = wala):"/>
+				<Item id="91032" name="Gamit ang default na backup na folder."/>
+				<Item id="91033" name="Ang mga backup ay tinanggal kapag ang file ay nai-save o isinara."/>
+				<Item id="91034" name="Nalalapat kaagad.Ang mga panel ay nakabukas na ay pinapanatili ang kanilang lumang title-bar shade hanggang sa muling mabuksan."/>
+				<Item id="91035" name="Nalalapat ang mga pagbabago sa kapsula pagkatapos ng pag-restart;agad na nag-a-update ang pangkat ng Mga Plugin."/>
+				<Item id="91036" name="Hindi wastong extension — gamitin hal.&quot;.foo&quot;"/>
+				<Item id="91037" name="Nasa extension table na"/>
+				<Item id="91038" name="Maglagay ng termino para sa paghahanap at pumili ng direktoryo."/>
+				<Item id="91040" name="Gamitin ang kasalukuyang direktoryo ng file"/>
+				<Item id="91041" name="Walang nakitang tugma."/>
+				<Item id="91042" name="Mangyaring pumili ng isang direktoryo."/>
+				<Item id="91044" name="I-clear ang mga Resulta"/>
+				<Item id="91045" name="Isara ang filter"/>
+				<Item id="91055" name="Tumatakbong Macro"/>
+				<Item id="91056" name="Tumatakbo ng macro…"/>
+				<Item id="91065" name="Nagtagumpay ang commit."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(walang git repo)"/>
+				<Item id="91069" name="I-refresh ang catalog"/>
+				<Item id="91070" name="Mga Pandaigdigang Estilo"/>
+				<Item id="91071" name="Susi:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Mag-browse para sa programa…"/>
+				<Item id="91077" name="Ipasok ang variable ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Itago ang split view"/>
+				<Item id="91080" name="Maghiwalay"/>
+				<Item id="91081" name="Dock pabalik"/>
+				<Item id="91082" name="Pagbukud-bukurin ayon sa alpabeto"/>
+				<Item id="91083" name="I-reparse ang kasalukuyang dokumento"/>
+				<Item id="91084" name="Magpakita ng mga partikular na character (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Higit pang mga item sa toolbar"/>
+				<Item id="91087" name="Pangalan ng tab:"/>
+				<Item id="91088" name="strftime na format (hal. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Maghanap ng anumang character na may codepoint sa hanay:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Utos ng browser (hal. &quot;matapang&quot;, &quot;epiphany&quot;, o isang buong landas):"/>
+				<Item id="91093" name="Laki ng teksto sa pag-print (mga puntos, nauugnay sa editor):"/>
+				<Item id="91095" name="Ang 'curl' na utos ay kinakailangan upang suriin ang mga update."/>
 			</MacStrings>
 		</Dialog>
 	</Native-Langue>

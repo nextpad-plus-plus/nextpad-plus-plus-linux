@@ -1356,6 +1356,150 @@
 				<Item id="90467" name="Derkeve Nextpad++"/>
 				<Item id="90468" name="Makroya Nû ya tomarkirî hilîne…"/>
 				<Item id="90469" name="Cihê Birêkûpêk Kurt bikin û Save bikin"/>
+				<Item id="90470" name="Hemî bişkokên pêvekê veşartî ne, ji ber vê yekê kapsula Plugins di darikê amûran de nayê xuyang kirin."/>
+				<Item id="90471" name="ne barkirin"/>
+				<Item id="90472" name="%@ (vegerandin)"/>
+				<Item id="90473" name="Device Sync"/>
+				<Item id="90474" name="Bi tabloyên xweyên vekirî re li ser amûrek din xebata xwe bidomînin. Her amûrek danişîna xwe li peldankek hevdemkirî diweşîne; tiştek nayê parve kirin heya ku hûn vê yekê venekin."/>
+				<Item id="90476" name="Peldanka Nextpad++ iCloud"/>
+				<Item id="90477" name="Peldanka bikar bînin:"/>
+				<Item id="90478" name="Pelên vekirî yên neguhêrbar tev bigerin"/>
+				<Item id="90479" name="Navê vê cîhazê:"/>
+				<Item id="90480" name="Amûrên ku li vê devera hevdemkirinê têne dîtin:"/>
+				<Item id="90481" name="Ji bîr kirin…"/>
+				<Item id="90482" name="Ma hûn dixwazin cîhaza &quot;%@&quot; ji bîr bikin?"/>
+				<Item id="90483" name="Ev danişîna wê ya weşandî û dîmenên wê ji qada hevdemkirinê derdixe. Pelên li ser wê cîhazê bandor nabin."/>
+				<Item id="90484" name="Amûrê ji bîr bike"/>
+				<Item id="90485" name="Weşana dawî: %@"/>
+				<Item id="90486" name="Hîn tiştek nehatiye weşandin."/>
+				<Item id="90487" name="iCloud ne berdest e - li şûna peldankekê hilbijêre."/>
+				<Item id="90488" name="ji nûtirîn Nextpad++"/>
+				<Item id="90489" name="%ld tab (%ld guherandin)"/>
+				<Item id="90490" name="Qada hevdemkirinê: %@"/>
+				<Item id="90491" name="Peldanka ku amûrên din pê re hevdeng in hilbijêrin"/>
+				<Item id="90492" name="Hê amûrên din tune."/>
+				<Item id="90493" name="Berdewam ji %@ (%ld tabel, %ld guherandin)…"/>
+				<Item id="90494" name="Snapshot Duplicate ji bo Guherandin"/>
+				<Item id="90495" name="Danişîna wê cîhazê nema peyda dibe."/>
+				<Item id="90496" name="Ji &quot;%@&quot; bidomînin?"/>
+				<Item id="90497" name="%ld rasterast veke · %ld ji wêneyê tenê-xwendin · %ld ne berdest e"/>
+				<Item id="90498" name="Ev danişîn ji hêla Nextpad++-ek nûtir ve hate weşandin - hemî tabloyên ji wêneyan tenê-xwendewarî vedibin."/>
+				<Item id="90499" name="%@ - rasterast pelê herêmî vedike"/>
+				<Item id="90500" name="%@ - ji wêneyê tenê-xwendin"/>
+				<Item id="90501" name="%@ - tenê li ser wê cîhazê"/>
+				<Item id="90502" name="Berdewam bike"/>
+				<Item id="90503" name="%@ - ji %@"/>
+				<Item id="90504" name="%ld tab(ên) hatin paşguhkirin - wêneya wêneyê hîn bi tevahî nehatiye senkronîzekirin."/>
+				<Item id="90505" name="veke wek tenê-xwendewarî - berda"/>
+				<Item id="90506" name="ne UTF-8 - derbas bû"/>
+				<Item id="90507" name="&quot;%@&quot; li ser cîhazên xwe parve bikin?"/>
+				<Item id="90508" name="Nextpad++ peldankek nîşankerek piçûk a .nextpad-root zêde dike ji ber vê yekê pelên vê peldankê li cîhê xwe li ser cîhazên we yên din vedibin dema ku peldank bixwe tê senkronîzekirin. Hûn dikarin di her kêliyê de nîşanker jêbirin."/>
+				<Item id="90509" name="Marker lê zêde bike"/>
+				<Item id="90510" name="Ne ji bo Vê Peldankê"/>
+				<Item id="90511" name="Danişînek nûtir heye: %ld tabel, %ld hate guherandin."/>
+				<Item id="90512" name="Berdewam…"/>
+				<Item id="90513" name="%@ - pelê herêmî rasterast vedike, lê pelê herêmî cûda ye"/>
+				<Item id="90514" name="Di cîhaza %@ de hate guherandin"/>
+				<Item id="90515" name="&quot;%@&quot; di cîhaza %@ %@ de hate guherandin."/>
+				<Item id="90516" name="&quot;%@&quot; di cîhaza %@ de hate guherandin."/>
+				<Item id="90517" name="Ev tablo li vir tenê-xwendin e, lewra guherandin nikare li ser were sepandin."/>
+				<Item id="90518" name="Ev tablo jî ji wê demê vir ve hatiye guhertin. Serlêdan li şûna guhertoya we (Undo wê vedigerîne).Pêşî berhev bikin ku bibin yek."/>
+				<Item id="90519" name="Guhertoyan bidin ber hev…"/>
+				<Item id="90520" name="Guhertoya min biparêze"/>
+				<Item id="90521" name="%@ - li ser cîhazê hate guherandin %@"/>
+				<Item id="90522" name="&quot;%@&quot; li ser cîhaza %@ hate guherandin, lê ew tablo li vir venabe."/>
+				<Item id="90523" name="Pelê û Vekolînê vekin"/>
+				<Item id="90524" name="Wek Taba Nû vekin"/>
+				<Item id="90525" name="Vê guherandinê berde"/>
+				<Item id="90526" name="Guhertina &quot;%@&quot; ji %@ binirxînin…"/>
+				<Item id="90527" name="Guherandinên wê yên %ld yên neçapkirî yên li tabloyên we jî dê werin avêtin."/>
+				<Item id="90528" name="Amûrek din"/>
+				<Item id="90529" name="&quot;%@&quot; guhertoyek nakokî heye"/>
+				<Item id="90530" name="&quot;%@&quot; %ld versiyonên nakokî hene"/>
+				<Item id="90531" name="Amûrek din guhertoyek cûda tomar kir dema ku ev yek jî guherî:"/>
+				<Item id="90532" name="Di vê tabloyê de guhertinên nehatine tomarkirin jî hene."/>
+				<Item id="90533" name="Guhertoya ji %@ bikar bînin"/>
+				<Item id="90534" name="Her du guhertoyan biparêzin"/>
+				<Item id="90535" name="Nikaribû nakokiyê çareser bike"/>
+				<Item id="90536" name="Her du versiyonên parastin"/>
+				<Item id="90537" name="Guhertoya din li kêleka vê pelê hate tomarkirin wekî:"/>
+				<Item id="90538" name="%@ - kopiyek biguherîne, guherandin paşve têne şandin"/>
+				<Item id="90539" name="%@ - ji %@, guherandin paşve tên şandin"/>
+				<Item id="90540" name="Nekarî guherandinê ji cîhazê re bişîne %@"/>
+				<Item id="90541" name="Ev peldank mîhengên Nextpad++ bi xwe dihewîne — peldankek hevdemkirinê ya cihê hilbijêrin."/>
+				<Item id="90542" name="Peldanka hilanînê di hundurê vê devera hevdemkirinê de ye - yek ji wan biguhezînin cîhek din."/>
+				<Item id="90543" name="Backup nikarin li wir werin hilanîn"/>
+				<Item id="90544" name="Ew peldank di hundurê peldanka danişînên devera Device Sync de ye, ku li wir danişînên hevdemkirî têne rêve kirin û bixweber têne paqij kirin - paşvekêşên ku li wir hatine hilanîn dê werin jêbirin. Peldankek cûda hilbijêrin."/>
+				<Item id="90545" name="%ld rasterast veke · %ld wekî kopiyên ku dikarin bên guhertin · %ld ne berdest in"/>
+				<Item id="90546" name="%@ - pelê herêmî rasterast vedike · %@"/>
+				<Item id="90547" name="%@ - pelê herêmî rasterast vedike, lê pelê herêmî cuda ye · %@"/>
+				<Item id="90548" name="Guherandinên we yên %ld nehatine şandin ji bo tabloyên wê jî dê werin avêtin."/>
+				<Item id="90549" name="Lêgerîna di pelan de hat betalkirin: %ld hevok(ên) di %ld pel(an) de."/>
+				<Item id="90550" name="Lêgerîna di projeyan de hat betalkirin: %ld hevok(ên) di %ld pel(an) de."/>
+				<Item id="90551" name="Betalkirina lêgerînê..."/>
+				<Item id="90552" name="ji ber ku pel nehat xwendin hat paşvekişandin"/>
+				<Item id="90553" name="ji ber ku encam bêyî windabûna daneyê di şîfreya pelê (%@) de nayê tomarkirin"/>
+				<Item id="90554" name="ji ber ku pel bi paqijî venebû, ji nû ve nivîsandina wê dikare bytên din biguherîne"/>
+				<Item id="90555" name="Belgeyên ku niha vekirî ne"/>
+				<Item id="90556" name="Modified"/>
+				<Item id="90557" name="Pînekirin"/>
+				<Item id="90558" name="Tab %ld ji %ld"/>
+				<Item id="90559" name="Tabloyê bigire"/>
+				<Item id="91002" name="Di dema nivîsandinê de rastnivîsînê kontrol bikin"/>
+				<Item id="91004" name="Nivîsara normal"/>
+				<Item id="91007" name="Bişkojka Backspace astek dakêşanê radike"/>
+				<Item id="91008" name="Şêweya qatkirinê:"/>
+				<Item id="91009" name="Daxistina çepê (px):"/>
+				<Item id="91010" name="Daxistina rastê (px):"/>
+				<Item id="91013" name="Îkonên standard (mode-agnostîk set klasîk)"/>
+				<Item id="91014" name="Rêwîtiya peyamên pêvekê bikin da ku edîtorên dîtinê parçe bikin"/>
+				<Item id="91017" name="Diyaloga hişyariya pelê mezin bişkînin"/>
+				<Item id="91025" name="Di tevahiya belgeyê de hilbijêre"/>
+				<Item id="91028" name="Nîşaneyên peyvên zêde:"/>
+				<Item id="91029" name="Zimanê xwerû (vala = tune):"/>
+				<Item id="91032" name="Bikaranîna peldanka hilanînê ya xwerû."/>
+				<Item id="91033" name="Dema ku pel tê hilanîn an girtî ye paşgir têne rakirin."/>
+				<Item id="91034" name="Di cih de sepandin.Panelên ku berê vekirî ne, siya sernav-bara xwe ya kevn diparêzin heya ku ji nû ve vebin."/>
+				<Item id="91035" name="Guhertinên kapsulê piştî ji nû ve destpêkirinê derbas dibin;koma Plugins tavilê nûve dike."/>
+				<Item id="91036" name="Ne dirêjkirinek derbasdar - bikar bînin mînak.&quot;.foo&quot;"/>
+				<Item id="91037" name="Jixwe di tabloya dirêjkirinê de ye"/>
+				<Item id="91038" name="Peyvek lêgerînê binivîse û pelrêçek hilbijêre."/>
+				<Item id="91040" name="Peldanka pelê ya heyî bikar bînin"/>
+				<Item id="91041" name="Maç nehatin dîtin."/>
+				<Item id="91042" name="Ji kerema xwe pelrêçek hilbijêre."/>
+				<Item id="91044" name="Encamên zelal"/>
+				<Item id="91045" name="Parzûnê bigire"/>
+				<Item id="91055" name="Makro dimeşîne"/>
+				<Item id="91056" name="Makro dimeşe…"/>
+				<Item id="91065" name="Commit bi ser ket."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(depo git tune)"/>
+				<Item id="91069" name="Kataloga nûve bikin"/>
+				<Item id="91070" name="Styles Global"/>
+				<Item id="91071" name="Key:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Li bernameyê bigerin…"/>
+				<Item id="91077" name="Guherbar têxe ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Dîtina perçebûnê veşêre"/>
+				<Item id="91080" name="Veqetandin"/>
+				<Item id="91081" name="Vegere"/>
+				<Item id="91082" name="Li gorî alfabetîk rêz bikin"/>
+				<Item id="91083" name="Belgeya heyî ji nû ve bikin"/>
+				<Item id="91084" name="Karakterên taybetî nîşan bide (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="More hêmanên toolbar"/>
+				<Item id="91087" name="Navê tabê:"/>
+				<Item id="91088" name="Forma strftime (mînak: %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Her karakterek bi xala kodê di nav rêzê de bibînin:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Fermana gerokê (mînak &quot;wêrek&quot;, &quot;epiphany&quot;, an rêyek tije):"/>
+				<Item id="91093" name="Mezinahiya nivîsê çap bike (xal, li gorî edîtorê):"/>
+				<Item id="91095" name="Ji bo kontrolkirina nûvekirinan fermana 'curl' hewce ye."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

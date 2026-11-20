@@ -1881,6 +1881,150 @@ Bạn có thể mở lại hộp thoại này ở phần Thiết đặt về sau
 				<Item id="90467" name="Thoát khỏi Nextpad++"/>
 				<Item id="90468" name="Lưu Macro đã ghi hiện tại…"/>
 				<Item id="90469" name="Cắt bớt khoảng trống ở cuối và lưu"/>
+				<Item id="90470" name="Tất cả các nút plugin đều bị ẩn, do đó, bảng Plugins không được hiển thị trên thanh công cụ."/>
+				<Item id="90471" name="không được tải"/>
+				<Item id="90472" name="%@ (đã phục hồi)"/>
+				<Item id="90473" name="Đồng bộ hóa thiết bị"/>
+				<Item id="90474" name="Tiếp tục làm việc với các tab đang mở của bạn trên một thiết bị khác. Mỗi thiết bị xuất bản phiên của nó vào một thư mục được đồng bộ hóa; không có gì được chia sẻ cho đến khi bạn bật tính năng này."/>
+				<Item id="90476" name="thư mục Nextpad++ iCloud"/>
+				<Item id="90477" name="Sử dụng thư mục:"/>
+				<Item id="90478" name="Bao gồm các tệp mở chưa sửa đổi"/>
+				<Item id="90479" name="Tên thiết bị này:"/>
+				<Item id="90480" name="Các thiết bị nhìn thấy trong khu vực đồng bộ hóa này:"/>
+				<Item id="90481" name="Quên…"/>
+				<Item id="90482" name="Bạn có muốn quên thiết bị “%@” không?"/>
+				<Item id="90483" name="Thao tác này sẽ xóa phiên đã xuất bản và ảnh chụp nhanh khỏi khu vực đồng bộ hóa. Các tập tin trên thiết bị đó không bị ảnh hưởng."/>
+				<Item id="90484" name="Quên thiết bị"/>
+				<Item id="90485" name="Xuất bản lần cuối: %@"/>
+				<Item id="90486" name="Chưa có gì được công bố."/>
+				<Item id="90487" name="iCloud không khả dụng — thay vào đó hãy chọn một thư mục."/>
+				<Item id="90488" name="từ một Nextpad++ mới hơn"/>
+				<Item id="90489" name="%ld tab (%ld đã sửa đổi)"/>
+				<Item id="90490" name="Khu vực đồng bộ hóa: %@"/>
+				<Item id="90491" name="Chọn thư mục mà các thiết bị khác đồng bộ hóa"/>
+				<Item id="90492" name="Chưa có thiết bị nào khác."/>
+				<Item id="90493" name="Tiếp tục từ %@ (%ld tab, %ld đã sửa đổi)…"/>
+				<Item id="90494" name="Ảnh chụp trùng lặp để chỉnh sửa"/>
+				<Item id="90495" name="Phiên của thiết bị đó không còn khả dụng nữa."/>
+				<Item id="90496" name="Tiếp tục từ “%@”?"/>
+				<Item id="90497" name="%ld mở trực tiếp · %ld chỉ đọc từ ảnh chụp nhanh · %ld không có sẵn"/>
+				<Item id="90498" name="Phiên này được xuất bản bởi một Nextpad++ mới hơn — tất cả các tab mở ở chế độ chỉ đọc từ ảnh chụp nhanh."/>
+				<Item id="90499" name="%@ — mở tệp cục bộ trực tiếp"/>
+				<Item id="90500" name="%@ — chỉ đọc từ ảnh chụp nhanh"/>
+				<Item id="90501" name="%@ — chỉ trên thiết bị đó"/>
+				<Item id="90502" name="Tiếp tục"/>
+				<Item id="90503" name="%@ — từ %@"/>
+				<Item id="90504" name="%ld tab bị bỏ qua — ảnh chụp nhanh chưa được đồng bộ hóa hoàn toàn."/>
+				<Item id="90505" name="mở dưới dạng chỉ đọc - bỏ qua"/>
+				<Item id="90506" name="không phải UTF-8 — đã bỏ qua"/>
+				<Item id="90507" name="Chia sẻ “%@” trên các thiết bị của bạn?"/>
+				<Item id="90508" name="Nextpad++ thêm một tệp đánh dấu .nextpad-root nhỏ để các tệp của thư mục này mở tại chỗ trên các thiết bị khác của bạn khi thư mục đó được đồng bộ hóa. Bạn có thể xóa điểm đánh dấu bất cứ lúc nào."/>
+				<Item id="90509" name="Thêm điểm đánh dấu"/>
+				<Item id="90510" name="Không dành cho thư mục này"/>
+				<Item id="90511" name="Đã có phiên mới hơn: %ld tab, %ld đã sửa đổi."/>
+				<Item id="90512" name="Tiếp tục…"/>
+				<Item id="90513" name="%@ — mở tệp cục bộ trực tiếp, nhưng tệp cục bộ thì khác"/>
+				<Item id="90514" name="Đã chỉnh sửa trên thiết bị %@"/>
+				<Item id="90515" name="“%@” đã được chỉnh sửa trên thiết bị %@ %@."/>
+				<Item id="90516" name="“%@” đã được chỉnh sửa trên thiết bị %@."/>
+				<Item id="90517" name="Tab này ở đây ở chế độ chỉ đọc nên không thể áp dụng chỉnh sửa cho nó."/>
+				<Item id="90518" name="Tab này cũng đã thay đổi ở đây kể từ đó. Áp dụng thay thế phiên bản của bạn (Hoàn tác mang nó trở lại).So sánh đầu tiên để hợp nhất."/>
+				<Item id="90519" name="So sánh các phiên bản…"/>
+				<Item id="90520" name="Giữ phiên bản của tôi"/>
+				<Item id="90521" name="%@ — đã chỉnh sửa trên thiết bị %@"/>
+				<Item id="90522" name="“%@” đã được chỉnh sửa trên thiết bị %@ nhưng tab đó không mở ở đây."/>
+				<Item id="90523" name="Mở tệp và xem lại"/>
+				<Item id="90524" name="Mở dưới dạng tab mới"/>
+				<Item id="90525" name="Hủy chỉnh sửa này"/>
+				<Item id="90526" name="Xem lại bản chỉnh sửa cho “%@” từ %@…"/>
+				<Item id="90527" name="%ld (các) chỉnh sửa chưa được xem xét trên tab của bạn cũng sẽ bị loại bỏ."/>
+				<Item id="90528" name="Một thiết bị khác"/>
+				<Item id="90529" name="“%@” có phiên bản xung đột"/>
+				<Item id="90530" name="“%@” có %ld phiên bản xung đột"/>
+				<Item id="90531" name="Một thiết bị khác đã lưu một phiên bản khác trong khi phiên bản này cũng thay đổi:"/>
+				<Item id="90532" name="Tab này cũng có những thay đổi chưa được lưu."/>
+				<Item id="90533" name="Sử dụng phiên bản từ %@"/>
+				<Item id="90534" name="Giữ cả hai phiên bản"/>
+				<Item id="90535" name="Không thể giải quyết xung đột"/>
+				<Item id="90536" name="Cả hai phiên bản đều được giữ"/>
+				<Item id="90537" name="Phiên bản khác đã được lưu bên cạnh tệp này dưới dạng:"/>
+				<Item id="90538" name="%@ — bản sao có thể chỉnh sửa, các chỉnh sửa sẽ được gửi lại"/>
+				<Item id="90539" name="%@ — từ %@, các chỉnh sửa sẽ được gửi lại"/>
+				<Item id="90540" name="Không thể gửi bản chỉnh sửa tới thiết bị %@"/>
+				<Item id="90541" name="Thư mục này chứa cài đặt của chính Nextpad++ — hãy chọn một thư mục đồng bộ hóa khác."/>
+				<Item id="90542" name="Thư mục sao lưu nằm trong khu vực đồng bộ hóa này — hãy di chuyển một trong số chúng sang vị trí khác."/>
+				<Item id="90543" name="Không thể lưu trữ bản sao lưu ở đó"/>
+				<Item id="90544" name="Thư mục đó nằm trong thư mục phiên của khu vực Đồng bộ hóa thiết bị, nơi các phiên đã đồng bộ hóa được quản lý và dọn dẹp tự động — các bản sao lưu được lưu trữ ở đó sẽ bị xóa. Chọn một thư mục khác."/>
+				<Item id="90545" name="%ld mở trực tiếp · %ld dưới dạng bản sao có thể chỉnh sửa · %ld không có sẵn"/>
+				<Item id="90546" name="%@ — mở tệp cục bộ trực tiếp · %@"/>
+				<Item id="90547" name="%@ — mở tệp cục bộ trực tiếp nhưng tệp cục bộ thì khác · %@"/>
+				<Item id="90548" name="%ld (các) chỉnh sửa chưa gửi của bạn đối với các tab của nó cũng sẽ bị loại bỏ."/>
+				<Item id="90549" name="Việc tìm kiếm trong các tệp đã bị hủy: %ld kết quả trùng khớp trong %ld tệp."/>
+				<Item id="90550" name="Việc tìm kiếm trong các dự án đã bị hủy: %ld kết quả phù hợp trong %ld tệp."/>
+				<Item id="90551" name="Đang hủy tìm kiếm..."/>
+				<Item id="90552" name="bị bỏ qua vì không thể đọc được tập tin"/>
+				<Item id="90553" name="bị bỏ qua vì không thể lưu kết quả ở dạng mã hóa của tệp (%@) mà không mất dữ liệu"/>
+				<Item id="90554" name="bị bỏ qua vì tệp không giải mã rõ ràng, do đó việc ghi lại nó có thể thay đổi các byte khác"/>
+				<Item id="90555" name="Các tài liệu hiện đang mở"/>
+				<Item id="90556" name="Đã sửa đổi"/>
+				<Item id="90557" name="Đã ghim"/>
+				<Item id="90558" name="Tab %ld trong số %ld"/>
+				<Item id="90559" name="Đóng tab"/>
+				<Item id="91002" name="Kiểm tra chính tả khi gõ"/>
+				<Item id="91004" name="Văn bản bình thường"/>
+				<Item id="91007" name="Phím xóa lùi loại bỏ một mức thụt lề"/>
+				<Item id="91008" name="Kiểu gấp:"/>
+				<Item id="91009" name="Phần đệm bên trái (px):"/>
+				<Item id="91010" name="Phần đệm bên phải (px):"/>
+				<Item id="91013" name="Biểu tượng tiêu chuẩn (bộ cổ điển không theo chế độ)"/>
+				<Item id="91014" name="Định tuyến thông báo plugin tới trình chỉnh sửa chế độ xem chia nhỏ"/>
+				<Item id="91017" name="Ngăn chặn hộp thoại cảnh báo tệp lớn"/>
+				<Item id="91025" name="Chọn trên toàn bộ tài liệu"/>
+				<Item id="91028" name="Ký tự từ bổ sung:"/>
+				<Item id="91029" name="Ngôn ngữ mặc định (trống = không):"/>
+				<Item id="91032" name="Sử dụng thư mục sao lưu mặc định."/>
+				<Item id="91033" name="Các bản sao lưu sẽ bị xóa khi tệp được lưu hoặc đóng."/>
+				<Item id="91034" name="Áp dụng ngay lập tức.Các bảng đã mở sẽ giữ nguyên màu thanh tiêu đề cũ cho đến khi mở lại."/>
+				<Item id="91035" name="Thay đổi viên nang được áp dụng sau khi khởi động lại;nhóm Plugins cập nhật ngay lập tức."/>
+				<Item id="91036" name="Không phải tiện ích mở rộng hợp lệ - sử dụng ví dụ:&quot;.foo&quot;"/>
+				<Item id="91037" name="Đã có trong bảng mở rộng"/>
+				<Item id="91038" name="Nhập cụm từ tìm kiếm và chọn một thư mục."/>
+				<Item id="91040" name="Sử dụng thư mục của tập tin hiện tại"/>
+				<Item id="91041" name="Không tìm thấy kết quả phù hợp."/>
+				<Item id="91042" name="Vui lòng chọn một thư mục."/>
+				<Item id="91044" name="Xóa kết quả"/>
+				<Item id="91045" name="Đóng bộ lọc"/>
+				<Item id="91055" name="Chạy macro"/>
+				<Item id="91056" name="Đang chạy macro…"/>
+				<Item id="91065" name="Cam kết đã thành công."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(không có repo git)"/>
+				<Item id="91069" name="Làm mới danh mục"/>
+				<Item id="91070" name="Kiểu toàn cầu"/>
+				<Item id="91071" name="Chìa khóa:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Duyệt chương trình…"/>
+				<Item id="91077" name="Chèn biến ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Chế độ xem tách"/>
+				<Item id="91079" name="Ẩn chế độ xem chia nhỏ"/>
+				<Item id="91080" name="tách ra"/>
+				<Item id="91081" name="Gắn lại"/>
+				<Item id="91082" name="Sắp xếp theo thứ tự abc"/>
+				<Item id="91083" name="Phân tích lại tài liệu hiện tại"/>
+				<Item id="91084" name="Hiển thị các ký tự cụ thể (Dấu cách, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Các mục thanh công cụ khác"/>
+				<Item id="91087" name="Tên thẻ:"/>
+				<Item id="91088" name="định dạng strftime (ví dụ: %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Tìm bất kỳ ký tự nào có điểm mã trong phạm vi:"/>
+				<Item id="91090" name="tối thiểu:"/>
+				<Item id="91091" name="Tối đa:"/>
+				<Item id="91092" name="Lệnh trình duyệt (ví dụ: &quot;dũng cảm&quot;, &quot;hiển linh&quot; hoặc đường dẫn đầy đủ):"/>
+				<Item id="91093" name="Kích thước văn bản in (điểm, liên quan đến trình chỉnh sửa):"/>
+				<Item id="91095" name="Cần có lệnh 'curl' để kiểm tra các bản cập nhật."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

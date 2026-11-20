@@ -1834,6 +1834,150 @@ Du kan aktivere denne dialogboksen på nytt i Innstillinger senere."/>
 				<Item id="90467" name="Avslutt Nextpad++"/>
 				<Item id="90468" name="Lagre gjeldende innspilte makro..."/>
 				<Item id="90469" name="Trim etterfølgende plass og lagre"/>
+				<Item id="90470" name="Alle plugin-knappene er skjult, så plugin-kapselen vises ikke i verktøylinjen."/>
+				<Item id="90471" name="ikke lastet"/>
+				<Item id="90472" name="%@ (gjenopprettet)"/>
+				<Item id="90473" name="Enhetssynkronisering"/>
+				<Item id="90474" name="Fortsett å jobbe med de åpne fanene dine på en annen enhet. Hver enhet publiserer økten sin til en synkronisert mappe; ingenting deles før du slår dette på."/>
+				<Item id="90476" name="Nextpad++ iCloud-mappen"/>
+				<Item id="90477" name="Bruk mappe:"/>
+				<Item id="90478" name="Inkluder umodifiserte åpne filer"/>
+				<Item id="90479" name="Dette enhetsnavnet:"/>
+				<Item id="90480" name="Enheter sett i dette synkroniseringsområdet:"/>
+				<Item id="90481" name="Glem..."/>
+				<Item id="90482" name="Vil du glemme enheten «%@»?"/>
+				<Item id="90483" name="Dette fjerner den publiserte økten og øyeblikksbilder fra synkroniseringsområdet. Filer på den enheten påvirkes ikke."/>
+				<Item id="90484" name="Glem enheten"/>
+				<Item id="90485" name="Sist publisert: %@"/>
+				<Item id="90486" name="Ingenting publisert ennå."/>
+				<Item id="90487" name="iCloud er utilgjengelig – velg en mappe i stedet."/>
+				<Item id="90488" name="fra en nyere Nextpad++"/>
+				<Item id="90489" name="%ld faner (%ld endret)"/>
+				<Item id="90490" name="Synkroniseringsområde: %@"/>
+				<Item id="90491" name="Velg mappen andre enheter synkroniseres med"/>
+				<Item id="90492" name="Ingen andre enheter ennå."/>
+				<Item id="90493" name="Fortsett fra %@ (%ld faner, %ld endret)..."/>
+				<Item id="90494" name="Dupliser øyeblikksbilde for redigering"/>
+				<Item id="90495" name="Den enhetens økt er ikke lenger tilgjengelig."/>
+				<Item id="90496" name="Vil du fortsette fra «%@»?"/>
+				<Item id="90497" name="%ld åpnes direkte · %ld skrivebeskyttet fra øyeblikksbilde · %ld utilgjengelig"/>
+				<Item id="90498" name="Denne økten ble publisert av en nyere Nextpad++ – alle faner åpner skrivebeskyttet fra øyeblikksbilder."/>
+				<Item id="90499" name="%@ – åpner den lokale filen direkte"/>
+				<Item id="90500" name="%@ – skrivebeskyttet fra øyeblikksbilde"/>
+				<Item id="90501" name="%@ – bare på den enheten"/>
+				<Item id="90502" name="Fortsett"/>
+				<Item id="90503" name="%@ – fra %@"/>
+				<Item id="90504" name="%ld fane(r) hoppet over – øyeblikksbildet er ikke fullstendig synkronisert ennå."/>
+				<Item id="90505" name="åpen som skrivebeskyttet — hoppet over"/>
+				<Item id="90506" name="ikke UTF-8 – hoppet over"/>
+				<Item id="90507" name="Vil du dele «%@» på tvers av enhetene dine?"/>
+				<Item id="90508" name="Nextpad++ legger til en liten .nextpad-root markørfil slik at filene i denne mappen åpnes på plass på de andre enhetene dine når selve mappen synkroniseres. Du kan slette markøren når som helst."/>
+				<Item id="90509" name="Legg til markør"/>
+				<Item id="90510" name="Ikke for denne mappen"/>
+				<Item id="90511" name="En nyere økt er tilgjengelig: %ld faner, %ld endret."/>
+				<Item id="90512" name="Fortsett..."/>
+				<Item id="90513" name="%@ – åpner den lokale filen direkte, men den lokale filen er annerledes"/>
+				<Item id="90514" name="Redigert på enheten %@"/>
+				<Item id="90515" name="«%@» ble redigert på enheten %@ %@."/>
+				<Item id="90516" name="«%@» ble redigert på enheten %@."/>
+				<Item id="90517" name="Denne fanen er skrivebeskyttet her, så redigeringen kan ikke brukes på den."/>
+				<Item id="90518" name="Denne fanen har også endret seg her siden den gang. Apply erstatter versjonen din (Angre bringer den tilbake).Sammenlign først for å slå sammen."/>
+				<Item id="90519" name="Sammenlign versjoner..."/>
+				<Item id="90520" name="Behold min versjon"/>
+				<Item id="90521" name="%@ – redigert på enheten %@"/>
+				<Item id="90522" name="«%@» ble redigert på enheten %@, men den fanen er ikke åpen her."/>
+				<Item id="90523" name="Åpne fil og gjennomgå"/>
+				<Item id="90524" name="Åpne som ny fane"/>
+				<Item id="90525" name="Forkast denne redigeringen"/>
+				<Item id="90526" name="Se gjennom redigeringen til «%@» fra %@..."/>
+				<Item id="90527" name="Dens %ld ikke-evaluerte redigering(er) av fanene dine vil også bli forkastet."/>
+				<Item id="90528" name="En annen enhet"/>
+				<Item id="90529" name="«%@» har en motstridende versjon"/>
+				<Item id="90530" name="«%@» har %ld motstridende versjoner"/>
+				<Item id="90531" name="En annen enhet lagret en annen versjon mens denne endret seg også:"/>
+				<Item id="90532" name="Denne fanen har også ulagrede endringer."/>
+				<Item id="90533" name="Bruk versjonen fra %@"/>
+				<Item id="90534" name="Behold begge versjonene"/>
+				<Item id="90535" name="Kunne ikke løse konflikten"/>
+				<Item id="90536" name="Begge versjonene beholdt"/>
+				<Item id="90537" name="Den andre versjonen ble lagret ved siden av denne filen som:"/>
+				<Item id="90538" name="%@ – redigerbar kopi, redigeringer sendes tilbake"/>
+				<Item id="90539" name="%@ – fra %@ sendes redigeringer tilbake"/>
+				<Item id="90540" name="Kunne ikke sende redigeringen til enheten %@"/>
+				<Item id="90541" name="Denne mappen inneholder innstillingene til selve Nextpad++ – velg en annen synkroniseringsmappe."/>
+				<Item id="90542" name="Sikkerhetskopieringsmappen er inne i dette synkroniseringsområdet - flytt en av dem til et annet sted."/>
+				<Item id="90543" name="Sikkerhetskopier kan ikke lagres der"/>
+				<Item id="90544" name="Denne mappen er inne i Device Sync-områdets sesjonsmappe, der synkroniserte økter administreres og ryddes opp automatisk - sikkerhetskopier som er lagret der, vil bli slettet. Velg en annen mappe."/>
+				<Item id="90545" name="%ld åpnes direkte · %ld som redigerbare kopier · %ld utilgjengelig"/>
+				<Item id="90546" name="%@ — åpner den lokale filen direkte · %@"/>
+				<Item id="90547" name="%@ – åpner den lokale filen direkte, men den lokale filen er annerledes · %@"/>
+				<Item id="90548" name="Dine %ld usendte redigering(er) av fanene vil også bli forkastet."/>
+				<Item id="90549" name="Søket i filer ble avbrutt: %ld samsvar(er) i %ld fil(er)."/>
+				<Item id="90550" name="Søket i prosjekter ble kansellert: %ld samsvar(er) i %ld fil(er)."/>
+				<Item id="90551" name="Avbryter søket..."/>
+				<Item id="90552" name="hoppet over fordi filen ikke kunne leses"/>
+				<Item id="90553" name="hoppet over fordi resultatet ikke kan lagres i filens koding (%@) uten tap av data"/>
+				<Item id="90554" name="hoppet over fordi filen ikke dekodet rent, så omskriving av den kan endre andre byte"/>
+				<Item id="90555" name="Dokumenter som er åpne for øyeblikket"/>
+				<Item id="90556" name="Modifisert"/>
+				<Item id="90557" name="Festet"/>
+				<Item id="90558" name="Fane %ld av %ld"/>
+				<Item id="90559" name="Lukk fanen"/>
+				<Item id="91002" name="Stavekontroll mens du skriver"/>
+				<Item id="91004" name="Vanlig tekst"/>
+				<Item id="91007" name="Tilbaketasten fjerner ett innrykksnivå"/>
+				<Item id="91008" name="Foldestil:"/>
+				<Item id="91009" name="Polstring venstre (px):"/>
+				<Item id="91010" name="Utfylling høyre (px):"/>
+				<Item id="91013" name="Standardikoner (modusagnostisk klassisk sett)"/>
+				<Item id="91014" name="Send plugin-meldinger til redaktører for delt visning"/>
+				<Item id="91017" name="Undertrykk advarselsdialog for store filer"/>
+				<Item id="91025" name="Velg på tvers av hele dokumentet"/>
+				<Item id="91028" name="Ekstra ordtegn:"/>
+				<Item id="91029" name="Standardspråk (tomt = ingen):"/>
+				<Item id="91032" name="Bruker standard backup-mappen."/>
+				<Item id="91033" name="Sikkerhetskopier fjernes når filen lagres eller lukkes."/>
+				<Item id="91034" name="Gjelder umiddelbart.Paneler som allerede er åpne, beholder sin gamle tittellinjeskygge til de åpnes igjen."/>
+				<Item id="91035" name="Kapselendringer gjelder etter omstart;Plugins-gruppen oppdateres umiddelbart."/>
+				<Item id="91036" name="Ikke en gyldig utvidelse — bruk f.eks.&quot;.foo&quot;"/>
+				<Item id="91037" name="Allerede i utvidelsestabellen"/>
+				<Item id="91038" name="Skriv inn et søkeord og velg en katalog."/>
+				<Item id="91040" name="Bruk gjeldende filkatalog"/>
+				<Item id="91041" name="Ingen treff funnet."/>
+				<Item id="91042" name="Vennligst velg en katalog."/>
+				<Item id="91044" name="Klare resultater"/>
+				<Item id="91045" name="Lukk filteret"/>
+				<Item id="91055" name="Kjører makro"/>
+				<Item id="91056" name="Kjører makro..."/>
+				<Item id="91065" name="Commit lyktes."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ingen git repo)"/>
+				<Item id="91069" name="Oppdater katalogen"/>
+				<Item id="91070" name="Globale stiler"/>
+				<Item id="91071" name="Nøkkel:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Bla etter program..."/>
+				<Item id="91077" name="Sett inn variabel ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Delt visning"/>
+				<Item id="91079" name="Skjul delt visning"/>
+				<Item id="91080" name="Løsne"/>
+				<Item id="91081" name="Dock tilbake"/>
+				<Item id="91082" name="Sorter alfabetisk"/>
+				<Item id="91083" name="Reparer gjeldende dokument"/>
+				<Item id="91084" name="Vis spesifikke tegn (mellomrom, EOL, kontroll, Unicode)"/>
+				<Item id="91085" name="Flere verktøylinjeelementer"/>
+				<Item id="91087" name="Fanenavn:"/>
+				<Item id="91088" name="strftime-format (f.eks. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Finn et hvilket som helst tegn med kodepunkt i rekkevidde:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Maks:"/>
+				<Item id="91092" name="Nettleserkommando (f.eks. &quot;modig&quot;, &quot;åpenbaring&quot; eller en full bane):"/>
+				<Item id="91093" name="Skriv ut tekststørrelse (punkter, i forhold til editoren):"/>
+				<Item id="91095" name="'curl'-kommandoen er nødvendig for å se etter oppdateringer."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

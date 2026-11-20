@@ -1888,6 +1888,150 @@ Azonao atao ny mamerina indray ity fifanakalozan-kevitra ity ao amin'ny Préfér
 				<Item id="90467" name="Mialà Nextpad++"/>
 				<Item id="90468" name="Tehirizo ny Macro voarakitra ankehitriny…"/>
 				<Item id="90469" name="Hetezo ny Espace Trailing ary Tehirizo"/>
+				<Item id="90470" name="Ny bokotra plugin rehetra dia miafina, noho izany dia tsy aseho ao amin'ny barazy ny kapsily Plugins."/>
+				<Item id="90471" name="tsy entina"/>
+				<Item id="90472" name="%@ (sitrana)"/>
+				<Item id="90473" name="Fitaovana fampifanarahana"/>
+				<Item id="90474" name="Tohizo ny miasa amin'ny tabilao misokatra amin'ny fitaovana hafa. Ny fitaovana tsirairay dia mamoaka ny fotoam-pivorianany amin'ny lahatahiry voarindra; tsy misy zaraina raha tsy alefanao ity."/>
+				<Item id="90476" name="Nextpad++ iCloud lahatahiry"/>
+				<Item id="90477" name="Ampiasao ny lahatahiry:"/>
+				<Item id="90478" name="Ampidiro ny rakitra misokatra tsy voaova"/>
+				<Item id="90479" name="Anaran'ity fitaovana ity:"/>
+				<Item id="90480" name="Fitaovana hita amin'ity faritra fampifanarahana ity:"/>
+				<Item id="90481" name="Adino…"/>
+				<Item id="90482" name="Te hanadino ny fitaovana “%@” ve ianao?"/>
+				<Item id="90483" name="Izany dia manaisotra ny fotoam-pivoriana navoakany sy ny sary avy amin'ny faritra sync. Tsy misy fiantraikany ny rakitra amin'io fitaovana io."/>
+				<Item id="90484" name="Adino ny fitaovana"/>
+				<Item id="90485" name="Navoaka farany: %@"/>
+				<Item id="90486" name="Tsy mbola misy navoaka."/>
+				<Item id="90487" name="iCloud dia tsy misy — misafidy laha-tahiry ho solon'izay."/>
+				<Item id="90488" name="avy amin'ny Nextpad++ vaovao kokoa"/>
+				<Item id="90489" name="kiheba %ld (%ld novaina)"/>
+				<Item id="90490" name="Faritra fampifanarahana: %@"/>
+				<Item id="90491" name="Safidio ny lahatahiry miaraka amin'ny fitaovana hafa"/>
+				<Item id="90492" name="Tsy mbola misy fitaovana hafa."/>
+				<Item id="90493" name="Tohizo ny %@ (%ld kiheba, %ld novaina)…"/>
+				<Item id="90494" name="Snapshot duplicate ho an'ny fanitsiana"/>
+				<Item id="90495" name="Tsy misy intsony ny fivorian'io fitaovana io."/>
+				<Item id="90496" name="Hanohy ny “%@”?"/>
+				<Item id="90497" name="%ld misokatra mivantana · %ld vakiana fotsiny avy amin'ny sary · %ld tsy misy"/>
+				<Item id="90498" name="Ity fotoam-pivoriana ity dia navoakan'ny Nextpad++ vaovao kokoa — ny tabilao rehetra misokatra vakiana fotsiny avy amin'ny sary."/>
+				<Item id="90499" name="%@ — manokatra mivantana ny rakitra eo an-toerana"/>
+				<Item id="90500" name="%@ — vakiana fotsiny avy amin'ny sary"/>
+				<Item id="90501" name="%@ — amin'io fitaovana io ihany"/>
+				<Item id="90502" name="Tohizo"/>
+				<Item id="90503" name="%@ — avy amin'ny %@"/>
+				<Item id="90504" name="%ld vakizoro (s) nodingana — sary mbola tsy voarindra tanteraka."/>
+				<Item id="90505" name="misokatra toy ny vakiana fotsiny — nohitsakitsahina"/>
+				<Item id="90506" name="tsy UTF-8 — natsipy"/>
+				<Item id="90507" name="Zarao amin'ny fitaovanao ny &quot;%@&quot;?"/>
+				<Item id="90508" name="Nextpad++ dia manampy rakitra marika .nextpad-root kely mba hisokatra amin'ny toerany ny rakitra an'ity lahatahiry ity amin'ny fitaovanao hafa rehefa voarindra ny lahatahiry. Afaka mamafa ny marika amin'ny fotoana rehetra ianao."/>
+				<Item id="90509" name="Ampio Marker"/>
+				<Item id="90510" name="Tsy ho an'ity lahatahiry ity"/>
+				<Item id="90511" name="Misy fivoriana vaovao kokoa: %ld kiheba, %ld novaina."/>
+				<Item id="90512" name="Tohizo…"/>
+				<Item id="90513" name="%@ — manokatra mivantana ny rakitra eo an-toerana, saingy tsy mitovy ny rakitra eo an-toerana"/>
+				<Item id="90514" name="Namboarina tamin'ny fitaovana %@"/>
+				<Item id="90515" name="&quot;%@&quot; dia nohavaozina tamin'ny fitaovana %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; dia novaina tamin'ny fitaovana %@."/>
+				<Item id="90517" name="Ity tabilao ity dia vakiana ihany eto, ka tsy azo ampiharina aminy ny fanitsiana."/>
+				<Item id="90518" name="Niova ihany koa ity tabilao ity nanomboka teo. Ampiharo dia manolo ny dikan-nao (Avereno ilay izy).Ampitahao aloha ny mitambatra."/>
+				<Item id="90519" name="Ampitahao ny dikan-teny…"/>
+				<Item id="90520" name="Tazony ny dikan-ko"/>
+				<Item id="90521" name="%@ — novaina tamin'ny fitaovana %@"/>
+				<Item id="90522" name="&quot;%@&quot; dia nohavaozina tamin'ny fitaovana %@, saingy tsy misokatra eto io tabilao io."/>
+				<Item id="90523" name="Sokafy ny File and Review"/>
+				<Item id="90524" name="Sokafy ho Tab Vaovao"/>
+				<Item id="90525" name="Ario ity fanovana ity"/>
+				<Item id="90526" name="Avereno jerena ny fanovana ny “%@” avy amin'ny %@…"/>
+				<Item id="90527" name="Ny %ld fanovana tsy nojerena amin'ny tabilaonao dia hariana ihany koa."/>
+				<Item id="90528" name="Fitaovana hafa"/>
+				<Item id="90529" name="&quot;%@&quot; dia manana dikan-teny mifanohitra"/>
+				<Item id="90530" name="&quot;%@&quot; dia manana %ld dikan-teny mifanipaka"/>
+				<Item id="90531" name="Nisy fitaovana hafa nitahiry dikan-teny hafa raha niova koa ity iray ity:"/>
+				<Item id="90532" name="Ity tabilao ity koa dia misy fiovana tsy voatahiry."/>
+				<Item id="90533" name="Ampiasao ny dikan-teny avy amin'ny %@"/>
+				<Item id="90534" name="Tazony ny dikan-teny roa"/>
+				<Item id="90535" name="Tsy nahavaha ny disadisa"/>
+				<Item id="90536" name="Samy notazonina ny dikan-teny roa"/>
+				<Item id="90537" name="Ny dikan-teny hafa dia notehirizina teo akaikin'ity rakitra ity ho:"/>
+				<Item id="90538" name="%@ — kopia azo ovaina, averina ny fanovana"/>
+				<Item id="90539" name="%@ — avy amin'ny %@, averina ny fanovana"/>
+				<Item id="90540" name="Tsy afaka nandefa ny fanovana tamin'ny fitaovana %@"/>
+				<Item id="90541" name="Ity lahatahiry ity dia misy ny firafitry ny Nextpad++ mihitsy — mifidiana lahatahiry fampifanarahana hafa."/>
+				<Item id="90542" name="Ny lahatahiry backup dia ao anatin'ity faritra fampifanarahana ity - afindrao any amin'ny toerana hafa ny iray amin'izy ireo."/>
+				<Item id="90543" name="Tsy azo tehirizina ao ny backups"/>
+				<Item id="90544" name="Io lahatahiry io dia ao anatin'ny lahatahiry sessions ao amin'ny faritra Device Sync, izay itantanana sy fanadiovana ho azy ireo session synced - ho voafafa ny backup voatahiry ao. Mifidiana lahatahiry hafa."/>
+				<Item id="90545" name="%ld misokatra mivantana · %ld ho kopia azo ovaina · %ld tsy misy"/>
+				<Item id="90546" name="%@ — manokatra mivantana ny rakitra eo an-toerana · %@"/>
+				<Item id="90547" name="%@ — manokatra mivantana ny rakitra eo an-toerana, saingy tsy mitovy ny rakitra eo an-toerana · %@"/>
+				<Item id="90548" name="Ny %ld (ireo) fanovanao tsy nalefa tamin'ny kihebany dia hariana ihany koa."/>
+				<Item id="90549" name="Nofoanana ny fikarohana amin'ny rakitra: %ld mifanandrify amin'ny %ld rakitra."/>
+				<Item id="90550" name="Nofoanana ny fikarohana amin'ny tetikasa: %ld mifanandrify amin'ny %ld rakitra."/>
+				<Item id="90551" name="Fanafoanana ny fikarohana..."/>
+				<Item id="90552" name="nitsambikina satria tsy azo novakiana ilay rakitra"/>
+				<Item id="90553" name="nitsambikina satria tsy azo tehirizina ao amin'ny kaody (%@) ny fisie raha tsy misy very angona"/>
+				<Item id="90554" name="nitsambikina satria tsy voadika tsara ilay rakitra, ka mety hanova bytes hafa ny fanoratana azy"/>
+				<Item id="90555" name="Taratasy misokatra amin'izao fotoana izao"/>
+				<Item id="90556" name="Ovaina"/>
+				<Item id="90557" name="Voatsindrona"/>
+				<Item id="90558" name="Tab %ld amin'ny %ld"/>
+				<Item id="90559" name="Akatona ny tabilao"/>
+				<Item id="91002" name="Fanamarinana tsipelina rehefa manoratra"/>
+				<Item id="91004" name="Lahatsoratra mahazatra"/>
+				<Item id="91007" name="Ny fanalahidin'ny backspace dia manaisotra ambaratonga iray"/>
+				<Item id="91008" name="Fomba aforeto:"/>
+				<Item id="91009" name="Padding ankavia (px):"/>
+				<Item id="91010" name="Padding havanana (px):"/>
+				<Item id="91013" name="Kisary manara-penitra (sehatra klasika mode-agnostika)"/>
+				<Item id="91014" name="Mandeha hafatra plugin hanasaraka ny tonian-dahatsoratra"/>
+				<Item id="91017" name="Atsaharo ny fifanakalozan-dresaka fampitandremana rakitra lehibe"/>
+				<Item id="91025" name="Fidio manerana ny antontan-taratasy manontolo"/>
+				<Item id="91028" name="Karazana teny fanampiny:"/>
+				<Item id="91029" name="Fiteny default (foana = tsy misy):"/>
+				<Item id="91032" name="Ampiasao ny lahatahiry backup default."/>
+				<Item id="91033" name="Esorina ny backups rehefa voatahiry na mikatona ny rakitra."/>
+				<Item id="91034" name="Mihatra avy hatrany.Ny tontonana efa misokatra dia mitazona ny aloky ny titre-bar taloha mandra-pisokatra indray."/>
+				<Item id="91035" name="Mihatra ny fanovana capsule aorian'ny fanombohana;ny vondrona Plugins dia manavao avy hatrany."/>
+				<Item id="91036" name="Tsy fanitarana manan-kery — fampiasana e.g.&quot;.foo&quot;"/>
+				<Item id="91037" name="Efa eo amin'ny latabatra fanitarana"/>
+				<Item id="91038" name="Mampidira teny fikarohana ary mifidiana lahatahiry."/>
+				<Item id="91040" name="Ampiasao ny lahatahirin'ny rakitra ankehitriny"/>
+				<Item id="91041" name="Tsy misy lalao hita."/>
+				<Item id="91042" name="Mifidiana lahatahiry iray azafady."/>
+				<Item id="91044" name="Vokany mazava"/>
+				<Item id="91045" name="Akatona ny sivana"/>
+				<Item id="91055" name="Macro mihazakazaka"/>
+				<Item id="91056" name="Macro mandeha…"/>
+				<Item id="91065" name="Nahomby ny fanoloran-tena."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(tsy misy git repo)"/>
+				<Item id="91069" name="Refresh catalog"/>
+				<Item id="91070" name="Global Styles"/>
+				<Item id="91071" name="Key:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Mitadiava programa…"/>
+				<Item id="91077" name="Ampidiro ny fari-piainana ($(FULL_CURRENT_PATH), $(CURRENT_WORD),…)"/>
+				<Item id="91078" name="Split View"/>
+				<Item id="91079" name="Afeno ny fijery mizara"/>
+				<Item id="91080" name="Esory"/>
+				<Item id="91081" name="Dock back"/>
+				<Item id="91082" name="Alaharo araka ny abidy"/>
+				<Item id="91083" name="Avereno ny antontan-taratasy ankehitriny"/>
+				<Item id="91084" name="Asehoy ireo endri-tsoratra manokana (Space, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Fitaovana fitaovana bebe kokoa"/>
+				<Item id="91087" name="Anaran'ny tabilao:"/>
+				<Item id="91088" name="endrika strftime (oh : %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Mitadiava endri-tsoratra misy codepoint amin'ny elanelana:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="baiko amin'ny navigateur (oh: &quot;brave&quot;, &quot;epiphany&quot;, na lalana feno):"/>
+				<Item id="91093" name="Haben'ny lahatsoratra (teboka, mifandraika amin'ny tonian-dahatsoratra):"/>
+				<Item id="91095" name="Ilaina ny baiko 'curl' hanamarina ny fanavaozana."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

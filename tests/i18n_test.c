@@ -40,7 +40,10 @@ int main(void)
      * builds a substantial map (catches GMarkup-hostile files: the
      * pre-existing nepali tag defect truncated its catalog silently). */
     int n = i18n_language_count();
-    CHECK(n == 137, "137 catalogs listed (got %d)", n);
+    /* 137 files on disk minus english_customizable.xml, the Windows
+     * user-editable template build_lang_list() skips (second "English"
+     * row otherwise; macOS NppLocalizer.mm:510 does the same). */
+    CHECK(n == 136, "136 catalogs listed (got %d)", n);
     int weak = 0;
     for (int i = 0; i < n; i++) {
         const char *stem = i18n_language_stem(i);

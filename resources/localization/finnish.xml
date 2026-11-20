@@ -1696,6 +1696,150 @@ Updated to v8.6 fixed version
 				<Item id="90467" name="Lopeta Nextpad++"/>
 				<Item id="90468" name="Tallenna nykyinen tallennettu makro…"/>
 				<Item id="90469" name="Leikkaa perässä olevaa tilaa ja säästä"/>
+				<Item id="90470" name="Kaikki laajennuspainikkeet ovat piilossa, joten Plugins-kapseli ei näy työkalupalkissa."/>
+				<Item id="90471" name="ei ladattu"/>
+				<Item id="90472" name="%@ (palautettu)"/>
+				<Item id="90473" name="Laitteen synkronointi"/>
+				<Item id="90474" name="Jatka avoimien välilehtien käsittelyä toisella laitteella. Jokainen laite julkaisee istunnon synkronoituun kansioon; mitään ei jaeta ennen kuin otat tämän käyttöön."/>
+				<Item id="90476" name="Nextpad++ iCloud kansio"/>
+				<Item id="90477" name="Käytä kansiota:"/>
+				<Item id="90478" name="Sisällytä muokkaamattomat avoimet tiedostot"/>
+				<Item id="90479" name="Tämän laitteen nimi:"/>
+				<Item id="90480" name="Tällä synkronointialueella näkyvät laitteet:"/>
+				<Item id="90481" name="Unohda…"/>
+				<Item id="90482" name="Haluatko unohtaa laitteen &quot;%@&quot;?"/>
+				<Item id="90483" name="Tämä poistaa sen julkaistun istunnon ja tilannekuvat synkronointialueelta. Tämä ei vaikuta kyseisen laitteen tiedostoihin."/>
+				<Item id="90484" name="Unohda laite"/>
+				<Item id="90485" name="Viimeksi julkaistu: %@"/>
+				<Item id="90486" name="Mitään ei ole vielä julkaistu."/>
+				<Item id="90487" name="iCloud ei ole käytettävissä – valitse sen sijaan kansio."/>
+				<Item id="90488" name="uudemmasta Nextpad++"/>
+				<Item id="90489" name="%ld välilehteä (%ld muokattu)"/>
+				<Item id="90490" name="Synkronointialue: %@"/>
+				<Item id="90491" name="Valitse kansio, jonka kanssa muut laitteet synkronoidaan"/>
+				<Item id="90492" name="Ei muita laitteita vielä."/>
+				<Item id="90493" name="Jatka kohteesta %@ (%ld välilehteä, %ld muokattu)…"/>
+				<Item id="90494" name="Päällekkäinen tilannekuva muokattavaksi"/>
+				<Item id="90495" name="Laitteen istunto ei ole enää käytettävissä."/>
+				<Item id="90496" name="Jatketaanko kohteesta &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld avaa suoraan · %ld vain luku -tilassa tilannekuvasta · %ld ei saatavilla"/>
+				<Item id="90498" name="Tämän istunnon julkaisi uudempi Nextpad++ – kaikki välilehdet avautuvat vain luku -tilassa tilannekuvista."/>
+				<Item id="90499" name="%@ – avaa paikallisen tiedoston suoraan"/>
+				<Item id="90500" name="%@ – vain luku -tilassa tilannekuvasta"/>
+				<Item id="90501" name="%@ – vain kyseisellä laitteella"/>
+				<Item id="90502" name="Jatka"/>
+				<Item id="90503" name="%@ – alkaen %@"/>
+				<Item id="90504" name="%ld välilehteä ohitettu – tilannekuvaa ei ole vielä täysin synkronoitu."/>
+				<Item id="90505" name="avoinna vain luku -tilassa – ohitettu"/>
+				<Item id="90506" name="ei UTF-8 – ohitettu"/>
+				<Item id="90507" name="Jaetaanko %@ laitteidesi välillä?"/>
+				<Item id="90508" name="Nextpad++ lisää pienen .nextpad-root-merkkitiedoston, jotta tämän kansion tiedostot avautuvat paikoilleen muissa laitteissasi, kun itse kansio synkronoidaan. Voit poistaa merkin milloin tahansa."/>
+				<Item id="90509" name="Lisää merkki"/>
+				<Item id="90510" name="Ei tälle kansiolle"/>
+				<Item id="90511" name="Uudempi istunto on saatavilla: %ld välilehteä, %ld muokattu."/>
+				<Item id="90512" name="Jatka…"/>
+				<Item id="90513" name="%@ – avaa paikallisen tiedoston suoraan, mutta paikallinen tiedosto eroaa"/>
+				<Item id="90514" name="Muokattu laitteella %@"/>
+				<Item id="90515" name="&quot;%@&quot; muokattiin laitteella %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; muokattiin laitteella %@."/>
+				<Item id="90517" name="Tämä välilehti on vain luku -tilassa, joten muokkausta ei voi soveltaa siihen."/>
+				<Item id="90518" name="Tämä välilehti on myös muuttunut täällä sen jälkeen. Käytä korvaa versiosi (Kumoa palauttaa sen).Yhdistä ensin vertaamalla."/>
+				<Item id="90519" name="Vertaa versioita…"/>
+				<Item id="90520" name="Pidä minun versioni"/>
+				<Item id="90521" name="%@ – muokattu laitteella %@"/>
+				<Item id="90522" name="&quot;%@&quot; muokattiin laitteella %@, mutta välilehti ei ole auki täällä."/>
+				<Item id="90523" name="Avaa tiedosto ja tarkista"/>
+				<Item id="90524" name="Avaa uutena välilehtenä"/>
+				<Item id="90525" name="Hylkää tämä muokkaus"/>
+				<Item id="90526" name="Tarkista kohteen &quot;%@&quot; muokkaus osoitteesta %@…"/>
+				<Item id="90527" name="Myös sen %ld tarkistamatonta muokkausta välilehtiisi hylätään."/>
+				<Item id="90528" name="Toinen laite"/>
+				<Item id="90529" name="&quot;%@&quot; on ristiriitainen versio"/>
+				<Item id="90530" name="&quot;%@&quot; sisältää %ld ristiriitaista versiota"/>
+				<Item id="90531" name="Toinen laite tallensi eri version, kun myös tämä muuttui:"/>
+				<Item id="90532" name="Tällä välilehdellä on myös tallentamattomia muutoksia."/>
+				<Item id="90533" name="Käytä versiota osoitteesta %@"/>
+				<Item id="90534" name="Säilytä molemmat versiot"/>
+				<Item id="90535" name="Ristiriitaa ei voitu ratkaista"/>
+				<Item id="90536" name="Molemmat versiot säilytetty"/>
+				<Item id="90537" name="Toinen versio on tallennettu tämän tiedoston viereen seuraavasti:"/>
+				<Item id="90538" name="%@ – muokattava kopio, muokkaukset lähetetään takaisin"/>
+				<Item id="90539" name="%@ – lähteestä %@, muokkaukset lähetetään takaisin"/>
+				<Item id="90540" name="Muokkausta ei voitu lähettää laitteeseen %@"/>
+				<Item id="90541" name="Tämä kansio sisältää itse kohteen Nextpad++ asetukset – valitse toinen synkronointikansio."/>
+				<Item id="90542" name="Varmuuskopiokansio on tämän synkronointialueen sisällä – siirrä yksi niistä toiseen paikkaan."/>
+				<Item id="90543" name="Varmuuskopioita ei voi tallentaa sinne"/>
+				<Item id="90544" name="Tämä kansio on Device Sync -alueen istunnot-kansiossa, jossa synkronoituja istuntoja hallitaan ja siivotaan automaattisesti – sinne tallennetut varmuuskopiot poistetaan. Valitse toinen kansio."/>
+				<Item id="90545" name="%ld avaa suoraan · %ld muokattavina kopioina · %ld ei saatavilla"/>
+				<Item id="90546" name="%@ — avaa paikallisen tiedoston suoraan · %@"/>
+				<Item id="90547" name="%@ – avaa paikallisen tiedoston suoraan, mutta paikallinen tiedosto eroaa · %@"/>
+				<Item id="90548" name="Myös %ld lähettämätöntä muokkausta välilehtiin hylätään."/>
+				<Item id="90549" name="Haku tiedostoista peruutettiin: %ld hakua %ld tiedostossa."/>
+				<Item id="90550" name="Haku projekteista peruutettiin: %ld hakua %ld tiedostossa."/>
+				<Item id="90551" name="Peruutetaan hakua..."/>
+				<Item id="90552" name="ohitetaan, koska tiedostoa ei voitu lukea"/>
+				<Item id="90553" name="ohitetaan, koska tulosta ei voida tallentaa tiedoston koodauksella (%@) ilman tietojen menetystä"/>
+				<Item id="90554" name="ohitetaan, koska tiedosto ei purettu puhtaasti, joten sen uudelleenkirjoittaminen voi muuttaa muita tavuja"/>
+				<Item id="90555" name="Tällä hetkellä avoinna olevat asiakirjat"/>
+				<Item id="90556" name="Muokattu"/>
+				<Item id="90557" name="Kiinnitetty"/>
+				<Item id="90558" name="Välilehti %ld/%ld"/>
+				<Item id="90559" name="Sulje välilehti"/>
+				<Item id="91002" name="Oikeinkirjoituksen tarkistus kirjoittaessasi"/>
+				<Item id="91004" name="Normaali teksti"/>
+				<Item id="91007" name="Askelpalautin poistaa yhden sisennystason"/>
+				<Item id="91008" name="Taita tyyli:"/>
+				<Item id="91009" name="Täyte vasen (px):"/>
+				<Item id="91010" name="Täyte oikea (px):"/>
+				<Item id="91013" name="Vakiokuvakkeet (moodi-agnostinen klassikkosarja)"/>
+				<Item id="91014" name="Ohjaa laajennusviestit jaetun näkymän muokkausohjelmiin"/>
+				<Item id="91017" name="Piilota suuren tiedoston varoitusikkuna"/>
+				<Item id="91025" name="Valitse koko asiakirjasta"/>
+				<Item id="91028" name="Ylimääräiset sanamerkit:"/>
+				<Item id="91029" name="Oletuskieli (tyhjä = ei mitään):"/>
+				<Item id="91032" name="Käytä oletusarvoista varmuuskopiokansiota."/>
+				<Item id="91033" name="Varmuuskopiot poistetaan, kun tiedosto tallennetaan tai suljetaan."/>
+				<Item id="91034" name="Voimassa heti.Jo auki olevat paneelit säilyttävät vanhan otsikkopalkin varjostuksensa uudelleen avaamiseen asti."/>
+				<Item id="91035" name="Kapselin muutokset ovat voimassa uudelleenkäynnistyksen jälkeen;Plugins-ryhmä päivittyy välittömästi."/>
+				<Item id="91036" name="Ei kelvollinen laajennus – käytä esim.&quot;.foo&quot;"/>
+				<Item id="91037" name="Jo laajennustaulukossa"/>
+				<Item id="91038" name="Kirjoita hakutermi ja valitse hakemisto."/>
+				<Item id="91040" name="Käytä nykyisen tiedoston hakemistoa"/>
+				<Item id="91041" name="Ei osumia."/>
+				<Item id="91042" name="Valitse hakemisto."/>
+				<Item id="91044" name="Tyhjennä tulokset"/>
+				<Item id="91045" name="Sulje suodatin"/>
+				<Item id="91055" name="Makro käynnissä"/>
+				<Item id="91056" name="Käynnissä makroa…"/>
+				<Item id="91065" name="Sitoutuminen onnistui."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(ei git repoa)"/>
+				<Item id="91069" name="Päivitä luettelo"/>
+				<Item id="91070" name="Globaalit tyylit"/>
+				<Item id="91071" name="Avain:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Selaa ohjelmaa…"/>
+				<Item id="91077" name="Lisää muuttuja ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Jaettu näkymä"/>
+				<Item id="91079" name="Piilota jaettu näkymä"/>
+				<Item id="91080" name="Irrota"/>
+				<Item id="91081" name="Telakoi takaisin"/>
+				<Item id="91082" name="Lajittele aakkosjärjestyksessä"/>
+				<Item id="91083" name="Kokoa nykyinen asiakirja uudelleen"/>
+				<Item id="91084" name="Näytä tietyt merkit (välilyönti, EOL, Control, Unicode)"/>
+				<Item id="91085" name="Lisää työkalupalkin kohteita"/>
+				<Item id="91087" name="Välilehden nimi:"/>
+				<Item id="91088" name="strftime-muoto (esim. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Etsi mikä tahansa merkki, jonka koodipiste on alueella:"/>
+				<Item id="91090" name="Min:"/>
+				<Item id="91091" name="Max:"/>
+				<Item id="91092" name="Selaimen komento (esim. &quot;brave&quot;, &quot;epiphany&quot; tai koko polku):"/>
+				<Item id="91093" name="Tulostetun tekstin koko (pisteet, suhteessa editoriin):"/>
+				<Item id="91095" name="Curl-komento tarvitaan päivitysten tarkistamiseen."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>

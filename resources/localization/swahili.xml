@@ -1887,6 +1887,150 @@ Unaweza kuwezesha tena kidirisha hiki katika Mapendeleo baadaye."/>
 				<Item id="90467" name="Acha Nextpad++"/>
 				<Item id="90468" name="Hifadhi Macro Iliyorekodiwa ya Sasa..."/>
 				<Item id="90469" name="Punguza Nafasi ya Kufuatilia na Uhifadhi"/>
+				<Item id="90470" name="Vifungo vyote vya programu-jalizi vimefichwa, kwa hivyo kibonge cha programu-jalizi hakionyeshwi kwenye upau wa vidhibiti."/>
+				<Item id="90471" name="haijapakiwa"/>
+				<Item id="90472" name="%@ (imerejeshwa)"/>
+				<Item id="90473" name="Usawazishaji wa Kifaa"/>
+				<Item id="90474" name="Endelea kufanya kazi na vichupo vyako vilivyofunguliwa kwenye kifaa kingine. Kila kifaa huchapisha kipindi chake kwenye folda iliyosawazishwa; hakuna kinachoshirikiwa hadi uwashe hii."/>
+				<Item id="90476" name="Nextpad++ iCloud folda"/>
+				<Item id="90477" name="Tumia folda:"/>
+				<Item id="90478" name="Jumuisha faili wazi ambazo hazijarekebishwa"/>
+				<Item id="90479" name="Jina la kifaa hiki:"/>
+				<Item id="90480" name="Vifaa vinavyoonekana katika eneo hili la kusawazisha:"/>
+				<Item id="90481" name="Sahau..."/>
+				<Item id="90482" name="Je, ungependa kusahau kifaa &quot;%@&quot;?"/>
+				<Item id="90483" name="Hii huondoa kipindi kilichochapishwa na vijipicha kutoka kwa eneo la usawazishaji. Faili kwenye kifaa hicho haziathiriwi."/>
+				<Item id="90484" name="Kusahau kifaa"/>
+				<Item id="90485" name="Ilichapishwa mwisho: %@"/>
+				<Item id="90486" name="Bado hakuna kilichochapishwa."/>
+				<Item id="90487" name="iCloud haipatikani - chagua folda badala yake."/>
+				<Item id="90488" name="kutoka kwa Nextpad++ mpya"/>
+				<Item id="90489" name="%ld vichupo (%ld vimerekebishwa)"/>
+				<Item id="90490" name="Eneo la kusawazisha: %@"/>
+				<Item id="90491" name="Chagua folda ambayo vifaa vingine vinasawazishwa nayo"/>
+				<Item id="90492" name="Hakuna vifaa vingine bado."/>
+				<Item id="90493" name="Endelea kutoka %@ (%ld vichupo, %ld vilivyorekebishwa)…"/>
+				<Item id="90494" name="Rudufu Picha ya Kuhariri"/>
+				<Item id="90495" name="Kipindi cha kifaa hicho hakipatikani tena."/>
+				<Item id="90496" name="Ungependa kuendelea kutoka &quot;%@&quot;?"/>
+				<Item id="90497" name="%ld fungua moja kwa moja · %ld soma-tu kutoka kwa muhtasari · %ld haipatikani"/>
+				<Item id="90498" name="Kipindi hiki kilichapishwa na Nextpad++ mpya zaidi - vichupo vyote hufunguliwa kusoma pekee kutoka kwa vijipicha."/>
+				<Item id="90499" name="%@ — hufungua faili ya ndani moja kwa moja"/>
+				<Item id="90500" name="%@ — soma pekee kutoka kwa muhtasari"/>
+				<Item id="90501" name="%@ — kwenye kifaa hicho pekee"/>
+				<Item id="90502" name="Endelea"/>
+				<Item id="90503" name="%@ - kutoka %@"/>
+				<Item id="90504" name="%ld vichupo vimerukwa — muhtasari bado haujasawazishwa kikamilifu."/>
+				<Item id="90505" name="fungua kama ya kusoma tu - imerukwa"/>
+				<Item id="90506" name="si UTF-8 - ruka"/>
+				<Item id="90507" name="Je, ungependa kushiriki &quot;%@&quot; kwenye vifaa vyako vyote?"/>
+				<Item id="90508" name="Nextpad++ huongeza .nextpad-root faili ndogo ya kialamisho ili faili za folda hii zifunguke mahali kwenye vifaa vyako vingine wakati folda yenyewe inasawazishwa. Unaweza kufuta alama wakati wowote."/>
+				<Item id="90509" name="Ongeza Alama"/>
+				<Item id="90510" name="Sio kwa Folda Hii"/>
+				<Item id="90511" name="Kipindi kipya kinapatikana: vichupo %ld, %ld vilivyorekebishwa."/>
+				<Item id="90512" name="Endelea..."/>
+				<Item id="90513" name="%@ — hufungua faili ya ndani moja kwa moja, lakini faili ya ndani hutofautiana"/>
+				<Item id="90514" name="Imehaririwa kwenye kifaa %@"/>
+				<Item id="90515" name="&quot;%@&quot; ilihaririwa kwenye kifaa %@ %@."/>
+				<Item id="90516" name="&quot;%@&quot; ilihaririwa kwenye kifaa %@."/>
+				<Item id="90517" name="Kichupo hiki ni cha kusoma tu hapa, kwa hivyo uhariri hauwezi kutumika kwake."/>
+				<Item id="90518" name="Kichupo hiki pia kimebadilika hapa tangu wakati huo. Tumia badala ya toleo lako (Tendua huleta tena).Linganisha kwanza ili kuunganisha."/>
+				<Item id="90519" name="Linganisha matoleo..."/>
+				<Item id="90520" name="Weka toleo langu"/>
+				<Item id="90521" name="%@ — imehaririwa kwenye kifaa %@"/>
+				<Item id="90522" name="&quot;%@&quot; ilihaririwa kwenye kifaa %@, lakini kichupo hicho hakijafunguliwa hapa."/>
+				<Item id="90523" name="Fungua Faili na Uhakiki"/>
+				<Item id="90524" name="Fungua kama Kichupo Kipya"/>
+				<Item id="90525" name="Tupa hariri hii"/>
+				<Item id="90526" name="Kagua hariri ya &quot;%@&quot; kutoka %@..."/>
+				<Item id="90527" name="Mabadiliko yake %ld ambayo hayajakaguliwa kwenye vichupo vyako yatatupwa pia."/>
+				<Item id="90528" name="Kifaa kingine"/>
+				<Item id="90529" name="&quot;%@&quot; ina toleo linalokinzana"/>
+				<Item id="90530" name="&quot;%@&quot; ina matoleo %ld yanayokinzana"/>
+				<Item id="90531" name="Kifaa kingine kilihifadhi toleo tofauti huku hiki pia kilibadilika:"/>
+				<Item id="90532" name="Kichupo hiki pia kina mabadiliko ambayo hayajahifadhiwa."/>
+				<Item id="90533" name="Tumia toleo kutoka %@"/>
+				<Item id="90534" name="Weka matoleo yote mawili"/>
+				<Item id="90535" name="Haikuweza kutatua mzozo"/>
+				<Item id="90536" name="Matoleo yote mawili yamehifadhiwa"/>
+				<Item id="90537" name="Toleo lingine lilihifadhiwa karibu na faili hii kama:"/>
+				<Item id="90538" name="%@ — nakala inayoweza kuhaririwa, mabadiliko yanarejeshwa"/>
+				<Item id="90539" name="%@ — kutoka kwa %@, mabadiliko yanarejeshwa"/>
+				<Item id="90540" name="Haikuweza kutuma hariri kwenye kifaa %@"/>
+				<Item id="90541" name="Folda hii ina mipangilio ya Nextpad++ yenyewe - chagua folda tofauti ya usawazishaji."/>
+				<Item id="90542" name="Folda ya chelezo iko ndani ya eneo hili la kusawazisha - sogeza moja wapo hadi eneo lingine."/>
+				<Item id="90543" name="Hifadhi rudufu haziwezi kuhifadhiwa hapo"/>
+				<Item id="90544" name="Folda hiyo iko ndani ya folda ya vipindi ya eneo la Usawazishaji wa Kifaa, ambapo vipindi vilivyosawazishwa vinadhibitiwa na kusafishwa kiotomatiki - nakala rudufu zilizohifadhiwa hapo zitafutwa. Chagua folda tofauti."/>
+				<Item id="90545" name="%ld fungua moja kwa moja · %ld kama nakala zinazoweza kuhaririwa · %ld hazipatikani"/>
+				<Item id="90546" name="%@ — hufungua faili ya ndani moja kwa moja · %@"/>
+				<Item id="90547" name="%@ — hufungua faili ya ndani moja kwa moja, lakini faili ya ndani hutofautiana · %@"/>
+				<Item id="90548" name="Mabadiliko yako %ld ambayo hayajatumwa kwenye vichupo vyake yatatupwa pia."/>
+				<Item id="90549" name="Utafutaji katika faili ulighairiwa: %ld zinazolingana katika %ld faili."/>
+				<Item id="90550" name="Utafutaji katika miradi ulighairiwa: %ld zinazolingana katika %ld faili."/>
+				<Item id="90551" name="Inaghairi utafutaji..."/>
+				<Item id="90552" name="ruka kwa sababu faili haikuweza kusomeka"/>
+				<Item id="90553" name="imerukwa kwa sababu matokeo hayawezi kuhifadhiwa katika usimbaji wa faili (%@) bila kupoteza data"/>
+				<Item id="90554" name="ruka kwa sababu faili haikuamua kwa njia safi, kwa hivyo kuiandika tena kunaweza kubadilisha baiti zingine"/>
+				<Item id="90555" name="Hati ambazo zimefunguliwa kwa sasa"/>
+				<Item id="90556" name="Imebadilishwa"/>
+				<Item id="90557" name="Imebandikwa"/>
+				<Item id="90558" name="Kichupo cha %ld kati ya %ld"/>
+				<Item id="90559" name="Funga kichupo"/>
+				<Item id="91002" name="Angalia tahajia unapoandika"/>
+				<Item id="91004" name="Maandishi ya kawaida"/>
+				<Item id="91007" name="Kitufe cha Backspace huondoa kiwango kimoja cha ujongezaji"/>
+				<Item id="91008" name="Mtindo wa kukunja:"/>
+				<Item id="91009" name="Ufungaji wa kushoto (px):"/>
+				<Item id="91010" name="Kuweka pedi kulia (px):"/>
+				<Item id="91013" name="Ikoni za kawaida (seti ya kawaida ya hali ya utambuzi)"/>
+				<Item id="91014" name="Ruhusu ujumbe wa programu-jalizi ili kugawanya vihariri vya mwonekano"/>
+				<Item id="91017" name="Zuia kidirisha cha onyo cha faili kubwa"/>
+				<Item id="91025" name="Chagua katika hati nzima"/>
+				<Item id="91028" name="Herufi za maneno ya ziada:"/>
+				<Item id="91029" name="Lugha chaguo-msingi (tupu = hakuna):"/>
+				<Item id="91032" name="Kwa kutumia folda ya chelezo chaguomsingi."/>
+				<Item id="91033" name="Hifadhi rudufu huondolewa wakati faili imehifadhiwa au kufungwa."/>
+				<Item id="91034" name="Inatumika mara moja.Paneli tayari zimefunguliwa weka kivuli chao cha zamani cha upau wa kichwa hadi kitakapofunguliwa tena."/>
+				<Item id="91035" name="Mabadiliko ya capsule yanatumika baada ya kuanza upya;kikundi cha Plugins kinasasisha mara moja."/>
+				<Item id="91036" name="Si kiendelezi halali - tumia k.m.&quot;.foo&quot;"/>
+				<Item id="91037" name="Tayari kwenye jedwali la ugani"/>
+				<Item id="91038" name="Ingiza neno la utafutaji na uchague saraka."/>
+				<Item id="91040" name="Tumia saraka ya faili ya sasa"/>
+				<Item id="91041" name="Hakuna zinazolingana zilizopatikana."/>
+				<Item id="91042" name="Tafadhali chagua saraka."/>
+				<Item id="91044" name="Wazi Matokeo"/>
+				<Item id="91045" name="Funga kichujio"/>
+				<Item id="91055" name="Kuendesha Macro"/>
+				<Item id="91056" name="Inaendesha jumla..."/>
+				<Item id="91065" name="Ahadi imefaulu."/>
+				<Item id="91066" name="Log"/>
+				<Item id="91067" name="Blame"/>
+				<Item id="91068" name="(hakuna git repo)"/>
+				<Item id="91069" name="Onyesha upya katalogi"/>
+				<Item id="91070" name="Mitindo ya Kimataifa"/>
+				<Item id="91071" name="Ufunguo:"/>
+				<Item id="91072" name="Ctrl"/>
+				<Item id="91073" name="Alt"/>
+				<Item id="91074" name="Shift"/>
+				<Item id="91075" name="Super"/>
+				<Item id="91076" name="Vinjari programu..."/>
+				<Item id="91077" name="Weka kigezo ($(FULL_CURRENT_PATH), $(CURRENT_WORD), …)"/>
+				<Item id="91078" name="Mwonekano wa Mgawanyiko"/>
+				<Item id="91079" name="Ficha mwonekano uliogawanyika"/>
+				<Item id="91080" name="Tenganisha"/>
+				<Item id="91081" name="Gati nyuma"/>
+				<Item id="91082" name="Panga kwa alfabeti"/>
+				<Item id="91083" name="Badilisha hati ya sasa"/>
+				<Item id="91084" name="Onyesha herufi mahususi (Nafasi, EOL, Kidhibiti, Unicode)"/>
+				<Item id="91085" name="Vipengee zaidi vya upau wa vidhibiti"/>
+				<Item id="91087" name="Jina la kichupo:"/>
+				<Item id="91088" name="umbizo la strftime (k.m. %Y-%m-%d %H:%M):"/>
+				<Item id="91089" name="Pata mhusika yeyote aliye na nambari ya nambari katika anuwai:"/>
+				<Item id="91090" name="Dak:"/>
+				<Item id="91091" name="Upeo:"/>
+				<Item id="91092" name="Amri ya kivinjari (k.m. &quot;jasiri&quot;, &quot;epifania&quot;, au njia kamili):"/>
+				<Item id="91093" name="Saizi ya maandishi ya kuchapisha (alama, jamaa na mhariri):"/>
+				<Item id="91095" name="Amri ya 'curl' inahitajika ili kuangalia masasisho."/>
 			</MacStrings>
 		</Dialog>
 		<MessageBox>
