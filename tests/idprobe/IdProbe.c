@@ -94,6 +94,39 @@ static void probe_allocators(void)
     base = -999;
     rc = g_npp.hostMsg(NPPM_ALLOCATECMDID, 100000, (long)(intptr_t)&base);
     rep("alloc.cmd.100000.rc", rc); rep("alloc.cmd.100000.base", base);
+
+    /* 8pu.15 span walk: the grants above consumed 9..20 (span 1 full),
+     * so the allocator must continue 27, then 44.., refuse an over-size
+     * ask within one span, drain the extension, then refuse outright. */
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 1, (long)(intptr_t)&base);
+    rep("alloc.span.spare.rc", rc); rep("alloc.span.spare.base", base);
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 1, (long)(intptr_t)&base);
+    rep("alloc.span.ext.rc", rc); rep("alloc.span.ext.base", base);
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 20, (long)(intptr_t)&base);
+    rep("alloc.span.big20.rc", rc);          /* 19 left in 45..63 */
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 19, (long)(intptr_t)&base);
+    rep("alloc.span.rest19.rc", rc); rep("alloc.span.rest19.base", base);
+    base = -999;
+    rc = g_npp.hostMsg(NPPM_ALLOCATEINDICATOR, 1, (long)(intptr_t)&base);
+    rep("alloc.span.exhausted.rc", rc);
+
+    /* 8pu.14 ceiling: slots 44-63 must be real (style sticks, fills
+     * readable, SETINDICATORCURRENT accepts 63 and still refuses 64 —
+     * patch 0021's guard at the new INDICATOR_MAX). */
+    ssm(SCI_APPENDTEXT, 8, (sptr_t)"ceiling\n");   /* fills need text */
+    ssm(SCI_INDICSETSTYLE, 63, INDIC_BOX);
+    rep("ceiling.style63", (long)ssm(SCI_INDICGETSTYLE, 63, 0));
+    ssm(SCI_SETINDICATORCURRENT, 50, 0);
+    ssm(SCI_INDICATORFILLRANGE, 0, 3);
+    rep("ceiling.fill50.at1", (long)ssm(SCI_INDICATORVALUEAT, 50, 1));
+    ssm(SCI_SETINDICATORCURRENT, 63, 0);
+    rep("ceiling.cur63", (long)ssm(SCI_GETINDICATORCURRENT, 0, 0));
+    ssm(SCI_SETINDICATORCURRENT, 64, 0);
+    rep("ceiling.cur64.still63", (long)ssm(SCI_GETINDICATORCURRENT, 0, 0));
 }
 
 static void probe_changehistory(void)

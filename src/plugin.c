@@ -55,7 +55,6 @@ typedef struct {
 #define CMD_ID_LIMIT        NPP_PLUGIN_CMDID_LIMIT
 #define ALLOC_CMD_BASE      NPP_PLUGIN_DYNCMDID_FIRST
 #define ALLOC_CMD_LIMIT     NPP_PLUGIN_DYNCMDID_LIMIT
-#define ALLOC_IND_LIMIT     NPP_PLUGIN_INDIC_LIMIT  /* pool 9..20       */
 #define ALLOC_MARKER_LIMIT  NPP_PLUGIN_MARKER_LIMIT /* pool 1..14       */
 
 static LoadedPlugin  s_plugins[MAX_PLUGINS];
@@ -490,7 +489,14 @@ static int dock_side_hint_from_mask(unsigned int mask)
 /* Indicator / marker slot allocators — Windows/macOS layout (8pu.12/.13):
  * indicators 9..20 (links own 8 = INDIC_CONTAINER), markers 1..14. Ranges
  * live in npp_scintilla_ids.h. */
-static int s_next_indicator = INDIC_CONTAINER + 1;  /* 9 onward */
+/* npplnx-8pu.15 (= macOS 50392a0 SpanIDAllocator): indicators come from
+ * three disjoint spans tried in order — 9-20, spare 27, extension 44-63
+ * (patch 0022). A request is satisfied contiguously within ONE span. */
+static struct { int next, limit; } s_ind_spans[] = {
+    { NPP_PLUGIN_INDIC_FIRST,     NPP_PLUGIN_INDIC_LIMIT     },
+    { NPP_PLUGIN_INDIC_SPARE,     NPP_PLUGIN_INDIC_SPARE + 1 },
+    { NPP_PLUGIN_INDIC_EXT_FIRST, NPP_PLUGIN_INDIC_EXT_LIMIT },
+};
 static int s_next_marker    = NPP_PLUGIN_MARKER_FIRST;
 static int s_next_alloc_cmd = 11000;                /* well above CMD_ID_BASE */
 
@@ -831,17 +837,24 @@ long plugin_host_message(unsigned int msg, unsigned long wParam, long lParam)
         int count = (int)wParam;
         int *out = (int *)(intptr_t)lParam;
         if (!out) return 0;
-        if (count <= 0 || count > ALLOC_IND_LIMIT - s_next_indicator) {
-            g_warning("plugin: NPPM_ALLOCATEINDICATOR(%d) refused: range "
-                      "%d-%d exhausted or invalid request",
-                      count, INDIC_CONTAINER + 1, ALLOC_IND_LIMIT - 1);
-            return 0;
+        if (count > 0) {
+            for (gsize sp = 0; sp < G_N_ELEMENTS(s_ind_spans); sp++) {
+                if (count <= s_ind_spans[sp].limit - s_ind_spans[sp].next) {
+                    *out = s_ind_spans[sp].next;
+                    s_ind_spans[sp].next += count;
+                    g_message("plugin: NPPM_ALLOCATEINDICATOR(%d) -> "
+                              "indicators %d-%d",
+                              count, *out, *out + count - 1);
+                    return 1;
+                }
+            }
         }
-        *out = s_next_indicator;
-        s_next_indicator += count;
-        g_message("plugin: NPPM_ALLOCATEINDICATOR(%d) -> indicators %d-%d",
-                  count, *out, *out + count - 1);
-        return 1;
+        g_warning("plugin: NPPM_ALLOCATEINDICATOR(%d) refused: spans %d-%d, "
+                  "%d, %d-%d exhausted or invalid request",
+                  count, NPP_PLUGIN_INDIC_FIRST, NPP_PLUGIN_INDIC_LIMIT - 1,
+                  NPP_PLUGIN_INDIC_SPARE,
+                  NPP_PLUGIN_INDIC_EXT_FIRST, NPP_PLUGIN_INDIC_EXT_LIMIT - 1);
+        return 0;
     }
     case NPPM_ALLOCATEMARKER: {
         int count = (int)wParam;

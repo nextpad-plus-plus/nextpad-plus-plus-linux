@@ -36,6 +36,18 @@ solo)
   expect alloc.ind.afterneg.base 20   # no pool rewind after refused negative
   expect alloc.cmd.100000.rc 0
   expect alloc.cmd.100000.base 0      # CMDID refusal zeroes *lParam
+  # 8pu.15 span allocator: 9-20 full -> 27 -> 44.. ; contiguous within
+  # one span; hard refusal when all three are drained
+  expect alloc.span.spare.base 27
+  expect alloc.span.ext.base 44
+  expect alloc.span.big20.rc 0
+  expect alloc.span.rest19.base 45
+  expect alloc.span.exhausted.rc 0
+  # 8pu.14 ceiling 63 (patch 0022) + the 0021 guard at the new max
+  expect ceiling.style63 6
+  expect ceiling.fill50.at1 1
+  expect ceiling.cur63 63
+  expect ceiling.cur64.still63 63
   # Host layout anchors (Windows parity)
   expect indic.9.style 0              # 8pu.6
   expect indic.8.fore 13395456        # links on 8 (0xCC6600 BGR), was 19

@@ -10350,6 +10350,27 @@ static void build_main_window(GtkApplication *app)
 
     /* Auto-backup timer now that the first editor is live. */
     backup_init();
+    /* npplnx-8pu.14 (plan §7) — vendored-Scintilla patch self-check.
+     * scintilla-patches/ is gitignored, so a packaging host or container
+     * that skipped the series silently ships a lib without patch 0022
+     * (indicator ceiling 63): the span allocator would then hand out
+     * 44-63 as dead slots. Style indicator 63 and read it back BEFORE
+     * plugins load; an unpatched lib refuses out-of-range ids. */
+    {
+        NppDoc *sc_doc = editor_current_doc();
+        if (sc_doc) {
+            sptr_t sc_prev = scintilla_send_message(SCINTILLA(sc_doc->sci), SCI_INDICGETSTYLE, 63, 0);
+            scintilla_send_message(SCINTILLA(sc_doc->sci), SCI_INDICSETSTYLE, 63, INDIC_HIDDEN);
+            if (scintilla_send_message(SCINTILLA(sc_doc->sci), SCI_INDICGETSTYLE, 63, 0) != INDIC_HIDDEN)
+                g_warning("scintilla self-check FAILED: indicator 63 is not "
+                          "writable — libscintilla.so predates patch 0022 "
+                          "(did this build host apply scintilla-patches/?); "
+                          "plugin indicators 44-63 will not work");
+            else
+                scintilla_send_message(SCINTILLA(sc_doc->sci), SCI_INDICSETSTYLE, 63, (int)sc_prev);
+        }
+    }
+
     /* Plugin system — scan + load plugins from
      *   ~/.config/nextpad-plus-plus/plugins/<Name>/<Name>.so
      *   /usr/lib/nextpad-plus-plus/plugins/<Name>/<Name>.so

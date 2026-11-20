@@ -71,6 +71,15 @@
 #define NPP_PLUGIN_MARKER_LIMIT     15
 #define NPP_PLUGIN_INDIC_FIRST      (INDIC_CONTAINER + 1)   /* 9 */
 #define NPP_PLUGIN_INDIC_LIMIT      21   /* 9..20, Windows parity */
+/* Overflow spans, tried in order once 9-20 is full (npplnx-8pu.15 =
+ * macOS 50392a0): 27 is Windows's unused tag-match slot; 44-63 exist
+ * only on this fork (vendored-Scintilla patch 0022 raises
+ * INDICATOR_MAX to 63). Low numbers go first so typical plugins keep
+ * slots SCI_INDICATORALLONFOR's 32-bit mask can report and that draw
+ * UNDER the host's 21-31. */
+#define NPP_PLUGIN_INDIC_SPARE      27
+#define NPP_PLUGIN_INDIC_EXT_FIRST  44
+#define NPP_PLUGIN_INDIC_EXT_LIMIT  64
 
 /* ── Plugin command IDs ───────────────────────────────────────────── */
 #define NPP_PLUGIN_CMDID_FIRST          10000
@@ -111,6 +120,21 @@ _Static_assert(NPP_INDIC_MARK_STYLE(NPP_INDIC_MARK_COUNT - 1) >= NPP_PLUGIN_INDI
                NPP_INDIC_SPELL       >= NPP_PLUGIN_INDIC_LIMIT &&
                NPP_INDIC_FIND_MARK   >= NPP_PLUGIN_INDIC_LIMIT,
                "host indicator inside the plugin indicator pool");
+_Static_assert(INDICATOR_MAX == 63,
+               "sci_messages.h predates patch 0022 (indicator ceiling 63)");
+_Static_assert(NPP_PLUGIN_INDIC_SPARE != NPP_INDIC_MARK_STYLE(0) &&
+               NPP_PLUGIN_INDIC_SPARE != NPP_INDIC_MARK_STYLE(4) &&
+               NPP_PLUGIN_INDIC_SPARE != NPP_INDIC_INC_SEARCH &&
+               NPP_PLUGIN_INDIC_SPARE != NPP_INDIC_SMART_HIGHLIGHT &&
+               NPP_PLUGIN_INDIC_SPARE != NPP_INDIC_SPELL &&
+               NPP_PLUGIN_INDIC_SPARE != NPP_INDIC_FIND_MARK &&
+               NPP_PLUGIN_INDIC_SPARE > INDIC_CONTAINER &&
+               NPP_PLUGIN_INDIC_SPARE < 32,
+               "the spare plugin indicator slot must be a free user slot");
+_Static_assert(NPP_PLUGIN_INDIC_EXT_FIRST >= 44 &&
+               NPP_PLUGIN_INDIC_EXT_LIMIT <= INDICATOR_MAX + 1,
+               "the extended span must sit above Scintilla IME/history (32-43) "
+               "and within patch 0022's ceiling");
 _Static_assert(NPP_PLUGIN_INDIC_FIRST > INDIC_CONTAINER &&
                NPP_PLUGIN_INDIC_LIMIT <= 32 &&
                NPP_INDIC_MARK_STYLE(0) < 32 && NPP_INDIC_FIND_MARK < 32,
