@@ -4,7 +4,12 @@
 #include <gtk/gtk.h>
 #include "npp_menu.h"
 
-#define SPELL_INDICATOR  8   /* Scintilla indicator slot used for misspellings */
+/* npplnx-8pu.4 — 30 is the Windows/macOS spell slot and is host-free
+ * today; 8 was shared with smart highlight (mutual clearing, swapped
+ * right-click suggestions — runtime-confirmed). NOTE: 30 sits inside the
+ * CURRENT plugin-allocator pool (9..30); the pool shrinks to 9..20 with
+ * the .12 layout move, and .7 caps it meanwhile. */
+#define SPELL_INDICATOR  30  /* Scintilla indicator slot used for misspellings */
 
 void     spell_init(GtkWidget *window);
 void     spell_on_sci_created(GtkWidget *sci);

@@ -159,6 +159,35 @@ static gboolean probe_main(gpointer u)
         return G_SOURCE_REMOVE;
     }
 
+    if (mode && !strcmp(mode, "ch")) {
+        /* npplnx-8pu.5 scenario: five lines, modify line 2 (0-based),
+         * plant plugin-style markers 0/1 on line 4, then let the driver
+         * invoke app.change-next / app.change-clear between phases. */
+        ssm(SCI_SETTEXT, 0, (sptr_t)"l0\nl1\nl2\nl3\nl4\n");
+        /* Clean baseline: Scintilla honours a history re-enable only on
+         * an empty undo buffer — disable, empty, re-enable (the
+         * changehistory_clear recipe), or the SETTEXT above counts. */
+        ssm(SCI_SETCHANGEHISTORY, 0, 0);
+        ssm(SCI_EMPTYUNDOBUFFER, 0, 0);
+        ssm(SCI_SETCHANGEHISTORY, 3, 0);
+        ssm(SCI_GOTOLINE, 0, 0);
+        sptr_t pos = ssm(SCI_POSITIONFROMLINE, 2, 0);
+        ssm(SCI_INSERTTEXT, (uptr_t)pos, (sptr_t)"mod ");
+        ssm(SCI_MARKERADD, 4, 0);  /* plugin marker 0 on line 4 */
+        ssm(SCI_MARKERADD, 4, 1);  /* plugin marker 1 on line 4 */
+        for (int ln = 0; ln <= 4; ln++) {
+            char k[32]; snprintf(k, sizeof(k), "ch2.markerget.l%d", ln);
+            rep(k, (long)ssm(SCI_MARKERGET, (uptr_t)ln, 0));
+        }
+        rep("ch2.markerget.line2", (long)ssm(SCI_MARKERGET, 2, 0));
+        rep("ch2.caret.line.before", (long)ssm(SCI_LINEFROMPOSITION,
+            (uptr_t)ssm(SCI_GETCURRENTPOS, 0, 0), 0));
+        fflush(g_out);
+        g_timeout_add(2500, probe_fleet_phase, (gpointer)2);
+        g_phase = 20;
+        return G_SOURCE_REMOVE;
+    }
+
     /* solo mode */
     dump_layout();
     probe_allocators();
@@ -174,6 +203,20 @@ static gboolean probe_main(gpointer u)
 
 static gboolean probe_fleet_phase(gpointer u)
 {
+    if (g_phase == 20) {            /* ch: after driver ran change-next */
+        g_phase = 21;
+        rep("ch2.caret.line.after.next", (long)ssm(SCI_LINEFROMPOSITION,
+            (uptr_t)ssm(SCI_GETCURRENTPOS, 0, 0), 0));
+        fflush(g_out);
+        g_timeout_add(2500, probe_fleet_phase, (gpointer)3);
+        return G_SOURCE_REMOVE;
+    }
+    if (g_phase == 21) {            /* ch: after driver ran change-clear */
+        rep("ch2.markerget.line2.after.clear", (long)ssm(SCI_MARKERGET, 2, 0));
+        rep("ch2.markerget.line4.after.clear", (long)ssm(SCI_MARKERGET, 4, 0));
+        fclose(g_out); g_out = NULL;
+        return G_SOURCE_REMOVE;
+    }
     if (g_phase == 8 && u) {            /* solo finish: smart highlight */
         rep("l2.smart.ind8.at.second.word",
             (long)ssm(SCI_INDICATORVALUEAT, 8, 11));

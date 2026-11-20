@@ -227,13 +227,7 @@ static int next_untitled_index(void)
     return n + 1;  /* unreachable in practice */
 }
 
-/* Incremental search bar */
-#define INCR_INDICATOR 9
 static GtkWidget    *s_editor_container;
-static GtkWidget    *s_search_bar;
-static GtkWidget    *s_search_entry;
-static GtkWidget    *s_search_case;
-static Sci_Position  s_incr_match_end = -1;
 
 /* ------------------------------------------------------------------ */
 /* Helpers                                                             */
@@ -1322,23 +1316,11 @@ static void setup_sci(GtkWidget *sci)
     sci_msg(sci, SCI_MARKERDEFINE, SC_MARKNUM_FOLDERTAIL,   SC_MARK_LCORNER);
     /* Show a line below contracted folds */
     sci_msg(sci, SCI_SETFOLDFLAGS, SC_FOLDFLAG_LINEAFTER_CONTRACTED, 0);
-    /* Mark-style indicators 0–4: ROUNDBOX with semi-transparent fill */
-    static const int mark_colors[5] = {
-        0x00FFFF, /* yellow  (BGR) */
-        0x00FF00, /* cyan    (BGR) */
-        0xFF8000, /* blue    (BGR) */
-        0x0080FF, /* orange  (BGR) */
-        0x8000FF, /* magenta (BGR) */
-    };
-    for (int k = 0; k < 5; k++) {
-        sci_msg(sci, SCI_INDICSETSTYLE, (uptr_t)k, INDIC_ROUNDBOX);
-        sci_msg(sci, SCI_INDICSETFORE,  (uptr_t)k, mark_colors[k]);
-        sci_msg(sci, SCI_INDICSETALPHA, (uptr_t)k, 100);
-    }
-    /* Indicator 9: incremental search highlight (green) */
-    sci_msg(sci, SCI_INDICSETSTYLE, INCR_INDICATOR, INDIC_ROUNDBOX);
-    sci_msg(sci, SCI_INDICSETFORE,  INCR_INDICATOR, 0x00CC44); /* BGR green */
-    sci_msg(sci, SCI_INDICSETALPHA, INCR_INDICATOR, 130);
+    /* npplnx-8pu.6 — no host styling on indicators 0-4 and 9 any more.
+     * 0-4 were a pre-21..25 mark-style remnant that nothing ever filled;
+     * 9 belonged to a search bar with no entry point. 9 is the FIRST id
+     * NPPM_ALLOCATEINDICATOR hands out, so the stale style leaked onto
+     * the first allocator-honest plugin (runtime-confirmed, IdProbe). */
     /* GAP-166 (GH #5) — rectangular-selection virtual space is always on
      * (Alt-drag column selections extend past line ends); user-accessible
      * virtual space only when the pref says so. macOS EditorView.mm
@@ -3301,92 +3283,6 @@ static gboolean ask_save(NppDoc *doc)
     return ask_save_full(doc, NULL);
 }
 
-/* ------------------------------------------------------------------ */
-/* Incremental search helpers                                          */
-/* ------------------------------------------------------------------ */
-
-static void incr_search_do(void)
-{
-    NppDoc *doc = editor_current_doc();
-    if (!doc) return;
-    const char *needle = gtk_entry_get_text(GTK_ENTRY(s_search_entry));
-
-    sptr_t doclen = sci_msg(doc->sci, SCI_GETLENGTH, 0, 0);
-    sci_msg(doc->sci, SCI_SETINDICATORCURRENT, INCR_INDICATOR, 0);
-    sci_msg(doc->sci, SCI_INDICATORCLEARRANGE, 0, doclen);
-    s_incr_match_end = -1;
-
-    if (!needle || !*needle) return;
-
-    gboolean cs = gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(s_search_case));
-    sci_msg(doc->sci, SCI_SETSEARCHFLAGS, cs ? SCFIND_MATCHCASE : 0, 0);
-
-    Sci_Position caret = (Sci_Position)sci_msg(doc->sci, SCI_GETCURRENTPOS, 0, 0);
-    Sci_Position first_match      = -1;
-    Sci_Position first_after_caret = -1;
-    Sci_Position first_end         = -1;
-    gsize needle_len = strlen(needle);
-
-    for (Sci_Position pos = 0; pos < doclen; ) {
-        sci_msg(doc->sci, SCI_SETTARGETSTART, (uptr_t)pos, 0);
-        sci_msg(doc->sci, SCI_SETTARGETEND,   (uptr_t)doclen, 0);
-        sptr_t found = sci_msg(doc->sci, SCI_SEARCHINTARGET, (uptr_t)needle_len, (sptr_t)needle);
-        if (found < 0) break;
-        Sci_Position end = (Sci_Position)sci_msg(doc->sci, SCI_GETTARGETEND, 0, 0);
-        sci_msg(doc->sci, SCI_INDICATORFILLRANGE, (uptr_t)found, (sptr_t)(end - found));
-        if (first_match < 0) { first_match = found; first_end = end; }
-        if (first_after_caret < 0 && found >= caret) { first_after_caret = found; first_end = end; }
-        pos = (end > pos) ? end : pos + 1;
-    }
-
-    Sci_Position goto_pos = (first_after_caret >= 0) ? first_after_caret
-                          : (first_match      >= 0) ? first_match : -1;
-    if (goto_pos >= 0) {
-        s_incr_match_end = first_end;
-        sci_msg(doc->sci, SCI_GOTOPOS, (uptr_t)goto_pos, 0);
-        sci_msg(doc->sci, SCI_SCROLLCARET, 0, 0);
-    }
-}
-
-static void incr_search_next(void)
-{
-    NppDoc *doc = editor_current_doc();
-    if (!doc) return;
-    const char *needle = gtk_entry_get_text(GTK_ENTRY(s_search_entry));
-    if (!needle || !*needle) return;
-
-    gboolean cs = gtk_toggle_button_get_active(GTK_TOGGLE_BUTTON(s_search_case));
-    sci_msg(doc->sci, SCI_SETSEARCHFLAGS, cs ? SCFIND_MATCHCASE : 0, 0);
-    sptr_t doclen = sci_msg(doc->sci, SCI_GETLENGTH, 0, 0);
-    gsize needle_len = strlen(needle);
-
-    Sci_Position from = (s_incr_match_end >= 0) ? s_incr_match_end : 0;
-    sci_msg(doc->sci, SCI_SETTARGETSTART, (uptr_t)from, 0);
-    sci_msg(doc->sci, SCI_SETTARGETEND,   (uptr_t)doclen, 0);
-    sptr_t found = sci_msg(doc->sci, SCI_SEARCHINTARGET, (uptr_t)needle_len, (sptr_t)needle);
-    if (found < 0) {
-        /* wrap around */
-        sci_msg(doc->sci, SCI_SETTARGETSTART, 0, 0);
-        sci_msg(doc->sci, SCI_SETTARGETEND,   (uptr_t)doclen, 0);
-        found = sci_msg(doc->sci, SCI_SEARCHINTARGET, (uptr_t)needle_len, (sptr_t)needle);
-    }
-    if (found >= 0) {
-        s_incr_match_end = (Sci_Position)sci_msg(doc->sci, SCI_GETTARGETEND, 0, 0);
-        sci_msg(doc->sci, SCI_GOTOPOS, (uptr_t)found, 0);
-        sci_msg(doc->sci, SCI_SCROLLCARET, 0, 0);
-    }
-}
-
-static gboolean on_search_entry_key(GtkEventControllerKey *ctl, guint keyval,
-                                    guint keycode, GdkModifierType state,
-                                    gpointer d)
-{
-    (void)ctl; (void)keycode; (void)state; (void)d;
-    if (keyval == GDK_KEY_Escape) { editor_incr_search_close(); return TRUE; }
-    if (keyval == GDK_KEY_Return || keyval == GDK_KEY_KP_Enter)
-        { incr_search_next(); return TRUE; }
-    return FALSE;
-}
 
 /* ------------------------------------------------------------------ */
 /* Public API                                                         */
@@ -3587,32 +3483,6 @@ GtkWidget *editor_init(GtkWidget *window)
      * editor_make_tab_controls(). */
     editor_new_doc();
 
-    /* Incremental search bar — hidden by default, shown via Ctrl+I */
-    s_search_bar = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 4);
-    GtkWidget *lbl  = gtk_label_new(i18n_translate("Find:"));
-    s_search_entry  = gtk_entry_new();
-    gtk_entry_set_width_chars(GTK_ENTRY(s_search_entry), 30);
-    s_search_case   = gtk_check_button_new_with_label(i18n_translate("Match case"));
-    GtkWidget *close_btn = gtk_button_new_with_label("✕");
-    gtk_widget_set_tooltip_text(close_btn, i18n_translate("Close (Escape)"));
-    npp_box_pack(GTK_BOX(s_search_bar), lbl, FALSE, 4);
-    npp_box_pack(GTK_BOX(s_search_bar), s_search_entry, FALSE, 0);
-    npp_box_pack(GTK_BOX(s_search_bar), s_search_case, FALSE, 4);
-    npp_box_pack_end(GTK_BOX(s_search_bar), close_btn, FALSE, 4);
-    g_signal_connect_swapped(s_search_entry, "changed",        G_CALLBACK(incr_search_do),  NULL);
-    {
-        GtkEventController *kc = gtk_event_controller_key_new();
-        g_signal_connect(kc, "key-pressed", G_CALLBACK(on_search_entry_key), NULL);
-        gtk_widget_add_controller(s_search_entry, kc);
-    }
-    g_signal_connect_swapped(s_search_case,  "toggled",        G_CALLBACK(incr_search_do),  NULL);
-    g_signal_connect_swapped(close_btn,      "clicked",        G_CALLBACK(editor_incr_search_close), NULL);
-
-    /* Hide the incremental search bar by default — GTK4 widgets are
-     * visible on creation, so it must be explicitly hidden or it shows on
-     * every launch. Toggled via editor_incr_search_show / _close (Ctrl+I). */
-    gtk_widget_set_visible(s_search_bar, FALSE);
-
     /* Split-view scaffolding (#3 — mirrors macOS hSplit{ vSplit{ primary |
      * secV }, secH }). The primary notebook is the start child of a
      * horizontal GtkPaned, which is the start child of a vertical GtkPaned.
@@ -3657,7 +3527,6 @@ GtkWidget *editor_init(GtkWidget *window)
     npp_box_pack(GTK_BOX(s_editor_container), s_tabstrip, FALSE, 0);
     npp_box_pack(GTK_BOX(s_editor_container), s_split_h, TRUE, 0);
     editor_tabstrip_sync();   /* apply the wrap pref to the first tab */
-    npp_box_pack(GTK_BOX(s_editor_container), s_search_bar, FALSE, 0);
     return s_editor_container;
 }
 
@@ -5540,25 +5409,6 @@ gboolean editor_rename(void)
     return renamed;
 }
 
-void editor_incr_search_show(void)
-{
-    gtk_widget_show(s_search_bar);
-    gtk_widget_grab_focus(s_search_entry);
-    incr_search_do();
-}
-
-void editor_incr_search_close(void)
-{
-    gtk_widget_hide(s_search_bar);
-    NppDoc *doc = editor_current_doc();
-    if (doc) {
-        sptr_t doclen = sci_msg(doc->sci, SCI_GETLENGTH, 0, 0);
-        sci_msg(doc->sci, SCI_SETINDICATORCURRENT, INCR_INDICATOR, 0);
-        sci_msg(doc->sci, SCI_INDICATORCLEARRANGE, 0, doclen);
-        gtk_widget_grab_focus(doc->sci);
-    }
-    s_incr_match_end = -1;
-}
 
 /* GAP-107 — overlay wrapping the primary editor notebook; the update
  * card hangs off it so it floats over the editor without stealing

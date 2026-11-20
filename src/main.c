@@ -1133,30 +1133,28 @@ DEFINE_FOLD_LEVEL(5) DEFINE_FOLD_LEVEL(6) DEFINE_FOLD_LEVEL(7) DEFINE_FOLD_LEVEL
 
 /* Q-fix Search → Change History (3 items). changehistory.c is grafted and
  * already attaches markers; these helpers walk to the next/prev marker. */
+/* npplnx-8pu.5 — these walked markers 0/1 via MARKERNEXT: wrong twice
+ * over. Native change history lives on the synthesized 21-24 marks,
+ * which MARKERNEXT never reports (MARKERGET/MARKERPREVIOUS do), and
+ * 0/1 belong to plugins (ComparePlus) — "Clear All Changes" was
+ * deleting their markers. changehistory.c has carried the correct
+ * macOS-parity walkers since the graft; route to them. */
 static void action_change_next(GSimpleAction *a, GVariant *p, gpointer u) {
     (void)a;(void)p;(void)u;
-    int line = (int)sci_send(SCI_LINEFROMPOSITION,
-                             (uptr_t)sci_send(SCI_GETCURRENTPOS, 0, 0), 0);
-    /* CH markers 0 (unsaved) + 1 (saved) = 0x3 */
-    int next = (int)sci_send(SCI_MARKERNEXT, (uptr_t)(line + 1), 0x3);
-    if (next < 0) next = (int)sci_send(SCI_MARKERNEXT, 0, 0x3);
-    if (next >= 0) { sci_send(SCI_GOTOLINE, (uptr_t)next, 0); sci_send(SCI_SCROLLCARET, 0, 0); }
+    NppDoc *doc = editor_current_doc();
+    if (doc) changehistory_next(doc->sci);
 }
 static void action_change_prev(GSimpleAction *a, GVariant *p, gpointer u) {
     (void)a;(void)p;(void)u;
-    int line = (int)sci_send(SCI_LINEFROMPOSITION,
-                             (uptr_t)sci_send(SCI_GETCURRENTPOS, 0, 0), 0);
-    int prev = (int)sci_send(SCI_MARKERPREVIOUS, (uptr_t)(line - 1), 0x3);
-    if (prev < 0) {
-        int last = (int)sci_send(SCI_GETLINECOUNT, 0, 0) - 1;
-        prev = (int)sci_send(SCI_MARKERPREVIOUS, (uptr_t)last, 0x3);
-    }
-    if (prev >= 0) { sci_send(SCI_GOTOLINE, (uptr_t)prev, 0); sci_send(SCI_SCROLLCARET, 0, 0); }
+    NppDoc *doc = editor_current_doc();
+    if (doc) changehistory_prev(doc->sci);
 }
 static void action_change_clear(GSimpleAction *a, GVariant *p, gpointer u) {
     (void)a;(void)p;(void)u;
-    sci_send(SCI_MARKERDELETEALL, 0, 0);
-    sci_send(SCI_MARKERDELETEALL, 1, 0);
+    /* macOS EditorView.mm clearAllChanges: disable + re-enable, nothing
+     * else — changehistory_clear() is that recipe verbatim. */
+    NppDoc *doc = editor_current_doc();
+    if (doc) changehistory_clear(doc->sci);
 }
 
 /* Q-fix Edit → Multi-Select All / Multi-Select Next (8 items).

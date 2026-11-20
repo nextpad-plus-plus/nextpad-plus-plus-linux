@@ -240,8 +240,6 @@ void   editor_display_section_centered(GtkWidget *sci, sptr_t pos_start,
                                        sptr_t pos_end, gboolean downwards);
 
 /* Incremental search bar (Ctrl+I) */
-void editor_incr_search_show(void);
-void editor_incr_search_close(void);
 
 /* Auto-Insert matched pairs engine (GAP-12) — invoked by the editor's
  * SCN_CHARADDED handler after `ch` was typed at the caret. */
