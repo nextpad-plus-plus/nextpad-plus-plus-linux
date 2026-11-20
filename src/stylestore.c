@@ -387,9 +387,18 @@ static void parse_file(const char *path)
 }
 
 /* ------------------------------------------------------------------ */
-/* Replace "Courier New" in Default Style with the system font        */
+/* Empty-font fallback for Default Style — npplnx-y2m.3 decision      */
 /* ------------------------------------------------------------------ */
 
+/* Give an empty Default Style a concrete face and size so the inherit
+ * cascade has a base: DejaVu Sans Mono 10, the model values (macOS
+ * inherits globalFontName -> Menlo, globalFontSize -> 11 the same way),
+ * with the desktop monospace as the no-DejaVu fallback. Every bundled
+ * theme ships with an emptied Default Style since macOS 13c303d, so
+ * this IS the face themes render in. Named fonts stay in the store
+ * whether installed or not — stylestore_resolve_font substitutes at
+ * the SCI boundary (npplnx-y2m.2); the old Courier New/Lucida Console
+ * store rewrite is folded into that. */
 static void fix_default_font(void)
 {
     for (int i = 0; i < s_block_count; i++) {
@@ -398,17 +407,17 @@ static void fix_default_font(void)
         for (int j = 0; j < b->count; j++) {
             StyleEntry *e = &b->entries[j];
             if (strcmp(e->name, "Default Style") != 0) continue;
-            /* Only replace Windows-specific fonts not available on Linux */
-            if (strcmp(e->font_name, "Courier New") == 0 ||
-                strcmp(e->font_name, "Lucida Console") == 0 ||
-                e->font_name[0] == '\0') {
-                int sz = e->font_size > 0 ? e->font_size : 0;
-                int detected_sz = 10;
-                char *font = detect_monospace_font(&detected_sz);
-                g_strlcpy(e->font_name, font, sizeof(e->font_name));
-                g_free(font);
-                if (sz == 0) e->font_size = detected_sz;
+            if (e->font_name[0] == '\0') {
+                if (stylestore_font_installed("DejaVu Sans Mono")) {
+                    g_strlcpy(e->font_name, "DejaVu Sans Mono",
+                              sizeof(e->font_name));
+                } else {
+                    char *font = detect_monospace_font(NULL);
+                    g_strlcpy(e->font_name, font, sizeof(e->font_name));
+                    g_free(font);
+                }
             }
+            if (e->font_size <= 0) e->font_size = 10;
             return;
         }
     }
