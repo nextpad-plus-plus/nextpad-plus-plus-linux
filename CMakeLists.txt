@@ -356,6 +356,26 @@ if(NPP_BUILD_TUI)
     endif()
     enable_testing()
     add_subdirectory(tui)
+
+    # npplnx-8pu.10 — IdProbe: a real plugin .so driven through the GUI
+    # app under Xvfb; asserts the live host ID layout, the allocator
+    # semantics and the Change History menu behavior. Expectations live
+    # in tests/idprobe/check.sh and move WITH src/npp_scintilla_ids.h.
+    add_library(IdProbe MODULE tests/idprobe/IdProbe.c)
+    set_target_properties(IdProbe PROPERTIES PREFIX "" OUTPUT_NAME "IdProbe")
+    target_include_directories(IdProbe PRIVATE src scintilla/include
+                               scintilla/gtk4 ${GTK4_INCLUDE_DIRS})
+    target_link_libraries(IdProbe PRIVATE "${SCI_SO}" ${GTK4_LIBRARIES})
+    target_link_directories(IdProbe PRIVATE ${GTK4_LIBRARY_DIRS})
+    set_target_properties(IdProbe PROPERTIES
+                          BUILD_RPATH "${SCI_ROOT}/bin")
+    foreach(_scen solo ch fleet)
+        add_test(NAME app.idprobe.${_scen}
+                 COMMAND ${CMAKE_SOURCE_DIR}/tests/idprobe/check.sh ${_scen}
+                         $<TARGET_FILE:nextpad_pp> $<TARGET_FILE:IdProbe>)
+        set_tests_properties(app.idprobe.${_scen} PROPERTIES
+                             SKIP_RETURN_CODE 77 TIMEOUT 180)
+    endforeach()
     install(FILES packaging/npp.1
             DESTINATION ${CMAKE_INSTALL_MANDIR}/man1)
 endif()
