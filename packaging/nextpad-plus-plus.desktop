@@ -15,4 +15,4 @@ Actions=new-window;
 
 [Desktop Action new-window]
 Name=Open New Window
-Exec=Nextpad++
+Exec=Nextpad++ -multiInst -nosession
