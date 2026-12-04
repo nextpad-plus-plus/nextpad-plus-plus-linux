@@ -55,6 +55,7 @@
 #include "charpanel.h"
 #include "cliphistory.h"
 #include "shortcutmap.h"
+#include "instance_router.h"
 #include "styleeditor.h"
 #include "columneditor.h"
 #include "run.h"
@@ -9538,10 +9539,12 @@ static gboolean npp_restore_plugins_once(gpointer d)
 }
 #endif
 
+static void on_main_window_active(GObject *win, GParamSpec *ps, gpointer ud);
 static void build_main_window(GtkApplication *app)
 {
     g_window = GTK_APPLICATION_WINDOW(gtk_application_window_new(app));
     gtk_window_set_title(GTK_WINDOW(g_window), "Nextpad++");
+    g_signal_connect(g_window, "notify::is-active", G_CALLBACK(on_main_window_active), NULL);
     /* Restore saved frame from session.xml; fall back to 1280×760 — the
      * width that fits the 32-button toolbar without overflow, similar to
      * macOS's 1100×720 minimum content size. */
@@ -10063,9 +10066,23 @@ static void build_main_window(GtkApplication *app)
 /* GtkApplication signal handlers                                      */
 /* ------------------------------------------------------------------ */
 
+static void router_open(GFile **files, int n_files, const char *token);
+/* The main window became (in)active: files opened from outside go to the
+ * instance whose window was active last (instance_router.h). */
+static void on_main_window_active(GObject *win, GParamSpec *ps, gpointer ud)
+{
+    (void)ps; (void)ud;
+    if (gtk_window_is_active(GTK_WINDOW(win))) instrouter_note_active();
+}
+
 static void on_startup(GtkApplication *app, gpointer ud)
 {
     (void)ud;
+    /* Only the owner of the application id gets plain launches through
+     * GApplication; every other instance is reached through the router. */
+    instrouter_start(!g_cli_multi_inst &&
+                     g_strcmp0(g_application_get_application_id(G_APPLICATION(app)), kAppId) == 0,
+                     router_open);
 
     /* Resolve effective dark/light appearance and apply it to GtkSettings
      * BEFORE any widget is constructed. This runs in the startup phase,
@@ -10450,12 +10467,29 @@ static void on_open(GtkApplication *app, GFile **files, gint n_files,
 /* Main                                                                */
 /* ------------------------------------------------------------------ */
 
+/* Files handed over by another launch (instance_router.c): open them like
+ * a GApplication "open", bringing the window to the front with the
+ * launch's activation token. */
+static void router_open(GFile **files, int n_files, const char *token)
+{
+    if (g_window && token && *token)
+        gtk_window_set_startup_id(GTK_WINDOW(g_window), token);
+    on_open(g_app, files, n_files, "", NULL);
+}
+
 int main(int argc, char **argv)
 {
     /* GAP-62 — flags must parse FIRST: -settingsDir redirects every path
      * below, -nosession/-noPlugin gate the loaders, --help exits. */
     g_cli_start_us = g_get_monotonic_time();   /* GAP-109 -loadingTime */
+    const int argc_given = argc;
     argc = parse_cli_flags(argc, argv);
+    /* A plain launch with files goes to the instance used last, if that is
+     * a -multiInst one (option flags only apply to a new instance, so a
+     * launch carrying any keeps the usual route). */
+    if (!g_cli_multi_inst && argc == argc_given && argc > 1 &&
+        instrouter_forward(argc - 1, argv + 1))
+        return 0;
     if (g_cli_nosession) session_set_disabled(TRUE);
 
     /* Load styles, lexers, prefs, localisation, recent files before any
@@ -10520,6 +10554,7 @@ int main(int argc, char **argv)
     g_signal_connect(g_app, "activate", G_CALLBACK(on_activate), NULL);
     g_signal_connect(g_app, "open",     G_CALLBACK(on_open),     NULL);
     int status = g_application_run(G_APPLICATION(g_app), argc, argv);
+    instrouter_stop();
     g_object_unref(g_app);
     /* GAP-157d — dlclose every plugin so their destructors finally run
      * (macOS unloads right after NPPN_SHUTDOWN; here it must wait until

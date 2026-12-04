@@ -118,6 +118,7 @@ set_source_files_properties("${LEX_ROOT}/lexers/LexSearchResult.cxx" PROPERTIES
 set(APP_SRCS
     # Glue
     "${SRC}/main.c"
+    "${SRC}/instance_router.c"
     "${SRC}/lexilla_bridge.cpp"
     "${SRC}/fuzzy_bridge.cpp"
     "${CMAKE_SOURCE_DIR}/fuzzy/FuzzyMatcher.cxx"
