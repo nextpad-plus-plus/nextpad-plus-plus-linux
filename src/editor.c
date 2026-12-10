@@ -2337,11 +2337,16 @@ void editor_set_tab_bar_hidden_override(gboolean hide)
 void editor_update_window_title(void);
 void editor_update_window_title(void) { update_window_title(); }
 
+static void set_window_title_for(NppDoc *doc);
+
 static void update_window_title(void)
 {
-    if (!s_window) return;
-    NppDoc *doc = editor_current_doc();
-    if (!doc) return;
+    set_window_title_for(editor_current_doc());
+}
+
+static void set_window_title_for(NppDoc *doc)
+{
+    if (!s_window || !doc) return;
 
     const char *mod = doc->modified ? "*" : "";
     /* GAP-62 — -titleAdd=STR appends to the title (macOS parity). */
@@ -3072,7 +3077,10 @@ static void on_switch_page(GtkNotebook *nb, GtkWidget *page,
         extern gboolean main_menu_state_sync_idle(gpointer);
         g_idle_add(main_menu_state_sync_idle, NULL);
     }
-    update_window_title();
+    /* Title from the INCOMING page: during the emission
+     * editor_current_doc() still resolves the outgoing tab, so the title
+     * showed the previously selected file. */
+    set_window_title_for(doc_of_sci(sci));
     findreplace_set_sci(sci);
     toolbar_sync_toggles(sci);
     /* GAP-92 — status-bar git branch follows the active doc (macOS
