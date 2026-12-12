@@ -417,7 +417,9 @@ void run_menu_rebuild(void)
         for (size_t b = 0; b < G_N_ELEMENTS(builtin_names); b++)
             if (strcmp(c->name, builtin_names[b]) == 0) is_builtin = TRUE;
         if (is_builtin) continue;
-        GMenuItem *mi = g_menu_item_new(c->name, NULL);
+        gchar *lbl = npp_menu_escape_label(c->name);
+        GMenuItem *mi = g_menu_item_new(lbl, NULL);
+        g_free(lbl);
         g_menu_item_set_action_and_target(mi, "app.run-saved", "s", c->cmd);
         g_menu_append_item(s_user_section, mi);
         g_object_unref(mi);

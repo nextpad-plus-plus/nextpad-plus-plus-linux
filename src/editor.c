@@ -1,6 +1,7 @@
 #include "editor.h"
 #include "gtk_compat.h"
 #include "backup.h"
+#include "npp_menu.h"
 #include "branding.h"
 #include "encoding.h"
 #include "prefs.h"
@@ -1814,7 +1815,9 @@ static void tab_list_popup(GtkMenuButton *mb, gpointer u)
         if (!d) continue;
         char name[128];
         editor_doc_display_name(d, name, sizeof(name));
-        GMenuItem *mi = g_menu_item_new(name, NULL);
+        gchar *lbl = npp_menu_escape_label(name);
+        GMenuItem *mi = g_menu_item_new(lbl, NULL);
+        g_free(lbl);
         g_menu_item_set_action_and_target(mi, "app.tab-goto", "i", i);
         g_menu_append_item(menu, mi);
         g_object_unref(mi);

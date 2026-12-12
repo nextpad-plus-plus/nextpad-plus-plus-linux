@@ -93,4 +93,14 @@ void       npp_menu_popup_at(NppMenu *m, GtkWidget *anchor,
                              double x, double y);
 void       npp_menu_popup_at_widget(NppMenu *m, GtkWidget *anchor);
 
+/* GMenuModel labels are always parsed for mnemonics: GTK hides every
+ * single "_" and underlines the next character ("__" shows one "_").
+ * Labels made from user data (file names, macro/run/UDL/plugin names)
+ * must be escaped, or "my_file_name.txt" shows as "myfilename.txt". */
+gchar     *npp_menu_escape_label(const char *text);    /* "_" -> "__" */
+/* Inverse, as GTK displays it: "__" -> "_", a lone "_" is dropped. For
+ * code that reads labels back out of a menu model (command palette,
+ * contextMenu.xml matching). */
+gchar     *npp_menu_unescape_label(const char *label);
+
 #endif /* NPP_MENU_H */

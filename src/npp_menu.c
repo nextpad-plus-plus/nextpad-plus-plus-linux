@@ -540,3 +540,28 @@ void npp_menu_set_reopen(NppMenu *m, GtkWidget *target,
     root->reopen_cb     = cb;
     root->reopen_data   = user;
 }
+
+gchar *npp_menu_escape_label(const char *text)
+{
+    if (!text) return NULL;
+    GString *s = g_string_sized_new(strlen(text) + 8);
+    for (const char *p = text; *p; p++) {
+        if (*p == '_') g_string_append_c(s, '_');
+        g_string_append_c(s, *p);
+    }
+    return g_string_free(s, FALSE);
+}
+
+gchar *npp_menu_unescape_label(const char *label)
+{
+    if (!label) return NULL;
+    GString *s = g_string_sized_new(strlen(label));
+    for (const char *p = label; *p; p++) {
+        if (*p == '_') {
+            if (p[1] != '_') continue;      /* mnemonic marker */
+            p++;                            /* "__" -> literal "_" */
+        }
+        g_string_append_c(s, *p);
+    }
+    return g_string_free(s, FALSE);
+}
