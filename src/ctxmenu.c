@@ -10,6 +10,7 @@
 #include "ctxmenu.h"
 #include "gtk_compat.h"
 #include "paths.h"
+#include "npp_menu.h"
 #include "i18n.h"
 #include "editor.h"
 #include <string.h>
@@ -76,11 +77,8 @@ static void index_item(const char *top, const char *sub,
 
 /* Strip GTK mnemonic markers ("_") from a model label. */
 static gchar *strip_mnemonic(const char *s) {
-    gchar *r = g_new(gchar, strlen(s) + 1);
-    int j = 0;
-    for (int k = 0; s[k]; k++) if (s[k] != '_') r[j++] = s[k];
-    r[j] = '\0';
-    return r;
+    /* "__" is a literal underscore (escaped plugin / file names). */
+    return npp_menu_unescape_label(s);
 }
 
 /* Walk a GMenuModel scope (section or submenu), indexing every (label,

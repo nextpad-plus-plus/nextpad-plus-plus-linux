@@ -36,6 +36,7 @@
 #include "updatecheck.h"
 #include "updatecard.h"
 #include "recent.h"
+#include "npp_menu.h"
 #include "langsmgr.h"
 #include "macrobatch.h"
 #include "session.h"
@@ -397,7 +398,9 @@ static void rebuild_macro_menu(void) {
     for (int i = 0; i < n; i++) {
         const char *name = macro_named_at(i);
         if (!name) continue;
-        GMenuItem *mi = g_menu_item_new(name, NULL);
+        gchar *lbl = npp_menu_escape_label(name);
+        GMenuItem *mi = g_menu_item_new(lbl, NULL);
+        g_free(lbl);
         g_menu_item_set_action_and_target(mi, "app.macro-play-named", "i", i);
         g_menu_append_item(g_named_macros_menu, mi);
         g_object_unref(mi);
@@ -431,9 +434,13 @@ static void rebuild_recent_menu(void)
     for (guint i = 0; i < files->len; i++) {
         const char *full = (const char *)files->pdata[i];
         char *base = g_path_get_basename(full);
+        /* Escaped: file names are shown as on disk, not mnemonic-parsed
+         * (underscores used to vanish). */
+        gchar *lbl = npp_menu_escape_label(base);
         /* Use full path as detailed action target so multiple files with the
          * same basename still route correctly. */
-        GMenuItem *mi = g_menu_item_new(base, NULL);
+        GMenuItem *mi = g_menu_item_new(lbl, NULL);
+        g_free(lbl);
         g_menu_item_set_action_and_target(mi, "app.open-recent", "s", full);
         g_menu_append_item(paths, mi);
         g_object_unref(mi);
@@ -1818,7 +1825,9 @@ static void populate_language_menu(GMenu *lang, const char *current_key)
             for (int i = 0; i < nudl; i++) {
                 const char *nm = udl_name(i), *ky = udl_key(i);
                 if (!nm || !ky) continue;
-                GMenuItem *mi = g_menu_item_new(nm, NULL);
+                gchar *lbl = npp_menu_escape_label(nm);
+                GMenuItem *mi = g_menu_item_new(lbl, NULL);
+                g_free(lbl);
                 g_menu_item_set_action_and_target(mi, "app.set-language",
                                                   "s", ky);
                 g_menu_append_item(udls, mi);
@@ -6381,12 +6390,10 @@ static void cmd_entry_clear(CmdEntry *e) {
     g_free(e->accel); g_free(e->haystack);
 }
 
-/* Strip the "_" mnemonic markers menu labels carry. */
+/* Strip the "_" mnemonic markers menu labels carry ("__" is a literal
+ * underscore, e.g. in an escaped file or plugin name). */
 static char *cmd_strip_mnemonic(const char *label) {
-    GString *s = g_string_sized_new(strlen(label));
-    for (const char *p = label; *p; p++)
-        if (*p != '_') g_string_append_c(s, *p);
-    return g_string_free(s, FALSE);
+    return npp_menu_unescape_label(label);
 }
 
 static void cmd_index_menu(GMenuModel *model, const char *path) {
@@ -8657,7 +8664,9 @@ static GMenuModel *build_menu_model(void)
                 }
                 continue;
             }
-            GMenuItem *mi = g_menu_item_new(fname, NULL);
+            gchar *flbl = npp_menu_escape_label(fname);
+            GMenuItem *mi = g_menu_item_new(flbl, NULL);
+            g_free(flbl);
             /* GAP-88b — each plugin item gets its own boolean-stateful
              * action ("plugin-check-<cmdID>") so GTK renders a real
              * checkmark that NPPM_SETMENUITEMCHECK can drive. The
@@ -8693,7 +8702,11 @@ static GMenuModel *build_menu_model(void)
         if (g_menu_model_get_n_items(G_MENU_MODEL(sect)))
             g_menu_append_section(sub, NULL, G_MENU_MODEL(sect));
         g_object_unref(sect);
-        g_menu_append_submenu(plugins, plugin_name_at(pi), G_MENU_MODEL(sub));
+        {
+            gchar *plbl = npp_menu_escape_label(plugin_name_at(pi));
+            g_menu_append_submenu(plugins, plbl, G_MENU_MODEL(sub));
+            g_free(plbl);
+        }
         g_object_unref(sub);
     }
     {
